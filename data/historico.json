@@ -36664,12 +36664,12 @@
    "guid": "6b09e3d931292b0008f0639e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3e2c475c-3d31-424d-9f4d-8bcfbab5b602.jpeg",
    "key": "guid:6b09e3d931292b0008f0639e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T20:13:01+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TRE-AM julga prestações de contas de candidatos eleitos e suplentes nas Eleições 2026",
-   "updated_at": "2026-11-27T20:20:15+00:00",
+   "updated_at": "2026-11-28T20:20:15+00:00",
    "url": "https://marioadolfo.com/tre-am-julga-prestacoes-de-contas-de-candidatos-eleitos-e-suplentes-nas-eleicoes-2026/",
    "url_hash": "06182124306eb4d66c08cf7c"
   },
@@ -36685,12 +36685,12 @@
    "guid": "6b09e4d131292b0008f063c3",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/363e7511-7f95-42aa-bae4-dc710f1aa4b9.webp",
    "key": "guid:6b09e4d131292b0008f063c3",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T20:16:13+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Aumento de casos de covid-19 pode estar relacionado a nova variante",
-   "updated_at": "2026-11-27T20:20:15+00:00",
+   "updated_at": "2026-11-28T20:20:15+00:00",
    "url": "https://marioadolfo.com/aumento-de-casos-de-covid-19-pode-estar-relacionado-a-nova-variante/",
    "url_hash": "d08ed0b2841e885b81439e90"
   },
@@ -37160,9 +37160,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T20:10:17+00:00",
+  "last_run_at": "2026-11-28T20:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T20:10:18+00:00"
+  "saved_at": "2026-11-28T20:20:16+00:00"
  },
  "schema": 1
 }
