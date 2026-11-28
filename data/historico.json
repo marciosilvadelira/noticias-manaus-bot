@@ -36601,12 +36601,12 @@
    "guid": "6b09d90a31292b0008f0634f",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/57047561-e0ea-47eb-b262-64f4c107f099.jpeg",
    "key": "guid:6b09d90a31292b0008f0634f",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T19:27:57+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Manausprev orienta 18,9 mil inscritos no concurso a consultar locais de prova",
-   "updated_at": "2026-11-27T19:30:24+00:00",
+   "updated_at": "2026-11-28T19:30:19+00:00",
    "url": "https://marioadolfo.com/manausprev-orienta-18-9-mil-inscritos-no-concurso-a-consultar-locais-de-prova/",
    "url_hash": "7458ce001452af95bccaf081"
   },
@@ -37134,14 +37134,35 @@
    "updated_at": "2026-11-28T19:20:16+00:00",
    "url": "https://marioadolfo.com/peruano-e-preso-com-1-8-tonelada-de-pirarucu-e-mais-de-2-mil-municoes-no-am/",
    "url_hash": "c2a692747dfd5ba4b3e1459d"
+  },
+  "guid:6b0b28c431292b0008f06638": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Outros oito municípios estão em situação de alerta. Nenhuma cidade aparece nas classificações de atenção ou normalidade",
+   "discovered_at": "2026-11-28T19:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b28c431292b0008f06638",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/77c2cecc-4e23-4f60-84f1-5d5164e54012.jpg",
+   "key": "guid:6b0b28c431292b0008f06638",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-28T19:25:50+00:00",
+   "status": "pending",
+   "title": "Estiagem afeta 170 mil famílias no Amazonas; 54 cidades estão em emergência",
+   "updated_at": "2026-11-28T19:30:19+00:00",
+   "url": "https://marioadolfo.com/estiagem-afeta-170-mil-familias-no-amazonas-54-cidades-estao-em-emergencia/",
+   "url_hash": "6adaa33788dfdc0b596e6be3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T19:20:15+00:00",
+  "last_run_at": "2026-11-28T19:30:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T19:20:16+00:00"
+  "saved_at": "2026-11-28T19:30:19+00:00"
  },
  "schema": 1
 }
