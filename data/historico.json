@@ -37113,14 +37113,35 @@
    "updated_at": "2026-11-28T19:10:16+00:00",
    "url": "https://marioadolfo.com/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco/",
    "url_hash": "d0327f59340acf42b94bd4bb"
+  },
+  "guid:6b0b271631292b0008f06618": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito foi preso em flagrante no porto do município. Segundo a polícia, o material seria comercializado em Amaturá",
+   "discovered_at": "2026-11-28T19:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b271631292b0008f06618",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5aa253bc-f62f-4d34-b2e6-3a2d12808561.jpeg",
+   "key": "guid:6b0b271631292b0008f06618",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-28T19:12:47+00:00",
+   "status": "pending",
+   "title": "Peruano é preso com 1,8 tonelada de pirarucu e mais de 2 mil munições no AM",
+   "updated_at": "2026-11-28T19:20:16+00:00",
+   "url": "https://marioadolfo.com/peruano-e-preso-com-1-8-tonelada-de-pirarucu-e-mais-de-2-mil-municoes-no-am/",
+   "url_hash": "c2a692747dfd5ba4b3e1459d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T19:10:15+00:00",
+  "last_run_at": "2026-11-28T19:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T19:10:16+00:00"
+  "saved_at": "2026-11-28T19:20:16+00:00"
  },
  "schema": 1
 }
