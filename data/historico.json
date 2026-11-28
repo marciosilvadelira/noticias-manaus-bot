@@ -36580,12 +36580,12 @@
    "guid": "6b09d2ed31292b0008f06338",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d0e880d8-1522-4e18-9a6a-86cabf0d8fb2.jpeg",
    "key": "guid:6b09d2ed31292b0008f06338",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T19:00:38+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Amazonas Filarmônica e Coral do Amazonas apresentam Circuito Natalino neste domingo (29)",
-   "updated_at": "2026-11-27T19:10:17+00:00",
+   "updated_at": "2026-11-28T19:10:16+00:00",
    "url": "https://marioadolfo.com/amazonas-filarmonica-e-coral-do-amazonas-apresentam-circuito-natalino-neste-domingo-29/",
    "url_hash": "5252f13a0edd2b8409f4e1cc"
   },
@@ -37050,14 +37050,77 @@
    "updated_at": "2026-11-28T16:20:16+00:00",
    "url": "https://marioadolfo.com/morre-oswaldo-lopes-ex-diretor-do-sistema-encontro-das-aguas/",
    "url_hash": "bff914f3618b2c98a8513c18"
+  },
+  "guid:6b0b255831292b0008f065d3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A entrada é gratuita e a classificação indicativa é de 16 anos",
+   "discovered_at": "2026-11-28T19:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b255831292b0008f065d3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ada5bf4b-4be6-4840-bc08-3ed5571c3be8.jpg",
+   "key": "guid:6b0b255831292b0008f065d3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-28T19:03:25+00:00",
+   "status": "pending",
+   "title": "Espetáculo ‘Terra de Sal’ chega à zona norte de Manaus",
+   "updated_at": "2026-11-28T19:10:16+00:00",
+   "url": "https://marioadolfo.com/espetaculo-terra-de-sal-chega-a-zona-norte-de-manaus/",
+   "url_hash": "c1a1039dcbd814016e5176b8"
+  },
+  "guid:6b0b25be31292b0008f065ea": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Intitulada “SATIE | O ATELIÊ DOS SONHOS”, experiência musical acontece neste domingo (29), às 19h, no Centro Cultural Palácio da Justiça, com o pianista Marcelo de Jesus e o DJ Kevim Ribeiro",
+   "discovered_at": "2026-11-28T19:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b25be31292b0008f065ea",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/57f3ba90-a6fe-4c45-9303-aecc88e67f05.jpeg",
+   "key": "guid:6b0b25be31292b0008f065ea",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-28T19:05:17+00:00",
+   "status": "pending",
+   "title": "Espetáculo em homenagem a Sérgio Vieira Cardoso convida público a vivenciar a música",
+   "updated_at": "2026-11-28T19:10:16+00:00",
+   "url": "https://marioadolfo.com/espetaculo-em-homenagem-a-sergio-vieira-cardoso-convida-publico-a-vivenciar-a-musica/",
+   "url_hash": "f4e117c7b3920f9b81ca7811"
+  },
+  "guid:6b0b262431292b0008f065fe": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente convidou banqueiro para assumir o ministério da Fazenda",
+   "discovered_at": "2026-11-28T19:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b262431292b0008f065fe",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d218f0cb-d392-4be4-b2be-4df0428098a5.jpg",
+   "key": "guid:6b0b262431292b0008f065fe",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-28T19:07:24+00:00",
+   "status": "pending",
+   "title": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
+   "updated_at": "2026-11-28T19:10:16+00:00",
+   "url": "https://marioadolfo.com/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco/",
+   "url_hash": "d0327f59340acf42b94bd4bb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T19:00:20+00:00",
+  "last_run_at": "2026-11-28T19:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T19:00:22+00:00"
+  "saved_at": "2026-11-28T19:10:16+00:00"
  },
  "schema": 1
 }
