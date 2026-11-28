@@ -36423,12 +36423,12 @@
    "guid": "6b09b99631292b0008f06268",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/47d3fd44-a65c-41dd-b490-0ca9db1cbbb7.jpeg",
    "key": "guid:6b09b99631292b0008f06268",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T17:13:03+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "IBGE realiza teste para o Censo Agropecuário de 2027 em Autazes",
-   "updated_at": "2026-11-27T17:20:17+00:00",
+   "updated_at": "2026-11-28T17:20:15+00:00",
    "url": "https://marioadolfo.com/ibge-realiza-teste-para-o-censo-agropecuario-de-2027-em-autazes/",
    "url_hash": "000ac694042dfc3fdba8210c"
   },
@@ -37055,9 +37055,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T17:10:16+00:00",
+  "last_run_at": "2026-11-28T17:20:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T17:10:17+00:00"
+  "saved_at": "2026-11-28T17:20:15+00:00"
  },
  "schema": 1
 }
