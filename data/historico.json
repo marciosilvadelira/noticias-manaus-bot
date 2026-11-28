@@ -36444,12 +36444,12 @@
    "guid": "6b09bc0031292b0008f06286",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/95189f12-720e-454f-8024-f3f227530b58.jpeg",
    "key": "guid:6b09bc0031292b0008f06286",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T17:24:16+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Suspeito de envolvimento na morte de influenciador no Sambódromo é preso",
-   "updated_at": "2026-11-27T17:30:18+00:00",
+   "updated_at": "2026-11-28T17:30:22+00:00",
    "url": "https://marioadolfo.com/suspeito-de-envolvimento-na-morte-de-influenciador-no-sambodromo-e-preso/",
    "url_hash": "d1e162c11672860b69fbf901"
   },
@@ -36496,12 +36496,12 @@
    "guid": "6b09bda131292b0008f062bc",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/55a2dcf4-1ff4-4034-9a07-9920ffd7f4f9.webp",
    "key": "guid:6b09bda131292b0008f062bc",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T17:29:43+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Brasil tem 387 mil crianças e adolescentes em união conjugal",
-   "updated_at": "2026-11-27T17:30:18+00:00",
+   "updated_at": "2026-11-28T17:30:22+00:00",
    "url": "https://marioadolfo.com/brasil-tem-387-mil-criancas-e-adolescentes-em-uniao-conjugal/",
    "url_hash": "b5d4e33cc0deeeb56673072f"
   },
@@ -37055,9 +37055,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T17:20:14+00:00",
+  "last_run_at": "2026-11-28T17:30:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T17:20:15+00:00"
+  "saved_at": "2026-11-28T17:30:22+00:00"
  },
  "schema": 1
 }
