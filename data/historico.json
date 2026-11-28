@@ -36706,12 +36706,12 @@
    "guid": "6b09ebb931292b0008f063d8",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/58ab7004-d464-4d24-ae87-24f21a86d3d9.jpeg",
    "key": "guid:6b09ebb931292b0008f063d8",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T20:46:48+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Atem lança linha de lubrificantes em Manaus e inicia nova frente de negócios na Região Norte",
-   "updated_at": "2026-11-27T20:50:16+00:00",
+   "updated_at": "2026-11-28T20:50:16+00:00",
    "url": "https://marioadolfo.com/atem-lanca-linha-de-lubrificantes-em-manaus-e-inicia-nova-frente-de-negocios-na-regiao-norte/",
    "url_hash": "31f6f3d78ded22cbe9a4520f"
   },
@@ -36727,12 +36727,12 @@
    "guid": "6b09ec4731292b0008f063ed",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1503c42c-784f-44d8-8307-e6aef87e914c.jpeg",
    "key": "guid:6b09ec4731292b0008f063ed",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-27T20:49:03+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "MPAM apura interrupção no fornecimento de energia elétrica em Manaus e outros sete municípios",
-   "updated_at": "2026-11-27T20:50:16+00:00",
+   "updated_at": "2026-11-28T20:50:16+00:00",
    "url": "https://marioadolfo.com/mpam-apura-interrupcao-no-fornecimento-de-energia-eletrica-em-manaus-e-outros-sete-municipios/",
    "url_hash": "258ba82ada2da9797588d45e"
   },
@@ -37160,9 +37160,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-28T20:40:14+00:00",
+  "last_run_at": "2026-11-28T20:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-28T20:40:15+00:00"
+  "saved_at": "2026-11-28T20:50:17+00:00"
  },
  "schema": 1
 }
