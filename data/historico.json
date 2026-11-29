@@ -37481,14 +37481,35 @@
    "updated_at": "2026-11-29T13:20:21+00:00",
    "url": "https://marioadolfo.com/dito-feito-vale-do-javari/",
    "url_hash": "32779dadde1f4b278d87e146"
+  },
+  "guid:6b0c30d231292b0008f0671b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Amazonenses estão entre os 29 jovens talentos selecionados pela CBTM em todo o país; após três dias de treinamento, dupla permanece em Santa Catarina para o Brasileirão de Verão",
+   "discovered_at": "2026-11-29T14:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c30d231292b0008f0671b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c708b232-9a65-4dbe-99a9-169c7b5c220d.jpeg",
+   "key": "guid:6b0c30d231292b0008f0671b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T14:07:48+00:00",
+   "status": "pending",
+   "title": "Vini e Ben embarcam para treinamento com técnicos da Seleção Brasileira em Blumenau",
+   "updated_at": "2026-11-29T14:10:22+00:00",
+   "url": "https://marioadolfo.com/vini-e-ben-embarcam-para-treinamento-com-tecnicos-da-selecao-brasileira-em-blumenau/",
+   "url_hash": "48fe8f1ba89c5526484092cc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T14:00:24+00:00",
+  "last_run_at": "2026-11-29T14:10:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T14:00:25+00:00"
+  "saved_at": "2026-11-29T14:10:23+00:00"
  },
  "schema": 1
 }
