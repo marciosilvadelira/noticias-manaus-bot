@@ -37377,6 +37377,27 @@
    "url": "https://marioadolfo.com/estiagem-afeta-170-mil-familias-no-amazonas-54-cidades-estao-em-emergencia/",
    "url_hash": "6adaa33788dfdc0b596e6be3"
   },
+  "guid:6b0b7aaa31292b0008f06671": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A informação foi divulgada pelo senador Eduardo Braga, que articula plano de desenvolvimento econômico para Presidente Figueiredo",
+   "discovered_at": "2026-11-29T12:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b7aaa31292b0008f06671",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14c2ef04-be03-4e12-81c2-d9106c1a923b.jpeg",
+   "key": "guid:6b0b7aaa31292b0008f06671",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T12:15:26+00:00",
+   "status": "pending",
+   "title": "Coca-Cola assume compromisso de manter empregos de mil trabalhadores da Jayoro por 12 meses",
+   "updated_at": "2026-11-29T12:20:16+00:00",
+   "url": "https://marioadolfo.com/coca-cola-assume-compromisso-de-manter-empregos-de-mil-trabalhadores-da-jayoro-por-12-meses/",
+   "url_hash": "0fc7c241151824aff52b816c"
+  },
   "guid:6b0b7b8431292b0008f0668a": {
    "attempts": [],
    "category": "Amazonas",
@@ -37402,9 +37423,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T12:10:15+00:00",
+  "last_run_at": "2026-11-29T12:20:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T12:10:16+00:00"
+  "saved_at": "2026-11-29T12:20:17+00:00"
  },
  "schema": 1
 }
