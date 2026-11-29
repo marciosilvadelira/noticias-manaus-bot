@@ -37586,14 +37586,35 @@
    "updated_at": "2026-11-29T15:10:15+00:00",
    "url": "https://marioadolfo.com/jovem-e-presa-com-10-tabletes-de-skunk-no-porto-da-manaus-moderna/",
    "url_hash": "1a085df5e87d625e2916c21a"
+  },
+  "guid:6b0c5b4e31292b0008f067ac": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Governador eleito já conversou com os gestores eleitos do Pará, Roraima, Amapá e Rondônia e pretende ampliar a articulação com Acre e Tocantins",
+   "discovered_at": "2026-11-29T17:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c5b4e31292b0008f067ac",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b0f3b343-b37b-463f-8453-93df058caeac.jpeg",
+   "key": "guid:6b0c5b4e31292b0008f067ac",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T17:07:43+00:00",
+   "status": "pending",
+   "title": "Omar Aziz articula com Lula e governadores do Norte força conjunta contra queimadas na Amazônia",
+   "updated_at": "2026-11-29T17:10:19+00:00",
+   "url": "https://marioadolfo.com/omar-aziz-articula-com-lula-e-governadores-do-norte-forca-conjunta-contra-queimadas-na-amazonia/",
+   "url_hash": "cb9d48e0aec0245260960b8b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T17:00:22+00:00",
+  "last_run_at": "2026-11-29T17:10:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T17:00:23+00:00"
+  "saved_at": "2026-11-29T17:10:20+00:00"
  },
  "schema": 1
 }
