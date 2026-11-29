@@ -37565,14 +37565,35 @@
    "updated_at": "2026-11-29T15:00:23+00:00",
    "url": "https://marioadolfo.com/sine-manaus-oferta-846-vagas-de-emprego-nesta-segunda-feira-30/",
    "url_hash": "dd6ca75e63f0df353c115973"
+  },
+  "guid:6b0c3dd731292b0008f06783": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Droga foi encontrada em uma mala durante abordagem policial a embarcação que saiu de Coari com destinou a capital",
+   "discovered_at": "2026-11-29T15:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c3dd731292b0008f06783",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5922a700-8f04-453c-977a-a89ceebe0adf.webp",
+   "key": "guid:6b0c3dd731292b0008f06783",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T15:02:45+00:00",
+   "status": "pending",
+   "title": "Jovem é presa com 10 tabletes de skunk no Porto da Manaus Moderna",
+   "updated_at": "2026-11-29T15:10:15+00:00",
+   "url": "https://marioadolfo.com/jovem-e-presa-com-10-tabletes-de-skunk-no-porto-da-manaus-moderna/",
+   "url_hash": "1a085df5e87d625e2916c21a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T15:00:22+00:00",
+  "last_run_at": "2026-11-29T15:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T15:00:23+00:00"
+  "saved_at": "2026-11-29T15:10:15+00:00"
  },
  "schema": 1
 }
