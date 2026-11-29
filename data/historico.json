@@ -37502,14 +37502,77 @@
    "updated_at": "2026-11-29T14:10:22+00:00",
    "url": "https://marioadolfo.com/vini-e-ben-embarcam-para-treinamento-com-tecnicos-da-selecao-brasileira-em-blumenau/",
    "url_hash": "48fe8f1ba89c5526484092cc"
+  },
+  "guid:6b0c3b7731292b0008f06741": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente participou de corrida promovida pelo MEC",
+   "discovered_at": "2026-11-29T15:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c3b7731292b0008f06741",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b4de76c-45dd-40d5-98ec-0f0780e66c2d.jpg",
+   "key": "guid:6b0c3b7731292b0008f06741",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T14:50:37+00:00",
+   "status": "pending",
+   "title": "Lula diz que continuará a investir em educação no quarto mandato",
+   "updated_at": "2026-11-29T15:00:23+00:00",
+   "url": "https://marioadolfo.com/lula-diz-que-continuara-a-investir-em-educacao-no-quarto-mandato/",
+   "url_hash": "2db2125622452a7df6b4419b"
+  },
+  "guid:6b0c3c3a31292b0008f06756": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A ação ocorreu na Pracinha da 27, localizada no conjunto Castelo Branco",
+   "discovered_at": "2026-11-29T15:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c3c3a31292b0008f06756",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9fb58832-0ddd-48d7-a13b-b659f1a96638.jpeg",
+   "key": "guid:6b0c3c3a31292b0008f06756",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T14:53:52+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus realiza plantio e doação de mudas no Parque 10",
+   "updated_at": "2026-11-29T15:00:23+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-realiza-plantio-e-doacao-de-mudas-no-parque-10/",
+   "url_hash": "b65e68448213065ef8e5294e"
+  },
+  "guid:6b0c3c9231292b0008f0676c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O candidato pode validar a Carteira Digital e Previdência Social (CTPS) no aplicativo “Carteira de Trabalho Digital”",
+   "discovered_at": "2026-11-29T15:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c3c9231292b0008f0676c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/81d11d71-0e82-4228-87b6-2b3ffd5236a1.jpeg",
+   "key": "guid:6b0c3c9231292b0008f0676c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T14:55:42+00:00",
+   "status": "pending",
+   "title": "Sine Manaus oferta 846 vagas de emprego nesta segunda-feira (30)",
+   "updated_at": "2026-11-29T15:00:23+00:00",
+   "url": "https://marioadolfo.com/sine-manaus-oferta-846-vagas-de-emprego-nesta-segunda-feira-30/",
+   "url_hash": "dd6ca75e63f0df353c115973"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T14:50:15+00:00",
+  "last_run_at": "2026-11-29T15:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T14:50:16+00:00"
+  "saved_at": "2026-11-29T15:00:23+00:00"
  },
  "schema": 1
 }
