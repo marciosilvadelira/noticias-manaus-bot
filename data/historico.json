@@ -37691,14 +37691,56 @@
    "updated_at": "2026-11-29T20:40:15+00:00",
    "url": "https://marioadolfo.com/governo-do-para-negou-apoio-ao-ibama-e-ao-icmbio-em-meio-a-crise-das-queimadas/",
    "url_hash": "7fcde1195434acdabe420042"
+  },
+  "guid:6b0c8ec331292b0008f0684c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ocorrência ocorreu  durante um serviço em um terreno próximo a uma usina termelétrica, em Benjamin Constant",
+   "discovered_at": "2026-11-29T20:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c8ec331292b0008f0684c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7e14fb6d-bfb4-4b0a-bcf8-55d22fc6950d.jpg",
+   "key": "guid:6b0c8ec331292b0008f0684c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T20:47:07+00:00",
+   "status": "pending",
+   "title": "Descarga elétrica mata dois trabalhadores no interior do Amazonas",
+   "updated_at": "2026-11-29T20:50:18+00:00",
+   "url": "https://marioadolfo.com/descarga-eletrica-mata-dois-trabalhadores-no-interior-do-amazonas/",
+   "url_hash": "93cbb9124ed287f9dde35ab0"
+  },
+  "guid:6b0c8f5d31292b0008f06865": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito teria descumprido determinações judiciais sobre Banco Master",
+   "discovered_at": "2026-11-29T20:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c8f5d31292b0008f06865",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c073dac9-4c40-4a23-a5bf-b60a4a41e91c.jpg",
+   "key": "guid:6b0c8f5d31292b0008f06865",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T19:00:00+00:00",
+   "status": "pending",
+   "title": "PF prende investigado em 11ª fase da Operação Compliance Zero",
+   "updated_at": "2026-11-29T20:50:18+00:00",
+   "url": "https://marioadolfo.com/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero/",
+   "url_hash": "e65eaef5685a0286692a77a0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T20:40:15+00:00",
+  "last_run_at": "2026-11-29T20:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T20:40:16+00:00"
+  "saved_at": "2026-11-29T20:50:18+00:00"
  },
  "schema": 1
 }
