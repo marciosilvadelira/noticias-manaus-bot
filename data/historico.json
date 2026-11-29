@@ -37607,14 +37607,56 @@
    "updated_at": "2026-11-29T17:10:19+00:00",
    "url": "https://marioadolfo.com/omar-aziz-articula-com-lula-e-governadores-do-norte-forca-conjunta-contra-queimadas-na-amazonia/",
    "url_hash": "cb9d48e0aec0245260960b8b"
+  },
+  "guid:6b0c683e31292b0008f067d4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Encerramento do evento destacou a valorização do ritmo regional e o encontro de gerações com a música amazonense",
+   "discovered_at": "2026-11-29T18:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c683e31292b0008f067d4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1be3fe91-6441-432e-a9c1-2fb70e4962bf.jpeg",
+   "key": "guid:6b0c683e31292b0008f067d4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T18:02:12+00:00",
+   "status": "pending",
+   "title": "Festival do Beiradão celebra ritmo regional e reúne público no Largo de São Sebastião",
+   "updated_at": "2026-11-29T18:10:15+00:00",
+   "url": "https://marioadolfo.com/festival-do-beiradao-celebra-ritmo-regional-e-reune-publico-no-largo-de-sao-sebastiao/",
+   "url_hash": "3f8c5d1dc9aff892948b7d0b"
+  },
+  "guid:6b0c68f031292b0008f067ee": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Jogador do Vasco é suspeito de oferecer propina para testemunhas",
+   "discovered_at": "2026-11-29T18:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c68f031292b0008f067ee",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65ee3c3a-757c-4d66-97b1-0f7e44c66b60.webp",
+   "key": "guid:6b0c68f031292b0008f067ee",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T17:30:00+00:00",
+   "status": "pending",
+   "title": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
+   "updated_at": "2026-11-29T18:10:15+00:00",
+   "url": "https://marioadolfo.com/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco/",
+   "url_hash": "5913ec869db59f569f8e2bfd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T18:00:20+00:00",
+  "last_run_at": "2026-11-29T18:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T18:00:22+00:00"
+  "saved_at": "2026-11-29T18:10:16+00:00"
  },
  "schema": 1
 }
