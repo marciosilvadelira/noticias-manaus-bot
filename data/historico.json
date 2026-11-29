@@ -36799,11 +36799,19 @@
    "url_hash": "f55ba5bd5ff5bc7f4c041a68"
   },
   "guid:6b0a4b7931292b0008f06447": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:11:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555783303239227",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Decisão da Aneel reflete condições favoráveis de geração no país",
    "discovered_at": "2026-11-28T12:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555783303239227",
    "formats": [
     "link"
    ],
@@ -36811,11 +36819,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/69a3a93f-6c4c-426d-82d3-5c1c04d42b34.jpg",
    "key": "guid:6b0a4b7931292b0008f06447",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555783303239227"
+   },
    "source_published_at": "2026-11-28T12:00:22+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-   "updated_at": "2026-11-28T12:00:22+00:00",
+   "updated_at": "2026-11-29T04:11:13+00:00",
    "url": "https://marioadolfo.com/b-2/",
    "url_hash": "72ea87f43f26b58e16f19e9a"
   },
@@ -36903,11 +36913,19 @@
    "url_hash": "85d8e0b9ed735d361cedb692"
   },
   "guid:6b0a4f5e31292b0008f064c2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:12:03+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555783879905836",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Equipes combateram 57 focos de incêndio, com apoio de aeronaves do Ibama e da Defesa Civil do Estado",
    "discovered_at": "2026-11-28T12:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555783879905836",
    "formats": [
     "link"
    ],
@@ -36915,20 +36933,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5ee1e50f-7b4a-4b4f-bb0e-27870cf3ab3e.jpeg",
    "key": "guid:6b0a4f5e31292b0008f064c2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555783879905836"
+   },
    "source_published_at": "2026-11-28T12:00:43+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Bombeiros combatem incêndios em áreas de vegetação em Parintins",
-   "updated_at": "2026-11-28T12:10:16+00:00",
+   "updated_at": "2026-11-29T04:12:03+00:00",
    "url": "https://marioadolfo.com/bombeiros-combatem-incendios-em-areas-de-vegetacao-em-parintins/",
    "url_hash": "2b383f5dd53d9cbfe4bb0ebd"
   },
   "guid:6b0a4fc431292b0008f064d9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:11:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555783639905860",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Dados apontam que o Pará registrou 63% dos focos de calor da Amazônia Legal entre os dias 22 e 25 de novembro; o Amazonas registrou apenas 3,24%",
    "discovered_at": "2026-11-28T12:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555783639905860",
    "formats": [
     "link"
    ],
@@ -36936,11 +36964,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/271a49ef-94d1-4cc0-819a-01288fd417aa.jpg",
    "key": "guid:6b0a4fc431292b0008f064d9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555783639905860"
+   },
    "source_published_at": "2026-11-28T12:00:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo do Amazonas aciona STF para intensificar combate às queimadas no Pará",
-   "updated_at": "2026-11-28T12:10:16+00:00",
+   "updated_at": "2026-11-29T04:11:37+00:00",
    "url": "https://marioadolfo.com/governo-do-amazonas-aciona-stf-para-intensificar-combate-as-queimadas-no-para/",
    "url_hash": "341296767579a44c9d94fdcf"
   },
@@ -36976,11 +37006,19 @@
    "url_hash": "05bda825b243c17a288d7785"
   },
   "guid:6b0a535531292b0008f0650f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555782736572617",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A decisão sobre a cassação ocorreu de forma unânime. Família de Benício Xavier aguarda o julgamento da médica",
    "discovered_at": "2026-11-28T11:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555782736572617",
    "formats": [
     "link"
    ],
@@ -36988,20 +37026,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c89444fa-cff6-404d-9aac-2ca801a326d1.JPG",
    "key": "guid:6b0a535531292b0008f0650f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555782736572617"
+   },
    "source_published_at": "2026-11-28T11:45:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caso Benício: Coren-AM cassa registro profissional de técnica de enfermagem",
-   "updated_at": "2026-11-28T11:50:15+00:00",
+   "updated_at": "2026-11-29T04:10:24+00:00",
    "url": "https://marioadolfo.com/caso-benicio-coren-am-cassa-registro-profissional-de-tecnica-de-enfermagem/",
    "url_hash": "dc8407bddad5c7972e515665"
   },
   "guid:6b0a54cd31292b0008f06538": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555782989905925",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O governador eleito lembrou, na nota à imprensa, que “sequer foi diplomada e a posse se dará no dia 6 de janeiro do próximo ano”",
    "discovered_at": "2026-11-28T11:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555782989905925",
    "formats": [
     "link"
    ],
@@ -37009,11 +37057,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4525efd5-d351-4b90-a9c4-88911e219056.jpg",
    "key": "guid:6b0a54cd31292b0008f06538",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555782989905925"
+   },
    "source_published_at": "2026-11-28T11:45:43+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Omar Aziz nega interferência da equipe de transição em pagamentos do governo",
-   "updated_at": "2026-11-28T11:50:15+00:00",
+   "updated_at": "2026-11-29T04:10:48+00:00",
    "url": "https://marioadolfo.com/omar-aziz-nega-interferencia-da-equipe-de-transicao-em-pagamentos-do-governo/",
    "url_hash": "bbb77137586f3ab005ebeb4d"
   },
@@ -37210,9 +37260,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T04:00:22+00:00",
+  "last_run_at": "2026-11-29T04:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T04:02:09+00:00"
+  "saved_at": "2026-11-29T04:12:03+00:00"
  },
  "schema": 1
 }
