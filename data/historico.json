@@ -37181,11 +37181,19 @@
    "url_hash": "09ec3da828562ae7b7b114b9"
   },
   "guid:6b0afe0931292b0008f065b1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:30:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555798209904403",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O publicitário estava internado em São Paulo para tratamento de um câncer",
    "discovered_at": "2026-11-28T16:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555798209904403",
    "formats": [
     "link"
    ],
@@ -37193,20 +37201,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5b6d75d1-e5d1-4581-ae0e-463990a391fd.jpeg",
    "key": "guid:6b0afe0931292b0008f065b1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555798209904403"
+   },
    "source_published_at": "2026-11-28T16:20:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Morre Oswaldo Lopes, ex-diretor do Sistema Encontro das Águas",
-   "updated_at": "2026-11-28T16:20:16+00:00",
+   "updated_at": "2026-11-29T04:30:24+00:00",
    "url": "https://marioadolfo.com/morre-oswaldo-lopes-ex-diretor-do-sistema-encontro-das-aguas/",
    "url_hash": "bff914f3618b2c98a8513c18"
   },
   "guid:6b0b255831292b0008f065d3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:30:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555798489904375",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A entrada é gratuita e a classificação indicativa é de 16 anos",
    "discovered_at": "2026-11-28T19:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555798489904375",
    "formats": [
     "link"
    ],
@@ -37214,20 +37232,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ada5bf4b-4be6-4840-bc08-3ed5571c3be8.jpg",
    "key": "guid:6b0b255831292b0008f065d3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555798489904375"
+   },
    "source_published_at": "2026-11-28T19:03:25+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Espetáculo ‘Terra de Sal’ chega à zona norte de Manaus",
-   "updated_at": "2026-11-28T19:10:16+00:00",
+   "updated_at": "2026-11-29T04:30:49+00:00",
    "url": "https://marioadolfo.com/espetaculo-terra-de-sal-chega-a-zona-norte-de-manaus/",
    "url_hash": "c1a1039dcbd814016e5176b8"
   },
   "guid:6b0b25be31292b0008f065ea": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:31:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555798903237667",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Intitulada “SATIE | O ATELIÊ DOS SONHOS”, experiência musical acontece neste domingo (29), às 19h, no Centro Cultural Palácio da Justiça, com o pianista Marcelo de Jesus e o DJ Kevim Ribeiro",
    "discovered_at": "2026-11-28T19:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555798903237667",
    "formats": [
     "link"
    ],
@@ -37235,20 +37263,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/57f3ba90-a6fe-4c45-9303-aecc88e67f05.jpeg",
    "key": "guid:6b0b25be31292b0008f065ea",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555798903237667"
+   },
    "source_published_at": "2026-11-28T19:05:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Espetáculo em homenagem a Sérgio Vieira Cardoso convida público a vivenciar a música",
-   "updated_at": "2026-11-28T19:10:16+00:00",
+   "updated_at": "2026-11-29T04:31:15+00:00",
    "url": "https://marioadolfo.com/espetaculo-em-homenagem-a-sergio-vieira-cardoso-convida-publico-a-vivenciar-a-musica/",
    "url_hash": "f4e117c7b3920f9b81ca7811"
   },
   "guid:6b0b262431292b0008f065fe": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:31:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555799339904290",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Presidente convidou banqueiro para assumir o ministério da Fazenda",
    "discovered_at": "2026-11-28T19:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555799339904290",
    "formats": [
     "link"
    ],
@@ -37256,20 +37294,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d218f0cb-d392-4be4-b2be-4df0428098a5.jpg",
    "key": "guid:6b0b262431292b0008f065fe",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555799339904290"
+   },
    "source_published_at": "2026-11-28T19:07:24+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
-   "updated_at": "2026-11-28T19:10:16+00:00",
+   "updated_at": "2026-11-29T04:31:41+00:00",
    "url": "https://marioadolfo.com/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco/",
    "url_hash": "d0327f59340acf42b94bd4bb"
   },
   "guid:6b0b271631292b0008f06618": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:32:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555799766570914",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeito foi preso em flagrante no porto do município. Segundo a polícia, o material seria comercializado em Amaturá",
    "discovered_at": "2026-11-28T19:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555799766570914",
    "formats": [
     "link"
    ],
@@ -37277,11 +37325,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5aa253bc-f62f-4d34-b2e6-3a2d12808561.jpeg",
    "key": "guid:6b0b271631292b0008f06618",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555799766570914"
+   },
    "source_published_at": "2026-11-28T19:12:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Peruano é preso com 1,8 tonelada de pirarucu e mais de 2 mil munições no AM",
-   "updated_at": "2026-11-28T19:20:16+00:00",
+   "updated_at": "2026-11-29T04:32:08+00:00",
    "url": "https://marioadolfo.com/peruano-e-preso-com-1-8-tonelada-de-pirarucu-e-mais-de-2-mil-municoes-no-am/",
    "url_hash": "c2a692747dfd5ba4b3e1459d"
   },
@@ -37310,9 +37360,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T04:20:15+00:00",
+  "last_run_at": "2026-11-29T04:30:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T04:22:02+00:00"
+  "saved_at": "2026-11-29T04:32:08+00:00"
  },
  "schema": 1
 }
