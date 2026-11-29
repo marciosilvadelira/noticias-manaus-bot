@@ -37670,14 +37670,35 @@
    "updated_at": "2026-11-29T19:40:18+00:00",
    "url": "https://marioadolfo.com/governo-mantem-suspensao-das-aulas-em-municipios-afetados-pela-fumaca-nesta-segunda/",
    "url_hash": "6fb0627a1287f9c574a4e0fc"
+  },
+  "guid:6b0c89eb31292b0008f06822": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Documentos oficiais revelam que o governo estadual suspendeu o apoio policial à fiscalização ambiental em julho e, em novembro, recusou suporte logístico para operações com helicópteros",
+   "discovered_at": "2026-11-29T20:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c89eb31292b0008f06822",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cfa3359c-7504-4309-ab29-f5109a1d73d9.webp",
+   "key": "guid:6b0c89eb31292b0008f06822",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T20:32:49+00:00",
+   "status": "pending",
+   "title": "Governo do Pará negou apoio ao Ibama e ao ICMBio em meio à crise das queimadas",
+   "updated_at": "2026-11-29T20:40:15+00:00",
+   "url": "https://marioadolfo.com/governo-do-para-negou-apoio-ao-ibama-e-ao-icmbio-em-meio-a-crise-das-queimadas/",
+   "url_hash": "7fcde1195434acdabe420042"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T20:30:20+00:00",
+  "last_run_at": "2026-11-29T20:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T20:30:21+00:00"
+  "saved_at": "2026-11-29T20:40:16+00:00"
  },
  "schema": 1
 }
