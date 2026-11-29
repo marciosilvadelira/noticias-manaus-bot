@@ -36506,11 +36506,19 @@
    "url_hash": "b5d4e33cc0deeeb56673072f"
   },
   "guid:6b09be7631292b0008f062d2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:22:02+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555792003238357",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Exame é obrigatório para concluinte receber o diploma",
    "discovered_at": "2026-11-28T16:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555792003238357",
    "formats": [
     "link"
    ],
@@ -36518,11 +36526,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67d6268e-3cc3-4123-9377-afc50943c70f.webp",
    "key": "guid:6b09be7631292b0008f062d2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555792003238357"
+   },
    "source_published_at": "2026-11-28T16:00:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Enade 2026: estudantes de 18 áreas fazem a prova neste domingo",
-   "updated_at": "2026-11-28T16:10:16+00:00",
+   "updated_at": "2026-11-29T04:22:02+00:00",
    "url": "https://marioadolfo.com/enade-2026-estudantes-de-18-areas-fazem-a-prova-neste-domingo/",
    "url_hash": "b3c44adeb4904639c5a26bb1"
   },
@@ -36830,11 +36840,19 @@
    "url_hash": "72ea87f43f26b58e16f19e9a"
   },
   "guid:6b0a4d2d31292b0008f0647b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:20:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555790699905154",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Segundo balanço, Amazonas e Pará ainda registravam mais de 1,5 mil focos de calor ativos",
    "discovered_at": "2026-11-28T12:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555790699905154",
    "formats": [
     "link"
    ],
@@ -36842,11 +36860,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ef8be543-6966-4128-99cb-3aea39d00167.jpeg",
    "key": "guid:6b0a4d2d31292b0008f0647b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555790699905154"
+   },
    "source_published_at": "2026-11-28T12:00:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo Federal contabiliza 409 incêndios florestais extintos no Amazonas",
-   "updated_at": "2026-11-28T12:10:16+00:00",
+   "updated_at": "2026-11-29T04:20:24+00:00",
    "url": "https://marioadolfo.com/governo-federal-contabiliza-409-incendios-florestais-extintos-no-amazonas/",
    "url_hash": "22ea6d2a15c92ae9984b2761"
   },
@@ -37068,11 +37088,19 @@
    "url_hash": "bbb77137586f3ab005ebeb4d"
   },
   "guid:6b0ae01f31292b0008f0655c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:20:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555791113238446",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "As apresentações dos bois Caprichoso e Garantido serão nos dias 25, 26 e 27 de junho, no Bumbódromo de Parintins",
    "discovered_at": "2026-11-28T14:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555791113238446",
    "formats": [
     "link"
    ],
@@ -37080,20 +37108,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cd9b2999-47f9-43ce-a41f-664c0de0fa13.webp",
    "key": "guid:6b0ae01f31292b0008f0655c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555791113238446"
+   },
    "source_published_at": "2026-11-28T14:11:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Começa a venda de ingressos para o Festival de Parintins 2027",
-   "updated_at": "2026-11-28T14:20:20+00:00",
+   "updated_at": "2026-11-29T04:20:48+00:00",
    "url": "https://marioadolfo.com/comeca-a-venda-de-ingressos-para-o-festival-de-parintins-2027/",
    "url_hash": "4172b6d0ba4a674364ba8556"
   },
   "guid:6b0aeee731292b0008f0657b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:21:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555791439905080",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A vítima foi atingida com uma facada no tórax e morreu após ser socorrida e encaminhada à unidade hospitalar",
    "discovered_at": "2026-11-28T15:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555791439905080",
    "formats": [
     "link"
    ],
@@ -37101,20 +37139,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b59b29a2-7639-417b-88cd-6f1551a26992.jpeg",
    "key": "guid:6b0aeee731292b0008f0657b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555791439905080"
+   },
    "source_published_at": "2026-11-28T15:12:23+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por homicídio após desentendimento em Tabatinga",
-   "updated_at": "2026-11-28T15:20:16+00:00",
+   "updated_at": "2026-11-29T04:21:13+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-homicidio-apos-desentendimento-em-tabatinga/",
    "url_hash": "739972e1c33d1cfe4df50097"
   },
   "guid:6b0aefc631292b0008f06593": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:21:38+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555791703238387",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Promotor da Infância e Juventude alerta para os riscos da exposição à fumaça durante atividades físicas intensas e requisita acompanhamento do Conselho Tutelar de Plantão",
    "discovered_at": "2026-11-28T15:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555791703238387",
    "formats": [
     "link"
    ],
@@ -37122,11 +37170,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/752bb195-4182-48ca-943b-a87a9f6b0ad5.jpeg",
    "key": "guid:6b0aefc631292b0008f06593",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555791703238387"
+   },
    "source_published_at": "2026-11-28T15:32:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MPAM recomenda suspensão de campeonato esportivo devido à péssima qualidade do ar",
-   "updated_at": "2026-11-28T15:40:16+00:00",
+   "updated_at": "2026-11-29T04:21:38+00:00",
    "url": "https://marioadolfo.com/mpam-recomenda-suspensao-de-campeonato-esportivo-devido-a-pessima-qualidade-do-ar/",
    "url_hash": "09ec3da828562ae7b7b114b9"
   },
@@ -37260,9 +37310,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T04:10:14+00:00",
+  "last_run_at": "2026-11-29T04:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T04:12:03+00:00"
+  "saved_at": "2026-11-29T04:22:02+00:00"
  },
  "schema": 1
 }
