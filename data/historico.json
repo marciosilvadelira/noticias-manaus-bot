@@ -37376,14 +37376,35 @@
    "updated_at": "2026-11-28T19:30:19+00:00",
    "url": "https://marioadolfo.com/estiagem-afeta-170-mil-familias-no-amazonas-54-cidades-estao-em-emergencia/",
    "url_hash": "6adaa33788dfdc0b596e6be3"
+  },
+  "guid:6b0b7b8431292b0008f0668a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Área foi embargada e penalidade foi multiplicada por cinco devido à prática intencional da infração durante a emergência climática",
+   "discovered_at": "2026-11-29T12:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0b7b8431292b0008f0668a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bdb1314a-9148-4aa6-91f9-3f0a58bd5c21.jpeg",
+   "key": "guid:6b0b7b8431292b0008f0668a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T12:00:59+00:00",
+   "status": "pending",
+   "title": "Homem é multado em R$ 3 milhões por queimada ilegal em Canutama",
+   "updated_at": "2026-11-29T12:10:16+00:00",
+   "url": "https://marioadolfo.com/homem-descumpre-decreto-de-proibicao-do-fogo-e-e-multado-em-r-3-milhoes-no-am/",
+   "url_hash": "a61df9d9df70fe19f2280236"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T12:00:21+00:00",
+  "last_run_at": "2026-11-29T12:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T12:00:23+00:00"
+  "saved_at": "2026-11-29T12:10:16+00:00"
  },
  "schema": 1
 }
