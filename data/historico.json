@@ -37460,14 +37460,35 @@
    "updated_at": "2026-11-29T13:10:15+00:00",
    "url": "https://marioadolfo.com/festival-de-parintins-2027-ingressos-atrai-compradores-de-24-estados-e-do-df/",
    "url_hash": "8a69c912d6f3ef18ccba0c06"
+  },
+  "guid:6b0c233031292b0008f066c3": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "A invasão de madeireiros, garimpeiros e grileiros reduz os territórios de caça e coleta, forçando esses grupos a se deslocarem para áreas mais próximas de rios e comunidades",
+   "discovered_at": "2026-11-29T13:20:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c233031292b0008f066c3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9fac3386-024c-477f-87f5-5922abca729a.jpeg",
+   "key": "guid:6b0c233031292b0008f066c3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T13:19:04+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: VALE DO JAVARI – Crime organizado, narcotráfico e garimpos ameaçam povos indígenas isolados",
+   "updated_at": "2026-11-29T13:20:21+00:00",
+   "url": "https://marioadolfo.com/dito-feito-vale-do-javari/",
+   "url_hash": "32779dadde1f4b278d87e146"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T13:10:15+00:00",
+  "last_run_at": "2026-11-29T13:20:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T13:10:16+00:00"
+  "saved_at": "2026-11-29T13:20:21+00:00"
  },
  "schema": 1
 }
