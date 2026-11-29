@@ -37439,14 +37439,35 @@
    "updated_at": "2026-11-29T12:10:16+00:00",
    "url": "https://marioadolfo.com/homem-descumpre-decreto-de-proibicao-do-fogo-e-e-multado-em-r-3-milhoes-no-am/",
    "url_hash": "a61df9d9df70fe19f2280236"
+  },
+  "guid:6b0c226131292b0008f066a6": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Plataforma registrou mais de 30 mil acessos na primeira hora de vendas. São Paulo liderou fora do Amazonas, com 455 ingressos",
+   "discovered_at": "2026-11-29T13:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c226131292b0008f066a6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d12bf30e-daad-4b86-af70-58470804ef26.jpeg",
+   "key": "guid:6b0c226131292b0008f066a6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T13:05:18+00:00",
+   "status": "pending",
+   "title": "Festival de Parintins 2027: ingressos atrai compradores de 24 estados e do DF",
+   "updated_at": "2026-11-29T13:10:15+00:00",
+   "url": "https://marioadolfo.com/festival-de-parintins-2027-ingressos-atrai-compradores-de-24-estados-e-do-df/",
+   "url_hash": "8a69c912d6f3ef18ccba0c06"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T13:00:21+00:00",
+  "last_run_at": "2026-11-29T13:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T13:00:23+00:00"
+  "saved_at": "2026-11-29T13:10:16+00:00"
  },
  "schema": 1
 }
