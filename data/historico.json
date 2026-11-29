@@ -37649,14 +37649,35 @@
    "updated_at": "2026-11-29T18:10:15+00:00",
    "url": "https://marioadolfo.com/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco/",
    "url_hash": "5913ec869db59f569f8e2bfd"
+  },
+  "guid:6b0c7d0531292b0008f06805": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Medida vale para escolas estaduais da Região Metropolitana de Manaus e das calhas do Médio e Baixo Amazonas e do Madeira",
+   "discovered_at": "2026-11-29T19:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c7d0531292b0008f06805",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/823d5eaf-7317-491d-870f-4849223fa058.jpeg",
+   "key": "guid:6b0c7d0531292b0008f06805",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T19:32:27+00:00",
+   "status": "pending",
+   "title": "Governo mantém suspensão das aulas em municípios afetados pela fumaça nesta segunda",
+   "updated_at": "2026-11-29T19:40:18+00:00",
+   "url": "https://marioadolfo.com/governo-mantem-suspensao-das-aulas-em-municipios-afetados-pela-fumaca-nesta-segunda/",
+   "url_hash": "6fb0627a1287f9c574a4e0fc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T19:30:18+00:00",
+  "last_run_at": "2026-11-29T19:40:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T19:30:19+00:00"
+  "saved_at": "2026-11-29T19:40:19+00:00"
  },
  "schema": 1
 }
