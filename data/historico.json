@@ -36737,11 +36737,19 @@
    "url_hash": "258ba82ada2da9797588d45e"
   },
   "guid:6b0a4a6631292b0008f06418": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:00:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555775506573340",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Decisão é em caráter liminar; senador mora nos EUA após fuga do Brasil",
    "discovered_at": "2026-11-28T10:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555775506573340",
    "formats": [
     "link"
    ],
@@ -36749,20 +36757,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a91a69b2-52e9-4e2b-afed-6ae12f9c14ec.jpg",
    "key": "guid:6b0a4a6631292b0008f06418",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555775506573340"
+   },
    "source_published_at": "2026-11-28T10:00:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-   "updated_at": "2026-11-28T10:00:22+00:00",
+   "updated_at": "2026-11-29T04:00:30+00:00",
    "url": "https://marioadolfo.com/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro/",
    "url_hash": "2912252daf02a61bf3a8d042"
   },
   "guid:6b0a4afd31292b0008f0642d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:00:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555775816573309",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com percurso de cerca de 6,5 mil quilômetros entre estradas e rios, a edição 2026 passa por 15 municípios de quatro estados",
    "discovered_at": "2026-11-28T10:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555775816573309",
    "formats": [
     "link"
    ],
@@ -36770,11 +36788,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2788b9cb-4ebf-45a7-ad85-f820a587fb29.jpeg",
    "key": "guid:6b0a4afd31292b0008f0642d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555775816573309"
+   },
    "source_published_at": "2026-11-28T10:30:24+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caravana de Natal da Coca-Cola amplia rota pelos rios da Amazônia",
-   "updated_at": "2026-11-28T10:40:16+00:00",
+   "updated_at": "2026-11-29T04:00:54+00:00",
    "url": "https://marioadolfo.com/caravana-de-natal-da-coca-cola-amplia-rota-pelos-rios-da-amazonia/",
    "url_hash": "f55ba5bd5ff5bc7f4c041a68"
   },
@@ -36821,11 +36841,19 @@
    "url_hash": "22ea6d2a15c92ae9984b2761"
   },
   "guid:6b0a4db931292b0008f06490": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:01:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555776069906617",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A ação teve como objetivo acompanhar o cumprimento das normas de defesa do consumidor e garantir mais segurança nas compras realizadas pela população",
    "discovered_at": "2026-11-28T11:30:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555776069906617",
    "formats": [
     "link"
    ],
@@ -36833,20 +36861,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51174dcc-6256-4a8d-a278-a31b20a05dd1.jpeg",
    "key": "guid:6b0a4db931292b0008f06490",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555776069906617"
+   },
    "source_published_at": "2026-11-28T11:30:26+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Procon Manaus reforça fiscalização em shopping durante a Black Friday",
-   "updated_at": "2026-11-28T11:30:26+00:00",
+   "updated_at": "2026-11-29T04:01:18+00:00",
    "url": "https://marioadolfo.com/procon-manaus-reforca-fiscalizacao-em-shoppingdurante-a-black-friday/",
    "url_hash": "fbc130066da10d3948b42529"
   },
   "guid:6b0a4e6d31292b0008f064ac": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:01:43+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555776383239919",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Feirão reuniu, durante cinco dias, empresas, instituições financeiras, concessionária de serviços, instituições de ensino e órgãos parceiros em um único espaço",
    "discovered_at": "2026-11-28T11:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555776383239919",
    "formats": [
     "link"
    ],
@@ -36854,11 +36892,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/083098bd-c00b-4907-bfc2-c277056a5a7e.jpg",
    "key": "guid:6b0a4e6d31292b0008f064ac",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555776383239919"
+   },
    "source_published_at": "2026-11-28T11:30:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "‘Feirão Negocia Manaus encerra com mais de 1,8 mil atendimentos",
-   "updated_at": "2026-11-28T11:40:17+00:00",
+   "updated_at": "2026-11-29T04:01:43+00:00",
    "url": "https://marioadolfo.com/feirao-negocia-manaus-encerra-com-mais-de-1-8-mil-atendimentos/",
    "url_hash": "85d8e0b9ed735d361cedb692"
   },
@@ -36905,11 +36945,19 @@
    "url_hash": "341296767579a44c9d94fdcf"
   },
   "guid:6b0a527031292b0008f064f1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-29T04:02:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1555776763239881",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Rafaela passou por audiência de custódia e  permanecerá presa. Ela foi autuada por homicídio culposo na direção de veículo automotor",
    "discovered_at": "2026-11-28T11:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1555776763239881",
    "formats": [
     "link"
    ],
@@ -36917,11 +36965,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5d5589c5-ccee-4e8e-b42e-ed1d3fd497e9.jpg",
    "key": "guid:6b0a527031292b0008f064f1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1555776763239881"
+   },
    "source_published_at": "2026-11-28T11:40:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça converte em preventiva prisão de blogueira após acidente com dois mortos em Manaus",
-   "updated_at": "2026-11-28T11:50:15+00:00",
+   "updated_at": "2026-11-29T04:02:09+00:00",
    "url": "https://marioadolfo.com/justica-converte-em-preventiva-prisao-de-blogueira-apos-acidente-com-dois-mortos-em-manaus/",
    "url_hash": "05bda825b243c17a288d7785"
   },
@@ -37160,9 +37210,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T03:50:14+00:00",
+  "last_run_at": "2026-11-29T04:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T03:50:15+00:00"
+  "saved_at": "2026-11-29T04:02:09+00:00"
  },
  "schema": 1
 }
