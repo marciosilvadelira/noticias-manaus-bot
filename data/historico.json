@@ -36536,6 +36536,27 @@
    "url": "https://marioadolfo.com/enade-2026-estudantes-de-18-areas-fazem-a-prova-neste-domingo/",
    "url_hash": "b3c44adeb4904639c5a26bb1"
   },
+  "guid:6b09c06131292b0008f062e8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Estado tem 829 vagas disponíveis para o 12º Censo Agropecuário, Florestal e Aquícola. Seleção oferece remuneração de R$ 1.741, além de benefícios e pagamento por produtividade",
+   "discovered_at": "2026-11-29T12:30:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b09c06131292b0008f062e8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/529318d5-6237-45c1-9583-088e44a5ab64.jpeg",
+   "key": "guid:6b09c06131292b0008f062e8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T12:30:11+00:00",
+   "status": "pending",
+   "title": "IBGE prorroga inscrições para seleção de recenseadores até segunda (30)",
+   "updated_at": "2026-11-29T12:30:18+00:00",
+   "url": "https://marioadolfo.com/ibge-prorroga-inscricoes-para-selecao-de-recenseadores-ate-segunda-30/",
+   "url_hash": "3bd6e0701164b7c0219a6337"
+  },
   "guid:6b09d12531292b0008f06303": {
    "attempts": [],
    "category": "Amazonas",
@@ -37423,9 +37444,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T12:20:16+00:00",
+  "last_run_at": "2026-11-29T12:30:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T12:20:17+00:00"
+  "saved_at": "2026-11-29T12:30:19+00:00"
  },
  "schema": 1
 }
