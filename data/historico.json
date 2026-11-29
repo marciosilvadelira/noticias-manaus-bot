@@ -36839,6 +36839,27 @@
    "url": "https://marioadolfo.com/b-2/",
    "url_hash": "72ea87f43f26b58e16f19e9a"
   },
+  "guid:6b0a4bda31292b0008f0645f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A iniciativa reúne vagas para as unidades do Super Nova Era e do Pátio Gourmet, contemplando 25 áreas de atuação",
+   "discovered_at": "2026-11-29T12:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0a4bda31292b0008f0645f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1f24b5d2-f490-4b17-8597-ee25df5d2f0d.jpg",
+   "key": "guid:6b0a4bda31292b0008f0645f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-29T12:00:01+00:00",
+   "status": "pending",
+   "title": "Supermercado promove mutirão de empregabilidade com vagas para 25 áreas de atuação em Manaus",
+   "updated_at": "2026-11-29T12:00:22+00:00",
+   "url": "https://marioadolfo.com/supermercado-promove-mutirao-de-empregabilidade-com-vagas-para-25-areas-de-atuacao-em-manaus/",
+   "url_hash": "e88b8efca68d6d68642cbf6a"
+  },
   "guid:6b0a4d2d31292b0008f0647b": {
    "attempts": [
     {
@@ -37360,9 +37381,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-29T11:50:18+00:00",
+  "last_run_at": "2026-11-29T12:00:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-29T11:50:19+00:00"
+  "saved_at": "2026-11-29T12:00:23+00:00"
  },
  "schema": 1
 }
