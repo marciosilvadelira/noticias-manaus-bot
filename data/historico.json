@@ -38458,14 +38458,35 @@
    "updated_at": "2026-11-30T18:50:17+00:00",
    "url": "https://marioadolfo.com/maternidade-ana-braga-recebe-novos-equipamentos-e-passa-por-reformas-em-manaus/",
    "url_hash": "26c54ee074f63f173893f4f9"
+  },
+  "guid:6b0dc8ff31292b0008f06bcb": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Tribunal vai analisar as prestações de contas de 2024 e 2025, referentes aos dois últimos anos da gestão do ex-prefeito",
+   "discovered_at": "2026-11-30T19:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0dc8ff31292b0008f06bcb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb399d7e-b8f9-4fbf-98f8-cfad499f2e80.jpg",
+   "key": "guid:6b0dc8ff31292b0008f06bcb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T19:09:34+00:00",
+   "status": "pending",
+   "title": "TCE-AM julga contas de David Almeida à frente da Prefeitura de Manaus nesta terça-feira",
+   "updated_at": "2026-11-30T19:10:17+00:00",
+   "url": "https://marioadolfo.com/tce-am-julga-contas-da-prefeitura-de-manaus-de-2024-e-2025-nesta-terca-feira-2/",
+   "url_hash": "732ff480f9125e66de0b4d55"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T19:00:30+00:00",
+  "last_run_at": "2026-11-30T19:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T19:00:31+00:00"
+  "saved_at": "2026-11-30T19:10:18+00:00"
  },
  "schema": 1
 }
