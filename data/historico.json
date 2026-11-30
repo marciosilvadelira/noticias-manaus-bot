@@ -38206,14 +38206,35 @@
    "updated_at": "2026-11-30T15:10:18+00:00",
    "url": "https://marioadolfo.com/stf-determina-medidas-emergenciais-de-combate-aos-incendios-florestais-no-para/",
    "url_hash": "0859f0e563138fa1f7f16dfc"
+  },
+  "guid:6b0d938e31292b0008f06a29": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Em novembro, inspeções em 15 municípios avaliaram condições de custódia e situação processual de pessoas privadas de liberdade",
+   "discovered_at": "2026-11-30T15:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d938e31292b0008f06a29",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c2bef55f-fe36-463e-83a6-abf9fb14ba42.jpeg",
+   "key": "guid:6b0d938e31292b0008f06a29",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T15:19:59+00:00",
+   "status": "pending",
+   "title": "Defensoria fiscaliza unidades prisionais no interior para garantir direitos dos custodiados",
+   "updated_at": "2026-11-30T15:20:16+00:00",
+   "url": "https://marioadolfo.com/defensoria-fiscaliza-unidades-prisionais-no-interior-para-garantir-direitos-dos-custodiados/",
+   "url_hash": "6c3c60d0c9fc2f370a180d60"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T15:10:17+00:00",
+  "last_run_at": "2026-11-30T15:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T15:10:18+00:00"
+  "saved_at": "2026-11-30T15:20:16+00:00"
  },
  "schema": 1
 }
