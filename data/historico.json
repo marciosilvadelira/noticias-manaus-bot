@@ -38311,14 +38311,56 @@
    "updated_at": "2026-11-30T17:50:17+00:00",
    "url": "https://marioadolfo.com/defensoria-oferece-assistencia-juridica-gratuita-em-codajas-fonte-boa-e-beruri/",
    "url_hash": "ff98676120b00a7fde645193"
+  },
+  "guid:6b0db6db31292b0008f06aad": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ação itinerante vai percorrer bairros das zonas Norte, Sul, Oeste, Centro-Oeste e Centro-Sul da capital",
+   "discovered_at": "2026-11-30T18:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0db6db31292b0008f06aad",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dffbad73-9344-4048-a2e9-24e05d9cfaac.jpg",
+   "key": "guid:6b0db6db31292b0008f06aad",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T17:59:39+00:00",
+   "status": "pending",
+   "title": "Moradores de nove bairros de Manaus recebem atendimento móvel da Âmbar Energia",
+   "updated_at": "2026-11-30T18:00:26+00:00",
+   "url": "https://marioadolfo.com/moradores-de-nove-bairros-de-manaus-recebem-atendimento-movel-da-ambar-energia/",
+   "url_hash": "3aa69fcdc4094b79ba0987a8"
+  },
+  "guid:6b0db77a31292b0008f06abe": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Criminosos usaram uma escada improvisada para pular o muro de uma residência no bairro Coroado; câmeras de segurança registraram a ação",
+   "discovered_at": "2026-11-30T18:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0db77a31292b0008f06abe",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6346b7fb-0331-432f-896b-6afb077429f5.jpeg",
+   "key": "guid:6b0db77a31292b0008f06abe",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T17:57:54+00:00",
+   "status": "pending",
+   "title": "Vídeo: homens invadem casa e ameaçam família com crianças durante assalto em Manaus",
+   "updated_at": "2026-11-30T18:00:26+00:00",
+   "url": "https://marioadolfo.com/video-homens-invadem-casa-e-ameacam-familia-com-criancas-durante-assalto-em-manaus/",
+   "url_hash": "0a934a52b7c7473742e949da"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T17:50:16+00:00",
+  "last_run_at": "2026-11-30T18:00:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T17:50:17+00:00"
+  "saved_at": "2026-11-30T18:00:27+00:00"
  },
  "schema": 1
 }
