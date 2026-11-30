@@ -37667,11 +37667,19 @@
    "url_hash": "dd6ca75e63f0df353c115973"
   },
   "guid:6b0c3dd731292b0008f06783": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:20:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557060469778177",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Droga foi encontrada em uma mala durante abordagem policial a embarcação que saiu de Coari com destinou a capital",
    "discovered_at": "2026-11-29T15:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557060469778177",
    "formats": [
     "link"
    ],
@@ -37679,20 +37687,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5922a700-8f04-453c-977a-a89ceebe0adf.webp",
    "key": "guid:6b0c3dd731292b0008f06783",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557060469778177"
+   },
    "source_published_at": "2026-11-29T15:02:45+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Jovem é presa com 10 tabletes de skunk no Porto da Manaus Moderna",
-   "updated_at": "2026-11-29T15:10:15+00:00",
+   "updated_at": "2026-11-30T04:20:21+00:00",
    "url": "https://marioadolfo.com/jovem-e-presa-com-10-tabletes-de-skunk-no-porto-da-manaus-moderna/",
    "url_hash": "1a085df5e87d625e2916c21a"
   },
   "guid:6b0c5b4e31292b0008f067ac": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:20:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557060789778145",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Governador eleito já conversou com os gestores eleitos do Pará, Roraima, Amapá e Rondônia e pretende ampliar a articulação com Acre e Tocantins",
    "discovered_at": "2026-11-29T17:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557060789778145",
    "formats": [
     "link"
    ],
@@ -37700,20 +37718,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b0f3b343-b37b-463f-8453-93df058caeac.jpeg",
    "key": "guid:6b0c5b4e31292b0008f067ac",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557060789778145"
+   },
    "source_published_at": "2026-11-29T17:07:43+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Omar Aziz articula com Lula e governadores do Norte força conjunta contra queimadas na Amazônia",
-   "updated_at": "2026-11-29T17:10:19+00:00",
+   "updated_at": "2026-11-30T04:20:46+00:00",
    "url": "https://marioadolfo.com/omar-aziz-articula-com-lula-e-governadores-do-norte-forca-conjunta-contra-queimadas-na-amazonia/",
    "url_hash": "cb9d48e0aec0245260960b8b"
   },
   "guid:6b0c683e31292b0008f067d4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:21:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557061309778093",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Encerramento do evento destacou a valorização do ritmo regional e o encontro de gerações com a música amazonense",
    "discovered_at": "2026-11-29T18:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557061309778093",
    "formats": [
     "link"
    ],
@@ -37721,20 +37749,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1be3fe91-6441-432e-a9c1-2fb70e4962bf.jpeg",
    "key": "guid:6b0c683e31292b0008f067d4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557061309778093"
+   },
    "source_published_at": "2026-11-29T18:02:12+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Festival do Beiradão celebra ritmo regional e reúne público no Largo de São Sebastião",
-   "updated_at": "2026-11-29T18:10:15+00:00",
+   "updated_at": "2026-11-30T04:21:36+00:00",
    "url": "https://marioadolfo.com/festival-do-beiradao-celebra-ritmo-regional-e-reune-publico-no-largo-de-sao-sebastiao/",
    "url_hash": "3f8c5d1dc9aff892948b7d0b"
   },
   "guid:6b0c68f031292b0008f067ee": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:21:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557061066444784",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Jogador do Vasco é suspeito de oferecer propina para testemunhas",
    "discovered_at": "2026-11-29T18:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557061066444784",
    "formats": [
     "link"
    ],
@@ -37742,11 +37780,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65ee3c3a-757c-4d66-97b1-0f7e44c66b60.webp",
    "key": "guid:6b0c68f031292b0008f067ee",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557061066444784"
+   },
    "source_published_at": "2026-11-29T17:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
-   "updated_at": "2026-11-29T18:10:15+00:00",
+   "updated_at": "2026-11-30T04:21:11+00:00",
    "url": "https://marioadolfo.com/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco/",
    "url_hash": "5913ec869db59f569f8e2bfd"
   },
@@ -37814,11 +37854,19 @@
    "url_hash": "93cbb9124ed287f9dde35ab0"
   },
   "guid:6b0c8f5d31292b0008f06865": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:22:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557061589778065",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeito teria descumprido determinações judiciais sobre Banco Master",
    "discovered_at": "2026-11-29T20:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557061589778065",
    "formats": [
     "link"
    ],
@@ -37826,11 +37874,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c073dac9-4c40-4a23-a5bf-b60a4a41e91c.jpg",
    "key": "guid:6b0c8f5d31292b0008f06865",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557061589778065"
+   },
    "source_published_at": "2026-11-29T19:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PF prende investigado em 11ª fase da Operação Compliance Zero",
-   "updated_at": "2026-11-29T20:50:18+00:00",
+   "updated_at": "2026-11-30T04:22:01+00:00",
    "url": "https://marioadolfo.com/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero/",
    "url_hash": "e65eaef5685a0286692a77a0"
   }
@@ -37838,9 +37888,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T04:10:16+00:00",
+  "last_run_at": "2026-11-30T04:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T04:12:10+00:00"
+  "saved_at": "2026-11-30T04:22:01+00:00"
  },
  "schema": 1
 }
