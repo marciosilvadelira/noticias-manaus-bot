@@ -38395,14 +38395,56 @@
    "updated_at": "2026-11-30T18:20:18+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-ajudar-na-fuga-de-suspeito-de-executar-influenciador-em-manaus/",
    "url_hash": "821667ec48694da38de763f2"
+  },
+  "guid:6b0dbdfd31292b0008f06b34": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A cota não apresenta alteração desde 25 de novembro, interrompendo temporariamente a sequência de baixas",
+   "discovered_at": "2026-11-30T18:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0dbdfd31292b0008f06b34",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41fa8273-967e-4fd4-a30a-609e3bf03d4c.webp",
+   "key": "guid:6b0dbdfd31292b0008f06b34",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T18:25:06+00:00",
+   "status": "pending",
+   "title": "Rio Negro permanece com nível estável há seis dias em Manaus",
+   "updated_at": "2026-11-30T18:30:23+00:00",
+   "url": "https://marioadolfo.com/rio-negro-permanece-com-nivel-estavel-ha-seis-dias-em-manaus/",
+   "url_hash": "9e8862d662eb9fc5658f0126"
+  },
+  "guid:6b0dbfe031292b0008f06b4b": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito chegou a apontar uma arma branca duas vezes contra a vítima, mas foi contido após a intervenção da própria mãe",
+   "discovered_at": "2026-11-30T18:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0dbfe031292b0008f06b4b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6791eeb9-d2f2-48c8-aa46-3f45fc9bc4d9.jpg",
+   "key": "guid:6b0dbfe031292b0008f06b4b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T18:29:27+00:00",
+   "status": "pending",
+   "title": "Homem é preso por lesão corporal, ameaça, perseguição e injúria contra ex em Manaus",
+   "updated_at": "2026-11-30T18:30:23+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-lesao-corporal-ameaca-perseguicao-e-injuria-contra-ex-em-manaus/",
+   "url_hash": "a3b7afa1694f6c102e2e8ab0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T18:20:18+00:00",
+  "last_run_at": "2026-11-30T18:30:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T18:20:18+00:00"
+  "saved_at": "2026-11-30T18:30:23+00:00"
  },
  "schema": 1
 }
