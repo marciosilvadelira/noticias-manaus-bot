@@ -38059,14 +38059,35 @@
    "updated_at": "2026-11-30T13:10:23+00:00",
    "url": "https://marioadolfo.com/aulas-da-rede-municipal-de-manaus-s-suspensas-nesta-segunda-feira-30/",
    "url_hash": "b1703087adb0c4098a86403f"
+  },
+  "guid:6b0d7d9631292b0008f06943": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Campanha oferece condições especiais de negociação nos canais digitais e nas lojas presenciais",
+   "discovered_at": "2026-11-30T13:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d7d9631292b0008f06943",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5ba6a8d-2687-4e69-a066-b2aef4f9b335.jpeg",
+   "key": "guid:6b0d7d9631292b0008f06943",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T13:45:45+00:00",
+   "status": "pending",
+   "title": "Águas de Manaus prorroga campanha de negociação de dívidas até 30 de dezembro",
+   "updated_at": "2026-11-30T13:50:17+00:00",
+   "url": "https://marioadolfo.com/aguas-de-manaus-prorroga-campanha-de-negociacao-de-dividas-ate-30-de-dezembro/",
+   "url_hash": "0c0914ce743ca33acc4d642e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T13:40:17+00:00",
+  "last_run_at": "2026-11-30T13:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T13:40:19+00:00"
+  "saved_at": "2026-11-30T13:50:17+00:00"
  },
  "schema": 1
 }
