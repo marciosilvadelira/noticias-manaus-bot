@@ -38143,14 +38143,56 @@
    "updated_at": "2026-11-30T14:20:17+00:00",
    "url": "https://marioadolfo.com/suspeito-e-preso-no-am-por-compartilhar-158-imagens-de-abuso-sexual-infantil/",
    "url_hash": "d4294eec939e80da5defeeb9"
+  },
+  "guid:6b0d85e331292b0008f069c2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Método já pode ser encontrado em 44 pontos de atendimento, distribuídos por todos os distritos de saúde da cidade",
+   "discovered_at": "2026-11-30T14:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d85e331292b0008f069c2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a54becce-773e-4c4b-83c5-9dc605814c9b.jpeg",
+   "key": "guid:6b0d85e331292b0008f069c2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T14:30:31+00:00",
+   "status": "pending",
+   "title": "Semsa amplia oferta de implante contraceptivo para reduzir gravidez não planejada",
+   "updated_at": "2026-11-30T14:40:16+00:00",
+   "url": "https://marioadolfo.com/semsa-amplia-oferta-de-implante-contraceptivo-para-reduzir-gravidez-nao-planejada/",
+   "url_hash": "38051a5453a3910fee949188"
+  },
+  "guid:6b0d88df31292b0008f069de": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Segundo a pesquisa, 78% dos brasileiros que vão receber o 13º pretendem gastar todo o valor ou parte dele",
+   "discovered_at": "2026-11-30T14:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d88df31292b0008f069de",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f2fd5b1-aa32-43b0-a225-f685c288dd1d.webp",
+   "key": "guid:6b0d88df31292b0008f069de",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T14:36:28+00:00",
+   "status": "pending",
+   "title": "No Norte, 37% das pessoas vão usar o 13º salário para pagar dívidas, aponta Serasa",
+   "updated_at": "2026-11-30T14:40:16+00:00",
+   "url": "https://marioadolfo.com/no-norte-37-das-pessoas-vao-usar-o-13o-salario-para-pagar-dividas-aponta-serasa/",
+   "url_hash": "8a31121a21aa189f642a81eb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T14:30:22+00:00",
+  "last_run_at": "2026-11-30T14:40:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T14:30:23+00:00"
+  "saved_at": "2026-11-30T14:40:17+00:00"
  },
  "schema": 1
 }
