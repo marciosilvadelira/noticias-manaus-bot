@@ -37913,14 +37913,45 @@
    "updated_at": "2026-11-30T04:22:01+00:00",
    "url": "https://marioadolfo.com/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero/",
    "url_hash": "e65eaef5685a0286692a77a0"
+  },
+  "guid:6b0d4b5531292b0008f068b5": {
+   "attempts": [
+    {
+     "at": "2026-11-30T10:20:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557351013082456",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Além da decoração, a programação municipal prevê a realização da Feira Encantada de Natal em diferentes regiões da cidade",
+   "discovered_at": "2026-11-30T10:20:17+00:00",
+   "fb_post_id": "107393769293726_1557351013082456",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d4b5531292b0008f068b5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cb414bde-ad44-4892-870d-563740e5ed3d.jpg",
+   "key": "guid:6b0d4b5531292b0008f068b5",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1557351013082456"
+   },
+   "source_published_at": "2026-11-30T10:13:26+00:00",
+   "status": "published",
+   "title": "Manaus recebe decoração de Natal em pontos turísticos da cidade",
+   "updated_at": "2026-11-30T10:20:25+00:00",
+   "url": "https://marioadolfo.com/manaus-recebe-decoracao-de-natal-em-pontos-turisticos-da-cidade/",
+   "url_hash": "2d25f87e83e86b6add05c376"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T10:10:17+00:00",
+  "last_run_at": "2026-11-30T10:20:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T10:10:18+00:00"
+  "saved_at": "2026-11-30T10:20:25+00:00"
  },
  "schema": 1
 }
