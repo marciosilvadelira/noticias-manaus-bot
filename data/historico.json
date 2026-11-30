@@ -38563,14 +38563,35 @@
    "updated_at": "2026-11-30T20:10:16+00:00",
    "url": "https://marioadolfo.com/mulher-e-multada-em-r-10-milhoes-por-queimada-em-area-embargada-em-canutama/",
    "url_hash": "9591f8d9133eb37a93c375d7"
+  },
+  "guid:6b0ddecf31292b0008f06c67": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Efetivo de 30 agentes e quatro veículos equipados do CBMA atuarão no vizinho entre os dias 7 e 30 de dezembro",
+   "discovered_at": "2026-11-30T20:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0ddecf31292b0008f06c67",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1a227e2b-5750-4167-97c9-0958ad3989df.webp",
+   "key": "guid:6b0ddecf31292b0008f06c67",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T20:42:02+00:00",
+   "status": "pending",
+   "title": "Amazonas enviará bombeiros e viaturas para reforçar combate aos incêndios no Pará",
+   "updated_at": "2026-11-30T20:50:18+00:00",
+   "url": "https://marioadolfo.com/amazonas-enviara-bombeiros-e-viaturas-para-reforcar-combate-aos-incendios-no-para/",
+   "url_hash": "51eaf8071a4ae4c9163d9a8e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T20:40:15+00:00",
+  "last_run_at": "2026-11-30T20:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T20:40:16+00:00"
+  "saved_at": "2026-11-30T20:50:18+00:00"
  },
  "schema": 1
 }
