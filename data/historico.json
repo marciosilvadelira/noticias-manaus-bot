@@ -37791,11 +37791,19 @@
    "url_hash": "5913ec869db59f569f8e2bfd"
   },
   "guid:6b0c7d0531292b0008f06805": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:30:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557067863110771",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Medida vale para escolas estaduais da Região Metropolitana de Manaus e das calhas do Médio e Baixo Amazonas e do Madeira",
    "discovered_at": "2026-11-29T19:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557067863110771",
    "formats": [
     "link"
    ],
@@ -37803,20 +37811,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/823d5eaf-7317-491d-870f-4849223fa058.jpeg",
    "key": "guid:6b0c7d0531292b0008f06805",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557067863110771"
+   },
    "source_published_at": "2026-11-29T19:32:27+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo mantém suspensão das aulas em municípios afetados pela fumaça nesta segunda",
-   "updated_at": "2026-11-29T19:40:18+00:00",
+   "updated_at": "2026-11-30T04:30:29+00:00",
    "url": "https://marioadolfo.com/governo-mantem-suspensao-das-aulas-em-municipios-afetados-pela-fumaca-nesta-segunda/",
    "url_hash": "6fb0627a1287f9c574a4e0fc"
   },
   "guid:6b0c89eb31292b0008f06822": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:30:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557068149777409",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Documentos oficiais revelam que o governo estadual suspendeu o apoio policial à fiscalização ambiental em julho e, em novembro, recusou suporte logístico para operações com helicópteros",
    "discovered_at": "2026-11-29T20:40:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557068149777409",
    "formats": [
     "link"
    ],
@@ -37824,20 +37842,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cfa3359c-7504-4309-ab29-f5109a1d73d9.webp",
    "key": "guid:6b0c89eb31292b0008f06822",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557068149777409"
+   },
    "source_published_at": "2026-11-29T20:32:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo do Pará negou apoio ao Ibama e ao ICMBio em meio à crise das queimadas",
-   "updated_at": "2026-11-29T20:40:15+00:00",
+   "updated_at": "2026-11-30T04:30:54+00:00",
    "url": "https://marioadolfo.com/governo-do-para-negou-apoio-ao-ibama-e-ao-icmbio-em-meio-a-crise-das-queimadas/",
    "url_hash": "7fcde1195434acdabe420042"
   },
   "guid:6b0c8ec331292b0008f0684c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:31:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557068479777376",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ocorrência ocorreu  durante um serviço em um terreno próximo a uma usina termelétrica, em Benjamin Constant",
    "discovered_at": "2026-11-29T20:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557068479777376",
    "formats": [
     "link"
    ],
@@ -37845,11 +37873,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7e14fb6d-bfb4-4b0a-bcf8-55d22fc6950d.jpg",
    "key": "guid:6b0c8ec331292b0008f0684c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557068479777376"
+   },
    "source_published_at": "2026-11-29T20:47:07+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Descarga elétrica mata dois trabalhadores no interior do Amazonas",
-   "updated_at": "2026-11-29T20:50:18+00:00",
+   "updated_at": "2026-11-30T04:31:19+00:00",
    "url": "https://marioadolfo.com/descarga-eletrica-mata-dois-trabalhadores-no-interior-do-amazonas/",
    "url_hash": "93cbb9124ed287f9dde35ab0"
   },
@@ -37888,9 +37918,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T04:20:15+00:00",
+  "last_run_at": "2026-11-30T04:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T04:22:01+00:00"
+  "saved_at": "2026-11-30T04:31:19+00:00"
  },
  "schema": 1
 }
