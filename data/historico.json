@@ -38122,14 +38122,35 @@
    "updated_at": "2026-11-30T14:10:20+00:00",
    "url": "https://marioadolfo.com/loirinho-e-preso-pela-segunda-vez-por-trafico-neste-mes-em-manacapuru/",
    "url_hash": "d6da568a8717d2753b36e82b"
+  },
+  "guid:6b0d844d31292b0008f06998": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A prisão ocorreu na última quinta-feira (26), no bairro Inconfidência, no município de Manacapuru, na Região Metropolitana de Manaus",
+   "discovered_at": "2026-11-30T14:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d844d31292b0008f06998",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c661d065-ecc5-4752-9595-edc94448bb91.png",
+   "key": "guid:6b0d844d31292b0008f06998",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T14:18:17+00:00",
+   "status": "pending",
+   "title": "Suspeito é preso no AM por compartilhar 158 imagens de abuso sexual infantil",
+   "updated_at": "2026-11-30T14:20:17+00:00",
+   "url": "https://marioadolfo.com/suspeito-e-preso-no-am-por-compartilhar-158-imagens-de-abuso-sexual-infantil/",
+   "url_hash": "d4294eec939e80da5defeeb9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T14:10:38+00:00",
+  "last_run_at": "2026-11-30T14:20:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T14:10:38+00:00"
+  "saved_at": "2026-11-30T14:20:17+00:00"
  },
  "schema": 1
 }
