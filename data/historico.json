@@ -36537,11 +36537,19 @@
    "url_hash": "b3c44adeb4904639c5a26bb1"
   },
   "guid:6b09c06131292b0008f062e8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:01:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557046549779569",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Estado tem 829 vagas disponíveis para o 12º Censo Agropecuário, Florestal e Aquícola. Seleção oferece remuneração de R$ 1.741, além de benefícios e pagamento por produtividade",
    "discovered_at": "2026-11-29T12:30:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557046549779569",
    "formats": [
     "link"
    ],
@@ -36549,11 +36557,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/529318d5-6237-45c1-9583-088e44a5ab64.jpeg",
    "key": "guid:6b09c06131292b0008f062e8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557046549779569"
+   },
    "source_published_at": "2026-11-29T12:30:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "IBGE prorroga inscrições para seleção de recenseadores até segunda (30)",
-   "updated_at": "2026-11-29T12:30:18+00:00",
+   "updated_at": "2026-11-30T04:01:49+00:00",
    "url": "https://marioadolfo.com/ibge-prorroga-inscricoes-para-selecao-de-recenseadores-ate-segunda-30/",
    "url_hash": "3bd6e0701164b7c0219a6337"
   },
@@ -36861,11 +36871,19 @@
    "url_hash": "72ea87f43f26b58e16f19e9a"
   },
   "guid:6b0a4bda31292b0008f0645f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557045483113009",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A iniciativa reúne vagas para as unidades do Super Nova Era e do Pátio Gourmet, contemplando 25 áreas de atuação",
    "discovered_at": "2026-11-29T12:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557045483113009",
    "formats": [
     "link"
    ],
@@ -36873,11 +36891,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1f24b5d2-f490-4b17-8597-ee25df5d2f0d.jpg",
    "key": "guid:6b0a4bda31292b0008f0645f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557045483113009"
+   },
    "source_published_at": "2026-11-29T12:00:01+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Supermercado promove mutirão de empregabilidade com vagas para 25 áreas de atuação em Manaus",
-   "updated_at": "2026-11-29T12:00:22+00:00",
+   "updated_at": "2026-11-30T04:00:31+00:00",
    "url": "https://marioadolfo.com/supermercado-promove-mutirao-de-empregabilidade-com-vagas-para-25-areas-de-atuacao-em-manaus/",
    "url_hash": "e88b8efca68d6d68642cbf6a"
   },
@@ -37399,11 +37419,19 @@
    "url_hash": "6adaa33788dfdc0b596e6be3"
   },
   "guid:6b0b7aaa31292b0008f06671": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:01:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557046223112935",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A informação foi divulgada pelo senador Eduardo Braga, que articula plano de desenvolvimento econômico para Presidente Figueiredo",
    "discovered_at": "2026-11-29T12:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557046223112935",
    "formats": [
     "link"
    ],
@@ -37411,20 +37439,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14c2ef04-be03-4e12-81c2-d9106c1a923b.jpeg",
    "key": "guid:6b0b7aaa31292b0008f06671",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557046223112935"
+   },
    "source_published_at": "2026-11-29T12:15:26+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Coca-Cola assume compromisso de manter empregos de mil trabalhadores da Jayoro por 12 meses",
-   "updated_at": "2026-11-29T12:20:16+00:00",
+   "updated_at": "2026-11-30T04:01:22+00:00",
    "url": "https://marioadolfo.com/coca-cola-assume-compromisso-de-manter-empregos-de-mil-trabalhadores-da-jayoro-por-12-meses/",
    "url_hash": "0fc7c241151824aff52b816c"
   },
   "guid:6b0b7b8431292b0008f0668a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:00:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557045879779636",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Área foi embargada e penalidade foi multiplicada por cinco devido à prática intencional da infração durante a emergência climática",
    "discovered_at": "2026-11-29T12:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557045879779636",
    "formats": [
     "link"
    ],
@@ -37432,20 +37470,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bdb1314a-9148-4aa6-91f9-3f0a58bd5c21.jpeg",
    "key": "guid:6b0b7b8431292b0008f0668a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557045879779636"
+   },
    "source_published_at": "2026-11-29T12:00:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é multado em R$ 3 milhões por queimada ilegal em Canutama",
-   "updated_at": "2026-11-29T12:10:16+00:00",
+   "updated_at": "2026-11-30T04:00:56+00:00",
    "url": "https://marioadolfo.com/homem-descumpre-decreto-de-proibicao-do-fogo-e-e-multado-em-r-3-milhoes-no-am/",
    "url_hash": "a61df9d9df70fe19f2280236"
   },
   "guid:6b0c226131292b0008f066a6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:02:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557046996446191",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Plataforma registrou mais de 30 mil acessos na primeira hora de vendas. São Paulo liderou fora do Amazonas, com 455 ingressos",
    "discovered_at": "2026-11-29T13:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557046996446191",
    "formats": [
     "link"
    ],
@@ -37453,11 +37501,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d12bf30e-daad-4b86-af70-58470804ef26.jpeg",
    "key": "guid:6b0c226131292b0008f066a6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557046996446191"
+   },
    "source_published_at": "2026-11-29T13:05:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Festival de Parintins 2027: ingressos atrai compradores de 24 estados e do DF",
-   "updated_at": "2026-11-29T13:10:15+00:00",
+   "updated_at": "2026-11-30T04:02:14+00:00",
    "url": "https://marioadolfo.com/festival-de-parintins-2027-ingressos-atrai-compradores-de-24-estados-e-do-df/",
    "url_hash": "8a69c912d6f3ef18ccba0c06"
   },
@@ -37738,9 +37788,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T03:50:16+00:00",
+  "last_run_at": "2026-11-30T04:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T03:50:17+00:00"
+  "saved_at": "2026-11-30T04:02:14+00:00"
  },
  "schema": 1
 }
