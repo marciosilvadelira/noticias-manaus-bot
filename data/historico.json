@@ -37512,11 +37512,19 @@
    "url_hash": "8a69c912d6f3ef18ccba0c06"
   },
   "guid:6b0c233031292b0008f066c3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557052883112269",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "A invasão de madeireiros, garimpeiros e grileiros reduz os territórios de caça e coleta, forçando esses grupos a se deslocarem para áreas mais próximas de rios e comunidades",
    "discovered_at": "2026-11-29T13:20:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557052883112269",
    "formats": [
     "link"
    ],
@@ -37524,20 +37532,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9fac3386-024c-477f-87f5-5922abca729a.jpeg",
    "key": "guid:6b0c233031292b0008f066c3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557052883112269"
+   },
    "source_published_at": "2026-11-29T13:19:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: VALE DO JAVARI – Crime organizado, narcotráfico e garimpos ameaçam povos indígenas isolados",
-   "updated_at": "2026-11-29T13:20:21+00:00",
+   "updated_at": "2026-11-30T04:10:22+00:00",
    "url": "https://marioadolfo.com/dito-feito-vale-do-javari/",
    "url_hash": "32779dadde1f4b278d87e146"
   },
   "guid:6b0c30d231292b0008f0671b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:10:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557053146445576",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Amazonenses estão entre os 29 jovens talentos selecionados pela CBTM em todo o país; após três dias de treinamento, dupla permanece em Santa Catarina para o Brasileirão de Verão",
    "discovered_at": "2026-11-29T14:10:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557053146445576",
    "formats": [
     "link"
    ],
@@ -37545,20 +37563,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c708b232-9a65-4dbe-99a9-169c7b5c220d.jpeg",
    "key": "guid:6b0c30d231292b0008f0671b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557053146445576"
+   },
    "source_published_at": "2026-11-29T14:07:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vini e Ben embarcam para treinamento com técnicos da Seleção Brasileira em Blumenau",
-   "updated_at": "2026-11-29T14:10:22+00:00",
+   "updated_at": "2026-11-30T04:10:47+00:00",
    "url": "https://marioadolfo.com/vini-e-ben-embarcam-para-treinamento-com-tecnicos-da-selecao-brasileira-em-blumenau/",
    "url_hash": "48fe8f1ba89c5526484092cc"
   },
   "guid:6b0c3b7731292b0008f06741": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:11:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557053683112189",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Presidente participou de corrida promovida pelo MEC",
    "discovered_at": "2026-11-29T15:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557053683112189",
    "formats": [
     "link"
    ],
@@ -37566,20 +37594,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b4de76c-45dd-40d5-98ec-0f0780e66c2d.jpg",
    "key": "guid:6b0c3b7731292b0008f06741",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557053683112189"
+   },
    "source_published_at": "2026-11-29T14:50:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Lula diz que continuará a investir em educação no quarto mandato",
-   "updated_at": "2026-11-29T15:00:23+00:00",
+   "updated_at": "2026-11-30T04:11:12+00:00",
    "url": "https://marioadolfo.com/lula-diz-que-continuara-a-investir-em-educacao-no-quarto-mandato/",
    "url_hash": "2db2125622452a7df6b4419b"
   },
   "guid:6b0c3c3a31292b0008f06756": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:11:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557054076445483",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A ação ocorreu na Pracinha da 27, localizada no conjunto Castelo Branco",
    "discovered_at": "2026-11-29T15:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557054076445483",
    "formats": [
     "link"
    ],
@@ -37587,20 +37625,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9fb58832-0ddd-48d7-a13b-b659f1a96638.jpeg",
    "key": "guid:6b0c3c3a31292b0008f06756",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557054076445483"
+   },
    "source_published_at": "2026-11-29T14:53:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus realiza plantio e doação de mudas no Parque 10",
-   "updated_at": "2026-11-29T15:00:23+00:00",
+   "updated_at": "2026-11-30T04:11:41+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-realiza-plantio-e-doacao-de-mudas-no-parque-10/",
    "url_hash": "b65e68448213065ef8e5294e"
   },
   "guid:6b0c3c9231292b0008f0676c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-11-30T04:12:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557054439778780",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O candidato pode validar a Carteira Digital e Previdência Social (CTPS) no aplicativo “Carteira de Trabalho Digital”",
    "discovered_at": "2026-11-29T15:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1557054439778780",
    "formats": [
     "link"
    ],
@@ -37608,11 +37656,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/81d11d71-0e82-4228-87b6-2b3ffd5236a1.jpeg",
    "key": "guid:6b0c3c9231292b0008f0676c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1557054439778780"
+   },
    "source_published_at": "2026-11-29T14:55:42+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Sine Manaus oferta 846 vagas de emprego nesta segunda-feira (30)",
-   "updated_at": "2026-11-29T15:00:23+00:00",
+   "updated_at": "2026-11-30T04:12:10+00:00",
    "url": "https://marioadolfo.com/sine-manaus-oferta-846-vagas-de-emprego-nesta-segunda-feira-30/",
    "url_hash": "dd6ca75e63f0df353c115973"
   },
@@ -37788,9 +37838,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T04:00:22+00:00",
+  "last_run_at": "2026-11-30T04:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T04:02:14+00:00"
+  "saved_at": "2026-11-30T04:12:10+00:00"
  },
  "schema": 1
 }
