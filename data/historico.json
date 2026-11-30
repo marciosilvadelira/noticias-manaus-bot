@@ -38038,14 +38038,35 @@
    "updated_at": "2026-11-30T12:40:17+00:00",
    "url": "https://marioadolfo.com/video-mostra-acidente-com-blogueira-que-matou-duas-pessoas-na-alvorada/",
    "url_hash": "c8fe18282a3fc6988c9d2b0a"
+  },
+  "guid:6b0d73d631292b0008f0691d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Decisão foi tomada mesmo após melhora na qualidade do ar durante o fim de semana; índice de poluição chegou a 42,1 µg/m³ nesta manhã",
+   "discovered_at": "2026-11-30T13:10:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0d73d631292b0008f0691d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60020015-0ed0-4db4-a040-b691dd3142a3.jpeg",
+   "key": "guid:6b0d73d631292b0008f0691d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T13:05:47+00:00",
+   "status": "pending",
+   "title": "Aulas da rede municipal de Manaus seguem suspensas nesta segunda-feira (30)",
+   "updated_at": "2026-11-30T13:10:23+00:00",
+   "url": "https://marioadolfo.com/aulas-da-rede-municipal-de-manaus-s-suspensas-nesta-segunda-feira-30/",
+   "url_hash": "b1703087adb0c4098a86403f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T13:00:24+00:00",
+  "last_run_at": "2026-11-30T13:10:23+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T13:00:25+00:00"
+  "saved_at": "2026-11-30T13:10:24+00:00"
  },
  "schema": 1
 }
