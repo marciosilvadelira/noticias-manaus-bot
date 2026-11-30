@@ -38437,14 +38437,35 @@
    "updated_at": "2026-11-30T18:30:23+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-lesao-corporal-ameaca-perseguicao-e-injuria-contra-ex-em-manaus/",
    "url_hash": "a3b7afa1694f6c102e2e8ab0"
+  },
+  "guid:6b0dc3f931292b0008f06b67": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Unidade ganhou melhorias em setores de emergência, internação e atendimento neonatal, além de uma nova enfermaria para mulheres que perderam os bebês",
+   "discovered_at": "2026-11-30T18:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0dc3f931292b0008f06b67",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ceb9514a-43b8-41ec-b420-083b5c9a8f39.jpg",
+   "key": "guid:6b0dc3f931292b0008f06b67",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T18:47:15+00:00",
+   "status": "pending",
+   "title": "Maternidade Ana Braga recebe novos equipamentos e passa por reformas em Manaus",
+   "updated_at": "2026-11-30T18:50:17+00:00",
+   "url": "https://marioadolfo.com/maternidade-ana-braga-recebe-novos-equipamentos-e-passa-por-reformas-em-manaus/",
+   "url_hash": "26c54ee074f63f173893f4f9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T18:40:16+00:00",
+  "last_run_at": "2026-11-30T18:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T18:40:17+00:00"
+  "saved_at": "2026-11-30T18:50:18+00:00"
  },
  "schema": 1
 }
