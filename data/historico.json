@@ -37914,6 +37914,58 @@
    "url": "https://marioadolfo.com/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero/",
    "url_hash": "e65eaef5685a0286692a77a0"
   },
+  "guid:6b0c8fc431292b0008f0687c": {
+   "attempts": [
+    {
+     "at": "2026-11-30T11:40:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1557426233074934",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "O pagamento pode ser feito em duas parcelas. A primeira corresponde, em regra, a 50% do valor total estimado do benefício, sem descontos",
+   "discovered_at": "2026-11-30T11:40:16+00:00",
+   "fb_post_id": "107393769293726_1557426233074934",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c8fc431292b0008f0687c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/261079e5-6ab1-42b9-9f28-2b71574c1bd8.jpg",
+   "key": "guid:6b0c8fc431292b0008f0687c",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1557426233074934"
+   },
+   "source_published_at": "2026-11-30T11:30:09+00:00",
+   "status": "published",
+   "title": "Primeira parcela do 13º salário de 2026 deve ser paga até esta segunda",
+   "updated_at": "2026-11-30T11:40:21+00:00",
+   "url": "https://marioadolfo.com/primeira-parcela-do-13o-salario-de-2026-deve-ser-paga-ate-esta-segunda/",
+   "url_hash": "138aaaf9c3887dd49054c50b"
+  },
+  "guid:6b0c905b31292b0008f06894": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Segundo a categoria, a assistência médica está suspensa desde o dia 12 de novembro em razão de pendências relacionadas aos pagamentos pelos serviços prestados",
+   "discovered_at": "2026-11-30T11:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0c905b31292b0008f06894",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/497ae2c3-21fa-442a-9f68-d0eb6f287c1f.jpg",
+   "key": "guid:6b0c905b31292b0008f06894",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T11:30:19+00:00",
+   "status": "pending",
+   "title": "Professores realizam protesto pela retomada do plano de saúde no Amazonas",
+   "updated_at": "2026-11-30T11:40:16+00:00",
+   "url": "https://marioadolfo.com/professores-realizam-protesto-pela-retomada-do-plano-de-saude-no-amazonas/",
+   "url_hash": "6bbb44c46996cdc7bfe385eb"
+  },
   "guid:6b0d4b5531292b0008f068b5": {
    "attempts": [
     {
@@ -37949,9 +38001,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T11:30:20+00:00",
+  "last_run_at": "2026-11-30T11:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T11:30:21+00:00"
+  "saved_at": "2026-11-30T11:40:21+00:00"
  },
  "schema": 1
 }
