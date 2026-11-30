@@ -38269,14 +38269,56 @@
    "updated_at": "2026-11-30T17:40:16+00:00",
    "url": "https://marioadolfo.com/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer/",
    "url_hash": "2f456077f81c8e92c1b2e11b"
+  },
+  "guid:6b0db4a731292b0008f06a6e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Índia Armelau foi acusada de incentivar demissão de eleitores de Lula",
+   "discovered_at": "2026-11-30T17:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0db4a731292b0008f06a6e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec10a9be-4810-4fd8-b543-c4ad3b94fa3c.webp",
+   "key": "guid:6b0db4a731292b0008f06a6e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T17:40:58+00:00",
+   "status": "pending",
+   "title": "Deputada amazonense pagará R$ 100 mil para encerrar ação sobre assédio eleitoral",
+   "updated_at": "2026-11-30T17:50:17+00:00",
+   "url": "https://marioadolfo.com/deputada-amazonense-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral/",
+   "url_hash": "d4bb3db6500b5352722a26ae"
+  },
+  "guid:6b0db55431292b0008f06a8a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Atendimentos começam nesta terça-feira (1º/12) e incluem demandas de família, registros públicos e questões cíveis e criminais",
+   "discovered_at": "2026-11-30T17:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0db55431292b0008f06a8a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ee830a07-04d2-418e-a76c-f32cdddee337.jpeg",
+   "key": "guid:6b0db55431292b0008f06a8a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T17:43:09+00:00",
+   "status": "pending",
+   "title": "Defensoria oferece assistência jurídica gratuita em Codajás, Fonte Boa e Beruri",
+   "updated_at": "2026-11-30T17:50:17+00:00",
+   "url": "https://marioadolfo.com/defensoria-oferece-assistencia-juridica-gratuita-em-codajas-fonte-boa-e-beruri/",
+   "url_hash": "ff98676120b00a7fde645193"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T17:40:16+00:00",
+  "last_run_at": "2026-11-30T17:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T17:40:17+00:00"
+  "saved_at": "2026-11-30T17:50:17+00:00"
  },
  "schema": 1
 }
