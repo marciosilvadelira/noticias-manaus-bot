@@ -38521,14 +38521,35 @@
    "updated_at": "2026-11-30T19:50:19+00:00",
    "url": "https://marioadolfo.com/pc-am-apreende-45-veiculos-em-tres-municipios-do-amazonas/",
    "url_hash": "ba576a1474051f007ccee3a3"
+  },
+  "guid:6b0dd3ef31292b0008f06c33": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Aeroporto da capital tem rotas diretas para Miami, Lisboa, Bogotá e Cidade do Panamá, além de conexões para outros destinos nas Américas e na Europa",
+   "discovered_at": "2026-11-30T20:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0dd3ef31292b0008f06c33",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/074cf458-1917-4d94-ba4d-09982578c54d.jpg",
+   "key": "guid:6b0dd3ef31292b0008f06c33",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T19:55:25+00:00",
+   "status": "pending",
+   "title": "Voos internacionais saindo de Manaus podem reduzir tempo de viagem para o exterior",
+   "updated_at": "2026-11-30T20:00:25+00:00",
+   "url": "https://marioadolfo.com/voos-internacionais-saindo-de-manaus-podem-reduzir-tempo-de-viagem-para-o-exterior/",
+   "url_hash": "57c563a95009d33c358d1aed"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T19:50:18+00:00",
+  "last_run_at": "2026-11-30T20:00:23+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T19:50:20+00:00"
+  "saved_at": "2026-11-30T20:00:25+00:00"
  },
  "schema": 1
 }
