@@ -38459,6 +38459,27 @@
    "url": "https://marioadolfo.com/maternidade-ana-braga-recebe-novos-equipamentos-e-passa-por-reformas-em-manaus/",
    "url_hash": "26c54ee074f63f173893f4f9"
   },
+  "guid:6b0dc47831292b0008f06b83": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Projeto de Lei do Executivo prevê ampliação da estrutura do Gabinete do Vice-Prefeito, mesmo com o cargo vago",
+   "discovered_at": "2026-11-30T19:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0dc47831292b0008f06b83",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/919852e2-0d29-46ef-ab4a-c4078517cbb5.jpg",
+   "key": "guid:6b0dc47831292b0008f06b83",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-11-30T19:11:55+00:00",
+   "status": "pending",
+   "title": "Mesmo com cargo vago, Renato Junior quer manter 28 comissionados no gabinete de vice-prefeito",
+   "updated_at": "2026-11-30T19:20:16+00:00",
+   "url": "https://marioadolfo.com/mesmo-com-cargo-vago-renato-junior-quer-manter-28-cargos-no-gabinete-de-vice-prefeito/",
+   "url_hash": "595b58a89c35875697b9dc95"
+  },
   "guid:6b0dc8ff31292b0008f06bcb": {
    "attempts": [],
    "category": "Amazonas",
@@ -38484,9 +38505,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-11-30T19:10:16+00:00",
+  "last_run_at": "2026-11-30T19:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-11-30T19:10:18+00:00"
+  "saved_at": "2026-11-30T19:20:16+00:00"
  },
  "schema": 1
 }
