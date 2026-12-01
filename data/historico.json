@@ -38132,11 +38132,19 @@
    "url_hash": "0c0914ce743ca33acc4d642e"
   },
   "guid:6b0d7e9531292b0008f06960": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558265779657646",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ocorrências foram registradas entre a noite de domingo (29) e a madrugada desta segunda-feira (30)",
    "discovered_at": "2026-11-30T14:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558265779657646",
    "formats": [
     "link"
    ],
@@ -38144,20 +38152,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/88dd8e8a-5ecf-41ee-ae5c-cea26982dc2b.webp",
    "key": "guid:6b0d7e9531292b0008f06960",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558265779657646"
+   },
    "source_published_at": "2026-11-30T14:03:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Três pessoas morrem em acidentes de trânsito nas últimas 12 horas em Manaus",
-   "updated_at": "2026-11-30T14:10:20+00:00",
+   "updated_at": "2026-12-01T04:10:22+00:00",
    "url": "https://marioadolfo.com/tres-pessoas-morrem-em-acidentes-de-transito-nas-ultimas-12-horas-em-manaus/",
    "url_hash": "63b3b5e7d2327e09d5b443f8"
   },
   "guid:6b0d828831292b0008f0697b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:10:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558266096324281",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Com o suspeito, policiais encontraram uma mochila com diversas porções de oxi, maconha e cocaína, já embaladas e prontas para comercialização e consumo",
    "discovered_at": "2026-11-30T14:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558266096324281",
    "formats": [
     "link"
    ],
@@ -38165,20 +38183,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/478b3731-3d4f-467a-874d-ecfab464f988.webp",
    "key": "guid:6b0d828831292b0008f0697b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558266096324281"
+   },
    "source_published_at": "2026-11-30T14:08:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "“Loirinho” é preso pela segunda vez por tráfico neste mês em Manacapuru",
-   "updated_at": "2026-11-30T14:10:20+00:00",
+   "updated_at": "2026-12-01T04:10:49+00:00",
    "url": "https://marioadolfo.com/loirinho-e-preso-pela-segunda-vez-por-trafico-neste-mes-em-manacapuru/",
    "url_hash": "d6da568a8717d2753b36e82b"
   },
   "guid:6b0d844d31292b0008f06998": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:11:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558266359657588",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A prisão ocorreu na última quinta-feira (26), no bairro Inconfidência, no município de Manacapuru, na Região Metropolitana de Manaus",
    "discovered_at": "2026-11-30T14:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558266359657588",
    "formats": [
     "link"
    ],
@@ -38186,20 +38214,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c661d065-ecc5-4752-9595-edc94448bb91.png",
    "key": "guid:6b0d844d31292b0008f06998",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558266359657588"
+   },
    "source_published_at": "2026-11-30T14:18:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito é preso no AM por compartilhar 158 imagens de abuso sexual infantil",
-   "updated_at": "2026-11-30T14:20:17+00:00",
+   "updated_at": "2026-12-01T04:11:14+00:00",
    "url": "https://marioadolfo.com/suspeito-e-preso-no-am-por-compartilhar-158-imagens-de-abuso-sexual-infantil/",
    "url_hash": "d4294eec939e80da5defeeb9"
   },
   "guid:6b0d85e331292b0008f069c2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:11:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558266672990890",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Método já pode ser encontrado em 44 pontos de atendimento, distribuídos por todos os distritos de saúde da cidade",
    "discovered_at": "2026-11-30T14:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558266672990890",
    "formats": [
     "link"
    ],
@@ -38207,20 +38245,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a54becce-773e-4c4b-83c5-9dc605814c9b.jpeg",
    "key": "guid:6b0d85e331292b0008f069c2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558266672990890"
+   },
    "source_published_at": "2026-11-30T14:30:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Semsa amplia oferta de implante contraceptivo para reduzir gravidez não planejada",
-   "updated_at": "2026-11-30T14:40:16+00:00",
+   "updated_at": "2026-12-01T04:11:45+00:00",
    "url": "https://marioadolfo.com/semsa-amplia-oferta-de-implante-contraceptivo-para-reduzir-gravidez-nao-planejada/",
    "url_hash": "38051a5453a3910fee949188"
   },
   "guid:6b0d88df31292b0008f069de": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:12:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558266982990859",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Segundo a pesquisa, 78% dos brasileiros que vão receber o 13º pretendem gastar todo o valor ou parte dele",
    "discovered_at": "2026-11-30T14:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558266982990859",
    "formats": [
     "link"
    ],
@@ -38228,11 +38276,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f2fd5b1-aa32-43b0-a225-f685c288dd1d.webp",
    "key": "guid:6b0d88df31292b0008f069de",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558266982990859"
+   },
    "source_published_at": "2026-11-30T14:36:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "No Norte, 37% das pessoas vão usar o 13º salário para pagar dívidas, aponta Serasa",
-   "updated_at": "2026-11-30T14:40:16+00:00",
+   "updated_at": "2026-12-01T04:12:10+00:00",
    "url": "https://marioadolfo.com/no-norte-37-das-pessoas-vao-usar-o-13o-salario-para-pagar-dividas-aponta-serasa/",
    "url_hash": "8a31121a21aa189f642a81eb"
   },
@@ -38639,9 +38689,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T04:00:22+00:00",
+  "last_run_at": "2026-12-01T04:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T04:02:10+00:00"
+  "saved_at": "2026-12-01T04:12:10+00:00"
  },
  "schema": 1
 }
