@@ -39120,14 +39120,35 @@
    "updated_at": "2026-12-01T13:00:22+00:00",
    "url": "https://marioadolfo.com/padrasto-e-preso-por-estupro-contra-enteadas-no-am/",
    "url_hash": "75a9c8d171fb41d54cf963f7"
+  },
+  "guid:6b0edeba31292b0008f06e6a": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Prevaleceu o voto do relator do caso, ministro Alexandre de Moraes",
+   "discovered_at": "2026-12-01T15:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0edeba31292b0008f06e6a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ced22de-254f-427c-89a3-4d8d5b246cdf.webp",
+   "key": "guid:6b0edeba31292b0008f06e6a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T14:51:49+00:00",
+   "status": "pending",
+   "title": "Primeira Turma do STF mantém passaportes de Flávio cancelados",
+   "updated_at": "2026-12-01T15:00:25+00:00",
+   "url": "https://marioadolfo.com/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados/",
+   "url_hash": "6c8ba15f62570fe45a7a6220"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T14:50:17+00:00",
+  "last_run_at": "2026-12-01T15:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T14:50:18+00:00"
+  "saved_at": "2026-12-01T15:00:26+00:00"
  },
  "schema": 1
 }
