@@ -39015,14 +39015,35 @@
    "updated_at": "2026-12-01T12:00:30+00:00",
    "url": "https://marioadolfo.com/vereadores-escolhem-presidente-da-camara-de-manaus-para-proximo-bienio/",
    "url_hash": "0a69879e03046ccc84651b99"
+  },
+  "guid:6b0eb78531292b0008f06dd2": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "De acordo com a Polícia Judiciária de Portugal, há diligências para prender o suspeito, que está foragido",
+   "discovered_at": "2026-12-01T12:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0eb78531292b0008f06dd2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64067ccc-724c-4f40-97f9-ff238f2fc545.jpg",
+   "key": "guid:6b0eb78531292b0008f06dd2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T12:06:36+00:00",
+   "status": "pending",
+   "title": "Brasileira é morta a facadas em Portugal; vítima era ameaçada pelo ex-namorado",
+   "updated_at": "2026-12-01T12:10:18+00:00",
+   "url": "https://marioadolfo.com/brasileira-e-morta-a-facadas-em-portugal-vitima-era-ameacada-pelo-ex-namorado/",
+   "url_hash": "6a55911cf153095e8cf364bc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T12:00:28+00:00",
+  "last_run_at": "2026-12-01T12:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T12:00:31+00:00"
+  "saved_at": "2026-12-01T12:10:19+00:00"
  },
  "schema": 1
 }
