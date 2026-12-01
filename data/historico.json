@@ -39288,14 +39288,98 @@
    "updated_at": "2026-12-01T17:20:18+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-parintins-defende-ampliacao-de-recursos-e-servicos-para-o-baixo-amazonas/",
    "url_hash": "d8b0d215bb287f14197ba18c"
+  },
+  "guid:6b0f00e631292b0008f06f26": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Equipes de atendimento itinerante estarão presentes em diversas lojas da rede DB",
+   "discovered_at": "2026-12-01T17:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f00e631292b0008f06f26",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3eeac872-768c-4ac6-bbdf-522a856d82da.jpeg",
+   "key": "guid:6b0f00e631292b0008f06f26",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:20:42+00:00",
+   "status": "pending",
+   "title": "Supermercado de Manaus passa a emitir cartões Passa Fácil gratuitamente",
+   "updated_at": "2026-12-01T17:30:23+00:00",
+   "url": "https://marioadolfo.com/supermercado-de-manaus-passa-a-emitir-cartoes-passa-facil-gratuitamente/",
+   "url_hash": "1caf637a60a36171de400138"
+  },
+  "guid:6b0f019131292b0008f06f3d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Os principais alvos são ligados à empresa OnilX, que atua no mercado de criptomoedas. A operação é tocada pela Superintendência da PF no Paraná, mas a prisão aconteceu em São Paulo",
+   "discovered_at": "2026-12-01T17:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f019131292b0008f06f3d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce7c3708-3a93-4c37-8a68-13682ef180c2.jpg",
+   "key": "guid:6b0f019131292b0008f06f3d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:21:36+00:00",
+   "status": "pending",
+   "title": "PF faz operação sobre suspeitas de fraudes em criptomoedas, e Paulo Guedes é investigado",
+   "updated_at": "2026-12-01T17:30:23+00:00",
+   "url": "https://marioadolfo.com/pf-faz-operacao-sobre-suspeitas-de-fraudes-em-criptomoedas-e-paulo-guedes-e-investigado/",
+   "url_hash": "3246cb98c40b03926a71e96a"
+  },
+  "guid:6b0f032a31292b0008f06f5f": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Dado representa aumento comparado com a última pesquisa, de 2024, em que o percentual era de 10%",
+   "discovered_at": "2026-12-01T17:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f032a31292b0008f06f5f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/595978c9-dd70-4e26-bf38-7cc8c2cd25c9.jpeg",
+   "key": "guid:6b0f032a31292b0008f06f5f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:27:05+00:00",
+   "status": "pending",
+   "title": "Pesquisa: 15% dos estagiários são os únicos responsáveis pelo sustento da família",
+   "updated_at": "2026-12-01T17:30:23+00:00",
+   "url": "https://marioadolfo.com/pesquisa-15-dos-estagiarios-sao-os-unicos-responsaveis-pelo-sustento-da-familia/",
+   "url_hash": "af568ea201b3132b44c0efd3"
+  },
+  "guid:6b0f03d631292b0008f06f75": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os municípios do interior do Amazonas continuam enfrentando níveis críticos de poluição",
+   "discovered_at": "2026-12-01T17:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f03d631292b0008f06f75",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ecf0609c-14c4-4658-a2ce-ad20b467a2d0.webp",
+   "key": "guid:6b0f03d631292b0008f06f75",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:30:02+00:00",
+   "status": "pending",
+   "title": "Chuva melhora qualidade do ar em Manaus, mas aulas seguem suspensas",
+   "updated_at": "2026-12-01T17:30:23+00:00",
+   "url": "https://marioadolfo.com/chuva-melhora-qualidade-do-ar-em-manaus-mas-aulas-seguem-suspensas/",
+   "url_hash": "d4f5eb84322a4d702ed409bd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T17:20:17+00:00",
+  "last_run_at": "2026-12-01T17:30:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T17:20:18+00:00"
+  "saved_at": "2026-12-01T17:30:24+00:00"
  },
  "schema": 1
 }
