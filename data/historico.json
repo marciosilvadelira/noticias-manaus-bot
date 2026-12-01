@@ -38890,6 +38890,48 @@
    "url": "https://marioadolfo.com/fumaca-mantem-escolas-estaduais-sem-aulas-presenciais-nesta-terca-no-am/",
    "url_hash": "1b129ecbc4759ac34dbf3b08"
   },
+  "guid:6b0e280b31292b0008f06cf9": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com a mudança, os motoristas poderão utilizar uma faixa à direita da avenida Pedro Teixeira, que funcionará em contra-fluxo, como alternativa de acesso à avenida Constantino Nery",
+   "discovered_at": "2026-12-01T11:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0e280b31292b0008f06cf9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5528942c-8c4f-4014-b1ed-3080c8126a13.jpg",
+   "key": "guid:6b0e280b31292b0008f06cf9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:40:28+00:00",
+   "status": "pending",
+   "title": "Novo acesso da Djalma Batista à Constantino Nery começa a funcionar na quarta (2)",
+   "updated_at": "2026-12-01T11:50:17+00:00",
+   "url": "https://marioadolfo.com/novo-acesso-da-djalma-batista-a-constantino-nery-comeca-a-funcionar-na-quarta-2/",
+   "url_hash": "028b4432f0f5b10c4d14fa90"
+  },
+  "guid:6b0e2b1131292b0008f06d3f": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O corpo em avançado estado de decomposição foi encontrado pelo próprio irmão da vítima",
+   "discovered_at": "2026-12-01T11:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0e2b1131292b0008f06d3f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7576a994-f54d-4753-90f1-58d82629b125.jpg",
+   "key": "guid:6b0e2b1131292b0008f06d3f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:40:22+00:00",
+   "status": "pending",
+   "title": "Homem é encontrado morto dentro de casa no bairro Alvorada",
+   "updated_at": "2026-12-01T11:50:17+00:00",
+   "url": "https://marioadolfo.com/homem-e-encontrado-morto-dentro-de-casa-no-bairro-alvorada/",
+   "url_hash": "7b4a310e099aff783ada090e"
+  },
   "guid:6b0eb0fc31292b0008f06d61": {
    "attempts": [],
    "category": "Brasil",
@@ -38910,14 +38952,35 @@
    "updated_at": "2026-12-01T11:40:20+00:00",
    "url": "https://marioadolfo.com/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro/",
    "url_hash": "4e22ce6817447a3da1177c09"
+  },
+  "guid:6b0eb1d431292b0008f06d7b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Homem de 44 anos morre afogado em balsa pesqueira no Educandos",
+   "discovered_at": "2026-12-01T11:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0eb1d431292b0008f06d7b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af388b4b-71f9-44fb-aa42-4b37f2878030.webp",
+   "key": "guid:6b0eb1d431292b0008f06d7b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:48:52+00:00",
+   "status": "pending",
+   "title": "Vídeo: homem de 44 anos morre afogado em balsa pesqueira no Educandos",
+   "updated_at": "2026-12-01T11:50:17+00:00",
+   "url": "https://marioadolfo.com/video-homem-de-44-anos-morre-afogado-em-balsa-pesqueira-no-educandos/",
+   "url_hash": "9e0c1c5e0ef7464990cb650e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T11:40:20+00:00",
+  "last_run_at": "2026-12-01T11:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T11:40:20+00:00"
+  "saved_at": "2026-12-01T11:50:17+00:00"
  },
  "schema": 1
 }
