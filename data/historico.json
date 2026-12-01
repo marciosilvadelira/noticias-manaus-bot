@@ -39141,14 +39141,35 @@
    "updated_at": "2026-12-01T15:00:25+00:00",
    "url": "https://marioadolfo.com/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados/",
    "url_hash": "6c8ba15f62570fe45a7a6220"
+  },
+  "guid:6b0edfed31292b0008f06e7f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento promoveu experiências sensoriais, atividades educativas e degustações; mulheres conquistaram as três primeiras colocações do 5º Campeonato de Qualidade do Café Apuí Agroflorestal",
+   "discovered_at": "2026-12-01T15:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0edfed31292b0008f06e7f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/82fa9ea8-c901-4eff-b0fb-3f5f2c5c967d.jpeg",
+   "key": "guid:6b0edfed31292b0008f06e7f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T15:04:16+00:00",
+   "status": "pending",
+   "title": "Expo Café reúne mais de 700 pessoas e premia melhores cafés agroflorestais de Apuí",
+   "updated_at": "2026-12-01T15:10:17+00:00",
+   "url": "https://marioadolfo.com/expo-cafe-reune-mais-de-700-pessoas-e-premia-melhores-cafes-agroflorestais-de-apui/",
+   "url_hash": "c5c6924df39a00cdcc46196b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T15:00:24+00:00",
+  "last_run_at": "2026-12-01T15:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T15:00:26+00:00"
+  "saved_at": "2026-12-01T15:10:18+00:00"
  },
  "schema": 1
 }
