@@ -38911,6 +38911,27 @@
    "url": "https://marioadolfo.com/novo-acesso-da-djalma-batista-a-constantino-nery-comeca-a-funcionar-na-quarta-2/",
    "url_hash": "028b4432f0f5b10c4d14fa90"
   },
+  "guid:6b0e292331292b0008f06d31": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "Presidente do PL queria negociar apoio do PL  ao presidente em troca da anistia para Bolsonaro e alguns ministérios",
+   "discovered_at": "2026-12-01T12:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0e292331292b0008f06d31",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bd1a712f-63a3-4220-8748-6d876b826235.jpeg",
+   "key": "guid:6b0e292331292b0008f06d31",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T12:34:39+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: VALDEMAR TENTA ARMAR PRA CIMA DE LULA",
+   "updated_at": "2026-12-01T12:40:17+00:00",
+   "url": "https://marioadolfo.com/dito-feito-valdemar-tenta-armar-pra-cima-de-lula/",
+   "url_hash": "f50be7f96c952383155dde23"
+  },
   "guid:6b0e2b1131292b0008f06d3f": {
    "attempts": [],
    "category": "Polícia",
@@ -39036,14 +39057,35 @@
    "updated_at": "2026-12-01T12:10:18+00:00",
    "url": "https://marioadolfo.com/brasileira-e-morta-a-facadas-em-portugal-vitima-era-ameacada-pelo-ex-namorado/",
    "url_hash": "6a55911cf153095e8cf364bc"
+  },
+  "guid:6b0ebf5131292b0008f06e20": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Operação mobilizou equipe especializada e provocou a interdição de trechos das avenidas Duque de Caxias e Barcelos",
+   "discovered_at": "2026-12-01T12:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0ebf5131292b0008f06e20",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/49498e9f-8cae-4b0a-84b5-6c521d6e4069.jpg",
+   "key": "guid:6b0ebf5131292b0008f06e20",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T12:38:21+00:00",
+   "status": "pending",
+   "title": "Artefato explosivo é detonado em frente a delegacia na zona sul de Manaus",
+   "updated_at": "2026-12-01T12:40:17+00:00",
+   "url": "https://marioadolfo.com/artefato-explosivo-e-detonado-em-frente-a-delegacia-na-zona-sul-de-manaus/",
+   "url_hash": "1dff91d1d1176b5b1a7c41ad"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T12:30:20+00:00",
+  "last_run_at": "2026-12-01T12:40:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T12:30:21+00:00"
+  "saved_at": "2026-12-01T12:40:17+00:00"
  },
  "schema": 1
 }
