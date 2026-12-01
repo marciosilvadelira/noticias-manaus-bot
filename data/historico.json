@@ -37946,11 +37946,19 @@
    "url_hash": "138aaaf9c3887dd49054c50b"
   },
   "guid:6b0c905b31292b0008f06894": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558258309658393",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Segundo a categoria, a assistência médica está suspensa desde o dia 12 de novembro em razão de pendências relacionadas aos pagamentos pelos serviços prestados",
    "discovered_at": "2026-11-30T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558258309658393",
    "formats": [
     "link"
    ],
@@ -37958,11 +37966,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/497ae2c3-21fa-442a-9f68-d0eb6f287c1f.jpg",
    "key": "guid:6b0c905b31292b0008f06894",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558258309658393"
+   },
    "source_published_at": "2026-11-30T11:30:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Professores realizam protesto pela retomada do plano de saúde no Amazonas",
-   "updated_at": "2026-11-30T11:40:16+00:00",
+   "updated_at": "2026-12-01T04:00:29+00:00",
    "url": "https://marioadolfo.com/professores-realizam-protesto-pela-retomada-do-plano-de-saude-no-amazonas/",
    "url_hash": "6bbb44c46996cdc7bfe385eb"
   },
@@ -37998,11 +38008,19 @@
    "url_hash": "2d25f87e83e86b6add05c376"
   },
   "guid:6b0d610231292b0008f068e0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:00:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558258736325017",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Cerca de 224 mil contribuintes recebem R$ 666,28 milhões",
    "discovered_at": "2026-11-30T11:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558258736325017",
    "formats": [
     "link"
    ],
@@ -38010,20 +38028,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dd7e2b61-2753-4d1e-bedc-3d738e6bd12a.jpeg",
    "key": "guid:6b0d610231292b0008f068e0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558258736325017"
+   },
    "source_published_at": "2026-11-30T11:44:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
-   "updated_at": "2026-11-30T11:50:20+00:00",
+   "updated_at": "2026-12-01T04:00:55+00:00",
    "url": "https://marioadolfo.com/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda/",
    "url_hash": "a48b434cadbeccd827a1c0e6"
   },
   "guid:6b0d6b1b31292b0008f068fb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:01:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558259176324973",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Caminhonete atingiu inicialmente um ônibus. Na sequência, avançou contra motocicletas e outras pessoas que estavam na via",
    "discovered_at": "2026-11-30T12:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558259176324973",
    "formats": [
     "link"
    ],
@@ -38031,20 +38059,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9cd7fa3c-8e56-49ad-845e-4b0b037e9ec8.jpeg",
    "key": "guid:6b0d6b1b31292b0008f068fb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558259176324973"
+   },
    "source_published_at": "2026-11-30T12:33:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo mostra acidente com blogueira que matou duas pessoas na Alvorada",
-   "updated_at": "2026-11-30T12:40:17+00:00",
+   "updated_at": "2026-12-01T04:01:20+00:00",
    "url": "https://marioadolfo.com/video-mostra-acidente-com-blogueira-que-matou-duas-pessoas-na-alvorada/",
    "url_hash": "c8fe18282a3fc6988c9d2b0a"
   },
   "guid:6b0d73d631292b0008f0691d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:01:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558259486324942",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Decisão foi tomada mesmo após melhora na qualidade do ar durante o fim de semana; índice de poluição chegou a 42,1 µg/m³ nesta manhã",
    "discovered_at": "2026-11-30T13:10:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558259486324942",
    "formats": [
     "link"
    ],
@@ -38052,20 +38090,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60020015-0ed0-4db4-a040-b691dd3142a3.jpeg",
    "key": "guid:6b0d73d631292b0008f0691d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558259486324942"
+   },
    "source_published_at": "2026-11-30T13:05:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Aulas da rede municipal de Manaus seguem suspensas nesta segunda-feira (30)",
-   "updated_at": "2026-11-30T13:10:23+00:00",
+   "updated_at": "2026-12-01T04:01:46+00:00",
    "url": "https://marioadolfo.com/aulas-da-rede-municipal-de-manaus-s-suspensas-nesta-segunda-feira-30/",
    "url_hash": "b1703087adb0c4098a86403f"
   },
   "guid:6b0d7d9631292b0008f06943": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-01T04:02:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1558259859658238",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Campanha oferece condições especiais de negociação nos canais digitais e nas lojas presenciais",
    "discovered_at": "2026-11-30T13:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1558259859658238",
    "formats": [
     "link"
    ],
@@ -38073,11 +38121,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5ba6a8d-2687-4e69-a066-b2aef4f9b335.jpeg",
    "key": "guid:6b0d7d9631292b0008f06943",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1558259859658238"
+   },
    "source_published_at": "2026-11-30T13:45:45+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Águas de Manaus prorroga campanha de negociação de dívidas até 30 de dezembro",
-   "updated_at": "2026-11-30T13:50:17+00:00",
+   "updated_at": "2026-12-01T04:02:10+00:00",
    "url": "https://marioadolfo.com/aguas-de-manaus-prorroga-campanha-de-negociacao-de-dividas-ate-30-de-dezembro/",
    "url_hash": "0c0914ce743ca33acc4d642e"
   },
@@ -38589,9 +38639,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T03:50:15+00:00",
+  "last_run_at": "2026-12-01T04:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T03:50:17+00:00"
+  "saved_at": "2026-12-01T04:02:10+00:00"
  },
  "schema": 1
 }
