@@ -38608,12 +38608,12 @@
    "guid": "6b0dbdfd31292b0008f06b34",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41fa8273-967e-4fd4-a30a-609e3bf03d4c.webp",
    "key": "guid:6b0dbdfd31292b0008f06b34",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-30T18:25:06+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Rio Negro permanece com nível estável há seis dias em Manaus",
-   "updated_at": "2026-11-30T18:30:23+00:00",
+   "updated_at": "2026-12-01T18:30:29+00:00",
    "url": "https://marioadolfo.com/rio-negro-permanece-com-nivel-estavel-ha-seis-dias-em-manaus/",
    "url_hash": "9e8862d662eb9fc5658f0126"
   },
@@ -38629,12 +38629,12 @@
    "guid": "6b0dbfe031292b0008f06b4b",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6791eeb9-d2f2-48c8-aa46-3f45fc9bc4d9.jpg",
    "key": "guid:6b0dbfe031292b0008f06b4b",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-30T18:29:27+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Homem é preso por lesão corporal, ameaça, perseguição e injúria contra ex em Manaus",
-   "updated_at": "2026-11-30T18:30:23+00:00",
+   "updated_at": "2026-12-01T18:30:29+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-lesao-corporal-ameaca-perseguicao-e-injuria-contra-ex-em-manaus/",
    "url_hash": "a3b7afa1694f6c102e2e8ab0"
   },
@@ -39414,14 +39414,35 @@
    "updated_at": "2026-12-01T18:20:17+00:00",
    "url": "https://marioadolfo.com/focos-de-incendio-voltam-a-deixar-cidades-cobertas-de-fumaca-no-para/",
    "url_hash": "642dd81d971defbb3a6dc468"
+  },
+  "guid:6b0f105931292b0008f06fc5": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Ele foi condenado a cinco anos, três meses e 29 dias, após subtrair o celular de uma mulher em um ponto de ônibus",
+   "discovered_at": "2026-12-01T18:30:29+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f105931292b0008f06fc5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/283fa377-76fa-4b6c-b099-efbc1a51c159.png",
+   "key": "guid:6b0f105931292b0008f06fc5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T18:29:18+00:00",
+   "status": "pending",
+   "title": "Condenado por uma série de roubos no bairro Novo Aleixo é preso",
+   "updated_at": "2026-12-01T18:30:29+00:00",
+   "url": "https://marioadolfo.com/condenado-por-uma-serie-de-roubos-no-bairro-novo-aleixo-e-preso/",
+   "url_hash": "65844e57bef1d72c895b83c4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T18:20:16+00:00",
+  "last_run_at": "2026-12-01T18:30:28+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T18:20:17+00:00"
+  "saved_at": "2026-12-01T18:30:29+00:00"
  },
  "schema": 1
 }
