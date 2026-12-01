@@ -39582,14 +39582,35 @@
    "updated_at": "2026-12-01T21:10:18+00:00",
    "url": "https://marioadolfo.com/aulas-da-rede-estadual-de-ensino-serao-retomadas-nesta-quarta-feira-2/",
    "url_hash": "ea76ff05260e0013fab059d4"
+  },
+  "guid:6b0f3e7731292b0008f070ad": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Barco Hospital estende a oferta de serviço no interior do estado, com consultas, exames e cirurgias de pequena e média complexidade",
+   "discovered_at": "2026-12-01T21:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f3e7731292b0008f070ad",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/42993de8-fa6d-44e7-86d2-f96c620683d7.jpeg",
+   "key": "guid:6b0f3e7731292b0008f070ad",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T21:41:17+00:00",
+   "status": "pending",
+   "title": "Governo amplia assistência em saúde para comunidades rurais e ribeirinhas do AM",
+   "updated_at": "2026-12-01T21:50:15+00:00",
+   "url": "https://marioadolfo.com/governo-amplia-assistencia-em-saude-para-comunidades-rurais-e-ribeirinhas-do-am/",
+   "url_hash": "ac81d58091534f81e9957917"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T21:40:16+00:00",
+  "last_run_at": "2026-12-01T21:50:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T21:40:18+00:00"
+  "saved_at": "2026-12-01T21:50:16+00:00"
  },
  "schema": 1
 }
