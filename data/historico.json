@@ -39540,14 +39540,35 @@
    "updated_at": "2026-12-01T20:20:18+00:00",
    "url": "https://marioadolfo.com/pacs-recebem-doacao-de-roupas-calcados-e-itens-de-higiene-pessoal/",
    "url_hash": "977649e2251f004967a75c01"
+  },
+  "guid:6b0f2bca31292b0008f07064": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Grupo criminoso também subtraiu um notebook e R$ 1,1 mil em espécie de uma loja de celulares",
+   "discovered_at": "2026-12-01T20:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f2bca31292b0008f07064",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/35120b17-a286-4f31-9f13-b9083a3176a1.jpeg",
+   "key": "guid:6b0f2bca31292b0008f07064",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T20:24:00+00:00",
+   "status": "pending",
+   "title": "Mulher é presa por furto de 18 celulares em loja de Manaus",
+   "updated_at": "2026-12-01T20:30:20+00:00",
+   "url": "https://marioadolfo.com/mulher-presa-por-furto-de-18-celulares-de-manaus/",
+   "url_hash": "f5f68e9a1696337c1dda55ff"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T20:20:16+00:00",
+  "last_run_at": "2026-12-01T20:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T20:20:18+00:00"
+  "saved_at": "2026-12-01T20:30:20+00:00"
  },
  "schema": 1
 }
