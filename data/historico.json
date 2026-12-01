@@ -38755,12 +38755,12 @@
    "guid": "6b0dd52831292b0008f06c4b",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb57e6d5-69fd-410e-9ec3-86700bbf229a.jpg",
    "key": "guid:6b0dd52831292b0008f06c4b",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-30T20:01:01+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Mulher é multada em R$ 10 milhões por queimada em área embargada em Canutama",
-   "updated_at": "2026-11-30T20:10:16+00:00",
+   "updated_at": "2026-12-01T20:10:23+00:00",
    "url": "https://marioadolfo.com/mulher-e-multada-em-r-10-milhoes-por-queimada-em-area-embargada-em-canutama/",
    "url_hash": "9591f8d9133eb37a93c375d7"
   },
@@ -39524,9 +39524,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T20:00:26+00:00",
+  "last_run_at": "2026-12-01T20:10:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T20:00:27+00:00"
+  "saved_at": "2026-12-01T20:10:23+00:00"
  },
  "schema": 1
 }
