@@ -39078,14 +39078,56 @@
    "updated_at": "2026-12-01T12:40:17+00:00",
    "url": "https://marioadolfo.com/artefato-explosivo-e-detonado-em-frente-a-delegacia-na-zona-sul-de-manaus/",
    "url_hash": "1dff91d1d1176b5b1a7c41ad"
+  },
+  "guid:6b0ec2ef31292b0008f06e3e": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Primeira etapa avalia 202 composições inscritas para o álbum da temporada 2027",
+   "discovered_at": "2026-12-01T13:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0ec2ef31292b0008f06e3e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cdecdb06-fc61-47a9-868b-1c0251632cec.jpeg",
+   "key": "guid:6b0ec2ef31292b0008f06e3e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T12:53:37+00:00",
+   "status": "pending",
+   "title": "Caprichoso inicia seleção de toadas para álbum Criação Que Vem da Alma",
+   "updated_at": "2026-12-01T13:00:22+00:00",
+   "url": "https://marioadolfo.com/caprichoso-inicia-selecao-de-toadas-para-album-criacao-que-vem-da-alma/",
+   "url_hash": "04b06dda8b64ee431c5f0780"
+  },
+  "guid:6b0ec3c131292b0008f06e54": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Em decorrência dos abusos, a vítima mais nova acabou engravidando do autor",
+   "discovered_at": "2026-12-01T13:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0ec3c131292b0008f06e54",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5b1704b6-5b47-4aec-a3ea-84422ad9bc3a.jpg",
+   "key": "guid:6b0ec3c131292b0008f06e54",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T12:57:34+00:00",
+   "status": "pending",
+   "title": "Padrasto é preso por estupro contra enteadas no AM",
+   "updated_at": "2026-12-01T13:00:22+00:00",
+   "url": "https://marioadolfo.com/padrasto-e-preso-por-estupro-contra-enteadas-no-am/",
+   "url_hash": "75a9c8d171fb41d54cf963f7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T12:50:15+00:00",
+  "last_run_at": "2026-12-01T13:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T12:50:16+00:00"
+  "saved_at": "2026-12-01T13:00:23+00:00"
  },
  "schema": 1
 }
