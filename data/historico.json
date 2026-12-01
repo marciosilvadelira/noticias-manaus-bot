@@ -38973,14 +38973,56 @@
    "updated_at": "2026-12-01T11:50:17+00:00",
    "url": "https://marioadolfo.com/video-homem-de-44-anos-morre-afogado-em-balsa-pesqueira-no-educandos/",
    "url_hash": "9e0c1c5e0ef7464990cb650e"
+  },
+  "guid:6b0eb46731292b0008f06da1": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Curso oferece formação integrada a qualificações profissionais em Produção Cultural ou Marketing e Vendas. Inscrições seguem até 15 de janeiro de 2027.",
+   "discovered_at": "2026-12-01T12:00:30+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0eb46731292b0008f06da1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db27639a-7c2e-4af5-8861-a134c9666744.jpg",
+   "key": "guid:6b0eb46731292b0008f06da1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:52:47+00:00",
+   "status": "pending",
+   "title": "Sesc abre mais de 2,1 mil vagas gratuitas para ensino médio a distância",
+   "updated_at": "2026-12-01T12:00:30+00:00",
+   "url": "https://marioadolfo.com/sesc-abre-mais-de-2-1-mil-vagas-gratuitas-para-ensino-medio-a-distancia/",
+   "url_hash": "9435af2ba083198ce2d630ed"
+  },
+  "guid:6b0eb5d031292b0008f06db6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A votação vai definir quem substituirá o vereador David Reis (Avante) na presidência do Legislativo municipal",
+   "discovered_at": "2026-12-01T12:00:30+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0eb5d031292b0008f06db6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d56d8941-828f-426f-bc8c-f48647008727.webp",
+   "key": "guid:6b0eb5d031292b0008f06db6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:58:29+00:00",
+   "status": "pending",
+   "title": "Vereadores escolhem presidente da Câmara de Manaus para próximo biênio",
+   "updated_at": "2026-12-01T12:00:30+00:00",
+   "url": "https://marioadolfo.com/vereadores-escolhem-presidente-da-camara-de-manaus-para-proximo-bienio/",
+   "url_hash": "0a69879e03046ccc84651b99"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T11:50:16+00:00",
+  "last_run_at": "2026-12-01T12:00:28+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T11:50:17+00:00"
+  "saved_at": "2026-12-01T12:00:31+00:00"
  },
  "schema": 1
 }
