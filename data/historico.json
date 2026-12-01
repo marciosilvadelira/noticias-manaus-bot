@@ -39519,14 +39519,35 @@
    "updated_at": "2026-12-01T20:00:26+00:00",
    "url": "https://marioadolfo.com/trabalhador-fica-ferido-apos-sofrer-descarga-eletrica-e-queda-em-manaus/",
    "url_hash": "eb5695e7094afd400eb65a17"
+  },
+  "guid:6b0f2aa431292b0008f0704a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Doações irão beneficiar cerca de 200 pessoas em situação de rua durante a ceia natalina da 4ª edição do Baile do Encanto",
+   "discovered_at": "2026-12-01T20:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f2aa431292b0008f0704a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0ab5df29-e292-4b41-ad4c-a7fb69fbf406.jpeg",
+   "key": "guid:6b0f2aa431292b0008f0704a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T20:16:48+00:00",
+   "status": "pending",
+   "title": "PACs recebem doação de roupas, calçados e itens de higiene pessoal",
+   "updated_at": "2026-12-01T20:20:18+00:00",
+   "url": "https://marioadolfo.com/pacs-recebem-doacao-de-roupas-calcados-e-itens-de-higiene-pessoal/",
+   "url_hash": "977649e2251f004967a75c01"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T20:10:22+00:00",
+  "last_run_at": "2026-12-01T20:20:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T20:10:23+00:00"
+  "saved_at": "2026-12-01T20:20:18+00:00"
  },
  "schema": 1
 }
