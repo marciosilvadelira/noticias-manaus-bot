@@ -38650,12 +38650,12 @@
    "guid": "6b0dc3f931292b0008f06b67",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ceb9514a-43b8-41ec-b420-083b5c9a8f39.jpg",
    "key": "guid:6b0dc3f931292b0008f06b67",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-30T18:47:15+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Maternidade Ana Braga recebe novos equipamentos e passa por reformas em Manaus",
-   "updated_at": "2026-11-30T18:50:17+00:00",
+   "updated_at": "2026-12-01T18:50:18+00:00",
    "url": "https://marioadolfo.com/maternidade-ana-braga-recebe-novos-equipamentos-e-passa-por-reformas-em-manaus/",
    "url_hash": "26c54ee074f63f173893f4f9"
   },
@@ -39435,14 +39435,35 @@
    "updated_at": "2026-12-01T18:30:29+00:00",
    "url": "https://marioadolfo.com/condenado-por-uma-serie-de-roubos-no-bairro-novo-aleixo-e-preso/",
    "url_hash": "65844e57bef1d72c895b83c4"
+  },
+  "guid:6b0f121e31292b0008f06fe5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "David recebeu o julgamento com serenidade e reafirmou seu compromisso com a boa gestão dos recursos públicos",
+   "discovered_at": "2026-12-01T18:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f121e31292b0008f06fe5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/519a29a7-1510-40de-93c0-82fcfb3d94f0.jpeg",
+   "key": "guid:6b0f121e31292b0008f06fe5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T18:48:04+00:00",
+   "status": "pending",
+   "title": "TCE-AM aprova contas de 2024 e 2025 do ex-prefeito David Almeida",
+   "updated_at": "2026-12-01T18:50:18+00:00",
+   "url": "https://marioadolfo.com/tce-am-aprova-contas-de-2024-e-2025-do-ex-prefeito-david-almeida/",
+   "url_hash": "026ed3a0f23d8c2fb41b643e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T18:40:18+00:00",
+  "last_run_at": "2026-12-01T18:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T18:40:20+00:00"
+  "saved_at": "2026-12-01T18:50:19+00:00"
  },
  "schema": 1
 }
