@@ -39162,14 +39162,35 @@
    "updated_at": "2026-12-01T15:10:17+00:00",
    "url": "https://marioadolfo.com/expo-cafe-reune-mais-de-700-pessoas-e-premia-melhores-cafes-agroflorestais-de-apui/",
    "url_hash": "c5c6924df39a00cdcc46196b"
+  },
+  "guid:6b0ef26331292b0008f06e95": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Raulzinho vai entrar no lugar de David Reis (Avante), que deixará o Legislativo municipal para assumir o mandato de deputado estadual",
+   "discovered_at": "2026-12-01T16:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0ef26331292b0008f06e95",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d4ef5ef-8f3d-4f01-bacb-204344220252.jpg",
+   "key": "guid:6b0ef26331292b0008f06e95",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T16:18:58+00:00",
+   "status": "pending",
+   "title": "Raulzinho é eleito presidente da Câmara de Manaus",
+   "updated_at": "2026-12-01T16:20:18+00:00",
+   "url": "https://marioadolfo.com/raulzinho-e-eleito-presidente-da-camara-de-manaus/",
+   "url_hash": "2f4907241f6038828c3e5032"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T16:10:17+00:00",
+  "last_run_at": "2026-12-01T16:20:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T16:10:18+00:00"
+  "saved_at": "2026-12-01T16:20:19+00:00"
  },
  "schema": 1
 }
