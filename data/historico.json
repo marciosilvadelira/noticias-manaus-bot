@@ -38713,12 +38713,12 @@
    "guid": "6b0dd29a31292b0008f06c18",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a002f320-322c-468a-9a0b-4a0b34c24241.jpg",
    "key": "guid:6b0dd29a31292b0008f06c18",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-11-30T19:49:28+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "PC-AM apreende 45 veículos em três municípios do Amazonas",
-   "updated_at": "2026-11-30T19:50:19+00:00",
+   "updated_at": "2026-12-01T19:50:16+00:00",
    "url": "https://marioadolfo.com/pc-am-apreende-45-veiculos-em-tres-municipios-do-amazonas/",
    "url_hash": "ba576a1474051f007ccee3a3"
   },
@@ -39477,14 +39477,35 @@
    "updated_at": "2026-12-01T19:00:24+00:00",
    "url": "https://marioadolfo.com/ses-am-lanca-edital-do-primeiro-mestrado-da-escola-de-saude-publica-do-amazonas/",
    "url_hash": "5fe33804b7da1c2ec27e6b35"
+  },
+  "guid:6b0f237331292b0008f07014": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "União e dez estados têm 15 dias para informar medidas já tomadas",
+   "discovered_at": "2026-12-01T19:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f237331292b0008f07014",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ea5b8aa-b85a-4b2a-a9f2-edf8e22b5f0e.webp",
+   "key": "guid:6b0f237331292b0008f07014",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T19:45:33+00:00",
+   "status": "pending",
+   "title": "Dino cobra que governos punam responsáveis por incêndios florestais",
+   "updated_at": "2026-12-01T19:50:16+00:00",
+   "url": "https://marioadolfo.com/dino-cobra-que-governos-punam-responsaveis-por-incendios-florestais/",
+   "url_hash": "14cb147b260e13b239c9adeb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T19:40:15+00:00",
+  "last_run_at": "2026-12-01T19:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T19:40:16+00:00"
+  "saved_at": "2026-12-01T19:50:16+00:00"
  },
  "schema": 1
 }
