@@ -39246,14 +39246,56 @@
    "updated_at": "2026-12-01T17:10:17+00:00",
    "url": "https://marioadolfo.com/viaduto-ayrton-senna-ganha-grafite-em-homenagem-ao-tricampeao-de-formula-1-em-manaus/",
    "url_hash": "438772b901435b80f047ab7f"
+  },
+  "guid:6b0eff5831292b0008f06efa": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Produto é resultado de manejo sustentável realizado por comunidades do Médio Solimões; cortes serão vendidos entre R$ 8 e R$ 20 o quilo",
+   "discovered_at": "2026-12-01T17:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0eff5831292b0008f06efa",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22e81141-fb2b-409a-a36b-bf1fdbe8f7ee.jpeg",
+   "key": "guid:6b0eff5831292b0008f06efa",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:12:31+00:00",
+   "status": "pending",
+   "title": "Feira em Tefé terá duas toneladas de carne de jacaré para comercialização",
+   "updated_at": "2026-12-01T17:20:18+00:00",
+   "url": "https://marioadolfo.com/feira-em-tefe-tera-duas-toneladas-de-carne-de-jacare-para-comercializacao/",
+   "url_hash": "8b89352b7d11993d6dc6191b"
+  },
+  "guid:6b0f004e31292b0008f06f10": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Município apresenta demandas por investimentos, qualificação dos serviços e fortalecimento do atendimento regional.",
+   "discovered_at": "2026-12-01T17:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f004e31292b0008f06f10",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b3ab53b-ace3-45a3-a8f8-e652ea5412c1.jpeg",
+   "key": "guid:6b0f004e31292b0008f06f10",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:15:47+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Parintins defende ampliação de recursos e serviços para o Baixo Amazonas",
+   "updated_at": "2026-12-01T17:20:18+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-parintins-defende-ampliacao-de-recursos-e-servicos-para-o-baixo-amazonas/",
+   "url_hash": "d8b0d215bb287f14197ba18c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T17:10:17+00:00",
+  "last_run_at": "2026-12-01T17:20:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T17:10:18+00:00"
+  "saved_at": "2026-12-01T17:20:18+00:00"
  },
  "schema": 1
 }
