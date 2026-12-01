@@ -38785,6 +38785,69 @@
    "url": "https://marioadolfo.com/amazonas-enviara-bombeiros-e-viaturas-para-reforcar-combate-aos-incendios-no-para/",
    "url_hash": "51eaf8071a4ae4c9163d9a8e"
   },
+  "guid:6b0ddfca31292b0008f06c84": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Dema concentra 75% dos registros feitos em todo o estado e soma 279 inquéritos enviados à Justiça",
+   "discovered_at": "2026-12-01T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0ddfca31292b0008f06c84",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2919bac4-bd0f-4992-98e4-8f39e9b3c501.jpg",
+   "key": "guid:6b0ddfca31292b0008f06c84",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:30:35+00:00",
+   "status": "pending",
+   "title": "PC-AM registra 682 ocorrências e efetua 24 prisões por maus-tratos contra animais no Amazonas",
+   "updated_at": "2026-12-01T11:40:20+00:00",
+   "url": "https://marioadolfo.com/pc-am-registra-682-ocorrencias-e-efetua-24-prisoes-por-maus-tratos-contra-animais-no-amazonas/",
+   "url_hash": "b84ae949a8fe557df2859e6b"
+  },
+  "guid:6b0e259131292b0008f06c9e": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Sala de situação coordena mais de 600 profissionais desde outubro",
+   "discovered_at": "2026-12-01T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0e259131292b0008f06c9e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/89fcdabb-2f86-406b-8538-f3ffe95e6d7e.webp",
+   "key": "guid:6b0e259131292b0008f06c9e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:30:22+00:00",
+   "status": "pending",
+   "title": "Comitiva de ministros vai ao Pará reforçar combate a incêndios",
+   "updated_at": "2026-12-01T11:40:20+00:00",
+   "url": "https://marioadolfo.com/comitiva-de-ministros-vai-ao-para-reforcar-combate-a-incendios/",
+   "url_hash": "a6ccfcbc7ebac110ae189b3a"
+  },
+  "guid:6b0e263b31292b0008f06cb4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As estruturas ficarão instaladas no estacionamento do Sesc Manacapuru até o dia 11 de dezembro",
+   "discovered_at": "2026-12-01T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0e263b31292b0008f06cb4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bf79bf9a-1a6e-4d24-8bf0-f93086790dac.jpg",
+   "key": "guid:6b0e263b31292b0008f06cb4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:30:17+00:00",
+   "status": "pending",
+   "title": "Manacapuru recebe carretas com consultas, exames e avaliação cardíaca",
+   "updated_at": "2026-12-01T11:40:20+00:00",
+   "url": "https://marioadolfo.com/manacapuru-recebe-carretas-com-consultas-exames-e-avaliacao-cardiaca/",
+   "url_hash": "d1aa0e11795270b3cb64887e"
+  },
   "guid:6b0e271431292b0008f06cd7": {
    "attempts": [],
    "category": "Brasil",
@@ -38805,14 +38868,56 @@
    "updated_at": "2026-12-01T11:00:28+00:00",
    "url": "https://marioadolfo.com/alckmin-vai-comandar-o-ministerio-da-seguranca-publica/",
    "url_hash": "3fac20ea0fb633c5acba47b9"
+  },
+  "guid:6b0e27ac31292b0008f06cef": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A decisão do Governo do Amazonas considera as condições da qualidade do ar e busca reduzir a exposição de estudantes e profissionais da educação à fumaça",
+   "discovered_at": "2026-12-01T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0e27ac31292b0008f06cef",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9a0af04f-6806-4f98-8b37-ee698e2e7600.jpg",
+   "key": "guid:6b0e27ac31292b0008f06cef",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:30:49+00:00",
+   "status": "pending",
+   "title": "Fumaça mantém escolas estaduais sem aulas presenciais nesta terça no AM",
+   "updated_at": "2026-12-01T11:40:20+00:00",
+   "url": "https://marioadolfo.com/fumaca-mantem-escolas-estaduais-sem-aulas-presenciais-nesta-terca-no-am/",
+   "url_hash": "1b129ecbc4759ac34dbf3b08"
+  },
+  "guid:6b0eb0fc31292b0008f06d61": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Todos os empregadores, inclusive domésticos, devem atualizar jornadas",
+   "discovered_at": "2026-12-01T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0eb0fc31292b0008f06d61",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aad03e60-2fc0-43c1-8d8b-97f8f5d00451.webp",
+   "key": "guid:6b0eb0fc31292b0008f06d61",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T11:37:39+00:00",
+   "status": "pending",
+   "title": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
+   "updated_at": "2026-12-01T11:40:20+00:00",
+   "url": "https://marioadolfo.com/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro/",
+   "url_hash": "4e22ce6817447a3da1177c09"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T11:30:21+00:00",
+  "last_run_at": "2026-12-01T11:40:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T11:30:22+00:00"
+  "saved_at": "2026-12-01T11:40:20+00:00"
  },
  "schema": 1
 }
