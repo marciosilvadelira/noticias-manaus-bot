@@ -39183,14 +39183,77 @@
    "updated_at": "2026-12-01T16:20:18+00:00",
    "url": "https://marioadolfo.com/raulzinho-e-eleito-presidente-da-camara-de-manaus/",
    "url_hash": "2f4907241f6038828c3e5032"
+  },
+  "guid:6b0efcb731292b0008f06eb3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Campanha municipal foi encerrada nesta segunda-feira (30), mas imunização gratuita continua disponível em clínicas parceiras e no CCZ",
+   "discovered_at": "2026-12-01T17:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0efcb731292b0008f06eb3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5bbacffd-41d5-4e21-b19d-9d08434bf17a.jpg",
+   "key": "guid:6b0efcb731292b0008f06eb3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:01:55+00:00",
+   "status": "pending",
+   "title": "Manaus supera meta e vacina mais de 284 mil cães e gatos contra a raiva",
+   "updated_at": "2026-12-01T17:10:17+00:00",
+   "url": "https://marioadolfo.com/manaus-supera-meta-e-vacina-mais-de-284-mil-caes-e-gatos-contra-a-raiva/",
+   "url_hash": "69a0b497bf97b8d747de1422"
+  },
+  "guid:6b0efdb531292b0008f06ecf": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Em 16 unidades da Federação houve queda e em 11, aumento",
+   "discovered_at": "2026-12-01T17:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0efdb531292b0008f06ecf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/740a4dab-ce39-40d4-bee0-ee047e2292f4.jpg",
+   "key": "guid:6b0efdb531292b0008f06ecf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:05:28+00:00",
+   "status": "pending",
+   "title": "Taxa de aids cai na maioria dos estados brasileiros",
+   "updated_at": "2026-12-01T17:10:17+00:00",
+   "url": "https://marioadolfo.com/taxa-de-aids-cai-na-maioria-dos-estados-brasileiros/",
+   "url_hash": "8392abd47e453e6a791e6039"
+  },
+  "guid:6b0efeb031292b0008f06ee4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Artistas amazonenses participam da intervenção, que mistura referências à trajetória do piloto e elementos da identidade amazônica",
+   "discovered_at": "2026-12-01T17:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0efeb031292b0008f06ee4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8932d509-7f67-4d9d-843b-9fc1d6b0a3ca.jpg",
+   "key": "guid:6b0efeb031292b0008f06ee4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-01T17:08:19+00:00",
+   "status": "pending",
+   "title": "Viaduto Ayrton Senna ganha grafite em homenagem ao tricampeão de Fórmula 1 em Manaus",
+   "updated_at": "2026-12-01T17:10:17+00:00",
+   "url": "https://marioadolfo.com/viaduto-ayrton-senna-ganha-grafite-em-homenagem-ao-tricampeao-de-formula-1-em-manaus/",
+   "url_hash": "438772b901435b80f047ab7f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-01T17:00:23+00:00",
+  "last_run_at": "2026-12-01T17:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-01T17:00:23+00:00"
+  "saved_at": "2026-12-01T17:10:18+00:00"
  },
  "schema": 1
 }
