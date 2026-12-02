@@ -39774,12 +39774,12 @@
    "guid": "6b0f361e31292b0008f07083",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c2a19994-b41e-461b-972a-0ff1a106fe17.jpeg",
    "key": "guid:6b0f361e31292b0008f07083",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T21:06:42+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Aulas da rede estadual de ensino serão retomadas nesta quarta-feira (2)",
-   "updated_at": "2026-12-01T21:10:18+00:00",
+   "updated_at": "2026-12-02T21:10:21+00:00",
    "url": "https://marioadolfo.com/aulas-da-rede-estadual-de-ensino-serao-retomadas-nesta-quarta-feira-2/",
    "url_hash": "ea76ff05260e0013fab059d4"
   },
@@ -40475,14 +40475,35 @@
    "updated_at": "2026-12-02T19:40:21+00:00",
    "url": "https://marioadolfo.com/grupo-e-investigado-por-invasoes-de-terras-e-desmatamento/",
    "url_hash": "1abd1e7c9d37e4aa0d882f2a"
+  },
+  "guid:6b10863f31292b0008f0748c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Vereadores apreciaram 222 emendas parlamentares à proposta que estabelece a previsão de receitas e despesas do município para o próximo ano",
+   "discovered_at": "2026-12-02T21:10:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10863f31292b0008f0748c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/021b3f62-1098-47c9-a045-499c282fbc7a.jpeg",
+   "key": "guid:6b10863f31292b0008f0748c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T21:01:14+00:00",
+   "status": "pending",
+   "title": "Vereadores aprovam orçamento de R$ 12,47 bilhões para Manaus em 2027",
+   "updated_at": "2026-12-02T21:10:21+00:00",
+   "url": "https://marioadolfo.com/vereadores-aprovam-orcamento-de-r-12-47-bilhoes-para-manaus-em-2027/",
+   "url_hash": "4a93e88e25c1dea803e0a006"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T21:00:31+00:00",
+  "last_run_at": "2026-12-02T21:10:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T21:00:32+00:00"
+  "saved_at": "2026-12-02T21:10:21+00:00"
  },
  "schema": 1
 }
