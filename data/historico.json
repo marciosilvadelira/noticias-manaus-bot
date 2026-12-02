@@ -40223,14 +40223,35 @@
    "updated_at": "2026-12-02T16:40:19+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-em-manaus-por-ameacar-de-morte-ex/",
    "url_hash": "7ffee0c4f3382c6af8cc12f6"
+  },
+  "guid:6b104b9d31292b0008f07347": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O concerto celebra a magia e o espírito natalino por meio de um repertório que reúne clássicos tradicionais e sucessos da música",
+   "discovered_at": "2026-12-02T16:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b104b9d31292b0008f07347",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/135863f3-521a-45c4-9694-bba09de9d634.jpeg",
+   "key": "guid:6b104b9d31292b0008f07347",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T16:49:05+00:00",
+   "status": "pending",
+   "title": "Amazonas Band se apresenta no palco do Teatro Amazonas com o concerto 'Big Band Christmas'",
+   "updated_at": "2026-12-02T16:50:19+00:00",
+   "url": "https://marioadolfo.com/amazonas-band-se-apresenta-no-palco-do-teatro-amazonas-com-o-concerto-big-band-christmas/",
+   "url_hash": "2b3a70fef834d65c76855f23"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T16:40:17+00:00",
+  "last_run_at": "2026-12-02T16:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T16:40:20+00:00"
+  "saved_at": "2026-12-02T16:50:19+00:00"
  },
  "schema": 1
 }
