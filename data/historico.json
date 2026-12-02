@@ -39606,12 +39606,12 @@
    "guid": "6b0f0d2331292b0008f06fac",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2e2718e1-6f78-4df8-ace6-2fbfe2e381a2.jpg",
    "key": "guid:6b0f0d2331292b0008f06fac",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T18:12:13+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Focos de incêndio voltam a deixar cidades cobertas de fumaça no Pará",
-   "updated_at": "2026-12-01T18:20:17+00:00",
+   "updated_at": "2026-12-02T18:20:20+00:00",
    "url": "https://marioadolfo.com/focos-de-incendio-voltam-a-deixar-cidades-cobertas-de-fumaca-no-para/",
    "url_hash": "642dd81d971defbb3a6dc468"
   },
@@ -40328,14 +40328,56 @@
    "updated_at": "2026-12-02T18:10:17+00:00",
    "url": "https://marioadolfo.com/hapvida-retoma-atendimentos-dos-professores-apos-pagamento-de-r-15-2-milhoes/",
    "url_hash": "5067d7b775c1054080d321f3"
+  },
+  "guid:6b105f2731292b0008f073dd": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Fiscalização por satélite resultou em três autuações e no embargo remoto de área equivalente a 41 campos de futebol",
+   "discovered_at": "2026-12-02T18:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b105f2731292b0008f073dd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c02c7036-8916-448e-ac62-e7e78b4e6b11.jpeg",
+   "key": "guid:6b105f2731292b0008f073dd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T18:12:52+00:00",
+   "status": "pending",
+   "title": "Duas empresas e um homem são multados  em R$ 444 mil por desmatamento em Tapauá",
+   "updated_at": "2026-12-02T18:20:20+00:00",
+   "url": "https://marioadolfo.com/duas-empresas-e-um-homem-sao-multados-em-r-444-mil-por-desmatamento-em-tapaua/",
+   "url_hash": "2fd96177f39e2435c2d966df"
+  },
+  "guid:6b105fc031292b0008f073f7": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Percentual corresponde a 446 mil hectares, mostra mapeamento",
+   "discovered_at": "2026-12-02T18:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b105fc031292b0008f073f7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a91564bb-44a4-4d17-8425-514416d44804.webp",
+   "key": "guid:6b105fc031292b0008f073f7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T18:14:23+00:00",
+   "status": "pending",
+   "title": "Garimpo ocupa 65% da área minerada em todo o Brasil",
+   "updated_at": "2026-12-02T18:20:20+00:00",
+   "url": "https://marioadolfo.com/garimpo-ocupa-65-da-area-minerada-em-todo-o-brasil/",
+   "url_hash": "c04cbac14a4ba3d29a4c67fb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T18:10:15+00:00",
+  "last_run_at": "2026-12-02T18:20:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T18:10:18+00:00"
+  "saved_at": "2026-12-02T18:20:20+00:00"
  },
  "schema": 1
 }
