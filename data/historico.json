@@ -39648,12 +39648,12 @@
    "guid": "6b0f121e31292b0008f06fe5",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/519a29a7-1510-40de-93c0-82fcfb3d94f0.jpeg",
    "key": "guid:6b0f121e31292b0008f06fe5",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T18:48:04+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TCE-AM aprova contas de 2024 e 2025 do ex-prefeito David Almeida",
-   "updated_at": "2026-12-01T18:50:18+00:00",
+   "updated_at": "2026-12-02T18:50:18+00:00",
    "url": "https://marioadolfo.com/tce-am-aprova-contas-de-2024-e-2025-do-ex-prefeito-david-almeida/",
    "url_hash": "026ed3a0f23d8c2fb41b643e"
   },
@@ -40375,9 +40375,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T18:40:17+00:00",
+  "last_run_at": "2026-12-02T18:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T18:40:18+00:00"
+  "saved_at": "2026-12-02T18:50:18+00:00"
  },
  "schema": 1
 }
