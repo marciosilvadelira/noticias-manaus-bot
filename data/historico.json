@@ -40076,14 +40076,35 @@
    "updated_at": "2026-12-02T14:50:17+00:00",
    "url": "https://marioadolfo.com/china-e-brasil-estendem-isencao-de-vistos-ate-final-de-2028/",
    "url_hash": "4eeb468d4967b6f049b62918"
+  },
+  "guid:6b10341331292b0008f0728f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Inicialmente, aproximadamente 200 ônibus do transporte público contarão com a implantação da tecnologia",
+   "discovered_at": "2026-12-02T15:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10341331292b0008f0728f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/064a1f05-b6d1-4561-824e-5f5295529795.jpg",
+   "key": "guid:6b10341331292b0008f0728f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T15:09:51+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus abre consulta para escolher linhas que receberão o Paga Fácil",
+   "updated_at": "2026-12-02T15:10:19+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-abre-consulta-para-escolher-linhas-que-receberao-o-paga-facil/",
+   "url_hash": "4b7f72b776b3b230495ce349"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T15:00:33+00:00",
+  "last_run_at": "2026-12-02T15:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T15:00:34+00:00"
+  "saved_at": "2026-12-02T15:10:20+00:00"
  },
  "schema": 1
 }
