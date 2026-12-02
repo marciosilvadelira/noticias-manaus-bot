@@ -40370,14 +40370,35 @@
    "updated_at": "2026-12-02T18:20:20+00:00",
    "url": "https://marioadolfo.com/garimpo-ocupa-65-da-area-minerada-em-todo-o-brasil/",
    "url_hash": "c04cbac14a4ba3d29a4c67fb"
+  },
+  "guid:6b106e7731292b0008f0740c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Do total de oportunidades, 41 vagas são para estudantes de nível superior, em Manaus",
+   "discovered_at": "2026-12-02T19:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b106e7731292b0008f0740c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6e00f764-8f6d-4517-b951-5940ea8fdcc8.jpeg",
+   "key": "guid:6b106e7731292b0008f0740c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T19:17:29+00:00",
+   "status": "pending",
+   "title": "IEL Amazonas anuncia 58 novas vagas de estágio",
+   "updated_at": "2026-12-02T19:20:20+00:00",
+   "url": "https://marioadolfo.com/iel-amazonas-anuncia-58-novas-vagas-de-estagio/",
+   "url_hash": "4cc50cb48b18f5e7a2fefd31"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T19:10:17+00:00",
+  "last_run_at": "2026-12-02T19:20:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T19:10:19+00:00"
+  "saved_at": "2026-12-02T19:20:21+00:00"
  },
  "schema": 1
 }
