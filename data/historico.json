@@ -40097,14 +40097,35 @@
    "updated_at": "2026-12-02T15:10:19+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-abre-consulta-para-escolher-linhas-que-receberao-o-paga-facil/",
    "url_hash": "4b7f72b776b3b230495ce349"
+  },
+  "guid:6b1034e131292b0008f072a5": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Releitura do setor de serviços colaborou para alta ainda maior do PIB",
+   "discovered_at": "2026-12-02T15:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1034e131292b0008f072a5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26038c89-2964-4108-819f-9e9e21c2e9e4.webp",
+   "key": "guid:6b1034e131292b0008f072a5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T15:12:14+00:00",
+   "status": "pending",
+   "title": "IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%",
+   "updated_at": "2026-12-02T15:20:18+00:00",
+   "url": "https://marioadolfo.com/ibge-revisa-crescimento-da-economia-em-2025-de-2-3-para-2-5/",
+   "url_hash": "267bbd62b65790233912d53d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T15:10:16+00:00",
+  "last_run_at": "2026-12-02T15:20:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T15:10:20+00:00"
+  "saved_at": "2026-12-02T15:20:19+00:00"
  },
  "schema": 1
 }
