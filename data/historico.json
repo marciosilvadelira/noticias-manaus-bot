@@ -39803,14 +39803,35 @@
    "updated_at": "2026-12-01T21:50:15+00:00",
    "url": "https://marioadolfo.com/governo-amplia-assistencia-em-saude-para-comunidades-rurais-e-ribeirinhas-do-am/",
    "url_hash": "ac81d58091534f81e9957917"
+  },
+  "guid:6b0f80f931292b0008f07132": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Além das equipes de fiscalização e orientação, 16 placas de sinalização já haviam sido distribuídas ao longo da faixa de areia e dos acessos ao espaço",
+   "discovered_at": "2026-12-02T11:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b0f80f931292b0008f07132",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/15e82f8d-1b87-470f-be21-c99d2382c82c.jpg",
+   "key": "guid:6b0f80f931292b0008f07132",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T11:30:01+00:00",
+   "status": "pending",
+   "title": "Prefeitura reforça interdição da praia da Ponta Negra com instalação de cerquite",
+   "updated_at": "2026-12-02T11:30:23+00:00",
+   "url": "https://marioadolfo.com/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
+   "url_hash": "2d66ade8181374784b9b564a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T11:20:16+00:00",
+  "last_run_at": "2026-12-02T11:30:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T11:20:18+00:00"
+  "saved_at": "2026-12-02T11:30:23+00:00"
  },
  "schema": 1
 }
