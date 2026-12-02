@@ -39627,12 +39627,12 @@
    "guid": "6b0f105931292b0008f06fc5",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/283fa377-76fa-4b6c-b099-efbc1a51c159.png",
    "key": "guid:6b0f105931292b0008f06fc5",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T18:29:18+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Condenado por uma série de roubos no bairro Novo Aleixo é preso",
-   "updated_at": "2026-12-01T18:30:29+00:00",
+   "updated_at": "2026-12-02T18:30:28+00:00",
    "url": "https://marioadolfo.com/condenado-por-uma-serie-de-roubos-no-bairro-novo-aleixo-e-preso/",
    "url_hash": "65844e57bef1d72c895b83c4"
   },
@@ -40375,9 +40375,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T18:20:19+00:00",
+  "last_run_at": "2026-12-02T18:30:27+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T18:20:20+00:00"
+  "saved_at": "2026-12-02T18:30:29+00:00"
  },
  "schema": 1
 }
