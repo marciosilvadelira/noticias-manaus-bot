@@ -39251,11 +39251,19 @@
    "url_hash": "04b06dda8b64ee431c5f0780"
   },
   "guid:6b0ec3c131292b0008f06e54": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:30:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559409486209942",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Em decorrência dos abusos, a vítima mais nova acabou engravidando do autor",
    "discovered_at": "2026-12-01T13:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559409486209942",
    "formats": [
     "link"
    ],
@@ -39263,20 +39271,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5b1704b6-5b47-4aec-a3ea-84422ad9bc3a.jpg",
    "key": "guid:6b0ec3c131292b0008f06e54",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559409486209942"
+   },
    "source_published_at": "2026-12-01T12:57:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Padrasto é preso por estupro contra enteadas no AM",
-   "updated_at": "2026-12-01T13:00:22+00:00",
+   "updated_at": "2026-12-02T04:30:26+00:00",
    "url": "https://marioadolfo.com/padrasto-e-preso-por-estupro-contra-enteadas-no-am/",
    "url_hash": "75a9c8d171fb41d54cf963f7"
   },
   "guid:6b0edeba31292b0008f06e6a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:30:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559409866209904",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Prevaleceu o voto do relator do caso, ministro Alexandre de Moraes",
    "discovered_at": "2026-12-01T15:00:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559409866209904",
    "formats": [
     "link"
    ],
@@ -39284,20 +39302,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ced22de-254f-427c-89a3-4d8d5b246cdf.webp",
    "key": "guid:6b0edeba31292b0008f06e6a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559409866209904"
+   },
    "source_published_at": "2026-12-01T14:51:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Primeira Turma do STF mantém passaportes de Flávio cancelados",
-   "updated_at": "2026-12-01T15:00:25+00:00",
+   "updated_at": "2026-12-02T04:30:56+00:00",
    "url": "https://marioadolfo.com/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados/",
    "url_hash": "6c8ba15f62570fe45a7a6220"
   },
   "guid:6b0edfed31292b0008f06e7f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:31:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559410396209851",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Evento promoveu experiências sensoriais, atividades educativas e degustações; mulheres conquistaram as três primeiras colocações do 5º Campeonato de Qualidade do Café Apuí Agroflorestal",
    "discovered_at": "2026-12-01T15:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559410396209851",
    "formats": [
     "link"
    ],
@@ -39305,20 +39333,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/82fa9ea8-c901-4eff-b0fb-3f5f2c5c967d.jpeg",
    "key": "guid:6b0edfed31292b0008f06e7f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559410396209851"
+   },
    "source_published_at": "2026-12-01T15:04:16+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Expo Café reúne mais de 700 pessoas e premia melhores cafés agroflorestais de Apuí",
-   "updated_at": "2026-12-01T15:10:17+00:00",
+   "updated_at": "2026-12-02T04:31:21+00:00",
    "url": "https://marioadolfo.com/expo-cafe-reune-mais-de-700-pessoas-e-premia-melhores-cafes-agroflorestais-de-apui/",
    "url_hash": "c5c6924df39a00cdcc46196b"
   },
   "guid:6b0ef26331292b0008f06e95": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:31:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559410919543132",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Raulzinho vai entrar no lugar de David Reis (Avante), que deixará o Legislativo municipal para assumir o mandato de deputado estadual",
    "discovered_at": "2026-12-01T16:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559410919543132",
    "formats": [
     "link"
    ],
@@ -39326,20 +39364,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d4ef5ef-8f3d-4f01-bacb-204344220252.jpg",
    "key": "guid:6b0ef26331292b0008f06e95",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559410919543132"
+   },
    "source_published_at": "2026-12-01T16:18:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Raulzinho é eleito presidente da Câmara de Manaus",
-   "updated_at": "2026-12-01T16:20:18+00:00",
+   "updated_at": "2026-12-02T04:31:47+00:00",
    "url": "https://marioadolfo.com/raulzinho-e-eleito-presidente-da-camara-de-manaus/",
    "url_hash": "2f4907241f6038828c3e5032"
   },
   "guid:6b0efcb731292b0008f06eb3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:32:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559411202876437",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Campanha municipal foi encerrada nesta segunda-feira (30), mas imunização gratuita continua disponível em clínicas parceiras e no CCZ",
    "discovered_at": "2026-12-01T17:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559411202876437",
    "formats": [
     "link"
    ],
@@ -39347,11 +39395,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5bbacffd-41d5-4e21-b19d-9d08434bf17a.jpg",
    "key": "guid:6b0efcb731292b0008f06eb3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559411202876437"
+   },
    "source_published_at": "2026-12-01T17:01:55+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus supera meta e vacina mais de 284 mil cães e gatos contra a raiva",
-   "updated_at": "2026-12-01T17:10:17+00:00",
+   "updated_at": "2026-12-02T04:32:13+00:00",
    "url": "https://marioadolfo.com/manaus-supera-meta-e-vacina-mais-de-284-mil-caes-e-gatos-contra-a-raiva/",
    "url_hash": "69a0b497bf97b8d747de1422"
   },
@@ -39758,9 +39808,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T04:20:15+00:00",
+  "last_run_at": "2026-12-02T04:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T04:22:04+00:00"
+  "saved_at": "2026-12-02T04:32:13+00:00"
  },
  "schema": 1
 }
