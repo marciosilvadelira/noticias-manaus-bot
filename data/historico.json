@@ -39887,14 +39887,35 @@
    "updated_at": "2026-12-02T12:50:17+00:00",
    "url": "https://marioadolfo.com/dito-feito-combate-ao-crime-organizado-e-prioridade-do-lula-4/",
    "url_hash": "a903a735bd2f1aae70e2558b"
+  },
+  "guid:6b1017cc31292b0008f071b6": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Delegado substitui Bruno de Paula Fraga, conforme decretos publicados no Diário Oficial do Estado",
+   "discovered_at": "2026-12-02T13:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1017cc31292b0008f071b6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c208f48c-ecd4-487c-b049-858d32f2758e.jpg",
+   "key": "guid:6b1017cc31292b0008f071b6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T13:09:47+00:00",
+   "status": "pending",
+   "title": "Guilherme Torres assume comando da PC-AM",
+   "updated_at": "2026-12-02T13:10:18+00:00",
+   "url": "https://marioadolfo.com/guilherme-torres-assume-comando-da-pc-am/",
+   "url_hash": "e1e5ff8019e2da43da198785"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T13:00:30+00:00",
+  "last_run_at": "2026-12-02T13:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T13:00:32+00:00"
+  "saved_at": "2026-12-02T13:10:19+00:00"
  },
  "schema": 1
 }
