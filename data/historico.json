@@ -40202,14 +40202,35 @@
    "updated_at": "2026-12-02T16:30:21+00:00",
    "url": "https://marioadolfo.com/governo-anuncia-suspensao-de-todas-as-licitacoes-nao-essenciais-amazonas/",
    "url_hash": "672964a3465da92b138650f0"
+  },
+  "guid:6b10470f31292b0008f07328": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Além de ameaçar matar a mulher caso ela procurasse a delegacia, suspeito dizia que ela nunca mais veria o próprio filho",
+   "discovered_at": "2026-12-02T16:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10470f31292b0008f07328",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/17c9fef7-0827-47c5-a87c-54b2db209d4a.jpeg",
+   "key": "guid:6b10470f31292b0008f07328",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T16:35:01+00:00",
+   "status": "pending",
+   "title": "Homem é preso em Manaus por ameaçar de morte ex-mulher grávida",
+   "updated_at": "2026-12-02T16:40:19+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-em-manaus-por-ameacar-de-morte-ex/",
+   "url_hash": "7ffee0c4f3382c6af8cc12f6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T16:30:20+00:00",
+  "last_run_at": "2026-12-02T16:40:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T16:30:22+00:00"
+  "saved_at": "2026-12-02T16:40:20+00:00"
  },
  "schema": 1
 }
