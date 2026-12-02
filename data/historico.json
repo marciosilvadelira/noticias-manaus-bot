@@ -39866,14 +39866,35 @@
    "updated_at": "2026-12-02T11:40:16+00:00",
    "url": "https://marioadolfo.com/governo-reforca-combate-a-incendios-com-1-476-kits-para-cidades-do-amazonas/",
    "url_hash": "e18466d72884fc6984194569"
+  },
+  "guid:6b1010ee31292b0008f0716f": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "Extrema-direita bolsonarista sempre cobrou a gestão do governo Lula no combate às facções criminosas. Mas adivinha quem extinguiu o Ministério da Segurança Pública em 2019?",
+   "discovered_at": "2026-12-02T12:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1010ee31292b0008f0716f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4ad9add8-fb77-4134-b10a-a31a5660bc45.jpeg",
+   "key": "guid:6b1010ee31292b0008f0716f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T12:47:55+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: COMBATE AO CRIME ORGANIZADO É PRIORIDADE DO LULA 4",
+   "updated_at": "2026-12-02T12:50:17+00:00",
+   "url": "https://marioadolfo.com/dito-feito-combate-ao-crime-organizado-e-prioridade-do-lula-4/",
+   "url_hash": "a903a735bd2f1aae70e2558b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T12:40:19+00:00",
+  "last_run_at": "2026-12-02T12:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T12:40:21+00:00"
+  "saved_at": "2026-12-02T12:50:18+00:00"
  },
  "schema": 1
 }
