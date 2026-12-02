@@ -39669,12 +39669,12 @@
    "guid": "6b0f17c131292b0008f06ffe",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3ddc707-82d6-42c3-a245-64eb3a098db1.jpeg",
    "key": "guid:6b0f17c131292b0008f06ffe",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T18:55:22+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "SES-AM lança edital do primeiro mestrado da Escola de Saúde Pública do Amazonas",
-   "updated_at": "2026-12-01T19:00:24+00:00",
+   "updated_at": "2026-12-02T19:00:27+00:00",
    "url": "https://marioadolfo.com/ses-am-lanca-edital-do-primeiro-mestrado-da-escola-de-saude-publica-do-amazonas/",
    "url_hash": "5fe33804b7da1c2ec27e6b35"
   },
@@ -40375,9 +40375,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T18:50:17+00:00",
+  "last_run_at": "2026-12-02T19:00:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T18:50:18+00:00"
+  "saved_at": "2026-12-02T19:00:28+00:00"
  },
  "schema": 1
 }
