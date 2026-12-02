@@ -39950,14 +39950,77 @@
    "updated_at": "2026-12-02T13:20:27+00:00",
    "url": "https://marioadolfo.com/discos-de-vinil-inspiram-exposicao-de-arte-em-manaus/",
    "url_hash": "5f1e60f46c458a8759bbbfe4"
+  },
+  "guid:6b101af931292b0008f071f7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A 2ª Mostra de Cinema de Animação reúne produções autorais de alunos e valoriza novas formas de expressão no audiovisual amazonense",
+   "discovered_at": "2026-12-02T13:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b101af931292b0008f071f7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/752b924a-ce4f-4cf7-b632-dfed553e33f0.jpeg",
+   "key": "guid:6b101af931292b0008f071f7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T13:20:59+00:00",
+   "status": "pending",
+   "title": "Café Cartoon transforma criatividade em histórias animadas no Cineteatro Guarany",
+   "updated_at": "2026-12-02T13:30:21+00:00",
+   "url": "https://marioadolfo.com/cafe-cartoon-transforma-criatividade-em-historias-animadas-no-cineteatro-guarany/",
+   "url_hash": "6d5d4d083ade4a1bc46f0dc8"
+  },
+  "guid:6b101b7731292b0008f0720b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Clientes têm até 26 de dezembro para negociar dívidas com isenção de juros, multas e correção monetária",
+   "discovered_at": "2026-12-02T13:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b101b7731292b0008f0720b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6cf844c3-c9d3-4e27-85f0-c7d656a09ba4.png",
+   "key": "guid:6b101b7731292b0008f0720b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T13:24:29+00:00",
+   "status": "pending",
+   "title": "Campanha oferece até 80% de desconto em contas de energia atrasadas no AM",
+   "updated_at": "2026-12-02T13:30:21+00:00",
+   "url": "https://marioadolfo.com/campanha-oferece-ate-80-de-desconto-em-contas-de-energia-atrasadas-no-am/",
+   "url_hash": "ae7aead50ec4e2b285c893e1"
+  },
+  "guid:6b101c7731292b0008f07226": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Laudo técnico aponta depressões e mudanças bruscas de profundidade no leito do Rio Negro.",
+   "discovered_at": "2026-12-02T13:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b101c7731292b0008f07226",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8f79bf48-ec08-4289-bc42-4d79949b080a.jpeg",
+   "key": "guid:6b101c7731292b0008f07226",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T13:29:37+00:00",
+   "status": "pending",
+   "title": "Rio Negro atinge 15,82 metros e mantém restrição ao banho na Ponta Negra",
+   "updated_at": "2026-12-02T13:30:21+00:00",
+   "url": "https://marioadolfo.com/rio-negro-atinge-15-82-metros-e-mantem-restricao-ao-banho-na-ponta-negra/",
+   "url_hash": "6002a1153d5ae1249abc1f62"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T13:20:26+00:00",
+  "last_run_at": "2026-12-02T13:30:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T13:20:27+00:00"
+  "saved_at": "2026-12-02T13:30:21+00:00"
  },
  "schema": 1
 }
