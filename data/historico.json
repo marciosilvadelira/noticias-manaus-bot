@@ -40391,14 +40391,56 @@
    "updated_at": "2026-12-02T19:20:20+00:00",
    "url": "https://marioadolfo.com/iel-amazonas-anuncia-58-novas-vagas-de-estagio/",
    "url_hash": "4cc50cb48b18f5e7a2fefd31"
+  },
+  "guid:6b106f1931292b0008f07420": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Em Manaus, o Rio Negro está estabilizado, registrando a cota de 15,83 metros na terça-feira (1º)",
+   "discovered_at": "2026-12-02T19:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b106f1931292b0008f07420",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14b493af-fecc-4c1d-8565-3165ce634ed0.jpeg",
+   "key": "guid:6b106f1931292b0008f07420",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T19:21:46+00:00",
+   "status": "pending",
+   "title": "Com escassez de chuvas em novembro, nível de rios no Amazonas está abaixo do normal",
+   "updated_at": "2026-12-02T19:30:22+00:00",
+   "url": "https://marioadolfo.com/com-escassez-de-chuvas-em-novembro-nivel-de-rios-no-amazonas-esta-abaixo-do-normal/",
+   "url_hash": "9227b66582510b337f46202f"
+  },
+  "guid:6b1070b831292b0008f07439": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Juliana Brasil e Raiza Bentes permanecerão impedidas de exercer suas profissões até 15 de dezembro de 2027",
+   "discovered_at": "2026-12-02T19:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1070b831292b0008f07439",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0c3750da-61ad-4073-8f3f-f9ea5c7d44a6.jpeg",
+   "key": "guid:6b1070b831292b0008f07439",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T19:28:03+00:00",
+   "status": "pending",
+   "title": "Caso Benício: Justiça prorroga afastamento de médica e técnica de enfermagem",
+   "updated_at": "2026-12-02T19:30:22+00:00",
+   "url": "https://marioadolfo.com/caso-benicio-justica-prorroga-afastamento-de-medica-e-tecnica-de-enfermagem/",
+   "url_hash": "7f108a9f017be3c70b86da10"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T19:20:19+00:00",
+  "last_run_at": "2026-12-02T19:30:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T19:20:21+00:00"
+  "saved_at": "2026-12-02T19:30:23+00:00"
  },
  "schema": 1
 }
