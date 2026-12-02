@@ -40013,14 +40013,35 @@
    "updated_at": "2026-12-02T13:30:21+00:00",
    "url": "https://marioadolfo.com/rio-negro-atinge-15-82-metros-e-mantem-restricao-ao-banho-na-ponta-negra/",
    "url_hash": "6002a1153d5ae1249abc1f62"
+  },
+  "guid:6b102d5c31292b0008f0724e": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Operações Carteira Sombria e Pharos Digital cumpriram dois mandados de busca e apreensão e apuram armazenamento e compartilhamento de material ilegal na internet",
+   "discovered_at": "2026-12-02T14:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b102d5c31292b0008f0724e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af0e03b5-5a04-4a2e-8286-565aa902550c.jpg",
+   "key": "guid:6b102d5c31292b0008f0724e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T14:40:06+00:00",
+   "status": "pending",
+   "title": "PF prende dois investigados por crimes de abuso sexual infantojuvenil em Manaus",
+   "updated_at": "2026-12-02T14:40:18+00:00",
+   "url": "https://marioadolfo.com/pf-prende-dois-investigados-por-crimes-de-abuso-sexual-infantojuvenil-em-manaus/",
+   "url_hash": "9bd98a748406598a20fe7651"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T14:30:29+00:00",
+  "last_run_at": "2026-12-02T14:40:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T14:30:30+00:00"
+  "saved_at": "2026-12-02T14:40:19+00:00"
  },
  "schema": 1
 }
