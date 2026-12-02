@@ -40118,14 +40118,35 @@
    "updated_at": "2026-12-02T15:20:18+00:00",
    "url": "https://marioadolfo.com/ibge-revisa-crescimento-da-economia-em-2025-de-2-3-para-2-5/",
    "url_hash": "267bbd62b65790233912d53d"
+  },
+  "guid:6b10399131292b0008f072be": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Grupo deverá apurar decisões do governo federal durante a crise da covid-19 e identificar responsáveis por violações de direitos humanos",
+   "discovered_at": "2026-12-02T15:40:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10399131292b0008f072be",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/529e0060-8539-41d6-bd9e-b99f6c53cf99.jpeg",
+   "key": "guid:6b10399131292b0008f072be",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T15:31:40+00:00",
+   "status": "pending",
+   "title": "MPF recomenda criação de comissão para investigar violações na pandemia",
+   "updated_at": "2026-12-02T15:40:28+00:00",
+   "url": "https://marioadolfo.com/mpf-recomenda-criacao-de-comissao-para-investigar-violacoes-na-pandemia/",
+   "url_hash": "e2b290fb79b4442e4ef8bb4a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T15:30:24+00:00",
+  "last_run_at": "2026-12-02T15:40:27+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T15:30:26+00:00"
+  "saved_at": "2026-12-02T15:40:29+00:00"
  },
  "schema": 1
 }
