@@ -39690,12 +39690,12 @@
    "guid": "6b0f237331292b0008f07014",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ea5b8aa-b85a-4b2a-a9f2-edf8e22b5f0e.webp",
    "key": "guid:6b0f237331292b0008f07014",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T19:45:33+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Dino cobra que governos punam responsáveis por incêndios florestais",
-   "updated_at": "2026-12-01T19:50:16+00:00",
+   "updated_at": "2026-12-02T19:50:18+00:00",
    "url": "https://marioadolfo.com/dino-cobra-que-governos-punam-responsaveis-por-incendios-florestais/",
    "url_hash": "14cb147b260e13b239c9adeb"
   },
@@ -40480,9 +40480,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T19:40:19+00:00",
+  "last_run_at": "2026-12-02T19:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T19:40:21+00:00"
+  "saved_at": "2026-12-02T19:50:19+00:00"
  },
  "schema": 1
 }
