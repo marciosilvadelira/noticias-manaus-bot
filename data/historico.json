@@ -40244,14 +40244,56 @@
    "updated_at": "2026-12-02T16:50:19+00:00",
    "url": "https://marioadolfo.com/amazonas-band-se-apresenta-no-palco-do-teatro-amazonas-com-o-concerto-big-band-christmas/",
    "url_hash": "2b3a70fef834d65c76855f23"
+  },
+  "guid:6b10575c31292b0008f0735e": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Comitê municipal, em reunião na cidade, debateu ações de enfrentamento aos incêndios florestais e os impactos da fumaça sobre a população parintinense",
+   "discovered_at": "2026-12-02T17:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10575c31292b0008f0735e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f95db14c-a1bd-4d2d-8dc7-24cd70b83a47.jpeg",
+   "key": "guid:6b10575c31292b0008f0735e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T17:44:41+00:00",
+   "status": "pending",
+   "title": "MPAM cobra reforço de equipes para combater queimadas na região de Vila Amazônia",
+   "updated_at": "2026-12-02T17:50:17+00:00",
+   "url": "https://marioadolfo.com/mpam-cobra-reforco-de-equipes-para-combater-queimadas-na-regiao-de-vila-amazonia/",
+   "url_hash": "2fabe25dd816ebabbf6d4bb2"
+  },
+  "guid:6b10591631292b0008f07381": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Durante a ação, os trabalhadores foram rendidos e tiveram a carga roubada",
+   "discovered_at": "2026-12-02T17:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10591631292b0008f07381",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/24079b76-dcf7-4832-98ec-2c64604db667.jpeg",
+   "key": "guid:6b10591631292b0008f07381",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T17:49:12+00:00",
+   "status": "pending",
+   "title": "Vídeo: piratas atacam barco e um tripulante está desaparecido no Amazonas",
+   "updated_at": "2026-12-02T17:50:17+00:00",
+   "url": "https://marioadolfo.com/video-piratas-atacam-barco-e-um-tripulante-esta-desaparecido-no-amazonas/",
+   "url_hash": "80b23b0afa2cc77f50d5f3e0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T17:40:18+00:00",
+  "last_run_at": "2026-12-02T17:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T17:40:20+00:00"
+  "saved_at": "2026-12-02T17:50:18+00:00"
  },
  "schema": 1
 }
