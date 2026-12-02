@@ -39585,12 +39585,12 @@
    "guid": "6b0f043931292b0008f06f8b",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1dc56a3b-85ab-491f-8578-e0e3b81688a7.jpeg",
    "key": "guid:6b0f043931292b0008f06f8b",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T17:33:11+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Amazonas acumula saldo de mais de 23 mil novos postos formais de trabalho entre janeiro e outubro de 2026",
-   "updated_at": "2026-12-01T17:40:18+00:00",
+   "updated_at": "2026-12-02T17:40:19+00:00",
    "url": "https://marioadolfo.com/amazonas-acumula-saldo-de-mais-de-23-mil-novos-postos-formais-de-trabalho-entre-janeiro-e-outubro-de-2026/",
    "url_hash": "f8cf3617b5a7159154225ad2"
   },
@@ -40249,9 +40249,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T17:30:21+00:00",
+  "last_run_at": "2026-12-02T17:40:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T17:30:22+00:00"
+  "saved_at": "2026-12-02T17:40:20+00:00"
  },
  "schema": 1
 }
