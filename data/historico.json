@@ -40433,14 +40433,56 @@
    "updated_at": "2026-12-02T19:30:22+00:00",
    "url": "https://marioadolfo.com/caso-benicio-justica-prorroga-afastamento-de-medica-e-tecnica-de-enfermagem/",
    "url_hash": "7f108a9f017be3c70b86da10"
+  },
+  "guid:6b10727f31292b0008f0744e": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O crime aconteceu enquanto os pais da vítima havia saído para pescar e deixado a criança sob supervisão do autor",
+   "discovered_at": "2026-12-02T19:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10727f31292b0008f0744e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1cae84e9-5aae-494f-ad69-129b0c9b1666.jpeg",
+   "key": "guid:6b10727f31292b0008f0744e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T19:35:30+00:00",
+   "status": "pending",
+   "title": "Idoso de 80 anos é preso por estuprar bisneta de 4 anos em Beruri",
+   "updated_at": "2026-12-02T19:40:21+00:00",
+   "url": "https://marioadolfo.com/idoso-de-80-anos-e-preso-por-estuprar-bisneta-de-4-anos-em-beruri/",
+   "url_hash": "0f40a6f3b5b82735666bea39"
+  },
+  "guid:6b10732431292b0008f07467": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "As diligências seguem em andamento para a conclusão de outros 14 inquéritos policiais",
+   "discovered_at": "2026-12-02T19:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10732431292b0008f07467",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/655d3db4-44d9-4227-bbc2-0b738bc2ac42.jpeg",
+   "key": "guid:6b10732431292b0008f07467",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T19:39:48+00:00",
+   "status": "pending",
+   "title": "Grupo é investigado por invasões de terras e desmatamento no AM",
+   "updated_at": "2026-12-02T19:40:21+00:00",
+   "url": "https://marioadolfo.com/grupo-e-investigado-por-invasoes-de-terras-e-desmatamento/",
+   "url_hash": "1abd1e7c9d37e4aa0d882f2a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T19:30:21+00:00",
+  "last_run_at": "2026-12-02T19:40:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T19:30:23+00:00"
+  "saved_at": "2026-12-02T19:40:21+00:00"
  },
  "schema": 1
 }
