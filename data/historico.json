@@ -40034,14 +40034,56 @@
    "updated_at": "2026-12-02T14:40:18+00:00",
    "url": "https://marioadolfo.com/pf-prende-dois-investigados-por-crimes-de-abuso-sexual-infantojuvenil-em-manaus/",
    "url_hash": "9bd98a748406598a20fe7651"
+  },
+  "guid:6b102e1531292b0008f07263": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Homem agrediu vizinhas e socou mais de 30 vezes mulher em elevador",
+   "discovered_at": "2026-12-02T14:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b102e1531292b0008f07263",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c8d5d122-a122-4bb6-ba55-d204a87808f6.webp",
+   "key": "guid:6b102e1531292b0008f07263",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T14:42:40+00:00",
+   "status": "pending",
+   "title": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
+   "updated_at": "2026-12-02T14:50:17+00:00",
+   "url": "https://marioadolfo.com/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio/",
+   "url_hash": "017b125923ba3592c3981674"
+  },
+  "guid:6b102f6831292b0008f07279": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Autorização vale para visitas de até 30 dias a turismo ou negócios",
+   "discovered_at": "2026-12-02T14:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b102f6831292b0008f07279",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a0bf3ec9-efeb-448c-b2e1-6ae752de941d.webp",
+   "key": "guid:6b102f6831292b0008f07279",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T14:48:24+00:00",
+   "status": "pending",
+   "title": "China e Brasil estendem isenção de vistos até final de 2028",
+   "updated_at": "2026-12-02T14:50:17+00:00",
+   "url": "https://marioadolfo.com/china-e-brasil-estendem-isencao-de-vistos-ate-final-de-2028/",
+   "url_hash": "4eeb468d4967b6f049b62918"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T14:40:17+00:00",
+  "last_run_at": "2026-12-02T14:50:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T14:40:19+00:00"
+  "saved_at": "2026-12-02T14:50:17+00:00"
  },
  "schema": 1
 }
