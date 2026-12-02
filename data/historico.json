@@ -39908,14 +39908,56 @@
    "updated_at": "2026-12-02T13:10:18+00:00",
    "url": "https://marioadolfo.com/guilherme-torres-assume-comando-da-pc-am/",
    "url_hash": "e1e5ff8019e2da43da198785"
+  },
+  "guid:6b10193c31292b0008f071cd": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Vítima foi atingida no pescoço e morreu antes de receber socorro; testemunhas relataram uma discussão momentos antes do crime",
+   "discovered_at": "2026-12-02T13:20:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10193c31292b0008f071cd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b8a53739-e19d-4ab8-97e6-5c3f5b23641b.png",
+   "key": "guid:6b10193c31292b0008f071cd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T13:14:52+00:00",
+   "status": "pending",
+   "title": "Homem é morto a golpes de arma branca em Maués",
+   "updated_at": "2026-12-02T13:20:27+00:00",
+   "url": "https://marioadolfo.com/homem-e-morto-a-golpes-de-arma-branca-em-maues/",
+   "url_hash": "98f73ab0e6dd090f738c94ac"
+  },
+  "guid:6b101a3f31292b0008f071e3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Alunos da Questo Escola Criativa apresentam capas de álbuns, ilustrações e bandas fictícias em mostra gratuita.",
+   "discovered_at": "2026-12-02T13:20:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b101a3f31292b0008f071e3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4e160afa-aa39-4b82-98fd-d03257c78a1a.jpg",
+   "key": "guid:6b101a3f31292b0008f071e3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T13:18:52+00:00",
+   "status": "pending",
+   "title": "Discos de vinil inspiram exposição de arte em Manaus",
+   "updated_at": "2026-12-02T13:20:27+00:00",
+   "url": "https://marioadolfo.com/discos-de-vinil-inspiram-exposicao-de-arte-em-manaus/",
+   "url_hash": "5f1e60f46c458a8759bbbfe4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T13:10:17+00:00",
+  "last_run_at": "2026-12-02T13:20:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T13:10:19+00:00"
+  "saved_at": "2026-12-02T13:20:27+00:00"
  },
  "schema": 1
 }
