@@ -40139,14 +40139,35 @@
    "updated_at": "2026-12-02T15:40:28+00:00",
    "url": "https://marioadolfo.com/mpf-recomenda-criacao-de-comissao-para-investigar-violacoes-na-pandemia/",
    "url_hash": "e2b290fb79b4442e4ef8bb4a"
+  },
+  "guid:6b103ef631292b0008f072d5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Orientação é reunir documentos sobre contratos, pagamentos, convênios e licitações antes do fim da atual gestão",
+   "discovered_at": "2026-12-02T16:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b103ef631292b0008f072d5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6c05e1f-ced0-480f-bd85-c3533c498d12.jpeg",
+   "key": "guid:6b103ef631292b0008f072d5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-02T15:55:40+00:00",
+   "status": "pending",
+   "title": "Roberto Cidade reúne secretários para organizar transição de governo no  AM",
+   "updated_at": "2026-12-02T16:00:23+00:00",
+   "url": "https://marioadolfo.com/roberto-cidade-reune-secretarios-para-organizar-transicao-de-governo-no-am/",
+   "url_hash": "0dfdfe1eea17cada0d6f9db7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T15:50:17+00:00",
+  "last_run_at": "2026-12-02T16:00:23+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T15:50:24+00:00"
+  "saved_at": "2026-12-02T16:00:24+00:00"
  },
  "schema": 1
 }
