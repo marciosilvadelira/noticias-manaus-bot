@@ -38941,11 +38941,19 @@
    "url_hash": "1b129ecbc4759ac34dbf3b08"
   },
   "guid:6b0e280b31292b0008f06cf9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:11:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559394309544793",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com a mudança, os motoristas poderão utilizar uma faixa à direita da avenida Pedro Teixeira, que funcionará em contra-fluxo, como alternativa de acesso à avenida Constantino Nery",
    "discovered_at": "2026-12-01T11:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559394309544793",
    "formats": [
     "link"
    ],
@@ -38953,11 +38961,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5528942c-8c4f-4014-b1ed-3080c8126a13.jpg",
    "key": "guid:6b0e280b31292b0008f06cf9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559394309544793"
+   },
    "source_published_at": "2026-12-01T11:40:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Novo acesso da Djalma Batista à Constantino Nery começa a funcionar na quarta (2)",
-   "updated_at": "2026-12-01T11:50:17+00:00",
+   "updated_at": "2026-12-02T04:11:18+00:00",
    "url": "https://marioadolfo.com/novo-acesso-da-djalma-batista-a-constantino-nery-comeca-a-funcionar-na-quarta-2/",
    "url_hash": "028b4432f0f5b10c4d14fa90"
   },
@@ -38983,11 +38993,19 @@
    "url_hash": "f50be7f96c952383155dde23"
   },
   "guid:6b0e2b1131292b0008f06d3f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:10:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559394069544817",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O corpo em avançado estado de decomposição foi encontrado pelo próprio irmão da vítima",
    "discovered_at": "2026-12-01T11:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559394069544817",
    "formats": [
     "link"
    ],
@@ -38995,20 +39013,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7576a994-f54d-4753-90f1-58d82629b125.jpg",
    "key": "guid:6b0e2b1131292b0008f06d3f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559394069544817"
+   },
    "source_published_at": "2026-12-01T11:40:22+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é encontrado morto dentro de casa no bairro Alvorada",
-   "updated_at": "2026-12-01T11:50:17+00:00",
+   "updated_at": "2026-12-02T04:10:52+00:00",
    "url": "https://marioadolfo.com/homem-e-encontrado-morto-dentro-de-casa-no-bairro-alvorada/",
    "url_hash": "7b4a310e099aff783ada090e"
   },
   "guid:6b0eb0fc31292b0008f06d61": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559393716211519",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Todos os empregadores, inclusive domésticos, devem atualizar jornadas",
    "discovered_at": "2026-12-01T11:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559393716211519",
    "formats": [
     "link"
    ],
@@ -39016,20 +39044,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aad03e60-2fc0-43c1-8d8b-97f8f5d00451.webp",
    "key": "guid:6b0eb0fc31292b0008f06d61",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559393716211519"
+   },
    "source_published_at": "2026-12-01T11:37:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
-   "updated_at": "2026-12-01T11:40:20+00:00",
+   "updated_at": "2026-12-02T04:10:23+00:00",
    "url": "https://marioadolfo.com/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro/",
    "url_hash": "4e22ce6817447a3da1177c09"
   },
   "guid:6b0eb1d431292b0008f06d7b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:11:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559394609544763",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Homem de 44 anos morre afogado em balsa pesqueira no Educandos",
    "discovered_at": "2026-12-01T11:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559394609544763",
    "formats": [
     "link"
    ],
@@ -39037,20 +39075,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af388b4b-71f9-44fb-aa42-4b37f2878030.webp",
    "key": "guid:6b0eb1d431292b0008f06d7b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559394609544763"
+   },
    "source_published_at": "2026-12-01T11:48:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: homem de 44 anos morre afogado em balsa pesqueira no Educandos",
-   "updated_at": "2026-12-01T11:50:17+00:00",
+   "updated_at": "2026-12-02T04:11:44+00:00",
    "url": "https://marioadolfo.com/video-homem-de-44-anos-morre-afogado-em-balsa-pesqueira-no-educandos/",
    "url_hash": "9e0c1c5e0ef7464990cb650e"
   },
   "guid:6b0eb46731292b0008f06da1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:12:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559395679544656",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Curso oferece formação integrada a qualificações profissionais em Produção Cultural ou Marketing e Vendas. Inscrições seguem até 15 de janeiro de 2027.",
    "discovered_at": "2026-12-01T12:00:30+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559395679544656",
    "formats": [
     "link"
    ],
@@ -39058,11 +39106,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db27639a-7c2e-4af5-8861-a134c9666744.jpg",
    "key": "guid:6b0eb46731292b0008f06da1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559395679544656"
+   },
    "source_published_at": "2026-12-01T11:52:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Sesc abre mais de 2,1 mil vagas gratuitas para ensino médio a distância",
-   "updated_at": "2026-12-01T12:00:30+00:00",
+   "updated_at": "2026-12-02T04:12:09+00:00",
    "url": "https://marioadolfo.com/sesc-abre-mais-de-2-1-mil-vagas-gratuitas-para-ensino-medio-a-distancia/",
    "url_hash": "9435af2ba083198ce2d630ed"
   },
@@ -39658,9 +39708,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T04:00:29+00:00",
+  "last_run_at": "2026-12-02T04:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T04:02:24+00:00"
+  "saved_at": "2026-12-02T04:12:09+00:00"
  },
  "schema": 1
 }
