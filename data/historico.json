@@ -38972,11 +38972,19 @@
    "url_hash": "028b4432f0f5b10c4d14fa90"
   },
   "guid:6b0e292331292b0008f06d31": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:21:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559403439543880",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "Presidente do PL queria negociar apoio do PL  ao presidente em troca da anistia para Bolsonaro e alguns ministérios",
    "discovered_at": "2026-12-01T12:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559403439543880",
    "formats": [
     "link"
    ],
@@ -38984,11 +38992,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bd1a712f-63a3-4220-8748-6d876b826235.jpeg",
    "key": "guid:6b0e292331292b0008f06d31",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559403439543880"
+   },
    "source_published_at": "2026-12-01T12:34:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: VALDEMAR TENTA ARMAR PRA CIMA DE LULA",
-   "updated_at": "2026-12-01T12:40:17+00:00",
+   "updated_at": "2026-12-02T04:21:13+00:00",
    "url": "https://marioadolfo.com/dito-feito-valdemar-tenta-armar-pra-cima-de-lula/",
    "url_hash": "f50be7f96c952383155dde23"
   },
@@ -39117,11 +39127,19 @@
    "url_hash": "9435af2ba083198ce2d630ed"
   },
   "guid:6b0eb5d031292b0008f06db6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:20:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559402766210614",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A votação vai definir quem substituirá o vereador David Reis (Avante) na presidência do Legislativo municipal",
    "discovered_at": "2026-12-01T12:00:30+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559402766210614",
    "formats": [
     "link"
    ],
@@ -39129,20 +39147,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d56d8941-828f-426f-bc8c-f48647008727.webp",
    "key": "guid:6b0eb5d031292b0008f06db6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559402766210614"
+   },
    "source_published_at": "2026-12-01T11:58:29+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vereadores escolhem presidente da Câmara de Manaus para próximo biênio",
-   "updated_at": "2026-12-01T12:00:30+00:00",
+   "updated_at": "2026-12-02T04:20:23+00:00",
    "url": "https://marioadolfo.com/vereadores-escolhem-presidente-da-camara-de-manaus-para-proximo-bienio/",
    "url_hash": "0a69879e03046ccc84651b99"
   },
   "guid:6b0eb78531292b0008f06dd2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:20:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559403149543909",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "De acordo com a Polícia Judiciária de Portugal, há diligências para prender o suspeito, que está foragido",
    "discovered_at": "2026-12-01T12:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559403149543909",
    "formats": [
     "link"
    ],
@@ -39150,20 +39178,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64067ccc-724c-4f40-97f9-ff238f2fc545.jpg",
    "key": "guid:6b0eb78531292b0008f06dd2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559403149543909"
+   },
    "source_published_at": "2026-12-01T12:06:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Brasileira é morta a facadas em Portugal; vítima era ameaçada pelo ex-namorado",
-   "updated_at": "2026-12-01T12:10:18+00:00",
+   "updated_at": "2026-12-02T04:20:48+00:00",
    "url": "https://marioadolfo.com/brasileira-e-morta-a-facadas-em-portugal-vitima-era-ameacada-pelo-ex-namorado/",
    "url_hash": "6a55911cf153095e8cf364bc"
   },
   "guid:6b0ebf5131292b0008f06e20": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:21:39+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559403839543840",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Operação mobilizou equipe especializada e provocou a interdição de trechos das avenidas Duque de Caxias e Barcelos",
    "discovered_at": "2026-12-01T12:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559403839543840",
    "formats": [
     "link"
    ],
@@ -39171,20 +39209,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/49498e9f-8cae-4b0a-84b5-6c521d6e4069.jpg",
    "key": "guid:6b0ebf5131292b0008f06e20",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559403839543840"
+   },
    "source_published_at": "2026-12-01T12:38:21+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Artefato explosivo é detonado em frente a delegacia na zona sul de Manaus",
-   "updated_at": "2026-12-01T12:40:17+00:00",
+   "updated_at": "2026-12-02T04:21:39+00:00",
    "url": "https://marioadolfo.com/artefato-explosivo-e-detonado-em-frente-a-delegacia-na-zona-sul-de-manaus/",
    "url_hash": "1dff91d1d1176b5b1a7c41ad"
   },
   "guid:6b0ec2ef31292b0008f06e3e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-02T04:22:04+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1559404126210478",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Primeira etapa avalia 202 composições inscritas para o álbum da temporada 2027",
    "discovered_at": "2026-12-01T13:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1559404126210478",
    "formats": [
     "link"
    ],
@@ -39192,11 +39240,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cdecdb06-fc61-47a9-868b-1c0251632cec.jpeg",
    "key": "guid:6b0ec2ef31292b0008f06e3e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1559404126210478"
+   },
    "source_published_at": "2026-12-01T12:53:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caprichoso inicia seleção de toadas para álbum Criação Que Vem da Alma",
-   "updated_at": "2026-12-01T13:00:22+00:00",
+   "updated_at": "2026-12-02T04:22:04+00:00",
    "url": "https://marioadolfo.com/caprichoso-inicia-selecao-de-toadas-para-album-criacao-que-vem-da-alma/",
    "url_hash": "04b06dda8b64ee431c5f0780"
   },
@@ -39708,9 +39758,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T04:10:15+00:00",
+  "last_run_at": "2026-12-02T04:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T04:12:09+00:00"
+  "saved_at": "2026-12-02T04:22:04+00:00"
  },
  "schema": 1
 }
