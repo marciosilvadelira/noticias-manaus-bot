@@ -39711,12 +39711,12 @@
    "guid": "6b0f24ee31292b0008f07030",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/73e50ccd-500c-490f-9f06-ca5df41c99ba.webp",
    "key": "guid:6b0f24ee31292b0008f07030",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-01T19:53:58+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Trabalhador fica ferido após sofrer descarga elétrica e queda em Manaus",
-   "updated_at": "2026-12-01T20:00:26+00:00",
+   "updated_at": "2026-12-02T20:00:26+00:00",
    "url": "https://marioadolfo.com/trabalhador-fica-ferido-apos-sofrer-descarga-eletrica-e-queda-em-manaus/",
    "url_hash": "eb5695e7094afd400eb65a17"
   },
@@ -40480,9 +40480,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-02T19:50:17+00:00",
+  "last_run_at": "2026-12-02T20:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-02T19:50:19+00:00"
+  "saved_at": "2026-12-02T20:00:27+00:00"
  },
  "schema": 1
 }
