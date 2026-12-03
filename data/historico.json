@@ -40948,14 +40948,35 @@
    "updated_at": "2026-12-03T15:50:27+00:00",
    "url": "https://marioadolfo.com/stf-arquiva-inquerito-contra-bolsonaro-sobre-desinformacao-na-pandemia/",
    "url_hash": "e2eaf90818a40a6da70c8605"
+  },
+  "guid:6b11998f31292b0008f07600": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Em sua quarta edição, evento promove intercâmbio artístico nos dias 4 e 5 de dezembro, com espetáculos que abordam questões de gênero, identidade e violência contra as mulheres",
+   "discovered_at": "2026-12-03T16:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11998f31292b0008f07600",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e27f5458-861c-4c17-8988-787384420696.jpeg",
+   "key": "guid:6b11998f31292b0008f07600",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T16:37:47+00:00",
+   "status": "pending",
+   "title": "Mostra Amor do Começo ao Fim movimenta Manaus no fim de semana",
+   "updated_at": "2026-12-03T16:40:18+00:00",
+   "url": "https://marioadolfo.com/mostra-amor-do-comeco-ao-fim-movimenta-manaus-no-fim-de-semana/",
+   "url_hash": "f885cca713e4c69c0c7dd3ab"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T16:30:22+00:00",
+  "last_run_at": "2026-12-03T16:40:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T16:30:23+00:00"
+  "saved_at": "2026-12-03T16:40:18+00:00"
  },
  "schema": 1
 }
