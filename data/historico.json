@@ -41389,14 +41389,35 @@
    "updated_at": "2026-12-03T20:20:20+00:00",
    "url": "https://marioadolfo.com/amazonas-ja-tem-57-municipios-com-situacao-de-emergencia-decretada-2/",
    "url_hash": "00cdb85d54398f470f3ec46b"
+  },
+  "guid:6b11d60431292b0008f0785e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Operação conta com o apoio de quatro aeronaves em Parintins, onde mais de 4 milhões de litros de água já foram lançados",
+   "discovered_at": "2026-12-03T21:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11d60431292b0008f0785e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d62915e7-0286-43a6-886f-40c26a49371b.png",
+   "key": "guid:6b11d60431292b0008f0785e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T20:52:49+00:00",
+   "status": "pending",
+   "title": "Corpo de Bombeiros combate 66 focos de incêndio em sete municípios do Amazonas",
+   "updated_at": "2026-12-03T21:00:24+00:00",
+   "url": "https://marioadolfo.com/corpo-de-bombeiros-combate-66-focos-de-incendio-em-sete-municipios-do-amazonas/",
+   "url_hash": "e826b58d0421b10b124ce13d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T20:50:16+00:00",
+  "last_run_at": "2026-12-03T21:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T20:50:19+00:00"
+  "saved_at": "2026-12-03T21:00:25+00:00"
  },
  "schema": 1
 }
