@@ -40738,14 +40738,77 @@
    "updated_at": "2026-12-02T21:20:19+00:00",
    "url": "https://marioadolfo.com/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-a-faccoes-criminosas/",
    "url_hash": "9d238cec480146e208fd1ab9"
+  },
+  "guid:6b10cd3431292b0008f074ea": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A possibilidade foi estabelecida pela Lei nº 8.636. Caberá à PC-AM analisar a solicitação e definir quais informações poderão ser fornecidas.",
+   "discovered_at": "2026-12-03T11:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10cd3431292b0008f074ea",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f03a72e6-8f98-483e-b650-6c5438fa9285.webp",
+   "key": "guid:6b10cd3431292b0008f074ea",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T11:30:58+00:00",
+   "status": "pending",
+   "title": "Mulheres poderão verificar histórico criminal de parceiros no Amazonas",
+   "updated_at": "2026-12-03T11:40:15+00:00",
+   "url": "https://marioadolfo.com/mulheres-poderao-verificar-historico-criminal-de-parceiros-no-amazonas/",
+   "url_hash": "ec81e74c6ab0417d08fa65a8"
+  },
+  "guid:6b10ce4a31292b0008f07508": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Limite de idade também caiu usuário da profilaxia pré-exposição ao HIV",
+   "discovered_at": "2026-12-03T11:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10ce4a31292b0008f07508",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9d9d1685-2cb8-4f20-b8ae-d5ff045043d2.webp",
+   "key": "guid:6b10ce4a31292b0008f07508",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T11:30:31+00:00",
+   "status": "pending",
+   "title": "Vacinação contra HPV é ampliada para maiores de 45 com HIV",
+   "updated_at": "2026-12-03T11:40:15+00:00",
+   "url": "https://marioadolfo.com/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv/",
+   "url_hash": "0ec4407d9564adfeb0222638"
+  },
+  "guid:6b10d06d31292b0008f07521": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A medida ocorre na reta final da atual administração e busca evitar a criação de novas despesas que possam comprometer o orçamento da próxima gestão",
+   "discovered_at": "2026-12-03T11:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10d06d31292b0008f07521",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40413e33-c456-4bec-b453-266015143f52.jpg",
+   "key": "guid:6b10d06d31292b0008f07521",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T11:30:35+00:00",
+   "status": "pending",
+   "title": "Governo do AM suspende novas licitações não essenciais até janeiro de 2027",
+   "updated_at": "2026-12-03T11:40:15+00:00",
+   "url": "https://marioadolfo.com/governo-do-am-suspende-novas-licitacoes-nao-essenciais-ate-janeiro-de-2027/",
+   "url_hash": "15faa951134e744473954383"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T11:30:22+00:00",
+  "last_run_at": "2026-12-03T11:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T11:30:23+00:00"
+  "saved_at": "2026-12-03T11:40:16+00:00"
  },
  "schema": 1
 }
