@@ -41137,14 +41137,56 @@
    "updated_at": "2026-12-03T18:40:18+00:00",
    "url": "https://marioadolfo.com/justica-proibe-governo-do-amazonas-de-efetuar-pagamentos-de-emendas-parlamentares/",
    "url_hash": "aae1cca9fe3e647496627d42"
+  },
+  "guid:6b11b96d31292b0008f076f3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Susana Braz Mota vence na categoria Ciências da Vida da premiação realizada pelo Grupo L’Oréal no Brasil por meio da Fundação L’Oréal, em parceria com a UNESCO e Academia Brasileira de Ciências",
+   "discovered_at": "2026-12-03T19:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11b96d31292b0008f076f3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a4a40c5b-8d4e-4402-a5be-7623f7eefa23.jpeg",
+   "key": "guid:6b11b96d31292b0008f076f3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T18:51:01+00:00",
+   "status": "pending",
+   "title": "Pesquisadora do INPA vence premiação por criar sistema que monitora impactos do aquecimento global nos rios da Amazônia",
+   "updated_at": "2026-12-03T19:00:25+00:00",
+   "url": "https://marioadolfo.com/pesquisadora-do-inpa-vence-premiacao-por-criar-sistema-que-monitora-impactos-do-aquecimento-global-nos-rios-da-amazonia/",
+   "url_hash": "1f7d13dad675160103b130be"
+  },
+  "guid:6b11ba5c31292b0008f0770e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Relatório da Defesa Civil indica recuperação gradual dos níveis dos rios e previsão de temperaturas acima da média e chuvas irregulares no estado",
+   "discovered_at": "2026-12-03T19:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11ba5c31292b0008f0770e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b53bbb0-285c-461f-9e7e-87ec6cd4b2d0.jpeg",
+   "key": "guid:6b11ba5c31292b0008f0770e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T18:54:59+00:00",
+   "status": "pending",
+   "title": "Defesa Civil prevê recuperação dos rios no AM e alerta para efeitos do El Niño em 2027",
+   "updated_at": "2026-12-03T19:00:25+00:00",
+   "url": "https://marioadolfo.com/defesa-civil-preve-recuperacao-dos-rios-no-am-e-alerta-para-efeitos-do-el-nino-em-2027/",
+   "url_hash": "d0c6f85beca9a83df1ccc7b4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T18:50:16+00:00",
+  "last_run_at": "2026-12-03T19:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T18:50:17+00:00"
+  "saved_at": "2026-12-03T19:00:26+00:00"
  },
  "schema": 1
 }
