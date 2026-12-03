@@ -41053,14 +41053,35 @@
    "updated_at": "2026-12-03T17:10:17+00:00",
    "url": "https://marioadolfo.com/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro/",
    "url_hash": "af17fed803dc49e7d5ee5d4b"
+  },
+  "guid:6b11a24d31292b0008f0767e": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Uma das investigadas se passava por diarista para ter acesso às casas e cometer os crimes",
+   "discovered_at": "2026-12-03T17:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11a24d31292b0008f0767e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a9714e19-1baa-458d-adbf-1cf7a11a0c69.jpeg",
+   "key": "guid:6b11a24d31292b0008f0767e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T17:12:11+00:00",
+   "status": "pending",
+   "title": "Grupo é preso por  esquema de furto e receptação de joias em casa no Aleixo",
+   "updated_at": "2026-12-03T17:20:16+00:00",
+   "url": "https://marioadolfo.com/grupo-e-preso-por-esquema-de-furto-e-receptacao-de-joias-em-casa-no-aleixo/",
+   "url_hash": "0e6983a62b920d3a56ac25cf"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T17:10:16+00:00",
+  "last_run_at": "2026-12-03T17:20:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T17:10:17+00:00"
+  "saved_at": "2026-12-03T17:20:18+00:00"
  },
  "schema": 1
 }
