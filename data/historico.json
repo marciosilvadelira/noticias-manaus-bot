@@ -39805,11 +39805,19 @@
    "url_hash": "ac81d58091534f81e9957917"
   },
   "guid:6b0f741231292b0008f070ca": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:01:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560501612767396",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Maior parte dos recursos será para aviões-tanque",
    "discovered_at": "2026-12-02T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560501612767396",
    "formats": [
     "link"
    ],
@@ -39817,20 +39825,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d046940b-aefc-4518-9d5b-b682d748cba1.webp",
    "key": "guid:6b0f741231292b0008f070ca",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560501612767396"
+   },
    "source_published_at": "2026-12-02T11:30:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais",
-   "updated_at": "2026-12-02T11:40:16+00:00",
+   "updated_at": "2026-12-03T04:01:28+00:00",
    "url": "https://marioadolfo.com/fundo-amazonia-anuncia-r-94-mi-para-combate-a-incendios-florestais/",
    "url_hash": "9345676888468426744b495b"
   },
   "guid:6b0f80f931292b0008f07132": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560500679434156",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Além das equipes de fiscalização e orientação, 16 placas de sinalização já haviam sido distribuídas ao longo da faixa de areia e dos acessos ao espaço",
    "discovered_at": "2026-12-02T11:30:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560500679434156",
    "formats": [
     "link"
    ],
@@ -39838,20 +39856,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/15e82f8d-1b87-470f-be21-c99d2382c82c.jpg",
    "key": "guid:6b0f80f931292b0008f07132",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560500679434156"
+   },
    "source_published_at": "2026-12-02T11:30:01+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura reforça interdição da praia da Ponta Negra com instalação de cerquite",
-   "updated_at": "2026-12-02T11:30:23+00:00",
+   "updated_at": "2026-12-03T04:00:31+00:00",
    "url": "https://marioadolfo.com/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
    "url_hash": "2d66ade8181374784b9b564a"
   },
   "guid:6b0f84b931292b0008f0714b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:01:03+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560501172767440",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ao todo, 36 municípios em situação de emergência serão contemplados com equipamentos individuais e coletivos.",
    "discovered_at": "2026-12-02T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560501172767440",
    "formats": [
     "link"
    ],
@@ -39859,20 +39887,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/708079a9-d590-4e5e-98f4-83aa754e3a72.jpeg",
    "key": "guid:6b0f84b931292b0008f0714b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560501172767440"
+   },
    "source_published_at": "2026-12-02T11:30:33+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo reforça combate a incêndios com 1.476 kits para cidades do Amazonas",
-   "updated_at": "2026-12-02T11:40:16+00:00",
+   "updated_at": "2026-12-03T04:01:03+00:00",
    "url": "https://marioadolfo.com/governo-reforca-combate-a-incendios-com-1-476-kits-para-cidades-do-amazonas/",
    "url_hash": "e18466d72884fc6984194569"
   },
   "guid:6b1010ee31292b0008f0716f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:01:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560501899434034",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "Extrema-direita bolsonarista sempre cobrou a gestão do governo Lula no combate às facções criminosas. Mas adivinha quem extinguiu o Ministério da Segurança Pública em 2019?",
    "discovered_at": "2026-12-02T12:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560501899434034",
    "formats": [
     "link"
    ],
@@ -39880,20 +39918,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4ad9add8-fb77-4134-b10a-a31a5660bc45.jpeg",
    "key": "guid:6b1010ee31292b0008f0716f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560501899434034"
+   },
    "source_published_at": "2026-12-02T12:47:55+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: COMBATE AO CRIME ORGANIZADO É PRIORIDADE DO LULA 4",
-   "updated_at": "2026-12-02T12:50:17+00:00",
+   "updated_at": "2026-12-03T04:01:53+00:00",
    "url": "https://marioadolfo.com/dito-feito-combate-ao-crime-organizado-e-prioridade-do-lula-4/",
    "url_hash": "a903a735bd2f1aae70e2558b"
   },
   "guid:6b1017cc31292b0008f071b6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:02:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560502262767331",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Delegado substitui Bruno de Paula Fraga, conforme decretos publicados no Diário Oficial do Estado",
    "discovered_at": "2026-12-02T13:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560502262767331",
    "formats": [
     "link"
    ],
@@ -39901,11 +39949,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c208f48c-ecd4-487c-b049-858d32f2758e.jpg",
    "key": "guid:6b1017cc31292b0008f071b6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560502262767331"
+   },
    "source_published_at": "2026-12-02T13:09:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Guilherme Torres assume comando da PC-AM",
-   "updated_at": "2026-12-02T13:10:18+00:00",
+   "updated_at": "2026-12-03T04:02:17+00:00",
    "url": "https://marioadolfo.com/guilherme-torres-assume-comando-da-pc-am/",
    "url_hash": "e1e5ff8019e2da43da198785"
   },
@@ -40543,9 +40593,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T03:50:15+00:00",
+  "last_run_at": "2026-12-03T04:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T03:50:16+00:00"
+  "saved_at": "2026-12-03T04:02:17+00:00"
  },
  "schema": 1
 }
