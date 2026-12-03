@@ -40583,12 +40583,12 @@
    "guid": "6b106e7731292b0008f0740c",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6e00f764-8f6d-4517-b951-5940ea8fdcc8.jpeg",
    "key": "guid:6b106e7731292b0008f0740c",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T19:17:29+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "IEL Amazonas anuncia 58 novas vagas de estágio",
-   "updated_at": "2026-12-02T19:20:20+00:00",
+   "updated_at": "2026-12-03T19:20:15+00:00",
    "url": "https://marioadolfo.com/iel-amazonas-anuncia-58-novas-vagas-de-estagio/",
    "url_hash": "4cc50cb48b18f5e7a2fefd31"
   },
@@ -41242,14 +41242,56 @@
    "updated_at": "2026-12-03T19:10:22+00:00",
    "url": "https://marioadolfo.com/detentos-presos-na-delegacia-de-manacapuru-sao-transferidos-para-manaus/",
    "url_hash": "2c45069442c856124f7c7745"
+  },
+  "guid:6b11bef131292b0008f0777f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O investimento previsto é de R$ 3.364.102,50, contemplando até 26 agremiações carnavalescas",
+   "discovered_at": "2026-12-03T19:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11bef131292b0008f0777f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/000ef663-6aef-4d69-83d9-73b55af5a6c7.jpeg",
+   "key": "guid:6b11bef131292b0008f0777f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T19:13:07+00:00",
+   "status": "pending",
+   "title": "ManausCult lança edital de apoio financeiro às escolas de samba para o Carnaval 2027",
+   "updated_at": "2026-12-03T19:20:15+00:00",
+   "url": "https://marioadolfo.com/manauscult-lanca-edital-de-apoio-financeiro-as-escolas-de-samba-para-o-carnaval-2027/",
+   "url_hash": "bb7dc7df5947215b94c7b90e"
+  },
+  "guid:6b11bf6531292b0008f07796": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Investigações apontam que a suspeita e comparsas teriam planejado o homicídio e roubado pertences da vítima após o crime",
+   "discovered_at": "2026-12-03T19:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11bf6531292b0008f07796",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c7b88749-2a91-4db2-9473-983447c27313.jpeg",
+   "key": "guid:6b11bf6531292b0008f07796",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T19:16:50+00:00",
+   "status": "pending",
+   "title": "Companheira de homem morto em clínica de fisioterapia em Manaus é presa",
+   "updated_at": "2026-12-03T19:20:15+00:00",
+   "url": "https://marioadolfo.com/companheira-de-homem-morto-em-clinica-de-fisioterapia-em-manaus-e-presa/",
+   "url_hash": "c5b4fd030d26a95a941c9796"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T19:10:17+00:00",
+  "last_run_at": "2026-12-03T19:20:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T19:10:23+00:00"
+  "saved_at": "2026-12-03T19:20:15+00:00"
  },
  "schema": 1
 }
