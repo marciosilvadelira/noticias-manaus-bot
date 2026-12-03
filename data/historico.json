@@ -41179,14 +41179,77 @@
    "updated_at": "2026-12-03T19:00:25+00:00",
    "url": "https://marioadolfo.com/defesa-civil-preve-recuperacao-dos-rios-no-am-e-alerta-para-efeitos-do-el-nino-em-2027/",
    "url_hash": "d0c6f85beca9a83df1ccc7b4"
+  },
+  "guid:6b11bb9c31292b0008f07726": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A medida cumpre decisão que determina a saída voluntária dos ocupantes em até 48 horas e proíbe novas ações de desmatamento, queimadas ou construções no local",
+   "discovered_at": "2026-12-03T19:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11bb9c31292b0008f07726",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b5157ac-d1f9-496b-b96b-4ec82eac1d25.jpeg",
+   "key": "guid:6b11bb9c31292b0008f07726",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T19:01:15+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus vai desocupar área invadida no Parque Municipal Sauim Castanheira",
+   "updated_at": "2026-12-03T19:10:22+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-vai-desocupar-area-invadida-no-parque-municipal-sauim-castanheira/",
+   "url_hash": "bf1bb239a07e0e6e5e9688f6"
+  },
+  "guid:6b11bcb131292b0008f0774a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O evento abordou temas relacionados ao monitoramento dos rios, às condições hidrometeorológicas e aos prognósticos climáticos",
+   "discovered_at": "2026-12-03T19:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11bcb131292b0008f0774a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f413a278-a482-440c-a79d-c8cffa4b9fc6.jpeg",
+   "key": "guid:6b11bcb131292b0008f0774a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T19:03:29+00:00",
+   "status": "pending",
+   "title": "Defesa Civil de Manaus destaca planejamento preventivo durante encontro sobre a cheia de 2027",
+   "updated_at": "2026-12-03T19:10:22+00:00",
+   "url": "https://marioadolfo.com/defesa-civil-de-manaus-destaca-planejamento-preventivo-durante-encontro-sobre-a-cheia-de-2027/",
+   "url_hash": "ebeab20db5bf353ff60fce08"
+  },
+  "guid:6b11bd6c31292b0008f07760": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Medida foi após decisão judicial diante de situação de superlotação e início de rebelião no local",
+   "discovered_at": "2026-12-03T19:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11bd6c31292b0008f07760",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/013495d2-55aa-42eb-901a-73b8ff7373be.png",
+   "key": "guid:6b11bd6c31292b0008f07760",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T19:10:02+00:00",
+   "status": "pending",
+   "title": "Detentos presos na delegacia de Manacapuru são transferidos para Manaus",
+   "updated_at": "2026-12-03T19:10:22+00:00",
+   "url": "https://marioadolfo.com/detentos-presos-na-delegacia-de-manacapuru-sao-transferidos-para-manaus/",
+   "url_hash": "2c45069442c856124f7c7745"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T19:00:24+00:00",
+  "last_run_at": "2026-12-03T19:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T19:00:26+00:00"
+  "saved_at": "2026-12-03T19:10:23+00:00"
  },
  "schema": 1
 }
