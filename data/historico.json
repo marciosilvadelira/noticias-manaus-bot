@@ -40801,14 +40801,56 @@
    "updated_at": "2026-12-03T11:40:15+00:00",
    "url": "https://marioadolfo.com/governo-do-am-suspende-novas-licitacoes-nao-essenciais-ate-janeiro-de-2027/",
    "url_hash": "15faa951134e744473954383"
+  },
+  "guid:6b10d1f531292b0008f0753f": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Vítima foi morta a tiros em outubro de 2025, diante das duas filhas pequenas; outros dois acusados foram absolvidos",
+   "discovered_at": "2026-12-03T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10d1f531292b0008f0753f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b690d4b-5bda-4a21-8615-a3feca78f829.jpg",
+   "key": "guid:6b10d1f531292b0008f0753f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T11:45:19+00:00",
+   "status": "pending",
+   "title": "Dois homens são condenados por morte a tiros em shopping de Manaus",
+   "updated_at": "2026-12-03T11:50:16+00:00",
+   "url": "https://marioadolfo.com/dois-homens-sao-condenados-por-morte-a-tiros-em-shopping-de-manaus/",
+   "url_hash": "3435ddfd0c2474c604a7613e"
+  },
+  "guid:6b10d36931292b0008f07558": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As vagas são destinadas a alunos dos ensinos médio, técnico e superior, com bolsas de até R$ 1.848,14, além de auxílio-transporte",
+   "discovered_at": "2026-12-03T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b10d36931292b0008f07558",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/159f5957-abbd-4cb3-955e-356c9ddf54a6.jpg",
+   "key": "guid:6b10d36931292b0008f07558",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T11:45:03+00:00",
+   "status": "pending",
+   "title": "IEL abre 58 vagas de estágio e Jovem Aprendiz em Manaus",
+   "updated_at": "2026-12-03T11:50:16+00:00",
+   "url": "https://marioadolfo.com/iel-abre-58-vagas-de-estagio-e-jovem-aprendiz-em-manaus/",
+   "url_hash": "3a91b6e42ba07d18c985c98a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T11:40:15+00:00",
+  "last_run_at": "2026-12-03T11:50:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T11:40:16+00:00"
+  "saved_at": "2026-12-03T11:50:17+00:00"
  },
  "schema": 1
 }
