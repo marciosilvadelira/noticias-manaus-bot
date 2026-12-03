@@ -40688,12 +40688,12 @@
    "guid": "6b10863f31292b0008f0748c",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/021b3f62-1098-47c9-a045-499c282fbc7a.jpeg",
    "key": "guid:6b10863f31292b0008f0748c",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T21:01:14+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Vereadores aprovam orçamento de R$ 12,47 bilhões para Manaus em 2027",
-   "updated_at": "2026-12-02T21:10:21+00:00",
+   "updated_at": "2026-12-03T21:10:19+00:00",
    "url": "https://marioadolfo.com/vereadores-aprovam-orcamento-de-r-12-47-bilhoes-para-manaus-em-2027/",
    "url_hash": "4a93e88e25c1dea803e0a006"
   },
@@ -41415,9 +41415,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T21:00:24+00:00",
+  "last_run_at": "2026-12-03T21:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T21:00:25+00:00"
+  "saved_at": "2026-12-03T21:10:20+00:00"
  },
  "schema": 1
 }
