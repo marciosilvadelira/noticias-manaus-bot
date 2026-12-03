@@ -40115,11 +40115,19 @@
    "url_hash": "6002a1153d5ae1249abc1f62"
   },
   "guid:6b102d5c31292b0008f0724e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:20:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560514462766111",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Operações Carteira Sombria e Pharos Digital cumpriram dois mandados de busca e apreensão e apuram armazenamento e compartilhamento de material ilegal na internet",
    "discovered_at": "2026-12-02T14:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560514462766111",
    "formats": [
     "link"
    ],
@@ -40127,20 +40135,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af0e03b5-5a04-4a2e-8286-565aa902550c.jpg",
    "key": "guid:6b102d5c31292b0008f0724e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560514462766111"
+   },
    "source_published_at": "2026-12-02T14:40:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PF prende dois investigados por crimes de abuso sexual infantojuvenil em Manaus",
-   "updated_at": "2026-12-02T14:40:18+00:00",
+   "updated_at": "2026-12-03T04:20:20+00:00",
    "url": "https://marioadolfo.com/pf-prende-dois-investigados-por-crimes-de-abuso-sexual-infantojuvenil-em-manaus/",
    "url_hash": "9bd98a748406598a20fe7651"
   },
   "guid:6b102e1531292b0008f07263": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:20:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560514706099420",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Homem agrediu vizinhas e socou mais de 30 vezes mulher em elevador",
    "discovered_at": "2026-12-02T14:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560514706099420",
    "formats": [
     "link"
    ],
@@ -40148,20 +40166,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c8d5d122-a122-4bb6-ba55-d204a87808f6.webp",
    "key": "guid:6b102e1531292b0008f07263",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560514706099420"
+   },
    "source_published_at": "2026-12-02T14:42:40+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
-   "updated_at": "2026-12-02T14:50:17+00:00",
+   "updated_at": "2026-12-03T04:20:44+00:00",
    "url": "https://marioadolfo.com/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio/",
    "url_hash": "017b125923ba3592c3981674"
   },
   "guid:6b102f6831292b0008f07279": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:21:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560514996099391",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Autorização vale para visitas de até 30 dias a turismo ou negócios",
    "discovered_at": "2026-12-02T14:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560514996099391",
    "formats": [
     "link"
    ],
@@ -40169,20 +40197,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a0bf3ec9-efeb-448c-b2e1-6ae752de941d.webp",
    "key": "guid:6b102f6831292b0008f07279",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560514996099391"
+   },
    "source_published_at": "2026-12-02T14:48:24+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "China e Brasil estendem isenção de vistos até final de 2028",
-   "updated_at": "2026-12-02T14:50:17+00:00",
+   "updated_at": "2026-12-03T04:21:08+00:00",
    "url": "https://marioadolfo.com/china-e-brasil-estendem-isencao-de-vistos-ate-final-de-2028/",
    "url_hash": "4eeb468d4967b6f049b62918"
   },
   "guid:6b10341331292b0008f0728f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:21:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560515242766033",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Inicialmente, aproximadamente 200 ônibus do transporte público contarão com a implantação da tecnologia",
    "discovered_at": "2026-12-02T15:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560515242766033",
    "formats": [
     "link"
    ],
@@ -40190,20 +40228,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/064a1f05-b6d1-4561-824e-5f5295529795.jpg",
    "key": "guid:6b10341331292b0008f0728f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560515242766033"
+   },
    "source_published_at": "2026-12-02T15:09:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus abre consulta para escolher linhas que receberão o Paga Fácil",
-   "updated_at": "2026-12-02T15:10:19+00:00",
+   "updated_at": "2026-12-03T04:21:33+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-abre-consulta-para-escolher-linhas-que-receberao-o-paga-facil/",
    "url_hash": "4b7f72b776b3b230495ce349"
   },
   "guid:6b1034e131292b0008f072a5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:22:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560515576099333",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Releitura do setor de serviços colaborou para alta ainda maior do PIB",
    "discovered_at": "2026-12-02T15:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560515576099333",
    "formats": [
     "link"
    ],
@@ -40211,11 +40259,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26038c89-2964-4108-819f-9e9e21c2e9e4.webp",
    "key": "guid:6b1034e131292b0008f072a5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560515576099333"
+   },
    "source_published_at": "2026-12-02T15:12:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%",
-   "updated_at": "2026-12-02T15:20:18+00:00",
+   "updated_at": "2026-12-03T04:22:01+00:00",
    "url": "https://marioadolfo.com/ibge-revisa-crescimento-da-economia-em-2025-de-2-3-para-2-5/",
    "url_hash": "267bbd62b65790233912d53d"
   },
@@ -40643,9 +40693,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T04:10:14+00:00",
+  "last_run_at": "2026-12-03T04:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T04:12:05+00:00"
+  "saved_at": "2026-12-03T04:22:01+00:00"
  },
  "schema": 1
 }
