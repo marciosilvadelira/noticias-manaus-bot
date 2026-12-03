@@ -40270,11 +40270,19 @@
    "url_hash": "267bbd62b65790233912d53d"
   },
   "guid:6b10399131292b0008f072be": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:30:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560520586098832",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Grupo deverá apurar decisões do governo federal durante a crise da covid-19 e identificar responsáveis por violações de direitos humanos",
    "discovered_at": "2026-12-02T15:40:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560520586098832",
    "formats": [
     "link"
    ],
@@ -40282,20 +40290,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/529e0060-8539-41d6-bd9e-b99f6c53cf99.jpeg",
    "key": "guid:6b10399131292b0008f072be",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560520586098832"
+   },
    "source_published_at": "2026-12-02T15:31:40+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MPF recomenda criação de comissão para investigar violações na pandemia",
-   "updated_at": "2026-12-02T15:40:28+00:00",
+   "updated_at": "2026-12-03T04:30:29+00:00",
    "url": "https://marioadolfo.com/mpf-recomenda-criacao-de-comissao-para-investigar-violacoes-na-pandemia/",
    "url_hash": "e2b290fb79b4442e4ef8bb4a"
   },
   "guid:6b103ef631292b0008f072d5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:30:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560520899432134",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Orientação é reunir documentos sobre contratos, pagamentos, convênios e licitações antes do fim da atual gestão",
    "discovered_at": "2026-12-02T16:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560520899432134",
    "formats": [
     "link"
    ],
@@ -40303,20 +40321,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6c05e1f-ced0-480f-bd85-c3533c498d12.jpeg",
    "key": "guid:6b103ef631292b0008f072d5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560520899432134"
+   },
    "source_published_at": "2026-12-02T15:55:40+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Roberto Cidade reúne secretários para organizar transição de governo no  AM",
-   "updated_at": "2026-12-02T16:00:23+00:00",
+   "updated_at": "2026-12-03T04:30:54+00:00",
    "url": "https://marioadolfo.com/roberto-cidade-reune-secretarios-para-organizar-transicao-de-governo-no-am/",
    "url_hash": "0dfdfe1eea17cada0d6f9db7"
   },
   "guid:6b10423531292b0008f072f4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:31:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560521166098774",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Com a obra “Brinquedo do Povo”, fotógrafo Michel Amazonas conquistou o 2º lugar na categoria Fotografia Individual do Prêmio Mário de Andrade de Fotografias Etnográficas 2026",
    "discovered_at": "2026-12-02T16:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560521166098774",
    "formats": [
     "link"
    ],
@@ -40324,20 +40352,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2dc2944d-6f12-413e-9d2a-0f95219184e5.jpeg",
    "key": "guid:6b10423531292b0008f072f4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560521166098774"
+   },
    "source_published_at": "2026-12-02T16:23:29+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Fotógrafo é premiado nacionalmente pelo Iphan com registro da cultura popular de Parintins",
-   "updated_at": "2026-12-02T16:30:21+00:00",
+   "updated_at": "2026-12-03T04:31:20+00:00",
    "url": "https://marioadolfo.com/fotografo-e-premiado-nacionalmente-pelo-iphan-com-registro-da-cultura-popular-de-parintins/",
    "url_hash": "99858a1417a052da3d718ef2"
   },
   "guid:6b10463631292b0008f0730e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:31:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560521572765400",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Medida estabelece restrições à abertura de novos processos licitatórios até 5 de janeiro de 2027, com exceções para áreas essenciais e situações de emergência",
    "discovered_at": "2026-12-02T16:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560521572765400",
    "formats": [
     "link"
    ],
@@ -40345,20 +40383,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1449e395-8aa7-4ee2-a19a-ee5f9f08ad9f.webp",
    "key": "guid:6b10463631292b0008f0730e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560521572765400"
+   },
    "source_published_at": "2026-12-02T16:27:23+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo anuncia suspensão de todas as licitações não essenciais no AM",
-   "updated_at": "2026-12-02T16:30:21+00:00",
+   "updated_at": "2026-12-03T04:31:46+00:00",
    "url": "https://marioadolfo.com/governo-anuncia-suspensao-de-todas-as-licitacoes-nao-essenciais-amazonas/",
    "url_hash": "672964a3465da92b138650f0"
   },
   "guid:6b10470f31292b0008f07328": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-03T04:32:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1560521869432037",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Além de ameaçar matar a mulher caso ela procurasse a delegacia, suspeito dizia que ela nunca mais veria o próprio filho",
    "discovered_at": "2026-12-02T16:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1560521869432037",
    "formats": [
     "link"
    ],
@@ -40366,11 +40414,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/17c9fef7-0827-47c5-a87c-54b2db209d4a.jpeg",
    "key": "guid:6b10470f31292b0008f07328",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1560521869432037"
+   },
    "source_published_at": "2026-12-02T16:35:01+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso em Manaus por ameaçar de morte ex-mulher grávida",
-   "updated_at": "2026-12-02T16:40:19+00:00",
+   "updated_at": "2026-12-03T04:32:15+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-em-manaus-por-ameacar-de-morte-ex/",
    "url_hash": "7ffee0c4f3382c6af8cc12f6"
   },
@@ -40693,9 +40743,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T04:20:15+00:00",
+  "last_run_at": "2026-12-03T04:30:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T04:22:01+00:00"
+  "saved_at": "2026-12-03T04:32:15+00:00"
  },
  "schema": 1
 }
