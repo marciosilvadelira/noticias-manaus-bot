@@ -40436,12 +40436,12 @@
    "guid": "6b104b9d31292b0008f07347",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/135863f3-521a-45c4-9694-bba09de9d634.jpeg",
    "key": "guid:6b104b9d31292b0008f07347",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T16:49:05+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Amazonas Band se apresenta no palco do Teatro Amazonas com o concerto 'Big Band Christmas'",
-   "updated_at": "2026-12-02T16:50:19+00:00",
+   "updated_at": "2026-12-03T16:50:19+00:00",
    "url": "https://marioadolfo.com/amazonas-band-se-apresenta-no-palco-do-teatro-amazonas-com-o-concerto-big-band-christmas/",
    "url_hash": "2b3a70fef834d65c76855f23"
   },
@@ -40969,14 +40969,56 @@
    "updated_at": "2026-12-03T16:40:18+00:00",
    "url": "https://marioadolfo.com/mostra-amor-do-comeco-ao-fim-movimenta-manaus-no-fim-de-semana/",
    "url_hash": "f885cca713e4c69c0c7dd3ab"
+  },
+  "guid:6b119b1731292b0008f07619": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Estado apresentou redução de 14,8% no número de vítimas em comparação com o mesmo período de 2025",
+   "discovered_at": "2026-12-03T16:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b119b1731292b0008f07619",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8e73254a-a08b-4129-bfa2-06d81bc0990a.jpeg",
+   "key": "guid:6b119b1731292b0008f07619",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T16:45:40+00:00",
+   "status": "pending",
+   "title": "Amazonas registra menor número de homicídios em novembro, em 24 anos, aponta SSP-AM",
+   "updated_at": "2026-12-03T16:50:19+00:00",
+   "url": "https://marioadolfo.com/amazonas-registra-menor-numero-de-homicidios-em-novembro-em-24-anos-aponta-ssp-am/",
+   "url_hash": "9fc7c480cb65c59cc733feba"
+  },
+  "guid:6b119ccd31292b0008f07638": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Entre capital e interior, estudantes se preparam para realizar o sonho de ingressar no Ensino Superior",
+   "discovered_at": "2026-12-03T16:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b119ccd31292b0008f07638",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40ce055f-7525-479c-8a3e-52a2102fd4e6.jpeg",
+   "key": "guid:6b119ccd31292b0008f07638",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T16:47:27+00:00",
+   "status": "pending",
+   "title": "Mais de 2,3 mil alunos da rede estadual são aprovados nos vestibulares da UEA",
+   "updated_at": "2026-12-03T16:50:19+00:00",
+   "url": "https://marioadolfo.com/mais-de-2-3-mil-alunos-da-rede-estadual-sao-aprovados-nos-vestibulares-da-uea/",
+   "url_hash": "1b4250c6a1eb70635a79a65f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T16:40:16+00:00",
+  "last_run_at": "2026-12-03T16:50:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T16:40:18+00:00"
+  "saved_at": "2026-12-03T16:50:19+00:00"
  },
  "schema": 1
 }
