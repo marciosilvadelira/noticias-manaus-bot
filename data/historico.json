@@ -40843,14 +40843,35 @@
    "updated_at": "2026-12-03T11:50:16+00:00",
    "url": "https://marioadolfo.com/iel-abre-58-vagas-de-estagio-e-jovem-aprendiz-em-manaus/",
    "url_hash": "3a91b6e42ba07d18c985c98a"
+  },
+  "guid:6b1162b231292b0008f07576": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A programação contou com o acendimento das luzes, atrações musicais, neve artificial e a chegada do Papai Noel",
+   "discovered_at": "2026-12-03T12:50:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1162b231292b0008f07576",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/10d1ff03-4de1-43ab-b41d-d2ef3f57597b.jpg",
+   "key": "guid:6b1162b231292b0008f07576",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T12:41:37+00:00",
+   "status": "pending",
+   "title": "Praça dos Remédios inaugura decoração natalina",
+   "updated_at": "2026-12-03T12:50:22+00:00",
+   "url": "https://marioadolfo.com/praca-dos-remedios-inaugura-decoracao-natalina/",
+   "url_hash": "5fa44a8d51318262625b51ae"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T12:40:16+00:00",
+  "last_run_at": "2026-12-03T12:50:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T12:40:18+00:00"
+  "saved_at": "2026-12-03T12:50:22+00:00"
  },
  "schema": 1
 }
