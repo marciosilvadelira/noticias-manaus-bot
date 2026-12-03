@@ -40457,12 +40457,12 @@
    "guid": "6b10575c31292b0008f0735e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f95db14c-a1bd-4d2d-8dc7-24cd70b83a47.jpeg",
    "key": "guid:6b10575c31292b0008f0735e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T17:44:41+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "MPAM cobra reforço de equipes para combater queimadas na região de Vila Amazônia",
-   "updated_at": "2026-12-02T17:50:17+00:00",
+   "updated_at": "2026-12-03T17:50:18+00:00",
    "url": "https://marioadolfo.com/mpam-cobra-reforco-de-equipes-para-combater-queimadas-na-regiao-de-vila-amazonia/",
    "url_hash": "2fabe25dd816ebabbf6d4bb2"
   },
@@ -40478,12 +40478,12 @@
    "guid": "6b10591631292b0008f07381",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/24079b76-dcf7-4832-98ec-2c64604db667.jpeg",
    "key": "guid:6b10591631292b0008f07381",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T17:49:12+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Vídeo: piratas atacam barco e um tripulante está desaparecido no Amazonas",
-   "updated_at": "2026-12-02T17:50:17+00:00",
+   "updated_at": "2026-12-03T17:50:18+00:00",
    "url": "https://marioadolfo.com/video-piratas-atacam-barco-e-um-tripulante-esta-desaparecido-no-amazonas/",
    "url_hash": "80b23b0afa2cc77f50d5f3e0"
   },
@@ -41079,9 +41079,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T17:40:19+00:00",
+  "last_run_at": "2026-12-03T17:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T17:40:22+00:00"
+  "saved_at": "2026-12-03T17:50:19+00:00"
  },
  "schema": 1
 }
