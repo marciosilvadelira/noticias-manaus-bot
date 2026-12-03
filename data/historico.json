@@ -41011,14 +41011,56 @@
    "updated_at": "2026-12-03T16:50:19+00:00",
    "url": "https://marioadolfo.com/mais-de-2-3-mil-alunos-da-rede-estadual-sao-aprovados-nos-vestibulares-da-uea/",
    "url_hash": "1b4250c6a1eb70635a79a65f"
+  },
+  "guid:6b11a09531292b0008f0764e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Atendimento realizado na Universidade Nilton Lins ofereceu serviços de emissão, transferência e regularização do título de eleitor, ampliando o acesso aos direitos políticos",
+   "discovered_at": "2026-12-03T17:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11a09531292b0008f0764e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/31dfb155-ef4b-4656-a4e0-4c57551a5e3a.jpeg",
+   "key": "guid:6b11a09531292b0008f0764e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T17:04:24+00:00",
+   "status": "pending",
+   "title": "TRE-AM leva atendimento eleitoral a pessoas em situação de rua durante mutirão",
+   "updated_at": "2026-12-03T17:10:17+00:00",
+   "url": "https://marioadolfo.com/tre-am-leva-atendimento-eleitoral-a-pessoas-em-situacao-de-rua-durante-mutirao/",
+   "url_hash": "3f3d475fd55291cb5d1bfe45"
+  },
+  "guid:6b11a16631292b0008f07669": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Objetivo é ajudar populações vulneráveis diante dos efeitos do El Niño",
+   "discovered_at": "2026-12-03T17:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11a16631292b0008f07669",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b1590826-e4f4-475a-a0d7-92b9fc9cd604.webp",
+   "key": "guid:6b11a16631292b0008f07669",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T17:09:14+00:00",
+   "status": "pending",
+   "title": "Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro",
+   "updated_at": "2026-12-03T17:10:17+00:00",
+   "url": "https://marioadolfo.com/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro/",
+   "url_hash": "af17fed803dc49e7d5ee5d4b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T17:00:26+00:00",
+  "last_run_at": "2026-12-03T17:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T17:00:27+00:00"
+  "saved_at": "2026-12-03T17:10:17+00:00"
  },
  "schema": 1
 }
