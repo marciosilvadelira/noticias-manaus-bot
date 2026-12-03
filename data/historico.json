@@ -41410,14 +41410,35 @@
    "updated_at": "2026-12-03T21:00:24+00:00",
    "url": "https://marioadolfo.com/corpo-de-bombeiros-combate-66-focos-de-incendio-em-sete-municipios-do-amazonas/",
    "url_hash": "e826b58d0421b10b124ce13d"
+  },
+  "guid:6b11deb031292b0008f078e6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As iniciativas foram apresentadas pelo superintendente Leopoldo Montenegro, nesta quinta-feira (3)",
+   "discovered_at": "2026-12-03T21:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11deb031292b0008f078e6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cb4f1348-5656-493a-947b-353823b9920e.jpeg",
+   "key": "guid:6b11deb031292b0008f078e6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T21:28:29+00:00",
+   "status": "pending",
+   "title": "Suframa anuncia quatro propostas para fortalecer inovação e ampliar desenvolvimento regional",
+   "updated_at": "2026-12-03T21:30:20+00:00",
+   "url": "https://marioadolfo.com/suframa-anuncia-quatro-propostas-para-fortalecer-inovacao-e-ampliar-desenvolvimento-regional/",
+   "url_hash": "f5edbad3f79dd5fdb0bddfe8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T21:20:25+00:00",
+  "last_run_at": "2026-12-03T21:30:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T21:20:26+00:00"
+  "saved_at": "2026-12-03T21:30:21+00:00"
  },
  "schema": 1
 }
