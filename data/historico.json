@@ -41095,14 +41095,35 @@
    "updated_at": "2026-12-03T18:20:17+00:00",
    "url": "https://marioadolfo.com/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publica/",
    "url_hash": "885816b7497a0eae903b506a"
+  },
+  "guid:6b11b25431292b0008f076b6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A vítima foi atacada por sucessivos golpes, que resultaram em morte por traumatismos cranioencefálico e facial",
+   "discovered_at": "2026-12-03T18:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11b25431292b0008f076b6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd73fd9f-8f78-47f6-86ba-fd7821882fe3.jpeg",
+   "key": "guid:6b11b25431292b0008f076b6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T18:24:07+00:00",
+   "status": "pending",
+   "title": "Homem é condenado por matar morador de rua a pauladas em Tabatinga",
+   "updated_at": "2026-12-03T18:30:22+00:00",
+   "url": "https://marioadolfo.com/homem-e-condenado-por-matar-morador-de-rua-a-pauladas-em-tabatinga/",
+   "url_hash": "77724411ce68915fa5a2a26a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T18:20:16+00:00",
+  "last_run_at": "2026-12-03T18:30:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T18:20:17+00:00"
+  "saved_at": "2026-12-03T18:30:23+00:00"
  },
  "schema": 1
 }
