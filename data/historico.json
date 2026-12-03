@@ -40885,14 +40885,56 @@
    "updated_at": "2026-12-03T13:30:20+00:00",
    "url": "https://marioadolfo.com/dito-feito-criminosos-por-tras-do-fogo/",
    "url_hash": "d9aa5cc82db93249f2cb73a1"
+  },
+  "guid:6b116ef331292b0008f075be": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Pedido pode ser feito por meio do aplicativo e-Título",
+   "discovered_at": "2026-12-03T13:40:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b116ef331292b0008f075be",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0e699802-103d-43c3-8543-61f6a493afd7.png",
+   "key": "guid:6b116ef331292b0008f075be",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T13:31:48+00:00",
+   "status": "pending",
+   "title": "Eleitores que não votaram no 1º turno têm até hoje para se justificar",
+   "updated_at": "2026-12-03T13:40:24+00:00",
+   "url": "https://marioadolfo.com/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-se-justificar/",
+   "url_hash": "6c2a468aaa5a1cf834164c4c"
+  },
+  "guid:6b116fa331292b0008f075d5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Colisão envolveu um Virtus e uma S10 na zona Oeste; três adolescentes e um casal ficaram gravemente feridos",
+   "discovered_at": "2026-12-03T13:40:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b116fa331292b0008f075d5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7b07e7a9-a489-4efd-b37d-1816e9952279.webp",
+   "key": "guid:6b116fa331292b0008f075d5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T13:36:36+00:00",
+   "status": "pending",
+   "title": "Grave acidente na Av. do Turismo deixa cinco pessoas feridas",
+   "updated_at": "2026-12-03T13:40:24+00:00",
+   "url": "https://marioadolfo.com/grave-acidente-na-av-do-turismo-deixa-cinco-pessoas-feridas/",
+   "url_hash": "a6536bee504c1ee95b61ddf0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T13:30:19+00:00",
+  "last_run_at": "2026-12-03T13:40:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T13:30:20+00:00"
+  "saved_at": "2026-12-03T13:40:25+00:00"
  },
  "schema": 1
 }
