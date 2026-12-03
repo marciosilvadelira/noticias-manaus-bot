@@ -40646,12 +40646,12 @@
    "guid": "6b10727f31292b0008f0744e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1cae84e9-5aae-494f-ad69-129b0c9b1666.jpeg",
    "key": "guid:6b10727f31292b0008f0744e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T19:35:30+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Idoso de 80 anos é preso por estuprar bisneta de 4 anos em Beruri",
-   "updated_at": "2026-12-02T19:40:21+00:00",
+   "updated_at": "2026-12-03T19:40:16+00:00",
    "url": "https://marioadolfo.com/idoso-de-80-anos-e-preso-por-estuprar-bisneta-de-4-anos-em-beruri/",
    "url_hash": "0f40a6f3b5b82735666bea39"
   },
@@ -40667,12 +40667,12 @@
    "guid": "6b10732431292b0008f07467",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/655d3db4-44d9-4227-bbc2-0b738bc2ac42.jpeg",
    "key": "guid:6b10732431292b0008f07467",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T19:39:48+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Grupo é investigado por invasões de terras e desmatamento no AM",
-   "updated_at": "2026-12-02T19:40:21+00:00",
+   "updated_at": "2026-12-03T19:40:16+00:00",
    "url": "https://marioadolfo.com/grupo-e-investigado-por-invasoes-de-terras-e-desmatamento/",
    "url_hash": "1abd1e7c9d37e4aa0d882f2a"
   },
@@ -41284,14 +41284,35 @@
    "updated_at": "2026-12-03T19:20:15+00:00",
    "url": "https://marioadolfo.com/companheira-de-homem-morto-em-clinica-de-fisioterapia-em-manaus-e-presa/",
    "url_hash": "c5b4fd030d26a95a941c9796"
+  },
+  "guid:6b11c4d531292b0008f077bf": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A agenda começa na quarta-feira (9), às 19h, no Casarão de Ideias, situado na Rua Saldanha Marinho",
+   "discovered_at": "2026-12-03T19:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11c4d531292b0008f077bf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1422031d-8043-4bcb-a205-2a228dfd06ab.jpeg",
+   "key": "guid:6b11c4d531292b0008f077bf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T19:38:20+00:00",
+   "status": "pending",
+   "title": "Centro de Manaus recebe festival com três dias de programação cultural gratuita para todas as idades",
+   "updated_at": "2026-12-03T19:40:16+00:00",
+   "url": "https://marioadolfo.com/centro-de-manaus-recebe-festival-com-tres-dias-de-programacao-cultural-gratuita-para-todas-as-idades/",
+   "url_hash": "7bc818436a5fb2906fc70286"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T19:30:24+00:00",
+  "last_run_at": "2026-12-03T19:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T19:30:25+00:00"
+  "saved_at": "2026-12-03T19:40:17+00:00"
  },
  "schema": 1
 }
