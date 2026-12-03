@@ -40864,14 +40864,35 @@
    "updated_at": "2026-12-03T12:50:22+00:00",
    "url": "https://marioadolfo.com/praca-dos-remedios-inaugura-decoracao-natalina/",
    "url_hash": "5fa44a8d51318262625b51ae"
+  },
+  "guid:6b116cc131292b0008f07590": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "A floresta úmida raramente pega fogo sozinha. 99% dos focos de incêndio na região têm origem criminosa organizada e intencional",
+   "discovered_at": "2026-12-03T13:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b116cc131292b0008f07590",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/029b7ca7-e007-40fe-99cb-583440ee8b1b.jpeg",
+   "key": "guid:6b116cc131292b0008f07590",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T13:27:41+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: CRIMINOSOS POR TRÁS DO FOGO",
+   "updated_at": "2026-12-03T13:30:20+00:00",
+   "url": "https://marioadolfo.com/dito-feito-criminosos-por-tras-do-fogo/",
+   "url_hash": "d9aa5cc82db93249f2cb73a1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T13:20:16+00:00",
+  "last_run_at": "2026-12-03T13:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T13:20:19+00:00"
+  "saved_at": "2026-12-03T13:30:20+00:00"
  },
  "schema": 1
 }
