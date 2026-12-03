@@ -40541,12 +40541,12 @@
    "guid": "6b105f2731292b0008f073dd",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c02c7036-8916-448e-ac62-e7e78b4e6b11.jpeg",
    "key": "guid:6b105f2731292b0008f073dd",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T18:12:52+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Duas empresas e um homem são multados  em R$ 444 mil por desmatamento em Tapauá",
-   "updated_at": "2026-12-02T18:20:20+00:00",
+   "updated_at": "2026-12-03T18:20:17+00:00",
    "url": "https://marioadolfo.com/duas-empresas-e-um-homem-sao-multados-em-r-444-mil-por-desmatamento-em-tapaua/",
    "url_hash": "2fd96177f39e2435c2d966df"
   },
@@ -40562,12 +40562,12 @@
    "guid": "6b105fc031292b0008f073f7",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a91564bb-44a4-4d17-8425-514416d44804.webp",
    "key": "guid:6b105fc031292b0008f073f7",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T18:14:23+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Garimpo ocupa 65% da área minerada em todo o Brasil",
-   "updated_at": "2026-12-02T18:20:20+00:00",
+   "updated_at": "2026-12-03T18:20:17+00:00",
    "url": "https://marioadolfo.com/garimpo-ocupa-65-da-area-minerada-em-todo-o-brasil/",
    "url_hash": "c04cbac14a4ba3d29a4c67fb"
   },
@@ -41074,14 +41074,35 @@
    "updated_at": "2026-12-03T17:20:16+00:00",
    "url": "https://marioadolfo.com/grupo-e-preso-por-esquema-de-furto-e-receptacao-de-joias-em-casa-no-aleixo/",
    "url_hash": "0e6983a62b920d3a56ac25cf"
+  },
+  "guid:6b11b14431292b0008f0769d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Indicado como ministro, Alckmin promete ação “diuturna” contra crime",
+   "discovered_at": "2026-12-03T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11b14431292b0008f0769d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d9b0bab-5356-4450-a330-6b2ed54d2402.webp",
+   "key": "guid:6b11b14431292b0008f0769d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-03T18:15:30+00:00",
+   "status": "pending",
+   "title": "Lula assina medida provisória que cria Ministério da Segurança Pública",
+   "updated_at": "2026-12-03T18:20:17+00:00",
+   "url": "https://marioadolfo.com/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publica/",
+   "url_hash": "885816b7497a0eae903b506a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T18:10:22+00:00",
+  "last_run_at": "2026-12-03T18:20:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T18:10:24+00:00"
+  "saved_at": "2026-12-03T18:20:17+00:00"
  },
  "schema": 1
 }
