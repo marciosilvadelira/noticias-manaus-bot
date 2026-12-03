@@ -40499,12 +40499,12 @@
    "guid": "6b105c9331292b0008f0739c",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/03ce753b-408b-4161-a999-2701af9fe63c.jpeg",
    "key": "guid:6b105c9331292b0008f0739c",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T18:04:19+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Justiça Itinerante oferece atendimentos em Manaus e no interior do Amazonas",
-   "updated_at": "2026-12-02T18:10:17+00:00",
+   "updated_at": "2026-12-03T18:10:24+00:00",
    "url": "https://marioadolfo.com/justica-itinerante-oferece-atendimentos-em-manaus-e-no-interior-do-amazonas/",
    "url_hash": "e695dc27b8c95cdbd7bc18a5"
   },
@@ -40520,12 +40520,12 @@
    "guid": "6b105dc131292b0008f073b4",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5e24fd53-fd98-4bca-a947-6dc08aa22eb7.jpeg",
    "key": "guid:6b105dc131292b0008f073b4",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T18:09:57+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Hapvida retoma atendimentos dos professores após pagamento de R$ 15,2 milhões",
-   "updated_at": "2026-12-02T18:10:17+00:00",
+   "updated_at": "2026-12-03T18:10:24+00:00",
    "url": "https://marioadolfo.com/hapvida-retoma-atendimentos-dos-professores-apos-pagamento-de-r-15-2-milhoes/",
    "url_hash": "5067d7b775c1054080d321f3"
   },
@@ -41079,9 +41079,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T18:00:33+00:00",
+  "last_run_at": "2026-12-03T18:10:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T18:00:34+00:00"
+  "saved_at": "2026-12-03T18:10:24+00:00"
  },
  "schema": 1
 }
