@@ -40709,12 +40709,12 @@
    "guid": "6b10874031292b0008f074af",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8a7327ef-d66e-49e8-9bbb-2e5a87cfbc6c.jpeg",
    "key": "guid:6b10874031292b0008f074af",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T21:13:52+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Rocam bate recorde com a apreensão de cinco toneladas de drogas",
-   "updated_at": "2026-12-02T21:20:19+00:00",
+   "updated_at": "2026-12-03T21:20:26+00:00",
    "url": "https://marioadolfo.com/rocam-bate-recorde-com-a-apreensao-de-5-toneladas-de-drogas/",
    "url_hash": "da93a03740fa7ac6565a1282"
   },
@@ -40730,12 +40730,12 @@
    "guid": "6b108a5531292b0008f074d5",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4c11b29-8c7c-427b-96e5-7f0750c46b6e.jpeg",
    "key": "guid:6b108a5531292b0008f074d5",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-02T21:19:19+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas",
-   "updated_at": "2026-12-02T21:20:19+00:00",
+   "updated_at": "2026-12-03T21:20:26+00:00",
    "url": "https://marioadolfo.com/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-a-faccoes-criminosas/",
    "url_hash": "9d238cec480146e208fd1ab9"
   },
@@ -41415,9 +41415,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-03T21:10:17+00:00",
+  "last_run_at": "2026-12-03T21:20:25+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-03T21:10:20+00:00"
+  "saved_at": "2026-12-03T21:20:26+00:00"
  },
  "schema": 1
 }
