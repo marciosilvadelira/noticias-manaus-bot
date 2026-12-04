@@ -40740,11 +40740,19 @@
    "url_hash": "9d238cec480146e208fd1ab9"
   },
   "guid:6b10cd3431292b0008f074ea": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:01:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561574902660067",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A possibilidade foi estabelecida pela Lei nº 8.636. Caberá à PC-AM analisar a solicitação e definir quais informações poderão ser fornecidas.",
    "discovered_at": "2026-12-03T11:40:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561574902660067",
    "formats": [
     "link"
    ],
@@ -40752,20 +40760,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f03a72e6-8f98-483e-b650-6c5438fa9285.webp",
    "key": "guid:6b10cd3431292b0008f074ea",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561574902660067"
+   },
    "source_published_at": "2026-12-03T11:30:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mulheres poderão verificar histórico criminal de parceiros no Amazonas",
-   "updated_at": "2026-12-03T11:40:15+00:00",
+   "updated_at": "2026-12-04T04:01:22+00:00",
    "url": "https://marioadolfo.com/mulheres-poderao-verificar-historico-criminal-de-parceiros-no-amazonas/",
    "url_hash": "ec81e74c6ab0417d08fa65a8"
   },
   "guid:6b10ce4a31292b0008f07508": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561573862660171",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Limite de idade também caiu usuário da profilaxia pré-exposição ao HIV",
    "discovered_at": "2026-12-03T11:40:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561573862660171",
    "formats": [
     "link"
    ],
@@ -40773,20 +40791,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9d9d1685-2cb8-4f20-b8ae-d5ff045043d2.webp",
    "key": "guid:6b10ce4a31292b0008f07508",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561573862660171"
+   },
    "source_published_at": "2026-12-03T11:30:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vacinação contra HPV é ampliada para maiores de 45 com HIV",
-   "updated_at": "2026-12-03T11:40:15+00:00",
+   "updated_at": "2026-12-04T04:00:31+00:00",
    "url": "https://marioadolfo.com/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv/",
    "url_hash": "0ec4407d9564adfeb0222638"
   },
   "guid:6b10d06d31292b0008f07521": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:00:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561574442660113",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A medida ocorre na reta final da atual administração e busca evitar a criação de novas despesas que possam comprometer o orçamento da próxima gestão",
    "discovered_at": "2026-12-03T11:40:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561574442660113",
    "formats": [
     "link"
    ],
@@ -40794,20 +40822,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40413e33-c456-4bec-b453-266015143f52.jpg",
    "key": "guid:6b10d06d31292b0008f07521",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561574442660113"
+   },
    "source_published_at": "2026-12-03T11:30:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo do AM suspende novas licitações não essenciais até janeiro de 2027",
-   "updated_at": "2026-12-03T11:40:15+00:00",
+   "updated_at": "2026-12-04T04:00:57+00:00",
    "url": "https://marioadolfo.com/governo-do-am-suspende-novas-licitacoes-nao-essenciais-ate-janeiro-de-2027/",
    "url_hash": "15faa951134e744473954383"
   },
   "guid:6b10d1f531292b0008f0753f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:02:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561575602659997",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Vítima foi morta a tiros em outubro de 2025, diante das duas filhas pequenas; outros dois acusados foram absolvidos",
    "discovered_at": "2026-12-03T11:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561575602659997",
    "formats": [
     "link"
    ],
@@ -40815,20 +40853,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b690d4b-5bda-4a21-8615-a3feca78f829.jpg",
    "key": "guid:6b10d1f531292b0008f0753f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561575602659997"
+   },
    "source_published_at": "2026-12-03T11:45:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dois homens são condenados por morte a tiros em shopping de Manaus",
-   "updated_at": "2026-12-03T11:50:16+00:00",
+   "updated_at": "2026-12-04T04:02:12+00:00",
    "url": "https://marioadolfo.com/dois-homens-sao-condenados-por-morte-a-tiros-em-shopping-de-manaus/",
    "url_hash": "3435ddfd0c2474c604a7613e"
   },
   "guid:6b10d36931292b0008f07558": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:01:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561575232660034",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As vagas são destinadas a alunos dos ensinos médio, técnico e superior, com bolsas de até R$ 1.848,14, além de auxílio-transporte",
    "discovered_at": "2026-12-03T11:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561575232660034",
    "formats": [
     "link"
    ],
@@ -40836,11 +40884,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/159f5957-abbd-4cb3-955e-356c9ddf54a6.jpg",
    "key": "guid:6b10d36931292b0008f07558",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561575232660034"
+   },
    "source_published_at": "2026-12-03T11:45:03+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "IEL abre 58 vagas de estágio e Jovem Aprendiz em Manaus",
-   "updated_at": "2026-12-03T11:50:16+00:00",
+   "updated_at": "2026-12-04T04:01:47+00:00",
    "url": "https://marioadolfo.com/iel-abre-58-vagas-de-estagio-e-jovem-aprendiz-em-manaus/",
    "url_hash": "3a91b6e42ba07d18c985c98a"
   },
@@ -41457,9 +41507,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T03:50:14+00:00",
+  "last_run_at": "2026-12-04T04:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T03:50:15+00:00"
+  "saved_at": "2026-12-04T04:02:12+00:00"
  },
  "schema": 1
 }
