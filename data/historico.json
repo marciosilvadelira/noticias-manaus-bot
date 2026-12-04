@@ -42198,14 +42198,35 @@
    "updated_at": "2026-12-04T16:50:15+00:00",
    "url": "https://marioadolfo.com/eneva-abre-mais-de-50-vagas-para-programa-de-estagio-2027-em-quatro-estados/",
    "url_hash": "12c94fc26bcba6cb227521d6"
+  },
+  "guid:6b12eefb31292b0008f07b5b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Empresa não informou o que provocou a suspensão do serviço nem estabeleceu prazo para a normalização das operações",
+   "discovered_at": "2026-12-04T17:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12eefb31292b0008f07b5b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26e68cf3-9e28-4247-987c-c4676e1cf107.jpeg",
+   "key": "guid:6b12eefb31292b0008f07b5b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T16:55:59+00:00",
+   "status": "pending",
+   "title": "Bemol suspende serviços de conta digital após instabilidade e garante que clientes não terão prejuízos",
+   "updated_at": "2026-12-04T17:00:27+00:00",
+   "url": "https://marioadolfo.com/bemol-suspende-servicos-de-conta-digital-apos-instabilidade-e-garante-que-clientes-nao-terao-prejuizos/",
+   "url_hash": "0da1d91029bc2c67964044d2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T16:50:14+00:00",
+  "last_run_at": "2026-12-04T17:00:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T16:50:15+00:00"
+  "saved_at": "2026-12-04T17:00:28+00:00"
  },
  "schema": 1
 }
