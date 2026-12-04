@@ -41707,12 +41707,12 @@
    "guid": "6b11f65531292b0008f078fd",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62df7eff-507c-4787-bbc8-94e9a38fc750.jpeg",
    "key": "guid:6b11f65531292b0008f078fd",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T23:10:58+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Omar Aziz destaca investimento de R$ 150 milhões em fábrica de gases medicinais",
-   "updated_at": "2026-12-03T23:20:16+00:00",
+   "updated_at": "2026-12-04T23:20:15+00:00",
    "url": "https://marioadolfo.com/omar-aziz-destaca-investimento-de-r-150-milhoes-em-fabrica-de-gases-medicinais/",
    "url_hash": "586e9e681f0a2d33e1e2cc6d"
   },
@@ -42539,9 +42539,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T23:10:14+00:00",
+  "last_run_at": "2026-12-04T23:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T23:10:17+00:00"
+  "saved_at": "2026-12-04T23:20:16+00:00"
  },
  "schema": 1
 }
