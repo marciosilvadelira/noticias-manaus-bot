@@ -41946,14 +41946,56 @@
    "updated_at": "2026-12-04T14:20:15+00:00",
    "url": "https://marioadolfo.com/espacos-culturais-do-amazonas-tem-funcionamento-alterado-durante-feriado/",
    "url_hash": "70cc54cf3f79e18ac95e4802"
+  },
+  "guid:6b12cbc731292b0008f07a36": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Sentença reconheceu falhas na apuração de denúncia de discriminação religiosa e decidiu pela rescisao indireta do contrato de trabalho",
+   "discovered_at": "2026-12-04T14:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12cbc731292b0008f07a36",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4802fbb4-7138-454f-9d84-df58e231de9d.jpeg",
+   "key": "guid:6b12cbc731292b0008f07a36",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:21:31+00:00",
+   "status": "pending",
+   "title": "Empresa é condenada por omissão em caso de intolerância religiosa em Manaus",
+   "updated_at": "2026-12-04T14:30:20+00:00",
+   "url": "https://marioadolfo.com/empresa-e-condenada-por-omissao-em-caso-de-intolerancia-religiosa-em-manaus/",
+   "url_hash": "ab24685699a59e32b0a5cec1"
+  },
+  "guid:6b12ccdb31292b0008f07a4f": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Investigação aponta que estabelecimento recebeu R$ 2,4 milhões em pouco mais de um mês; buscas foram realizadas em Benjamin Constant e Tabatinga",
+   "discovered_at": "2026-12-04T14:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12ccdb31292b0008f07a4f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9eb22c6d-5b20-44ac-8da1-867bbb32a597.jpg",
+   "key": "guid:6b12ccdb31292b0008f07a4f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:25:04+00:00",
+   "status": "pending",
+   "title": "Empresa do AM é alvo de operação contra lavagem de dinheiro",
+   "updated_at": "2026-12-04T14:30:20+00:00",
+   "url": "https://marioadolfo.com/empresa-do-am-e-alvo-de-operacao-contra-lavagem-de-dinheiro/",
+   "url_hash": "cec56ff4ee1597b4cc4fe093"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T14:20:14+00:00",
+  "last_run_at": "2026-12-04T14:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T14:20:15+00:00"
+  "saved_at": "2026-12-04T14:30:20+00:00"
  },
  "schema": 1
 }
