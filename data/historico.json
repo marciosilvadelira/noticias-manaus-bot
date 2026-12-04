@@ -41988,14 +41988,56 @@
    "updated_at": "2026-12-04T14:30:20+00:00",
    "url": "https://marioadolfo.com/empresa-do-am-e-alvo-de-operacao-contra-lavagem-de-dinheiro/",
    "url_hash": "cec56ff4ee1597b4cc4fe093"
+  },
+  "guid:6b12cdbf31292b0008f07a64": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Homem alugava veículos e os anunciava pela internet com documentos falsos, segundo a Polícia Civil",
+   "discovered_at": "2026-12-04T14:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12cdbf31292b0008f07a64",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4b389ba-2313-4ce4-a23e-3f51a5414d41.jpeg",
+   "key": "guid:6b12cdbf31292b0008f07a64",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:30:34+00:00",
+   "status": "pending",
+   "title": "Vídeo: suspeito de vender carros de locadoras é preso em Manaus",
+   "updated_at": "2026-12-04T14:40:20+00:00",
+   "url": "https://marioadolfo.com/video-suspeito-de-vender-carros-de-locadoras-e-preso-em-manaus/",
+   "url_hash": "1b9069b5aa73f3dd357186ee"
+  },
+  "guid:6b12ced631292b0008f07a7c": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O crime ocorreu em 27 de novembro, no ramal Água Branca, na rodovia AM-010",
+   "discovered_at": "2026-12-04T14:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12ced631292b0008f07a7c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9bc910bc-42df-4c5a-a164-8a24e85ae0fa.jpg",
+   "key": "guid:6b12ced631292b0008f07a7c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:38:50+00:00",
+   "status": "pending",
+   "title": "Vídeo: investigado por feminicídio é preso em Manaus",
+   "updated_at": "2026-12-04T14:40:20+00:00",
+   "url": "https://marioadolfo.com/video-investigado-por-feminicidio-e-preso-em-manaus/",
+   "url_hash": "b91f6011f9273194e2021ea2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T14:30:19+00:00",
+  "last_run_at": "2026-12-04T14:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T14:30:20+00:00"
+  "saved_at": "2026-12-04T14:40:21+00:00"
  },
  "schema": 1
 }
