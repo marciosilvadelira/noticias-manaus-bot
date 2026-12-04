@@ -41632,6 +41632,48 @@
    "url": "https://marioadolfo.com/colegio-adventista-e-alvo-de-acao-por-assedio-eleitoral-e-homofobia-apos-eleicao-de-lula/",
    "url_hash": "f4b4cac8e889921cc4b8619d"
   },
+  "guid:6b11d98531292b0008f07898": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Decisão estabelece prazo até 10 de dezembro para transferência dos recursos à SES-AM, prevê a possibilidade de bloqueio judicial em caso de descumprimento",
+   "discovered_at": "2026-12-04T11:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11d98531292b0008f07898",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/248d0b50-2d6f-4fdd-8b74-5411efa08e14.jpeg",
+   "key": "guid:6b11d98531292b0008f07898",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T11:30:55+00:00",
+   "status": "pending",
+   "title": "Justiça determina reserva de R$ 190 milhões para a saúde no Amazonas",
+   "updated_at": "2026-12-04T11:40:16+00:00",
+   "url": "https://marioadolfo.com/justica-determina-reserva-de-r-190-milhoes-para-a-saude-no-amazonas/",
+   "url_hash": "9c61c802dbfc34736a055526"
+  },
+  "guid:6b11dabb31292b0008f078b7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A medida busca promover ações de prevenção dos impactos da seca sobre os usos desses recursos",
+   "discovered_at": "2026-12-04T11:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b11dabb31292b0008f078b7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/de2f9001-cab1-4505-8773-aa3f9130df91.jpeg",
+   "key": "guid:6b11dabb31292b0008f078b7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T11:35:36+00:00",
+   "status": "pending",
+   "title": "Agência Nacional de Águas declara escassez hídrica nos rios Purus e Juruá",
+   "updated_at": "2026-12-04T11:40:16+00:00",
+   "url": "https://marioadolfo.com/agencia-nacional-de-aguas-declara-escassez-hidrica-nos-rios-purus-e-jurua/",
+   "url_hash": "3b57be2c02a292417721384f"
+  },
   "guid:6b11deb031292b0008f078e6": {
    "attempts": [],
    "category": "Amazonas",
@@ -41699,9 +41741,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T11:30:19+00:00",
+  "last_run_at": "2026-12-04T11:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T11:30:20+00:00"
+  "saved_at": "2026-12-04T11:40:16+00:00"
  },
  "schema": 1
 }
