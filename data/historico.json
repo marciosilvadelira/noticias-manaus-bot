@@ -41560,12 +41560,12 @@
    "guid": "6b11cd7331292b0008f07804",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2a8fcb6a-8b71-424c-9303-6588cd9ebe8c.jpeg",
    "key": "guid:6b11cd7331292b0008f07804",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:30:00+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TRE-AM realiza diplomação dos eleitos no dia 18 de dezembro",
-   "updated_at": "2026-12-03T20:20:20+00:00",
+   "updated_at": "2026-12-04T19:30:20+00:00",
    "url": "https://marioadolfo.com/tre-am-realiza-diplomacao-dos-eleitos-no-dia-18-de-dezembro/",
    "url_hash": "672e560674d2b384cc6a544f"
   },
@@ -42392,9 +42392,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T19:20:14+00:00",
+  "last_run_at": "2026-12-04T19:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T19:20:16+00:00"
+  "saved_at": "2026-12-04T19:30:21+00:00"
  },
  "schema": 1
 }
