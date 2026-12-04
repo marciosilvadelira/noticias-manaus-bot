@@ -41883,14 +41883,77 @@
    "updated_at": "2026-12-04T14:10:14+00:00",
    "url": "https://marioadolfo.com/ibge-pobreza-atinge-menor-valor-da-serie-historica/",
    "url_hash": "f65a7bbcf6735e292f803b0a"
+  },
+  "guid:6b12c9cf31292b0008f079f6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O Circuito Amazônico de Quadrinhos, premiado nacionalmente, surgiu a partir da Semana do Quadrinho Nacional de Manaus, evento apoiado pelo Governo do Amazonas",
+   "discovered_at": "2026-12-04T14:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12c9cf31292b0008f079f6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d71f558d-0d8d-4783-ba02-0c3a29a7771c.jpeg",
+   "key": "guid:6b12c9cf31292b0008f079f6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:11:30+00:00",
+   "status": "pending",
+   "title": "Produção de quadrinhos da região Norte ganha destaque em premiação nacional",
+   "updated_at": "2026-12-04T14:20:15+00:00",
+   "url": "https://marioadolfo.com/producao-de-quadrinhos-da-regiao-norte-ganha-destaque-em-premiacao-nacional/",
+   "url_hash": "cb4cafba2f2f302f588a02e1"
+  },
+  "guid:6b12ca5631292b0008f07a0b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Amazonas oferece PrEP e PEP gratuitamente; métodos têm indicações diferentes e exigem orientação profissional.",
+   "discovered_at": "2026-12-04T14:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12ca5631292b0008f07a0b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4e12d3e3-87bb-42fe-86ee-5f4dafe4e72b.jpeg",
+   "key": "guid:6b12ca5631292b0008f07a0b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:14:42+00:00",
+   "status": "pending",
+   "title": "Dezembro Vermelho reforça importância da prevenção ao HIV",
+   "updated_at": "2026-12-04T14:20:15+00:00",
+   "url": "https://marioadolfo.com/dezembro-vermelho-reforca-importancia-da-prevencao-ao-hiv/",
+   "url_hash": "e54edcda8263b3737847c8ef"
+  },
+  "guid:6b12cb1631292b0008f07a22": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Teatro Amazonas terá abertura excepcional na segunda-feira (07/12); outros equipamentos culturais terão horários especiais ou estarão fechados durante o ponto facultativo e o feriado",
+   "discovered_at": "2026-12-04T14:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12cb1631292b0008f07a22",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/91aabe04-e0ea-4456-bada-4aa8445be48f.jpeg",
+   "key": "guid:6b12cb1631292b0008f07a22",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:16:58+00:00",
+   "status": "pending",
+   "title": "Espaços culturais do Amazonas têm funcionamento alterado durante feriado",
+   "updated_at": "2026-12-04T14:20:15+00:00",
+   "url": "https://marioadolfo.com/espacos-culturais-do-amazonas-tem-funcionamento-alterado-durante-feriado/",
+   "url_hash": "70cc54cf3f79e18ac95e4802"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T14:10:14+00:00",
+  "last_run_at": "2026-12-04T14:20:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T14:10:15+00:00"
+  "saved_at": "2026-12-04T14:20:15+00:00"
  },
  "schema": 1
 }
