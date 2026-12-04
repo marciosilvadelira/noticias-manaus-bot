@@ -40895,11 +40895,19 @@
    "url_hash": "3a91b6e42ba07d18c985c98a"
   },
   "guid:6b1162b231292b0008f07576": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:10:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561581489326075",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A programação contou com o acendimento das luzes, atrações musicais, neve artificial e a chegada do Papai Noel",
    "discovered_at": "2026-12-03T12:50:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561581489326075",
    "formats": [
     "link"
    ],
@@ -40907,20 +40915,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/10d1ff03-4de1-43ab-b41d-d2ef3f57597b.jpg",
    "key": "guid:6b1162b231292b0008f07576",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561581489326075"
+   },
    "source_published_at": "2026-12-03T12:41:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Praça dos Remédios inaugura decoração natalina",
-   "updated_at": "2026-12-03T12:50:22+00:00",
+   "updated_at": "2026-12-04T04:10:29+00:00",
    "url": "https://marioadolfo.com/praca-dos-remedios-inaugura-decoracao-natalina/",
    "url_hash": "5fa44a8d51318262625b51ae"
   },
   "guid:6b116cc131292b0008f07590": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:10:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561581849326039",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "A floresta úmida raramente pega fogo sozinha. 99% dos focos de incêndio na região têm origem criminosa organizada e intencional",
    "discovered_at": "2026-12-03T13:30:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561581849326039",
    "formats": [
     "link"
    ],
@@ -40928,20 +40946,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/029b7ca7-e007-40fe-99cb-583440ee8b1b.jpeg",
    "key": "guid:6b116cc131292b0008f07590",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561581849326039"
+   },
    "source_published_at": "2026-12-03T13:27:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: CRIMINOSOS POR TRÁS DO FOGO",
-   "updated_at": "2026-12-03T13:30:20+00:00",
+   "updated_at": "2026-12-04T04:10:55+00:00",
    "url": "https://marioadolfo.com/dito-feito-criminosos-por-tras-do-fogo/",
    "url_hash": "d9aa5cc82db93249f2cb73a1"
   },
   "guid:6b116ef331292b0008f075be": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:11:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561582265992664",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Pedido pode ser feito por meio do aplicativo e-Título",
    "discovered_at": "2026-12-03T13:40:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561582265992664",
    "formats": [
     "link"
    ],
@@ -40949,20 +40977,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0e699802-103d-43c3-8543-61f6a493afd7.png",
    "key": "guid:6b116ef331292b0008f075be",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561582265992664"
+   },
    "source_published_at": "2026-12-03T13:31:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Eleitores que não votaram no 1º turno têm até hoje para se justificar",
-   "updated_at": "2026-12-03T13:40:24+00:00",
+   "updated_at": "2026-12-04T04:11:20+00:00",
    "url": "https://marioadolfo.com/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-se-justificar/",
    "url_hash": "6c2a468aaa5a1cf834164c4c"
   },
   "guid:6b116fa331292b0008f075d5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:11:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561582545992636",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Colisão envolveu um Virtus e uma S10 na zona Oeste; três adolescentes e um casal ficaram gravemente feridos",
    "discovered_at": "2026-12-03T13:40:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561582545992636",
    "formats": [
     "link"
    ],
@@ -40970,20 +41008,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7b07e7a9-a489-4efd-b37d-1816e9952279.webp",
    "key": "guid:6b116fa331292b0008f075d5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561582545992636"
+   },
    "source_published_at": "2026-12-03T13:36:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Grave acidente na Av. do Turismo deixa cinco pessoas feridas",
-   "updated_at": "2026-12-03T13:40:24+00:00",
+   "updated_at": "2026-12-04T04:11:44+00:00",
    "url": "https://marioadolfo.com/grave-acidente-na-av-do-turismo-deixa-cinco-pessoas-feridas/",
    "url_hash": "a6536bee504c1ee95b61ddf0"
   },
   "guid:6b118ca931292b0008f075ea": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-04T04:12:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1561582855992605",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Arquivamento foi determinado no mês passado por Fachin",
    "discovered_at": "2026-12-03T15:50:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1561582855992605",
    "formats": [
     "link"
    ],
@@ -40991,11 +41039,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5984485d-e4ca-4c5f-b917-261cbf8014a5.jpg",
    "key": "guid:6b118ca931292b0008f075ea",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1561582855992605"
+   },
    "source_published_at": "2026-12-03T15:40:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia",
-   "updated_at": "2026-12-03T15:50:27+00:00",
+   "updated_at": "2026-12-04T04:12:09+00:00",
    "url": "https://marioadolfo.com/stf-arquiva-inquerito-contra-bolsonaro-sobre-desinformacao-na-pandemia/",
    "url_hash": "e2eaf90818a40a6da70c8605"
   },
@@ -41507,9 +41557,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T04:00:24+00:00",
+  "last_run_at": "2026-12-04T04:10:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T04:02:12+00:00"
+  "saved_at": "2026-12-04T04:12:09+00:00"
  },
  "schema": 1
 }
