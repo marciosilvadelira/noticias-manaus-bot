@@ -41716,6 +41716,48 @@
    "url": "https://marioadolfo.com/omar-aziz-destaca-investimento-de-r-150-milhoes-em-fabrica-de-gases-medicinais/",
    "url_hash": "586e9e681f0a2d33e1e2cc6d"
   },
+  "guid:6b121f4131292b0008f07917": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Nação azul e branca poderá acompanhar a audição no Curral Zeca Xibelão e participar do processo de escolha das composições",
+   "discovered_at": "2026-12-04T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b121f4131292b0008f07917",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/644e2329-b13d-49e2-bc79-94d744fb82d8.jpeg",
+   "key": "guid:6b121f4131292b0008f07917",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T11:45:18+00:00",
+   "status": "pending",
+   "title": "Caprichoso realiza segunda etapa de audição de toadas nesta sexta-feira, em Parintins",
+   "updated_at": "2026-12-04T11:50:16+00:00",
+   "url": "https://marioadolfo.com/caprichoso-realiza-segunda-etapa-de-audicao-de-toadas-nesta-sexta-feira-em-parintins/",
+   "url_hash": "d4ffa8cdf36dbdaf0d1a33cd"
+  },
+  "guid:6b12203131292b0008f0792f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A produção tem classificação indicativa livre e oferece acessibilidade por meio de interpretação simultânea em Libras",
+   "discovered_at": "2026-12-04T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12203131292b0008f0792f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/48e57ec2-0166-488c-8e33-5cbbe8b670c0.jpeg",
+   "key": "guid:6b12203131292b0008f0792f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T11:45:50+00:00",
+   "status": "pending",
+   "title": "NIB realiza 25ª edição do espetáculo “Um Sonho de Natal” com o tema “Na Floresta Encantada”",
+   "updated_at": "2026-12-04T11:50:16+00:00",
+   "url": "https://marioadolfo.com/nib-realiza-25a-edicao-do-espetaculo-um-sonho-de-natal-com-o-tema-na-floresta-encantada-2/",
+   "url_hash": "38bf3fbba1b13684128d15c9"
+  },
   "guid:6b129b3631292b0008f07949": {
    "attempts": [],
    "category": "Amazonas",
@@ -41741,9 +41783,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T11:40:15+00:00",
+  "last_run_at": "2026-12-04T11:50:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T11:40:16+00:00"
+  "saved_at": "2026-12-04T11:50:17+00:00"
  },
  "schema": 1
 }
