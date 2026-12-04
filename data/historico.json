@@ -41799,14 +41799,98 @@
    "updated_at": "2026-12-04T12:50:15+00:00",
    "url": "https://marioadolfo.com/dito-feito-mais-mulheres-no-stf/",
    "url_hash": "791ebe72aac3771f945796c3"
+  },
+  "guid:6b12c79831292b0008f0799d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Operação mobiliza oito viaturas e 23 militares para atuar em Juruti e Parintins",
+   "discovered_at": "2026-12-04T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12c79831292b0008f0799d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/357858e9-c06c-42c9-9970-a0848ff53296.jpeg",
+   "key": "guid:6b12c79831292b0008f0799d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:03:01+00:00",
+   "status": "pending",
+   "title": "Bombeiros do AM enviam reforço para combater incêndios no Pará",
+   "updated_at": "2026-12-04T14:10:14+00:00",
+   "url": "https://marioadolfo.com/bombeiros-do-am-enviam-reforco-para-combater-incendios-no-para/",
+   "url_hash": "253dffe656a50a1645e2db02"
+  },
+  "guid:6b12c82531292b0008f079b4": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Relatório identifica integração entre facções",
+   "discovered_at": "2026-12-04T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12c82531292b0008f079b4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cef3b7d9-35c2-4042-b9da-02769b2f2604.jpg",
+   "key": "guid:6b12c82531292b0008f079b4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:05:35+00:00",
+   "status": "pending",
+   "title": "Estudo mostra avanços da influência do crime organizado na Amazônia",
+   "updated_at": "2026-12-04T14:10:14+00:00",
+   "url": "https://marioadolfo.com/estudo-mostra-avancos-da-influencia-do-crime-organizado-na-amazonia/",
+   "url_hash": "b35654921514e89c13527d34"
+  },
+  "guid:6b12c8c431292b0008f079ca": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Síntese de indicadores sociais do IBGE foi divulgado nesta sexta",
+   "discovered_at": "2026-12-04T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12c8c431292b0008f079ca",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5fa7695a-8da7-49e6-924d-e025da1f3972.jpg",
+   "key": "guid:6b12c8c431292b0008f079ca",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:07:11+00:00",
+   "status": "pending",
+   "title": "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
+   "updated_at": "2026-12-04T14:10:14+00:00",
+   "url": "https://marioadolfo.com/em-dez-anos-populacao-do-pais-se-tornou-mais-feminina-urbana-e-idosa/",
+   "url_hash": "09a5448cab6fe237ba8df1b1"
+  },
+  "guid:6b12c93331292b0008f079e1": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Informação é do IBGE na Síntese de Indicadores Sociais 2026",
+   "discovered_at": "2026-12-04T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12c93331292b0008f079e1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/57bad96c-a9e1-4bb8-9b94-a72c0f07474e.jpg",
+   "key": "guid:6b12c93331292b0008f079e1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T14:09:33+00:00",
+   "status": "pending",
+   "title": "IBGE: pobreza atinge menor valor da série histórica",
+   "updated_at": "2026-12-04T14:10:14+00:00",
+   "url": "https://marioadolfo.com/ibge-pobreza-atinge-menor-valor-da-serie-historica/",
+   "url_hash": "f65a7bbcf6735e292f803b0a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T14:00:22+00:00",
+  "last_run_at": "2026-12-04T14:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T14:00:23+00:00"
+  "saved_at": "2026-12-04T14:10:15+00:00"
  },
  "schema": 1
 }
