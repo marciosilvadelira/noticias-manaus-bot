@@ -42241,6 +42241,27 @@
    "url": "https://marioadolfo.com/bemol-suspende-servicos-de-conta-digital-apos-instabilidade-e-garante-que-clientes-nao-terao-prejuizos/",
    "url_hash": "0da1d91029bc2c67964044d2"
   },
+  "guid:6b12f40b31292b0008f07b78": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Ação conta com policiais militares, base de apoio e lancha blindada para intensificar o patrulhamento e combater a criminalidade na região.",
+   "discovered_at": "2026-12-04T18:50:36+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12f40b31292b0008f07b78",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9c8c60f1-347c-4885-adb2-c99ceb705700.jpeg",
+   "key": "guid:6b12f40b31292b0008f07b78",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T18:41:46+00:00",
+   "status": "pending",
+   "title": "Manacapuru recebe operação policial com 23 PMs na comunidade do Jacaré",
+   "updated_at": "2026-12-04T18:50:36+00:00",
+   "url": "https://marioadolfo.com/manacapuru-recebe-operacao-policial-com-23-pms-na-comunidade-do-jacare/",
+   "url_hash": "8acc5f2d8bd1df179f10222d"
+  },
   "guid:6b12f8c831292b0008f07b9b": {
    "attempts": [],
    "category": "Amazonas",
@@ -42282,14 +42303,35 @@
    "updated_at": "2026-12-04T17:40:17+00:00",
    "url": "https://marioadolfo.com/renato-junior-da-posse-ao-novo-presidente-da-junta-de-servico-militar/",
    "url_hash": "ac0def1323657b2d2c15d9ec"
+  },
+  "guid:6b1308f931292b0008f07bcf": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Unidades de saúde e serviços de segurança funcionam em plantão 24 horas; atendimentos administrativos e espaços culturais terão horários especiais",
+   "discovered_at": "2026-12-04T18:50:36+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1308f931292b0008f07bcf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1ef6d393-8264-4703-8aed-a13437a2ef4e.jpeg",
+   "key": "guid:6b1308f931292b0008f07bcf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T18:41:12+00:00",
+   "status": "pending",
+   "title": "Governo do AM mantém serviços essenciais durante feriado de Nossa Senhora da Conceição",
+   "updated_at": "2026-12-04T18:50:36+00:00",
+   "url": "https://marioadolfo.com/governo-do-am-mantem-servicos-essenciais-durante-feriado-de-nossa-senhora-da-conceicao/",
+   "url_hash": "bc30b48443f8e4066a6cfce6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T18:41:11+00:00",
+  "last_run_at": "2026-12-04T18:50:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T18:41:13+00:00"
+  "saved_at": "2026-12-04T18:50:37+00:00"
  },
  "schema": 1
 }
