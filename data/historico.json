@@ -42135,14 +42135,56 @@
    "updated_at": "2026-12-04T16:00:39+00:00",
    "url": "https://marioadolfo.com/governo-federal-destina-recursos-para-contratar-870-brigadistas-no-amazonas/",
    "url_hash": "89fc399331d27c96cdb348e8"
+  },
+  "guid:6b12eabb31292b0008f07b1d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Coalizão pede ao STF para manter culpa por tentativa de golpe do 8/1",
+   "discovered_at": "2026-12-04T16:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12eabb31292b0008f07b1d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fa946c16-49cc-47f1-8848-10e1074a76cf.webp",
+   "key": "guid:6b12eabb31292b0008f07b1d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T16:32:10+00:00",
+   "status": "pending",
+   "title": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
+   "updated_at": "2026-12-04T16:40:16+00:00",
+   "url": "https://marioadolfo.com/entidades-veem-risco-a-democracia-em-julgamento-da-lei-da-dosimetria/",
+   "url_hash": "e8a4628c151e80a6b63acea5"
+  },
+  "guid:6b12eb8f31292b0008f07b32": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Do total, 14 são para o cargo de auxiliar de loja e cinco para operador de caixa",
+   "discovered_at": "2026-12-04T16:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12eb8f31292b0008f07b32",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7418abdc-8acd-4313-9cf1-7a3eb77bd7ca.jpeg",
+   "key": "guid:6b12eb8f31292b0008f07b32",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T16:35:43+00:00",
+   "status": "pending",
+   "title": "Empresa abre 19 vagas de emprego para reforçar o período de volta às aulas em Manaus",
+   "updated_at": "2026-12-04T16:40:16+00:00",
+   "url": "https://marioadolfo.com/empresa-abre-19-vagas-de-emprego-para-reforcar-o-periodo-de-volta-as-aulas-em-manaus/",
+   "url_hash": "de3c80b7e1f1eadd52f30394"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T16:30:20+00:00",
+  "last_run_at": "2026-12-04T16:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T16:30:22+00:00"
+  "saved_at": "2026-12-04T16:40:17+00:00"
  },
  "schema": 1
 }
