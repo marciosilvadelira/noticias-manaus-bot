@@ -42030,14 +42030,56 @@
    "updated_at": "2026-12-04T14:40:20+00:00",
    "url": "https://marioadolfo.com/video-investigado-por-feminicidio-e-preso-em-manaus/",
    "url_hash": "b91f6011f9273194e2021ea2"
+  },
+  "guid:6b12d89731292b0008f07aab": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Síntese de Indicadores Sociais do IBGE aponta crescimento do rendimento domiciliar per capita, redução da pobreza e importância dos programas sociais",
+   "discovered_at": "2026-12-04T15:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12d89731292b0008f07aab",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fe746c83-26c6-4bc3-86f3-9c9b1b7c5e72.jpg",
+   "key": "guid:6b12d89731292b0008f07aab",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T15:23:04+00:00",
+   "status": "pending",
+   "title": "IBGE: pobreza no Amazonas recua para 40,4% da população em 2025",
+   "updated_at": "2026-12-04T15:30:20+00:00",
+   "url": "https://marioadolfo.com/ibge-pobreza-no-amazonas-recua-para-40-4-da-populacao-em-2025/",
+   "url_hash": "68199a4ab0970fea65eab59e"
+  },
+  "guid:6b12dc0131292b0008f07ac3": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Menino de 2 anos foi encontrado com hematomas pelo corpo e um corte profundo na cabeça, segundo a Polícia Civil.",
+   "discovered_at": "2026-12-04T15:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12dc0131292b0008f07ac3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed30627c-a8db-4a5a-bc66-7dcc820dfb9a.jpg",
+   "key": "guid:6b12dc0131292b0008f07ac3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T15:30:05+00:00",
+   "status": "pending",
+   "title": "Homem é preso por agredir companheira e enteado de 2 anos em Itapiranga",
+   "updated_at": "2026-12-04T15:30:20+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-agredir-companheira-e-enteado-de-2-anos-em-itapiranga/",
+   "url_hash": "5ad82c6377c5cbc26da53a47"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T15:20:15+00:00",
+  "last_run_at": "2026-12-04T15:30:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T15:20:16+00:00"
+  "saved_at": "2026-12-04T15:30:21+00:00"
  },
  "schema": 1
 }
