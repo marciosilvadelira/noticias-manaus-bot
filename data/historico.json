@@ -41371,12 +41371,12 @@
    "guid": "6b11ba5c31292b0008f0770e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b53bbb0-285c-461f-9e7e-87ec6cd4b2d0.jpeg",
    "key": "guid:6b11ba5c31292b0008f0770e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T18:54:59+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Defesa Civil prevê recuperação dos rios no AM e alerta para efeitos do El Niño em 2027",
-   "updated_at": "2026-12-03T19:00:25+00:00",
+   "updated_at": "2026-12-04T19:00:28+00:00",
    "url": "https://marioadolfo.com/defesa-civil-preve-recuperacao-dos-rios-no-am-e-alerta-para-efeitos-do-el-nino-em-2027/",
    "url_hash": "d0c6f85beca9a83df1ccc7b4"
   },
@@ -42324,14 +42324,35 @@
    "updated_at": "2026-12-04T18:50:36+00:00",
    "url": "https://marioadolfo.com/governo-do-am-mantem-servicos-essenciais-durante-feriado-de-nossa-senhora-da-conceicao/",
    "url_hash": "bc30b48443f8e4066a6cfce6"
+  },
+  "guid:6b1309b631292b0008f07bf2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A capacitação será realizada no dia 9 de dezembro, das 8h às 12h, no shopping Phelippe Daou",
+   "discovered_at": "2026-12-04T19:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1309b631292b0008f07bf2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ef3f9b18-a17b-487c-86a0-bbfc3ff9ca96.jpeg",
+   "key": "guid:6b1309b631292b0008f07bf2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T18:45:11+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus abre 60 vagas para treinamento de vendas e gestão financeira",
+   "updated_at": "2026-12-04T19:00:28+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-abre-60-vagas-para-treinamento-de-vendas-e-gestao-financeira/",
+   "url_hash": "c2a63f342a6a721357d8dd87"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T18:50:14+00:00",
+  "last_run_at": "2026-12-04T19:00:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T18:50:37+00:00"
+  "saved_at": "2026-12-04T19:00:29+00:00"
  },
  "schema": 1
 }
