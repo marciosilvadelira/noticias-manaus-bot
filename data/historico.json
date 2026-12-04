@@ -41602,12 +41602,12 @@
    "guid": "6b11d60431292b0008f0785e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d62915e7-0286-43a6-886f-40c26a49371b.png",
    "key": "guid:6b11d60431292b0008f0785e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T20:52:49+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Corpo de Bombeiros combate 66 focos de incêndio em sete municípios do Amazonas",
-   "updated_at": "2026-12-03T21:00:24+00:00",
+   "updated_at": "2026-12-04T21:00:28+00:00",
    "url": "https://marioadolfo.com/corpo-de-bombeiros-combate-66-focos-de-incendio-em-sete-municipios-do-amazonas/",
    "url_hash": "e826b58d0421b10b124ce13d"
   },
@@ -42539,9 +42539,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T20:50:22+00:00",
+  "last_run_at": "2026-12-04T21:00:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T20:50:25+00:00"
+  "saved_at": "2026-12-04T21:00:28+00:00"
  },
  "schema": 1
 }
