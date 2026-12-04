@@ -41497,12 +41497,12 @@
    "guid": "6b11c4d531292b0008f077bf",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1422031d-8043-4bcb-a205-2a228dfd06ab.jpeg",
    "key": "guid:6b11c4d531292b0008f077bf",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:38:20+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Centro de Manaus recebe festival com três dias de programação cultural gratuita para todas as idades",
-   "updated_at": "2026-12-03T19:40:16+00:00",
+   "updated_at": "2026-12-04T19:40:16+00:00",
    "url": "https://marioadolfo.com/centro-de-manaus-recebe-festival-com-tres-dias-de-programacao-cultural-gratuita-para-todas-as-idades/",
    "url_hash": "7bc818436a5fb2906fc70286"
   },
@@ -41518,12 +41518,12 @@
    "guid": "6b11c55231292b0008f077d4",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dea42407-443a-4550-bedf-87f0fff9acc5.jpeg",
    "key": "guid:6b11c55231292b0008f077d4",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:40:13+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Barco Hospital leva consultas, exames e cirurgias a Beruri, a partir desta sexta-feira",
-   "updated_at": "2026-12-03T19:50:21+00:00",
+   "updated_at": "2026-12-04T19:40:16+00:00",
    "url": "https://marioadolfo.com/barco-hospital-leva-consultas-exames-e-cirurgias-a-beruri-a-partir-desta-sexta-feira/",
    "url_hash": "1c3ad4ee2011fbe3e0983934"
   },
@@ -42392,9 +42392,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T19:30:19+00:00",
+  "last_run_at": "2026-12-04T19:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T19:30:21+00:00"
+  "saved_at": "2026-12-04T19:40:16+00:00"
  },
  "schema": 1
 }
