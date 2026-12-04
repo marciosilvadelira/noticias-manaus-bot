@@ -41652,14 +41652,35 @@
    "updated_at": "2026-12-03T23:20:16+00:00",
    "url": "https://marioadolfo.com/omar-aziz-destaca-investimento-de-r-150-milhoes-em-fabrica-de-gases-medicinais/",
    "url_hash": "586e9e681f0a2d33e1e2cc6d"
+  },
+  "guid:6b129b3631292b0008f07949": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A nova fábrica tem capacidade para produzir 60 toneladas diárias de oxigênio, nitrogênio e argônio e capacidade inicial de gerar 60 empregos diretos",
+   "discovered_at": "2026-12-04T11:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b129b3631292b0008f07949",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1e534cbe-2e35-479b-831a-80e0da3f9590.jpeg",
+   "key": "guid:6b129b3631292b0008f07949",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T11:03:32+00:00",
+   "status": "pending",
+   "title": "Nova fábrica na AM-010 amplia produção local de gases medicinais",
+   "updated_at": "2026-12-04T11:10:15+00:00",
+   "url": "https://marioadolfo.com/nova-fabrica-na-am-010-amplia-producao-local-de-gases-medicinais/",
+   "url_hash": "e2ce059773ffd2a85e9005f5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T11:00:34+00:00",
+  "last_run_at": "2026-12-04T11:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T11:00:35+00:00"
+  "saved_at": "2026-12-04T11:10:15+00:00"
  },
  "schema": 1
 }
