@@ -42177,14 +42177,35 @@
    "updated_at": "2026-12-04T16:40:16+00:00",
    "url": "https://marioadolfo.com/empresa-abre-19-vagas-de-emprego-para-reforcar-o-periodo-de-volta-as-aulas-em-manaus/",
    "url_hash": "de3c80b7e1f1eadd52f30394"
+  },
+  "guid:6b12ee6531292b0008f07b46": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A companhia oferece oportunidades para estudantes de níveis técnico e/ou superior nos estados do Maranhão, Rio de Janeiro, Sergipe e Amazonas",
+   "discovered_at": "2026-12-04T16:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12ee6531292b0008f07b46",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f645801e-f5fe-4032-92eb-876e5ac63aa0.jpeg",
+   "key": "guid:6b12ee6531292b0008f07b46",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T16:47:55+00:00",
+   "status": "pending",
+   "title": "Eneva abre mais de 50 vagas para Programa de Estágio 2027 em quatro estados",
+   "updated_at": "2026-12-04T16:50:15+00:00",
+   "url": "https://marioadolfo.com/eneva-abre-mais-de-50-vagas-para-programa-de-estagio-2027-em-quatro-estados/",
+   "url_hash": "12c94fc26bcba6cb227521d6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T16:40:15+00:00",
+  "last_run_at": "2026-12-04T16:50:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T16:40:17+00:00"
+  "saved_at": "2026-12-04T16:50:15+00:00"
  },
  "schema": 1
 }
