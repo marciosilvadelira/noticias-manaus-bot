@@ -41539,12 +41539,12 @@
    "guid": "6b11cc7c31292b0008f077ea",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7ce472d7-6f43-42c0-923f-0bc4f1d9b839.jpeg",
    "key": "guid:6b11cc7c31292b0008f077ea",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T20:11:48+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Manaus amplia vacina contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP",
-   "updated_at": "2026-12-03T20:20:20+00:00",
+   "updated_at": "2026-12-04T20:20:15+00:00",
    "url": "https://marioadolfo.com/manaus-amplia-vacina-contra-hpv-para-pessoas-acima-de-45-anos-que-vivem-com-hiv-ou-usam-prep/",
    "url_hash": "507825f8348b53ac32c6ec33"
   },
@@ -41581,12 +41581,12 @@
    "guid": "6b11ce3831292b0008f0781f",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5c888d7a-6235-4d81-a68f-d33598c858d5.jpeg",
    "key": "guid:6b11ce3831292b0008f0781f",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T20:19:59+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Amazonas já tem 57 municípios com situação de emergência decretada",
-   "updated_at": "2026-12-03T20:20:20+00:00",
+   "updated_at": "2026-12-04T20:20:15+00:00",
    "url": "https://marioadolfo.com/amazonas-ja-tem-57-municipios-com-situacao-de-emergencia-decretada-2/",
    "url_hash": "00cdb85d54398f470f3ec46b"
   },
@@ -42455,9 +42455,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T20:10:20+00:00",
+  "last_run_at": "2026-12-04T20:20:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T20:10:23+00:00"
+  "saved_at": "2026-12-04T20:20:16+00:00"
  },
  "schema": 1
 }
