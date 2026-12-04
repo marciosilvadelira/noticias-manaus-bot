@@ -41392,12 +41392,12 @@
    "guid": "6b11bb9c31292b0008f07726",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b5157ac-d1f9-496b-b96b-4ec82eac1d25.jpeg",
    "key": "guid:6b11bb9c31292b0008f07726",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:01:15+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Prefeitura de Manaus vai desocupar área invadida no Parque Municipal Sauim Castanheira",
-   "updated_at": "2026-12-03T19:10:22+00:00",
+   "updated_at": "2026-12-04T19:10:18+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-vai-desocupar-area-invadida-no-parque-municipal-sauim-castanheira/",
    "url_hash": "bf1bb239a07e0e6e5e9688f6"
   },
@@ -41413,12 +41413,12 @@
    "guid": "6b11bcb131292b0008f0774a",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f413a278-a482-440c-a79d-c8cffa4b9fc6.jpeg",
    "key": "guid:6b11bcb131292b0008f0774a",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:03:29+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Defesa Civil de Manaus destaca planejamento preventivo durante encontro sobre a cheia de 2027",
-   "updated_at": "2026-12-03T19:10:22+00:00",
+   "updated_at": "2026-12-04T19:10:18+00:00",
    "url": "https://marioadolfo.com/defesa-civil-de-manaus-destaca-planejamento-preventivo-durante-encontro-sobre-a-cheia-de-2027/",
    "url_hash": "ebeab20db5bf353ff60fce08"
   },
@@ -41434,12 +41434,12 @@
    "guid": "6b11bd6c31292b0008f07760",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/013495d2-55aa-42eb-901a-73b8ff7373be.png",
    "key": "guid:6b11bd6c31292b0008f07760",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:10:02+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Detentos presos na delegacia de Manacapuru são transferidos para Manaus",
-   "updated_at": "2026-12-03T19:10:22+00:00",
+   "updated_at": "2026-12-04T19:10:18+00:00",
    "url": "https://marioadolfo.com/detentos-presos-na-delegacia-de-manacapuru-sao-transferidos-para-manaus/",
    "url_hash": "2c45069442c856124f7c7745"
   },
@@ -42345,14 +42345,56 @@
    "updated_at": "2026-12-04T19:00:28+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-abre-60-vagas-para-treinamento-de-vendas-e-gestao-financeira/",
    "url_hash": "c2a63f342a6a721357d8dd87"
+  },
+  "guid:6b130d8231292b0008f07c0a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Abertura da programação, em 10 de dezembro, marca também o aniversário de constituição do Coletivo Difusão",
+   "discovered_at": "2026-12-04T19:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b130d8231292b0008f07c0a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/93a7cb78-059b-4110-a5e7-c5ab15f298bb.jpg",
+   "key": "guid:6b130d8231292b0008f07c0a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T19:02:57+00:00",
+   "status": "pending",
+   "title": "Festival Até o Tucupi inicia vivências gratuitas em produção e comunicação em Manaus",
+   "updated_at": "2026-12-04T19:10:18+00:00",
+   "url": "https://marioadolfo.com/festival-ate-o-tucupi-inicia-vivencias-gratuitas-em-producao-e-comunicacao-em-manaus/",
+   "url_hash": "cbde6a2939df16e836a5082b"
+  },
+  "guid:6b130f0831292b0008f07c3d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Serviço ocorrerá entre os dias 9 e 11 de dezembro e integra a reta final das obras do Gasoduto Norte-Leste",
+   "discovered_at": "2026-12-04T19:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b130f0831292b0008f07c3d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/82e4e04f-1d56-46f4-ab96-3fc0d9730efd.jpeg",
+   "key": "guid:6b130f0831292b0008f07c3d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T19:07:05+00:00",
+   "status": "pending",
+   "title": "Avenida Nossa Senhora da Conceição, no bairro Cidade de Deus, será interditada para obra",
+   "updated_at": "2026-12-04T19:10:18+00:00",
+   "url": "https://marioadolfo.com/avenida-nossa-senhora-da-conceicao-no-bairro-cidade-de-deus-sera-interditada-para-obra/",
+   "url_hash": "2cd5442a424d4922126e9d83"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T19:00:26+00:00",
+  "last_run_at": "2026-12-04T19:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T19:00:29+00:00"
+  "saved_at": "2026-12-04T19:10:19+00:00"
  },
  "schema": 1
 }
