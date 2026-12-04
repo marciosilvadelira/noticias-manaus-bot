@@ -42408,14 +42408,35 @@
    "updated_at": "2026-12-04T19:50:31+00:00",
    "url": "https://marioadolfo.com/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais/",
    "url_hash": "9d5de84563bb3348570c7a8f"
+  },
+  "guid:6b131ad431292b0008f07c92": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "O homem de 38 anos deixou Parintins em uma embarcação com destino a Manaus, mas foi localizado durante uma ação da Polícia Civil e da Rocam",
+   "discovered_at": "2026-12-04T20:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b131ad431292b0008f07c92",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b628ff47-559f-487f-8204-c2876a7ea9ec.webp",
+   "key": "guid:6b131ad431292b0008f07c92",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T19:58:14+00:00",
+   "status": "pending",
+   "title": "Suspeito de esfaquear homem em Parintins é preso no Porto de Manaus",
+   "updated_at": "2026-12-04T20:00:27+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-esfaquear-homem-em-parintins-e-preso-no-porto-de-manaus/",
+   "url_hash": "f03e9d209f76acbc772b2721"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T19:50:26+00:00",
+  "last_run_at": "2026-12-04T20:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T19:50:32+00:00"
+  "saved_at": "2026-12-04T20:00:28+00:00"
  },
  "schema": 1
 }
