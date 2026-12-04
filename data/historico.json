@@ -41455,12 +41455,12 @@
    "guid": "6b11bef131292b0008f0777f",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/000ef663-6aef-4d69-83d9-73b55af5a6c7.jpeg",
    "key": "guid:6b11bef131292b0008f0777f",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:13:07+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "ManausCult lança edital de apoio financeiro às escolas de samba para o Carnaval 2027",
-   "updated_at": "2026-12-03T19:20:15+00:00",
+   "updated_at": "2026-12-04T19:20:15+00:00",
    "url": "https://marioadolfo.com/manauscult-lanca-edital-de-apoio-financeiro-as-escolas-de-samba-para-o-carnaval-2027/",
    "url_hash": "bb7dc7df5947215b94c7b90e"
   },
@@ -41476,12 +41476,12 @@
    "guid": "6b11bf6531292b0008f07796",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c7b88749-2a91-4db2-9473-983447c27313.jpeg",
    "key": "guid:6b11bf6531292b0008f07796",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-03T19:16:50+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Companheira de homem morto em clínica de fisioterapia em Manaus é presa",
-   "updated_at": "2026-12-03T19:20:15+00:00",
+   "updated_at": "2026-12-04T19:20:15+00:00",
    "url": "https://marioadolfo.com/companheira-de-homem-morto-em-clinica-de-fisioterapia-em-manaus-e-presa/",
    "url_hash": "c5b4fd030d26a95a941c9796"
   },
@@ -42392,9 +42392,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T19:10:17+00:00",
+  "last_run_at": "2026-12-04T19:20:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T19:10:19+00:00"
+  "saved_at": "2026-12-04T19:20:16+00:00"
  },
  "schema": 1
 }
