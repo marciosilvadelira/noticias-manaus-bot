@@ -42240,14 +42240,56 @@
    "updated_at": "2026-12-04T17:00:27+00:00",
    "url": "https://marioadolfo.com/bemol-suspende-servicos-de-conta-digital-apos-instabilidade-e-garante-que-clientes-nao-terao-prejuizos/",
    "url_hash": "0da1d91029bc2c67964044d2"
+  },
+  "guid:6b12f8c831292b0008f07b9b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A obra “Entre palcos e páginas: versos de cena e tinta em vidas que performam existências” será apresentada durante a programação do 4º Sarau na Floresta, na Casa Teatro Taua-Caá",
+   "discovered_at": "2026-12-04T17:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12f8c831292b0008f07b9b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/53a9f97b-62f2-4753-9e6e-69f3a5eff91c.jpeg",
+   "key": "guid:6b12f8c831292b0008f07b9b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T17:32:34+00:00",
+   "status": "pending",
+   "title": "Escritora Jackeline Monteiro lança livro de poemas sobre arte periférica, teatro e ancestralidade neste sábado",
+   "updated_at": "2026-12-04T17:40:17+00:00",
+   "url": "https://marioadolfo.com/escritora-jackeline-monteiro-lanca-livro-de-poemas-sobre-arte-periferica-teatro-e-ancestralidade-neste-sabado/",
+   "url_hash": "496f7cf65a89f9da35c513bc"
+  },
+  "guid:6b12f99d31292b0008f07bb3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O major Renan de Oliveira Libório assumiu o cargo de secretário municipal chefe da Casa Militar",
+   "discovered_at": "2026-12-04T17:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12f99d31292b0008f07bb3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6abbce78-13bc-4efb-8e86-56ba5d185ade.jpeg",
+   "key": "guid:6b12f99d31292b0008f07bb3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-04T17:36:19+00:00",
+   "status": "pending",
+   "title": "Renato Junior dá posse ao novo presidente da Junta de Serviço Militar",
+   "updated_at": "2026-12-04T17:40:17+00:00",
+   "url": "https://marioadolfo.com/renato-junior-da-posse-ao-novo-presidente-da-junta-de-servico-militar/",
+   "url_hash": "ac0def1323657b2d2c15d9ec"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-04T17:30:25+00:00",
+  "last_run_at": "2026-12-04T17:40:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-04T17:30:33+00:00"
+  "saved_at": "2026-12-04T17:40:18+00:00"
  },
  "schema": 1
 }
