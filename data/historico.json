@@ -42726,12 +42726,12 @@
    "guid": "6b13232b31292b0008f07ccb",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5d8425a8-d5ff-4f83-807c-c8200e5c9538.jpeg",
    "key": "guid:6b13232b31292b0008f07ccb",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T20:33:25+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "UEA atualiza aplicativo Selva e amplia monitoramento da qualidade do ar",
-   "updated_at": "2026-12-04T20:40:15+00:00",
+   "updated_at": "2026-12-05T20:40:15+00:00",
    "url": "https://marioadolfo.com/uea-atualiza-aplicativo-selva-e-amplia-monitoramento-da-qualidade-do-ar/",
    "url_hash": "45f6e6502afe68a6a3cc580b"
   },
@@ -42747,12 +42747,12 @@
    "guid": "6b1323e531292b0008f07ce9",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2f8dc692-9a3f-4ac8-ba97-5918c2a76f65.jpeg",
    "key": "guid:6b1323e531292b0008f07ce9",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T20:37:50+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Atem apoia campanha de incentivo à doação de sangue com entrega de camisas",
-   "updated_at": "2026-12-04T20:40:15+00:00",
+   "updated_at": "2026-12-05T20:40:15+00:00",
    "url": "https://marioadolfo.com/atem-apoia-campanha-de-incentivo-a-doacao-de-sangue-com-entrega-de-camisas/",
    "url_hash": "42a438c77291d34f8681f722"
   },
@@ -43054,9 +43054,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T20:30:17+00:00",
+  "last_run_at": "2026-12-05T20:40:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T20:30:19+00:00"
+  "saved_at": "2026-12-05T20:40:16+00:00"
  },
  "schema": 1
 }
