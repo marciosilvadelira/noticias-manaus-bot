@@ -42588,6 +42588,27 @@
    "url": "https://marioadolfo.com/festival-ate-o-tucupi-inicia-vivencias-gratuitas-em-producao-e-comunicacao-em-manaus/",
    "url_hash": "cbde6a2939df16e836a5082b"
   },
+  "guid:6b130e3731292b0008f07c11": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Levantamento aponta 401 ocorrências em 44 municípios entre agosto e dezembro de 2026; Autazes concentra o maior número de registros",
+   "discovered_at": "2026-12-05T12:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b130e3731292b0008f07c11",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d19c210c-0e0a-4670-9770-def64da01b70.jpeg",
+   "key": "guid:6b130e3731292b0008f07c11",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T12:00:53+00:00",
+   "status": "pending",
+   "title": "PC-AM identifica 62 suspeitos de incêndios e queimadas no interior",
+   "updated_at": "2026-12-05T12:10:15+00:00",
+   "url": "https://marioadolfo.com/pc-am-identifica-62-suspeitos-de-queimadas-e-incendios/",
+   "url_hash": "8247fa2722723f56e3ca0dca"
+  },
   "guid:6b130f0831292b0008f07c3d": {
    "attempts": [],
    "category": "Amazonas",
@@ -42865,9 +42886,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T12:00:19+00:00",
+  "last_run_at": "2026-12-05T12:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T12:00:21+00:00"
+  "saved_at": "2026-12-05T12:10:15+00:00"
  },
  "schema": 1
 }
