@@ -42684,12 +42684,12 @@
    "guid": "6b131ad431292b0008f07c92",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b628ff47-559f-487f-8204-c2876a7ea9ec.webp",
    "key": "guid:6b131ad431292b0008f07c92",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T19:58:14+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Suspeito de esfaquear homem em Parintins é preso no Porto de Manaus",
-   "updated_at": "2026-12-04T20:00:27+00:00",
+   "updated_at": "2026-12-05T20:00:23+00:00",
    "url": "https://marioadolfo.com/suspeito-de-esfaquear-homem-em-parintins-e-preso-no-porto-de-manaus/",
    "url_hash": "f03e9d209f76acbc772b2721"
   },
@@ -43007,14 +43007,35 @@
    "updated_at": "2026-12-05T17:30:18+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-tentar-atropelar-ex-companheira-em-manaus/",
    "url_hash": "5ce2d47f4cbf1b5f1cc99695"
+  },
+  "guid:6b146b4731292b0008f07e68": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Operações em Parintins e Barreirinha reforçam a atuação integrada de fiscalização, prevenção e repressão aos crimes ambientais coordenada pelo Governo do Estado",
+   "discovered_at": "2026-12-05T20:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b146b4731292b0008f07e68",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/54fbdfe9-91b6-4be2-87e9-607de37a4860.jpg",
+   "key": "guid:6b146b4731292b0008f07e68",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T19:57:54+00:00",
+   "status": "pending",
+   "title": "PM intensifica combate a crimes ambientais no Baixo Amazonas durante o mês de novembro",
+   "updated_at": "2026-12-05T20:00:23+00:00",
+   "url": "https://marioadolfo.com/pm-intensifica-combate-a-crimes-ambientais-no-baixo-amazonas-durante-o-mes-de-novembro/",
+   "url_hash": "5c7b7f8207dce4e753d54119"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T19:50:14+00:00",
+  "last_run_at": "2026-12-05T20:00:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T19:50:16+00:00"
+  "saved_at": "2026-12-05T20:00:24+00:00"
  },
  "schema": 1
 }
