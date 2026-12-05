@@ -42119,11 +42119,19 @@
    "url_hash": "ab24685699a59e32b0a5cec1"
   },
   "guid:6b12ccdb31292b0008f07a4f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:30:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562745742542983",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Investigação aponta que estabelecimento recebeu R$ 2,4 milhões em pouco mais de um mês; buscas foram realizadas em Benjamin Constant e Tabatinga",
    "discovered_at": "2026-12-04T14:30:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562745742542983",
    "formats": [
     "link"
    ],
@@ -42131,20 +42139,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9eb22c6d-5b20-44ac-8da1-867bbb32a597.jpg",
    "key": "guid:6b12ccdb31292b0008f07a4f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562745742542983"
+   },
    "source_published_at": "2026-12-04T14:25:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Empresa do AM é alvo de operação contra lavagem de dinheiro",
-   "updated_at": "2026-12-04T14:30:20+00:00",
+   "updated_at": "2026-12-05T04:30:24+00:00",
    "url": "https://marioadolfo.com/empresa-do-am-e-alvo-de-operacao-contra-lavagem-de-dinheiro/",
    "url_hash": "cec56ff4ee1597b4cc4fe093"
   },
   "guid:6b12cdbf31292b0008f07a64": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:30:50+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562746132542944",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Homem alugava veículos e os anunciava pela internet com documentos falsos, segundo a Polícia Civil",
    "discovered_at": "2026-12-04T14:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562746132542944",
    "formats": [
     "link"
    ],
@@ -42152,20 +42170,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4b389ba-2313-4ce4-a23e-3f51a5414d41.jpeg",
    "key": "guid:6b12cdbf31292b0008f07a64",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562746132542944"
+   },
    "source_published_at": "2026-12-04T14:30:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: suspeito de vender carros de locadoras é preso em Manaus",
-   "updated_at": "2026-12-04T14:40:20+00:00",
+   "updated_at": "2026-12-05T04:30:50+00:00",
    "url": "https://marioadolfo.com/video-suspeito-de-vender-carros-de-locadoras-e-preso-em-manaus/",
    "url_hash": "1b9069b5aa73f3dd357186ee"
   },
   "guid:6b12ced631292b0008f07a7c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:31:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562746545876236",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O crime ocorreu em 27 de novembro, no ramal Água Branca, na rodovia AM-010",
    "discovered_at": "2026-12-04T14:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562746545876236",
    "formats": [
     "link"
    ],
@@ -42173,11 +42201,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9bc910bc-42df-4c5a-a164-8a24e85ae0fa.jpg",
    "key": "guid:6b12ced631292b0008f07a7c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562746545876236"
+   },
    "source_published_at": "2026-12-04T14:38:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: investigado por feminicídio é preso em Manaus",
-   "updated_at": "2026-12-04T14:40:20+00:00",
+   "updated_at": "2026-12-05T04:31:20+00:00",
    "url": "https://marioadolfo.com/video-investigado-por-feminicidio-e-preso-em-manaus/",
    "url_hash": "b91f6011f9273194e2021ea2"
   },
@@ -42203,11 +42233,19 @@
    "url_hash": "4c35932d586ad219f973c347"
   },
   "guid:6b12d89731292b0008f07aab": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:31:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562746859209538",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Síntese de Indicadores Sociais do IBGE aponta crescimento do rendimento domiciliar per capita, redução da pobreza e importância dos programas sociais",
    "discovered_at": "2026-12-04T15:30:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562746859209538",
    "formats": [
     "link"
    ],
@@ -42215,20 +42253,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fe746c83-26c6-4bc3-86f3-9c9b1b7c5e72.jpg",
    "key": "guid:6b12d89731292b0008f07aab",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562746859209538"
+   },
    "source_published_at": "2026-12-04T15:23:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "IBGE: pobreza no Amazonas recua para 40,4% da população em 2025",
-   "updated_at": "2026-12-04T15:30:20+00:00",
+   "updated_at": "2026-12-05T04:31:46+00:00",
    "url": "https://marioadolfo.com/ibge-pobreza-no-amazonas-recua-para-40-4-da-populacao-em-2025/",
    "url_hash": "68199a4ab0970fea65eab59e"
   },
   "guid:6b12dc0131292b0008f07ac3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:32:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562747435876147",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Menino de 2 anos foi encontrado com hematomas pelo corpo e um corte profundo na cabeça, segundo a Polícia Civil.",
    "discovered_at": "2026-12-04T15:30:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562747435876147",
    "formats": [
     "link"
    ],
@@ -42236,11 +42284,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed30627c-a8db-4a5a-bc66-7dcc820dfb9a.jpg",
    "key": "guid:6b12dc0131292b0008f07ac3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562747435876147"
+   },
    "source_published_at": "2026-12-04T15:30:05+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por agredir companheira e enteado de 2 anos em Itapiranga",
-   "updated_at": "2026-12-04T15:30:20+00:00",
+   "updated_at": "2026-12-05T04:32:13+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-agredir-companheira-e-enteado-de-2-anos-em-itapiranga/",
    "url_hash": "5ad82c6377c5cbc26da53a47"
   },
@@ -42710,9 +42760,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T04:20:20+00:00",
+  "last_run_at": "2026-12-05T04:30:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T04:22:11+00:00"
+  "saved_at": "2026-12-05T04:32:13+00:00"
  },
  "schema": 1
 }
