@@ -42306,12 +42306,12 @@
    "guid": "6b12e0c631292b0008f07ad8",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/624b9763-688a-4ea7-bf44-261905dc6c73.webp",
    "key": "guid:6b12e0c631292b0008f07ad8",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T15:50:38+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Operação retira ocupantes de área do Parque Sauim Castanheira, em Manaus",
-   "updated_at": "2026-12-04T16:00:39+00:00",
+   "updated_at": "2026-12-05T16:00:21+00:00",
    "url": "https://marioadolfo.com/operacao-retira-ocupantes-de-area-do-parque-sauim-castanheira-em-manaus/",
    "url_hash": "e5795220dfd5c0068d27d88d"
   },
@@ -42327,12 +42327,12 @@
    "guid": "6b12e1d731292b0008f07aee",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0d56a9ac-0706-413c-9b43-b3d72ade5824.webp",
    "key": "guid:6b12e1d731292b0008f07aee",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T15:54:44+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Zona Franca de Manaus deve produzir robôs humanoides a partir de 2027",
-   "updated_at": "2026-12-04T16:00:39+00:00",
+   "updated_at": "2026-12-05T16:00:21+00:00",
    "url": "https://marioadolfo.com/zona-franca-de-manaus-deve-produzir-robos-humanoides-a-partir-de-2027/",
    "url_hash": "6b178657f477b89ecf27e069"
   },
@@ -42348,12 +42348,12 @@
    "guid": "6b12e2f131292b0008f07b08",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2c81746f-cd3a-4339-9e13-c3d034d0b99a.jpg",
    "key": "guid:6b12e2f131292b0008f07b08",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T15:59:21+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Governo Federal destina recursos para contratar 870 brigadistas no Amazonas",
-   "updated_at": "2026-12-04T16:00:39+00:00",
+   "updated_at": "2026-12-05T16:00:21+00:00",
    "url": "https://marioadolfo.com/governo-federal-destina-recursos-para-contratar-870-brigadistas-no-amazonas/",
    "url_hash": "89fc399331d27c96cdb348e8"
   },
@@ -42949,9 +42949,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T15:50:13+00:00",
+  "last_run_at": "2026-12-05T16:00:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T15:50:14+00:00"
+  "saved_at": "2026-12-05T16:00:22+00:00"
  },
  "schema": 1
 }
