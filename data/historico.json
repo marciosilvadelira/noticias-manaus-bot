@@ -41778,11 +41778,19 @@
    "url_hash": "d4ffa8cdf36dbdaf0d1a33cd"
   },
   "guid:6b12203131292b0008f0792f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562731485877742",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A produção tem classificação indicativa livre e oferece acessibilidade por meio de interpretação simultânea em Libras",
    "discovered_at": "2026-12-04T11:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562731485877742",
    "formats": [
     "link"
    ],
@@ -41790,11 +41798,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/48e57ec2-0166-488c-8e33-5cbbe8b670c0.jpeg",
    "key": "guid:6b12203131292b0008f0792f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562731485877742"
+   },
    "source_published_at": "2026-12-04T11:45:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "NIB realiza 25ª edição do espetáculo “Um Sonho de Natal” com o tema “Na Floresta Encantada”",
-   "updated_at": "2026-12-04T11:50:16+00:00",
+   "updated_at": "2026-12-05T04:10:24+00:00",
    "url": "https://marioadolfo.com/nib-realiza-25a-edicao-do-espetaculo-um-sonho-de-natal-com-o-tema-na-floresta-encantada-2/",
    "url_hash": "38bf3fbba1b13684128d15c9"
   },
@@ -41830,11 +41840,19 @@
    "url_hash": "e2ce059773ffd2a85e9005f5"
   },
   "guid:6b12b52531292b0008f07967": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:10:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562731825877708",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "Atualmente existe uma mulher na Corte, Cármen Lúcia. Mas o presidente Lula  pretende indicar “muitas” em 2027",
    "discovered_at": "2026-12-04T12:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562731825877708",
    "formats": [
     "link"
    ],
@@ -41842,20 +41860,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7748b6d2-4eb5-43f6-8991-5620cb5eab45.jpeg",
    "key": "guid:6b12b52531292b0008f07967",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562731825877708"
+   },
    "source_published_at": "2026-12-04T12:49:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: MAIS MULHERES NO STF",
-   "updated_at": "2026-12-04T12:50:15+00:00",
+   "updated_at": "2026-12-05T04:10:49+00:00",
    "url": "https://marioadolfo.com/dito-feito-mais-mulheres-no-stf/",
    "url_hash": "791ebe72aac3771f945796c3"
   },
   "guid:6b12c79831292b0008f0799d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:11:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562732185877672",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Operação mobiliza oito viaturas e 23 militares para atuar em Juruti e Parintins",
    "discovered_at": "2026-12-04T14:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562732185877672",
    "formats": [
     "link"
    ],
@@ -41863,20 +41891,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/357858e9-c06c-42c9-9970-a0848ff53296.jpeg",
    "key": "guid:6b12c79831292b0008f0799d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562732185877672"
+   },
    "source_published_at": "2026-12-04T14:03:01+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Bombeiros do AM enviam reforço para combater incêndios no Pará",
-   "updated_at": "2026-12-04T14:10:14+00:00",
+   "updated_at": "2026-12-05T04:11:17+00:00",
    "url": "https://marioadolfo.com/bombeiros-do-am-enviam-reforco-para-combater-incendios-no-para/",
    "url_hash": "253dffe656a50a1645e2db02"
   },
   "guid:6b12c82531292b0008f079b4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:11:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562732585877632",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Relatório identifica integração entre facções",
    "discovered_at": "2026-12-04T14:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562732585877632",
    "formats": [
     "link"
    ],
@@ -41884,20 +41922,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cef3b7d9-35c2-4042-b9da-02769b2f2604.jpg",
    "key": "guid:6b12c82531292b0008f079b4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562732585877632"
+   },
    "source_published_at": "2026-12-04T14:05:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Estudo mostra avanços da influência do crime organizado na Amazônia",
-   "updated_at": "2026-12-04T14:10:14+00:00",
+   "updated_at": "2026-12-05T04:11:42+00:00",
    "url": "https://marioadolfo.com/estudo-mostra-avancos-da-influencia-do-crime-organizado-na-amazonia/",
    "url_hash": "b35654921514e89c13527d34"
   },
   "guid:6b12c8c431292b0008f079ca": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:12:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562732932544264",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Síntese de indicadores sociais do IBGE foi divulgado nesta sexta",
    "discovered_at": "2026-12-04T14:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562732932544264",
    "formats": [
     "link"
    ],
@@ -41905,11 +41953,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5fa7695a-8da7-49e6-924d-e025da1f3972.jpg",
    "key": "guid:6b12c8c431292b0008f079ca",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562732932544264"
+   },
    "source_published_at": "2026-12-04T14:07:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
-   "updated_at": "2026-12-04T14:10:14+00:00",
+   "updated_at": "2026-12-05T04:12:08+00:00",
    "url": "https://marioadolfo.com/em-dez-anos-populacao-do-pais-se-tornou-mais-feminina-urbana-e-idosa/",
    "url_hash": "09a5448cab6fe237ba8df1b1"
   },
@@ -42610,9 +42660,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T04:00:20+00:00",
+  "last_run_at": "2026-12-05T04:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T04:02:07+00:00"
+  "saved_at": "2026-12-05T04:12:08+00:00"
  },
  "schema": 1
 }
