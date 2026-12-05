@@ -42223,12 +42223,12 @@
    "guid": "6b12d70831292b0008f07a93",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9de6c2fc-12c9-4241-a653-4889362b22c2.jpg",
    "key": "guid:6b12d70831292b0008f07a93",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T17:00:46+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Comércio do Amazonas deve movimentar R$ 3,86 bilhões no Natal",
-   "updated_at": "2026-12-04T17:10:17+00:00",
+   "updated_at": "2026-12-05T17:10:15+00:00",
    "url": "https://marioadolfo.com/comercio-do-amazonas-deve-movimentar-r-3-86-bilhoes-no-natal/",
    "url_hash": "4c35932d586ad219f973c347"
   },
@@ -42949,9 +42949,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T17:00:22+00:00",
+  "last_run_at": "2026-12-05T17:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T17:00:26+00:00"
+  "saved_at": "2026-12-05T17:10:15+00:00"
  },
  "schema": 1
 }
