@@ -42776,14 +42776,35 @@
    "updated_at": "2026-12-04T23:50:16+00:00",
    "url": "https://marioadolfo.com/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula/",
    "url_hash": "a6007825658f43cc159bbfb7"
+  },
+  "guid:6b13510131292b0008f07d7d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Houve também redução no valor gasto nas apostas",
+   "discovered_at": "2026-12-05T11:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b13510131292b0008f07d7d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed0fe1a4-d331-4c02-8e1b-e66818aba70e.jpeg",
+   "key": "guid:6b13510131292b0008f07d7d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T11:40:19+00:00",
+   "status": "pending",
+   "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+   "updated_at": "2026-12-05T11:50:15+00:00",
+   "url": "https://marioadolfo.com/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo-2/",
+   "url_hash": "cd70e4de1996b5581d826a9e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T11:40:13+00:00",
+  "last_run_at": "2026-12-05T11:50:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T11:40:13+00:00"
+  "saved_at": "2026-12-05T11:50:15+00:00"
  },
  "schema": 1
 }
