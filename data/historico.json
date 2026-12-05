@@ -42923,14 +42923,35 @@
    "updated_at": "2026-12-05T13:10:22+00:00",
    "url": "https://marioadolfo.com/amazonas-apresenta-ao-stf-acoes-contra-incendios-florestais-e-rebate-responsabilizacao-pela-fumaca/",
    "url_hash": "54866eb35fb8af96ea90da19"
+  },
+  "guid:6b142cd831292b0008f07dfe": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O balanço foi apresentado durante a formatura de encerramento do ano letivo, na sexta-feira (04/12)",
+   "discovered_at": "2026-12-05T15:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b142cd831292b0008f07dfe",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0f0644b4-7250-4d37-942c-084c03e5545e.jpeg",
+   "key": "guid:6b142cd831292b0008f07dfe",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T15:26:14+00:00",
+   "status": "pending",
+   "title": "Em 2026, Programa Bombeiro Mirim alcançou mais de mil crianças e adolescentes",
+   "updated_at": "2026-12-05T15:30:19+00:00",
+   "url": "https://marioadolfo.com/em-2026-programa-bombeiro-mirim-alcancou-mais-de-mil-criancas-e-adolescentes/",
+   "url_hash": "d51d49460adabd4edd334202"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T15:20:20+00:00",
+  "last_run_at": "2026-12-05T15:30:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T15:20:20+00:00"
+  "saved_at": "2026-12-05T15:30:19+00:00"
  },
  "schema": 1
 }
