@@ -42705,12 +42705,12 @@
    "guid": "6b131ba831292b0008f07cae",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/baa08908-df83-42d9-99d8-cb82dbf632fc.jpeg",
    "key": "guid:6b131ba831292b0008f07cae",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T20:04:34+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TRE-AM mantém multa por má-fé após advogado usar decisão falsa",
-   "updated_at": "2026-12-04T20:10:22+00:00",
+   "updated_at": "2026-12-05T20:10:15+00:00",
    "url": "https://marioadolfo.com/tre-am-mantem-multa-por-ma-fe-apos-advogado-usar-decisao-falsa/",
    "url_hash": "601fc80b2a6625abfc930c63"
   },
@@ -43028,14 +43028,35 @@
    "updated_at": "2026-12-05T20:00:23+00:00",
    "url": "https://marioadolfo.com/pm-intensifica-combate-a-crimes-ambientais-no-baixo-amazonas-durante-o-mes-de-novembro/",
    "url_hash": "5c7b7f8207dce4e753d54119"
+  },
+  "guid:6b146d3a31292b0008f07e7f": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "O anúncio foi feito neste sábado (5) pelas redes sociais do bumbá",
+   "discovered_at": "2026-12-05T20:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b146d3a31292b0008f07e7f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/df9a7133-d871-4414-9931-a93f7d3d0e0d.webp",
+   "key": "guid:6b146d3a31292b0008f07e7f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T20:01:30+00:00",
+   "status": "pending",
+   "title": "Boi Garantido lançará tema 2027 dia 11 de dezembro",
+   "updated_at": "2026-12-05T20:10:15+00:00",
+   "url": "https://marioadolfo.com/boi-garantido-lancara-tema-2027-dia-11-de-dezembro/",
+   "url_hash": "a129dcf851c6852616ccfc9d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T20:00:22+00:00",
+  "last_run_at": "2026-12-05T20:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T20:00:24+00:00"
+  "saved_at": "2026-12-05T20:10:15+00:00"
  },
  "schema": 1
 }
