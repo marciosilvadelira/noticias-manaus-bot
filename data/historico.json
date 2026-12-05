@@ -41612,11 +41612,19 @@
    "url_hash": "e826b58d0421b10b124ce13d"
   },
   "guid:6b11d81b31292b0008f07877": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:00:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562723515878539",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Professores foram demitidos um dia após o segundo turno das eleições depois que fotos em manifestação pró-Lula circularam entre alunos. Uma das docentes pede indenização de R$ 169 mil",
    "discovered_at": "2026-12-04T11:30:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562723515878539",
    "formats": [
     "link"
    ],
@@ -41624,20 +41632,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/77fab4a4-585c-4b64-81ae-80df8d08d10c.jpeg",
    "key": "guid:6b11d81b31292b0008f07877",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562723515878539"
+   },
    "source_published_at": "2026-12-04T11:30:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Colégio Adventista é alvo de ação por assédio eleitoral e homofobia após eleição de Lula",
-   "updated_at": "2026-12-04T11:30:20+00:00",
+   "updated_at": "2026-12-05T04:00:53+00:00",
    "url": "https://marioadolfo.com/colegio-adventista-e-alvo-de-acao-por-assedio-eleitoral-e-homofobia-apos-eleicao-de-lula/",
    "url_hash": "f4b4cac8e889921cc4b8619d"
   },
   "guid:6b11d98531292b0008f07898": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:01:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562723959211828",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Decisão estabelece prazo até 10 de dezembro para transferência dos recursos à SES-AM, prevê a possibilidade de bloqueio judicial em caso de descumprimento",
    "discovered_at": "2026-12-04T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562723959211828",
    "formats": [
     "link"
    ],
@@ -41645,20 +41663,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/248d0b50-2d6f-4fdd-8b74-5411efa08e14.jpeg",
    "key": "guid:6b11d98531292b0008f07898",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562723959211828"
+   },
    "source_published_at": "2026-12-04T11:30:55+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça determina reserva de R$ 190 milhões para a saúde no Amazonas",
-   "updated_at": "2026-12-04T11:40:16+00:00",
+   "updated_at": "2026-12-05T04:01:18+00:00",
    "url": "https://marioadolfo.com/justica-determina-reserva-de-r-190-milhoes-para-a-saude-no-amazonas/",
    "url_hash": "9c61c802dbfc34736a055526"
   },
   "guid:6b11dabb31292b0008f078b7": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:01:43+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562724259211798",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A medida busca promover ações de prevenção dos impactos da seca sobre os usos desses recursos",
    "discovered_at": "2026-12-04T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562724259211798",
    "formats": [
     "link"
    ],
@@ -41666,11 +41694,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/de2f9001-cab1-4505-8773-aa3f9130df91.jpeg",
    "key": "guid:6b11dabb31292b0008f078b7",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562724259211798"
+   },
    "source_published_at": "2026-12-04T11:35:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Agência Nacional de Águas declara escassez hídrica nos rios Purus e Juruá",
-   "updated_at": "2026-12-04T11:40:16+00:00",
+   "updated_at": "2026-12-05T04:01:43+00:00",
    "url": "https://marioadolfo.com/agencia-nacional-de-aguas-declara-escassez-hidrica-nos-rios-purus-e-jurua/",
    "url_hash": "3b57be2c02a292417721384f"
   },
@@ -41717,11 +41747,19 @@
    "url_hash": "586e9e681f0a2d33e1e2cc6d"
   },
   "guid:6b121f4131292b0008f07917": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:02:07+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562724625878428",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Nação azul e branca poderá acompanhar a audição no Curral Zeca Xibelão e participar do processo de escolha das composições",
    "discovered_at": "2026-12-04T11:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562724625878428",
    "formats": [
     "link"
    ],
@@ -41729,11 +41767,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/644e2329-b13d-49e2-bc79-94d744fb82d8.jpeg",
    "key": "guid:6b121f4131292b0008f07917",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562724625878428"
+   },
    "source_published_at": "2026-12-04T11:45:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caprichoso realiza segunda etapa de audição de toadas nesta sexta-feira, em Parintins",
-   "updated_at": "2026-12-04T11:50:16+00:00",
+   "updated_at": "2026-12-05T04:02:07+00:00",
    "url": "https://marioadolfo.com/caprichoso-realiza-segunda-etapa-de-audicao-de-toadas-nesta-sexta-feira-em-parintins/",
    "url_hash": "d4ffa8cdf36dbdaf0d1a33cd"
   },
@@ -41759,11 +41799,19 @@
    "url_hash": "38bf3fbba1b13684128d15c9"
   },
   "guid:6b129b3631292b0008f07949": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-05T04:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1562723122545245",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A nova fábrica tem capacidade para produzir 60 toneladas diárias de oxigênio, nitrogênio e argônio e capacidade inicial de gerar 60 empregos diretos",
    "discovered_at": "2026-12-04T11:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1562723122545245",
    "formats": [
     "link"
    ],
@@ -41771,11 +41819,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1e534cbe-2e35-479b-831a-80e0da3f9590.jpeg",
    "key": "guid:6b129b3631292b0008f07949",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1562723122545245"
+   },
    "source_published_at": "2026-12-04T11:03:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Nova fábrica na AM-010 amplia produção local de gases medicinais",
-   "updated_at": "2026-12-04T11:10:15+00:00",
+   "updated_at": "2026-12-05T04:00:29+00:00",
    "url": "https://marioadolfo.com/nova-fabrica-na-am-010-amplia-producao-local-de-gases-medicinais/",
    "url_hash": "e2ce059773ffd2a85e9005f5"
   },
@@ -42560,9 +42610,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T03:50:15+00:00",
+  "last_run_at": "2026-12-05T04:00:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T03:50:17+00:00"
+  "saved_at": "2026-12-05T04:02:07+00:00"
  },
  "schema": 1
 }
