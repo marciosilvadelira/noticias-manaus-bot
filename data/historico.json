@@ -42768,12 +42768,12 @@
    "guid": "6b1324d631292b0008f07d0c",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c998a960-2327-49b2-825c-3273341520d0.jpeg",
    "key": "guid:6b1324d631292b0008f07d0c",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T20:41:45+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Prefeito autoriza novo concurso público do Implurb com 64 vagas",
-   "updated_at": "2026-12-04T20:50:24+00:00",
+   "updated_at": "2026-12-05T20:50:14+00:00",
    "url": "https://marioadolfo.com/prefeito-autoriza-novo-concurso-publico-do-implurb-com-64-vagas/",
    "url_hash": "15e062ec5999b4fcc2eb6599"
   },
@@ -42789,12 +42789,12 @@
    "guid": "6b1325c631292b0008f07d28",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ff838e1b-a14e-4c55-a705-f5bad4e03e91.webp",
    "key": "guid:6b1325c631292b0008f07d28",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T20:44:16+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Justiça determina que PF investigue incêndios criminosos no Pará",
-   "updated_at": "2026-12-04T20:50:24+00:00",
+   "updated_at": "2026-12-05T20:50:14+00:00",
    "url": "https://marioadolfo.com/justica-determina-que-pf-investigue-incendios-criminosos-no-para/",
    "url_hash": "2ced54efac9031d0c515ac60"
   },
@@ -43054,9 +43054,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T20:40:14+00:00",
+  "last_run_at": "2026-12-05T20:50:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T20:40:16+00:00"
+  "saved_at": "2026-12-05T20:50:15+00:00"
  },
  "schema": 1
 }
