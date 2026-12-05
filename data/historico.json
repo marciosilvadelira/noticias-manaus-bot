@@ -42462,6 +42462,27 @@
    "url": "https://marioadolfo.com/manacapuru-recebe-operacao-policial-com-23-pms-na-comunidade-do-jacare/",
    "url_hash": "8acc5f2d8bd1df179f10222d"
   },
+  "guid:6b12f76731292b0008f07b83": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As provas serão realizadas em dois turnos: pela manhã e pela tarde",
+   "discovered_at": "2026-12-05T12:00:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b12f76731292b0008f07b83",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/19cf8c1b-77fa-4ca5-8658-42f933470ea6.jpeg",
+   "key": "guid:6b12f76731292b0008f07b83",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T12:00:15+00:00",
+   "status": "pending",
+   "title": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo",
+   "updated_at": "2026-12-05T12:00:20+00:00",
+   "url": "https://marioadolfo.com/concurso-da-manausprev-reune-18-9-mil-candidatos-para-provas-neste-domingo/",
+   "url_hash": "37f1af5098dc4a1619674b0c"
+  },
   "guid:6b12f8c831292b0008f07b9b": {
    "attempts": [],
    "category": "Amazonas",
@@ -42608,6 +42629,27 @@
    "updated_at": "2026-12-04T19:50:31+00:00",
    "url": "https://marioadolfo.com/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais/",
    "url_hash": "9d5de84563bb3348570c7a8f"
+  },
+  "guid:6b1319e031292b0008f07c78": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Programação reúne apresentações artísticas, exposição e projetos que valorizam a cultura amazônica e a formação de novos talentos",
+   "discovered_at": "2026-12-05T12:00:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1319e031292b0008f07c78",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/577d83b7-6326-4d13-86df-0b95035e084c.jpeg",
+   "key": "guid:6b1319e031292b0008f07c78",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T12:00:03+00:00",
+   "status": "pending",
+   "title": "Escola de Artes do Boi Caprichoso realiza Circuito de Atividades da Cultura Popular",
+   "updated_at": "2026-12-05T12:00:20+00:00",
+   "url": "https://marioadolfo.com/escola-de-artes-do-boi-caprichoso-realiza-circuito-de-atividades-da-cultura-popular/",
+   "url_hash": "e2d22f744287a632f4ad2d48"
   },
   "guid:6b131ad431292b0008f07c92": {
    "attempts": [],
@@ -42797,14 +42839,35 @@
    "updated_at": "2026-12-05T11:50:15+00:00",
    "url": "https://marioadolfo.com/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo-2/",
    "url_hash": "cd70e4de1996b5581d826a9e"
+  },
+  "guid:6b1351ed31292b0008f07d96": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O rio Negro está na cota de 15,80 metros, permanecendo abaixo dos 16 metros estabelecidos como limite de segurança para o banho na praia",
+   "discovered_at": "2026-12-05T12:00:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1351ed31292b0008f07d96",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eac859dc-ce42-45c1-844b-ff406e4f3827.jpeg",
+   "key": "guid:6b1351ed31292b0008f07d96",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T12:00:02+00:00",
+   "status": "pending",
+   "title": "Prefeitura amplia sinalização e mantém interdição do banho na Ponta Negra",
+   "updated_at": "2026-12-05T12:00:20+00:00",
+   "url": "https://marioadolfo.com/prefeitura-amplia-sinalizacao-e-mantem-interdicao-do-banho-na-ponta-negra/",
+   "url_hash": "9c1df2ec93f7c2ace9f6d2aa"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T11:50:14+00:00",
+  "last_run_at": "2026-12-05T12:00:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T11:50:15+00:00"
+  "saved_at": "2026-12-05T12:00:21+00:00"
  },
  "schema": 1
 }
