@@ -42902,14 +42902,35 @@
    "updated_at": "2026-12-05T12:30:19+00:00",
    "url": "https://marioadolfo.com/ari-moutinho-morre-aos-80-anos-em-sao-paulo/",
    "url_hash": "57ea9bd835d5a2ac98a0241b"
+  },
+  "guid:6b140b1031292b0008f07dca": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "PGE-AM detalha investimentos, operações e assistência à saúde e contesta alegações apresentadas pela DPE-AM e pela DPU",
+   "discovered_at": "2026-12-05T13:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b140b1031292b0008f07dca",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2200c63d-726b-4bc0-86b3-93d2751bc85c.jpg",
+   "key": "guid:6b140b1031292b0008f07dca",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T13:08:12+00:00",
+   "status": "pending",
+   "title": "AM apresenta ao STF ações contra incêndios e rebate responsabilização pela fumaça",
+   "updated_at": "2026-12-05T13:10:22+00:00",
+   "url": "https://marioadolfo.com/amazonas-apresenta-ao-stf-acoes-contra-incendios-florestais-e-rebate-responsabilizacao-pela-fumaca/",
+   "url_hash": "54866eb35fb8af96ea90da19"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T13:00:21+00:00",
+  "last_run_at": "2026-12-05T13:10:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T13:00:27+00:00"
+  "saved_at": "2026-12-05T13:10:23+00:00"
  },
  "schema": 1
 }
