@@ -42579,12 +42579,12 @@
    "guid": "6b130d8231292b0008f07c0a",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/93a7cb78-059b-4110-a5e7-c5ab15f298bb.jpg",
    "key": "guid:6b130d8231292b0008f07c0a",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T19:02:57+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Festival Até o Tucupi inicia vivências gratuitas em produção e comunicação em Manaus",
-   "updated_at": "2026-12-04T19:10:18+00:00",
+   "updated_at": "2026-12-05T19:10:38+00:00",
    "url": "https://marioadolfo.com/festival-ate-o-tucupi-inicia-vivencias-gratuitas-em-producao-e-comunicacao-em-manaus/",
    "url_hash": "cbde6a2939df16e836a5082b"
   },
@@ -42621,12 +42621,12 @@
    "guid": "6b130f0831292b0008f07c3d",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/82e4e04f-1d56-46f4-ab96-3fc0d9730efd.jpeg",
    "key": "guid:6b130f0831292b0008f07c3d",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T19:07:05+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Avenida Nossa Senhora da Conceição, no bairro Cidade de Deus, será interditada para obra",
-   "updated_at": "2026-12-04T19:10:18+00:00",
+   "updated_at": "2026-12-05T19:10:38+00:00",
    "url": "https://marioadolfo.com/avenida-nossa-senhora-da-conceicao-no-bairro-cidade-de-deus-sera-interditada-para-obra/",
    "url_hash": "2cd5442a424d4922126e9d83"
   },
@@ -43012,9 +43012,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T19:00:20+00:00",
+  "last_run_at": "2026-12-05T19:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T19:00:22+00:00"
+  "saved_at": "2026-12-05T19:10:39+00:00"
  },
  "schema": 1
 }
