@@ -42986,14 +42986,35 @@
    "updated_at": "2026-12-05T17:20:17+00:00",
    "url": "https://marioadolfo.com/cepcolu-ultrapassa-12-mil-atendimentos-e-realiza-mais-de-1-5-mil-cirurgias/",
    "url_hash": "c6397b5417ceda99998912ff"
+  },
+  "guid:6b14488e31292b0008f07e51": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito perseguiu a vítima, que estava em uma motocicleta com o atual companheiro",
+   "discovered_at": "2026-12-05T17:30:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b14488e31292b0008f07e51",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d6c7767-7a8a-4197-8b33-028d89bdb718.jpg",
+   "key": "guid:6b14488e31292b0008f07e51",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T17:25:31+00:00",
+   "status": "pending",
+   "title": "Homem é preso por tentar atropelar ex-companheira em Manaus",
+   "updated_at": "2026-12-05T17:30:18+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-tentar-atropelar-ex-companheira-em-manaus/",
+   "url_hash": "5ce2d47f4cbf1b5f1cc99695"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T17:20:15+00:00",
+  "last_run_at": "2026-12-05T17:30:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T17:20:17+00:00"
+  "saved_at": "2026-12-05T17:30:18+00:00"
  },
  "schema": 1
 }
