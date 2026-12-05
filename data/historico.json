@@ -42735,6 +42735,27 @@
    "url": "https://marioadolfo.com/justica-determina-que-pf-investigue-incendios-criminosos-no-para/",
    "url_hash": "2ced54efac9031d0c515ac60"
   },
+  "guid:6b1330e631292b0008f07d3e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Montagem que integra a programação da 4ª edição da Mostra Amor do Começo ao Fim, terá apresentação gratuita neste sábado (5/12), às 19h, no Buia Teatro Company",
+   "discovered_at": "2026-12-05T11:40:13+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1330e631292b0008f07d3e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cbb61c2b-ffba-401c-9228-382d849ee3c2.jpeg",
+   "key": "guid:6b1330e631292b0008f07d3e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T11:30:30+00:00",
+   "status": "pending",
+   "title": "Espetáculo ‘1 8 0’ propõe reflexão sobre violência doméstica e feminicídio em Manaus",
+   "updated_at": "2026-12-05T11:40:13+00:00",
+   "url": "https://marioadolfo.com/espetaculo-1-8-0-propoe-reflexao-sobre-violencia-domestica-e-feminicidio-em-manaus/",
+   "url_hash": "3ef900934aebcc465ff2a9ae"
+  },
   "guid:6b1331a831292b0008f07d55": {
    "attempts": [],
    "category": "Brasil",
@@ -42760,9 +42781,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T11:30:17+00:00",
+  "last_run_at": "2026-12-05T11:40:13+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T11:30:19+00:00"
+  "saved_at": "2026-12-05T11:40:13+00:00"
  },
  "schema": 1
 }
