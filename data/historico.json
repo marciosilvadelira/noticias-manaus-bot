@@ -42411,12 +42411,12 @@
    "guid": "6b12ee6531292b0008f07b46",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f645801e-f5fe-4032-92eb-876e5ac63aa0.jpeg",
    "key": "guid:6b12ee6531292b0008f07b46",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T16:47:55+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Eneva abre mais de 50 vagas para Programa de Estágio 2027 em quatro estados",
-   "updated_at": "2026-12-04T16:50:15+00:00",
+   "updated_at": "2026-12-05T16:50:19+00:00",
    "url": "https://marioadolfo.com/eneva-abre-mais-de-50-vagas-para-programa-de-estagio-2027-em-quatro-estados/",
    "url_hash": "12c94fc26bcba6cb227521d6"
   },
@@ -42949,9 +42949,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T16:40:14+00:00",
+  "last_run_at": "2026-12-05T16:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T16:40:15+00:00"
+  "saved_at": "2026-12-05T16:50:20+00:00"
  },
  "schema": 1
 }
