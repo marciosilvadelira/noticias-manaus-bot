@@ -42831,12 +42831,12 @@
    "guid": "6b1331a831292b0008f07d55",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cdcc591e-43f9-4a01-89d3-88115563c917.webp",
    "key": "guid:6b1331a831292b0008f07d55",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-04T23:46:53+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Planalto confirma Roger Waters na cerimônia de posse de Lula",
-   "updated_at": "2026-12-04T23:50:16+00:00",
+   "updated_at": "2026-12-05T23:50:14+00:00",
    "url": "https://marioadolfo.com/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula/",
    "url_hash": "a6007825658f43cc159bbfb7"
   },
@@ -43054,9 +43054,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T23:40:15+00:00",
+  "last_run_at": "2026-12-05T23:50:13+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T23:40:16+00:00"
+  "saved_at": "2026-12-05T23:50:14+00:00"
  },
  "schema": 1
 }
