@@ -42881,14 +42881,35 @@
    "updated_at": "2026-12-05T12:00:20+00:00",
    "url": "https://marioadolfo.com/prefeitura-amplia-sinalizacao-e-mantem-interdicao-do-banho-na-ponta-negra/",
    "url_hash": "9c1df2ec93f7c2ace9f6d2aa"
+  },
+  "guid:6b14028a31292b0008f07db0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Desembargador aposentado morreu na madrugada deste sábado (5), em São Paulo. Família providencia traslado do corpo para Manaus.",
+   "discovered_at": "2026-12-05T12:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b14028a31292b0008f07db0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/98403911-cad5-41d6-8a8b-cac20effb058.jpeg",
+   "key": "guid:6b14028a31292b0008f07db0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-05T12:27:19+00:00",
+   "status": "pending",
+   "title": "Ari Moutinho morre aos 80 anos em São Paulo",
+   "updated_at": "2026-12-05T12:30:19+00:00",
+   "url": "https://marioadolfo.com/ari-moutinho-morre-aos-80-anos-em-sao-paulo/",
+   "url_hash": "57ea9bd835d5a2ac98a0241b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-05T12:20:15+00:00",
+  "last_run_at": "2026-12-05T12:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-05T12:20:17+00:00"
+  "saved_at": "2026-12-05T12:30:20+00:00"
  },
  "schema": 1
 }
