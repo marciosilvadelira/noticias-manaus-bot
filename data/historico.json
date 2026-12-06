@@ -43067,11 +43067,19 @@
    "url_hash": "6f53971452649bacc559ff0d"
   },
   "guid:6b14471f31292b0008f07e2d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:20:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563918889092335",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Unidade fortalece a assistência à saúde da mulher, com tratamento de lesões precursoras da doença e acompanhamento especializado",
    "discovered_at": "2026-12-05T17:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563918889092335",
    "formats": [
     "link"
    ],
@@ -43079,20 +43087,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/69690f74-93ca-41a1-92d0-6537fe212e4f.jpg",
    "key": "guid:6b14471f31292b0008f07e2d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563918889092335"
+   },
    "source_published_at": "2026-12-05T17:20:13+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Cepcolu ultrapassa 12 mil atendimentos e realiza mais de 1,5 mil cirurgias",
-   "updated_at": "2026-12-05T17:20:17+00:00",
+   "updated_at": "2026-12-06T04:20:22+00:00",
    "url": "https://marioadolfo.com/cepcolu-ultrapassa-12-mil-atendimentos-e-realiza-mais-de-1-5-mil-cirurgias/",
    "url_hash": "c6397b5417ceda99998912ff"
   },
   "guid:6b14488e31292b0008f07e51": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:20:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563919239092300",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeito perseguiu a vítima, que estava em uma motocicleta com o atual companheiro",
    "discovered_at": "2026-12-05T17:30:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563919239092300",
    "formats": [
     "link"
    ],
@@ -43100,20 +43118,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d6c7767-7a8a-4197-8b33-028d89bdb718.jpg",
    "key": "guid:6b14488e31292b0008f07e51",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563919239092300"
+   },
    "source_published_at": "2026-12-05T17:25:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por tentar atropelar ex-companheira em Manaus",
-   "updated_at": "2026-12-05T17:30:18+00:00",
+   "updated_at": "2026-12-06T04:20:46+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-tentar-atropelar-ex-companheira-em-manaus/",
    "url_hash": "5ce2d47f4cbf1b5f1cc99695"
   },
   "guid:6b146b4731292b0008f07e68": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:21:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563919685758922",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Operações em Parintins e Barreirinha reforçam a atuação integrada de fiscalização, prevenção e repressão aos crimes ambientais coordenada pelo Governo do Estado",
    "discovered_at": "2026-12-05T20:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563919685758922",
    "formats": [
     "link"
    ],
@@ -43121,20 +43149,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/54fbdfe9-91b6-4be2-87e9-607de37a4860.jpg",
    "key": "guid:6b146b4731292b0008f07e68",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563919685758922"
+   },
    "source_published_at": "2026-12-05T19:57:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PM intensifica combate a crimes ambientais no Baixo Amazonas durante o mês de novembro",
-   "updated_at": "2026-12-05T20:00:23+00:00",
+   "updated_at": "2026-12-06T04:21:12+00:00",
    "url": "https://marioadolfo.com/pm-intensifica-combate-a-crimes-ambientais-no-baixo-amazonas-durante-o-mes-de-novembro/",
    "url_hash": "5c7b7f8207dce4e753d54119"
   },
   "guid:6b146d3a31292b0008f07e7f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:21:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563920119092212",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "O anúncio foi feito neste sábado (5) pelas redes sociais do bumbá",
    "discovered_at": "2026-12-05T20:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563920119092212",
    "formats": [
     "link"
    ],
@@ -43142,11 +43180,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/df9a7133-d871-4414-9931-a93f7d3d0e0d.webp",
    "key": "guid:6b146d3a31292b0008f07e7f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563920119092212"
+   },
    "source_published_at": "2026-12-05T20:01:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Boi Garantido lançará tema 2027 dia 11 de dezembro",
-   "updated_at": "2026-12-05T20:10:15+00:00",
+   "updated_at": "2026-12-06T04:21:36+00:00",
    "url": "https://marioadolfo.com/boi-garantido-lancara-tema-2027-dia-11-de-dezembro/",
    "url_hash": "a129dcf851c6852616ccfc9d"
   }
@@ -43154,9 +43194,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T04:10:14+00:00",
+  "last_run_at": "2026-12-06T04:20:13+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T04:12:06+00:00"
+  "saved_at": "2026-12-06T04:21:36+00:00"
  },
  "schema": 1
 }
