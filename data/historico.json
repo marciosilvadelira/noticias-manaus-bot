@@ -42599,11 +42599,19 @@
    "url_hash": "cbde6a2939df16e836a5082b"
   },
   "guid:6b130e3731292b0008f07c11": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563910695759821",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Levantamento aponta 401 ocorrências em 44 municípios entre agosto e dezembro de 2026; Autazes concentra o maior número de registros",
    "discovered_at": "2026-12-05T12:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563910695759821",
    "formats": [
     "link"
    ],
@@ -42611,11 +42619,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d19c210c-0e0a-4670-9770-def64da01b70.jpeg",
    "key": "guid:6b130e3731292b0008f07c11",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563910695759821"
+   },
    "source_published_at": "2026-12-05T12:00:53+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PC-AM identifica 62 suspeitos de incêndios e queimadas no interior",
-   "updated_at": "2026-12-05T12:10:15+00:00",
+   "updated_at": "2026-12-06T04:10:24+00:00",
    "url": "https://marioadolfo.com/pc-am-identifica-62-suspeitos-de-queimadas-e-incendios/",
    "url_hash": "8247fa2722723f56e3ca0dca"
   },
@@ -42933,11 +42943,19 @@
    "url_hash": "9c1df2ec93f7c2ace9f6d2aa"
   },
   "guid:6b14028a31292b0008f07db0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:10:50+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563910995759791",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Desembargador aposentado morreu na madrugada deste sábado (5), em São Paulo. Família providencia traslado do corpo para Manaus.",
    "discovered_at": "2026-12-05T12:30:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563910995759791",
    "formats": [
     "link"
    ],
@@ -42945,20 +42963,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/98403911-cad5-41d6-8a8b-cac20effb058.jpeg",
    "key": "guid:6b14028a31292b0008f07db0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563910995759791"
+   },
    "source_published_at": "2026-12-05T12:27:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ari Moutinho morre aos 80 anos em São Paulo",
-   "updated_at": "2026-12-05T12:30:19+00:00",
+   "updated_at": "2026-12-06T04:10:50+00:00",
    "url": "https://marioadolfo.com/ari-moutinho-morre-aos-80-anos-em-sao-paulo/",
    "url_hash": "57ea9bd835d5a2ac98a0241b"
   },
   "guid:6b140b1031292b0008f07dca": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:11:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563911415759749",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "PGE-AM detalha investimentos, operações e assistência à saúde e contesta alegações apresentadas pela DPE-AM e pela DPU",
    "discovered_at": "2026-12-05T13:10:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563911415759749",
    "formats": [
     "link"
    ],
@@ -42966,20 +42994,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2200c63d-726b-4bc0-86b3-93d2751bc85c.jpg",
    "key": "guid:6b140b1031292b0008f07dca",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563911415759749"
+   },
    "source_published_at": "2026-12-05T13:08:12+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "AM apresenta ao STF ações contra incêndios e rebate responsabilização pela fumaça",
-   "updated_at": "2026-12-05T13:10:22+00:00",
+   "updated_at": "2026-12-06T04:11:15+00:00",
    "url": "https://marioadolfo.com/amazonas-apresenta-ao-stf-acoes-contra-incendios-florestais-e-rebate-responsabilizacao-pela-fumaca/",
    "url_hash": "54866eb35fb8af96ea90da19"
   },
   "guid:6b142cd831292b0008f07dfe": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:11:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563911719093052",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O balanço foi apresentado durante a formatura de encerramento do ano letivo, na sexta-feira (04/12)",
    "discovered_at": "2026-12-05T15:30:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563911719093052",
    "formats": [
     "link"
    ],
@@ -42987,20 +43025,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0f0644b4-7250-4d37-942c-084c03e5545e.jpeg",
    "key": "guid:6b142cd831292b0008f07dfe",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563911719093052"
+   },
    "source_published_at": "2026-12-05T15:26:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Em 2026, Programa Bombeiro Mirim alcançou mais de mil crianças e adolescentes",
-   "updated_at": "2026-12-05T15:30:19+00:00",
+   "updated_at": "2026-12-06T04:11:41+00:00",
    "url": "https://marioadolfo.com/em-2026-programa-bombeiro-mirim-alcancou-mais-de-mil-criancas-e-adolescentes/",
    "url_hash": "d51d49460adabd4edd334202"
   },
   "guid:6b14461f31292b0008f07e13": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:12:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563911982426359",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Obras devem melhorar o acesso às agrovilas do Mocambo, Caburi e Monte Sinai e facilitar o escoamento da produção agrícola",
    "discovered_at": "2026-12-05T17:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563911982426359",
    "formats": [
     "link"
    ],
@@ -43008,11 +43056,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/93294483-de92-4901-877f-c435383da405.jpg",
    "key": "guid:6b14461f31292b0008f07e13",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563911982426359"
+   },
    "source_published_at": "2026-12-05T17:16:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ipaam renova licença ambiental para recuperação de estradas rurais em Parintins",
-   "updated_at": "2026-12-05T17:20:17+00:00",
+   "updated_at": "2026-12-06T04:12:06+00:00",
    "url": "https://marioadolfo.com/ipaam-renova-licenca-ambiental-para-recuperacao-de-estradas-rurais-em-parintins/",
    "url_hash": "6f53971452649bacc559ff0d"
   },
@@ -43104,9 +43154,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T04:00:20+00:00",
+  "last_run_at": "2026-12-06T04:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T04:02:36+00:00"
+  "saved_at": "2026-12-06T04:12:06+00:00"
  },
  "schema": 1
 }
