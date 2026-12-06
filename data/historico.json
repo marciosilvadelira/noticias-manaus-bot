@@ -43313,14 +43313,45 @@
    "updated_at": "2026-12-06T14:44:09+00:00",
    "url": "https://marioadolfo.com/dito-feito-reducao-da-maioridade-penal-veja-quem-e-a-favor-e-quem-e-contra/",
    "url_hash": "b98e0c9f08190bf023ea7fa8"
+  },
+  "guid:6b15768231292b0008f07f29": {
+   "attempts": [
+    {
+     "at": "2026-12-06T15:00:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1564470722370485",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Ação policial apreendeu embarcações, armas e carros de luxo em Manaus e Jutaí",
+   "discovered_at": "2026-12-06T15:00:22+00:00",
+   "fb_post_id": "107393769293726_1564470722370485",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b15768231292b0008f07f29",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b27249dc-e4e1-4ed9-9233-1c7bccfec0b6.jpg",
+   "key": "guid:6b15768231292b0008f07f29",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1564470722370485"
+   },
+   "source_published_at": "2026-12-06T14:53:13+00:00",
+   "status": "published",
+   "title": "Operação da PF mira grupo suspeito de explorar ouro ilegal na Amazônia",
+   "updated_at": "2026-12-06T15:00:25+00:00",
+   "url": "https://marioadolfo.com/operacao-da-pf-mira-grupo-suspeito-de-explorar-ouro-ilegal-na-amazonia/",
+   "url_hash": "3a7ab06e6a3e47c19ba09619"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T14:50:14+00:00",
+  "last_run_at": "2026-12-06T15:00:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T14:50:15+00:00"
+  "saved_at": "2026-12-06T15:00:25+00:00"
  },
  "schema": 1
 }
