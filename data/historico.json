@@ -43189,14 +43189,76 @@
    "updated_at": "2026-12-06T04:21:36+00:00",
    "url": "https://marioadolfo.com/boi-garantido-lancara-tema-2027-dia-11-de-dezembro/",
    "url_hash": "a129dcf851c6852616ccfc9d"
+  },
+  "guid:6b15540131292b0008f07e96": {
+   "attempts": [
+    {
+     "at": "2026-12-06T12:40:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1564334945717396",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe médica assistente",
+   "discovered_at": "2026-12-06T12:40:18+00:00",
+   "fb_post_id": "107393769293726_1564334945717396",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b15540131292b0008f07e96",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b65ef903-1511-49f6-97fd-82dac067f977.jpg",
+   "key": "guid:6b15540131292b0008f07e96",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1564334945717396"
+   },
+   "source_published_at": "2026-12-06T12:30:38+00:00",
+   "status": "published",
+   "title": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+   "updated_at": "2026-12-06T12:40:26+00:00",
+   "url": "https://marioadolfo.com/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia/",
+   "url_hash": "fcd3e28228a74c2862fbbd61"
+  },
+  "guid:6b15558e31292b0008f07eaf": {
+   "attempts": [
+    {
+     "at": "2026-12-06T12:40:50+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1564335355717355",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Moradores receberam notificações nos celulares com orientações para evitar áreas de risco e procurar abrigo seguro",
+   "discovered_at": "2026-12-06T12:40:18+00:00",
+   "fb_post_id": "107393769293726_1564335355717355",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b15558e31292b0008f07eaf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bdbefc75-be9b-47bd-a488-9ec2afdf5c28.jpg",
+   "key": "guid:6b15558e31292b0008f07eaf",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1564335355717355"
+   },
+   "source_published_at": "2026-12-06T12:35:01+00:00",
+   "status": "published",
+   "title": "Manaus tem alerta severo para deslizamentos e alagamentos neste domingo",
+   "updated_at": "2026-12-06T12:40:50+00:00",
+   "url": "https://marioadolfo.com/manaus-tem-alerta-severo-para-deslizamentos-e-alagamentos-neste-domingo/",
+   "url_hash": "1395e1d3aef902e49fea52db"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T12:30:18+00:00",
+  "last_run_at": "2026-12-06T12:40:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T12:30:18+00:00"
+  "saved_at": "2026-12-06T12:40:50+00:00"
  },
  "schema": 1
 }
