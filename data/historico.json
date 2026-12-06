@@ -43251,14 +43251,45 @@
    "updated_at": "2026-12-06T12:40:50+00:00",
    "url": "https://marioadolfo.com/manaus-tem-alerta-severo-para-deslizamentos-e-alagamentos-neste-domingo/",
    "url_hash": "1395e1d3aef902e49fea52db"
+  },
+  "guid:6b15674131292b0008f07ecd": {
+   "attempts": [
+    {
+     "at": "2026-12-06T14:00:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1564413575709533",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Estrutura foi apresentada a representante do Ministério da Saúde durante visita neste sábado (5), em Manaus",
+   "discovered_at": "2026-12-06T14:00:20+00:00",
+   "fb_post_id": "107393769293726_1564413575709533",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b15674131292b0008f07ecd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1030c097-9da4-4b97-afa6-da161cafca47.jpg",
+   "key": "guid:6b15674131292b0008f07ecd",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1564413575709533"
+   },
+   "source_published_at": "2026-12-06T13:51:04+00:00",
+   "status": "published",
+   "title": "Escola de Saúde Pública do Amazonas pode qualificar mais de 24 mil servidores",
+   "updated_at": "2026-12-06T14:00:24+00:00",
+   "url": "https://marioadolfo.com/escola-de-saude-publica-do-amazonas-pode-qualificar-mais-de-24-mil-servidores/",
+   "url_hash": "adead4a6251697d9eae887ee"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T13:50:15+00:00",
+  "last_run_at": "2026-12-06T14:00:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T13:50:16+00:00"
+  "saved_at": "2026-12-06T14:00:24+00:00"
  },
  "schema": 1
 }
