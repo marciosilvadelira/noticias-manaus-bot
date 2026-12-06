@@ -43417,14 +43417,35 @@
    "updated_at": "2026-12-06T16:30:22+00:00",
    "url": "https://marioadolfo.com/prefeitura-retira-mais-de-3-5-mil-toneladas-de-residuos-da-orla-do-rio-negro-e-dos-igarapes-em-2026/",
    "url_hash": "cf4c9ec5089b104d79f0a59e"
+  },
+  "guid:6b15ab6031292b0008f07f93": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "De acordo com ele, até a posse, estará com time de ministros completo",
+   "discovered_at": "2026-12-06T18:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b15ab6031292b0008f07f93",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b49a9250-5328-4851-a08a-3f6f005b4c48.jpg",
+   "key": "guid:6b15ab6031292b0008f07f93",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-06T18:38:59+00:00",
+   "status": "pending",
+   "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+   "updated_at": "2026-12-06T18:40:15+00:00",
+   "url": "https://marioadolfo.com/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato/",
+   "url_hash": "eda9f2d1145331655ecd0b89"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T18:30:20+00:00",
+  "last_run_at": "2026-12-06T18:40:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T18:30:23+00:00"
+  "saved_at": "2026-12-06T18:40:15+00:00"
  },
  "schema": 1
 }
