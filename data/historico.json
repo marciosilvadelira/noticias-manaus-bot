@@ -43282,14 +43282,45 @@
    "updated_at": "2026-12-06T14:00:24+00:00",
    "url": "https://marioadolfo.com/escola-de-saude-publica-do-amazonas-pode-qualificar-mais-de-24-mil-servidores/",
    "url_hash": "adead4a6251697d9eae887ee"
+  },
+  "guid:6b15720431292b0008f07eee": {
+   "attempts": [
+    {
+     "at": "2026-12-06T14:44:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1564455942371963",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Dito & Feito",
+   "description": "O argumento é que se um menor já pode escolher o presidente, então pode pagar por seus crimes",
+   "discovered_at": "2026-12-06T14:44:00+00:00",
+   "fb_post_id": "107393769293726_1564455942371963",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b15720431292b0008f07eee",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/619c0f92-3571-4806-bea7-2f5cd4b87bc4.jpg",
+   "key": "guid:6b15720431292b0008f07eee",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1564455942371963"
+   },
+   "source_published_at": "2026-12-06T14:42:33+00:00",
+   "status": "published",
+   "title": "Dito & Feito: REDUÇÃO DA MAIORIDADE PENAL - Veja quem é a favor e quem é contra",
+   "updated_at": "2026-12-06T14:44:09+00:00",
+   "url": "https://marioadolfo.com/dito-feito-reducao-da-maioridade-penal-veja-quem-e-a-favor-e-quem-e-contra/",
+   "url_hash": "b98e0c9f08190bf023ea7fa8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T14:40:14+00:00",
+  "last_run_at": "2026-12-06T14:43:59+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T14:40:15+00:00"
+  "saved_at": "2026-12-06T14:44:09+00:00"
  },
  "schema": 1
 }
