@@ -42463,11 +42463,19 @@
    "url_hash": "8acc5f2d8bd1df179f10222d"
   },
   "guid:6b12f76731292b0008f07b83": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:02:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563904205760470",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As provas serão realizadas em dois turnos: pela manhã e pela tarde",
    "discovered_at": "2026-12-05T12:00:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563904205760470",
    "formats": [
     "link"
    ],
@@ -42475,11 +42483,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/19cf8c1b-77fa-4ca5-8658-42f933470ea6.jpeg",
    "key": "guid:6b12f76731292b0008f07b83",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563904205760470"
+   },
    "source_published_at": "2026-12-05T12:00:15+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo",
-   "updated_at": "2026-12-05T12:00:20+00:00",
+   "updated_at": "2026-12-06T04:02:36+00:00",
    "url": "https://marioadolfo.com/concurso-da-manausprev-reune-18-9-mil-candidatos-para-provas-neste-domingo/",
    "url_hash": "37f1af5098dc4a1619674b0c"
   },
@@ -42652,11 +42662,19 @@
    "url_hash": "9d5de84563bb3348570c7a8f"
   },
   "guid:6b1319e031292b0008f07c78": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:02:02+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563903745760516",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Programação reúne apresentações artísticas, exposição e projetos que valorizam a cultura amazônica e a formação de novos talentos",
    "discovered_at": "2026-12-05T12:00:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563903745760516",
    "formats": [
     "link"
    ],
@@ -42664,11 +42682,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/577d83b7-6326-4d13-86df-0b95035e084c.jpeg",
    "key": "guid:6b1319e031292b0008f07c78",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563903745760516"
+   },
    "source_published_at": "2026-12-05T12:00:03+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Escola de Artes do Boi Caprichoso realiza Circuito de Atividades da Cultura Popular",
-   "updated_at": "2026-12-05T12:00:20+00:00",
+   "updated_at": "2026-12-06T04:02:02+00:00",
    "url": "https://marioadolfo.com/escola-de-artes-do-boi-caprichoso-realiza-circuito-de-atividades-da-cultura-popular/",
    "url_hash": "e2d22f744287a632f4ad2d48"
   },
@@ -42799,11 +42819,19 @@
    "url_hash": "2ced54efac9031d0c515ac60"
   },
   "guid:6b1330e631292b0008f07d3e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:00:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563902502427307",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Montagem que integra a programação da 4ª edição da Mostra Amor do Começo ao Fim, terá apresentação gratuita neste sábado (5/12), às 19h, no Buia Teatro Company",
    "discovered_at": "2026-12-05T11:40:13+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563902502427307",
    "formats": [
     "link"
    ],
@@ -42811,11 +42839,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cbb61c2b-ffba-401c-9228-382d849ee3c2.jpeg",
    "key": "guid:6b1330e631292b0008f07d3e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563902502427307"
+   },
    "source_published_at": "2026-12-05T11:30:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Espetáculo ‘1 8 0’ propõe reflexão sobre violência doméstica e feminicídio em Manaus",
-   "updated_at": "2026-12-05T11:40:13+00:00",
+   "updated_at": "2026-12-06T04:00:32+00:00",
    "url": "https://marioadolfo.com/espetaculo-1-8-0-propoe-reflexao-sobre-violencia-domestica-e-feminicidio-em-manaus/",
    "url_hash": "3ef900934aebcc465ff2a9ae"
   },
@@ -42841,11 +42871,19 @@
    "url_hash": "a6007825658f43cc159bbfb7"
   },
   "guid:6b13510131292b0008f07d7d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:00:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563902875760603",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Houve também redução no valor gasto nas apostas",
    "discovered_at": "2026-12-05T11:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563902875760603",
    "formats": [
     "link"
    ],
@@ -42853,20 +42891,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed0fe1a4-d331-4c02-8e1b-e66818aba70e.jpeg",
    "key": "guid:6b13510131292b0008f07d7d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563902875760603"
+   },
    "source_published_at": "2026-12-05T11:40:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-   "updated_at": "2026-12-05T11:50:15+00:00",
+   "updated_at": "2026-12-06T04:00:57+00:00",
    "url": "https://marioadolfo.com/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo-2/",
    "url_hash": "cd70e4de1996b5581d826a9e"
   },
   "guid:6b1351ed31292b0008f07d96": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-06T04:01:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1563903365760554",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O rio Negro está na cota de 15,80 metros, permanecendo abaixo dos 16 metros estabelecidos como limite de segurança para o banho na praia",
    "discovered_at": "2026-12-05T12:00:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1563903365760554",
    "formats": [
     "link"
    ],
@@ -42874,11 +42922,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eac859dc-ce42-45c1-844b-ff406e4f3827.jpeg",
    "key": "guid:6b1351ed31292b0008f07d96",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1563903365760554"
+   },
    "source_published_at": "2026-12-05T12:00:02+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura amplia sinalização e mantém interdição do banho na Ponta Negra",
-   "updated_at": "2026-12-05T12:00:20+00:00",
+   "updated_at": "2026-12-06T04:01:31+00:00",
    "url": "https://marioadolfo.com/prefeitura-amplia-sinalizacao-e-mantem-interdicao-do-banho-na-ponta-negra/",
    "url_hash": "9c1df2ec93f7c2ace9f6d2aa"
   },
@@ -43054,9 +43104,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T03:50:15+00:00",
+  "last_run_at": "2026-12-06T04:00:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T03:50:17+00:00"
+  "saved_at": "2026-12-06T04:02:36+00:00"
  },
  "schema": 1
 }
