@@ -43396,14 +43396,35 @@
    "updated_at": "2026-12-06T15:30:19+00:00",
    "url": "https://marioadolfo.com/criancas-e-jovens-do-garantido-apresentam-talentos-em-mostra-cultural-em-parintins/",
    "url_hash": "6ea6200a6765cf2e8a0333ee"
+  },
+  "guid:6b158b2731292b0008f07f71": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Neste domingo, cerca de 200 toneladas de lixo foram encaminhados ao aterro sanitário municipal",
+   "discovered_at": "2026-12-06T16:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b158b2731292b0008f07f71",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aa7cadd1-cb33-4996-99bf-03b542eb3120.jpg",
+   "key": "guid:6b158b2731292b0008f07f71",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-06T16:24:40+00:00",
+   "status": "pending",
+   "title": "Prefeitura retira mais de 3,5 mil toneladas de resíduos da orla do rio Negro e dos igarapés em 2026",
+   "updated_at": "2026-12-06T16:30:22+00:00",
+   "url": "https://marioadolfo.com/prefeitura-retira-mais-de-3-5-mil-toneladas-de-residuos-da-orla-do-rio-negro-e-dos-igarapes-em-2026/",
+   "url_hash": "cf4c9ec5089b104d79f0a59e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T16:20:15+00:00",
+  "last_run_at": "2026-12-06T16:30:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T16:20:16+00:00"
+  "saved_at": "2026-12-06T16:30:24+00:00"
  },
  "schema": 1
 }
