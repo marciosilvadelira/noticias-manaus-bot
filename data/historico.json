@@ -43344,14 +43344,66 @@
    "updated_at": "2026-12-06T15:00:25+00:00",
    "url": "https://marioadolfo.com/operacao-da-pf-mira-grupo-suspeito-de-explorar-ouro-ilegal-na-amazonia/",
    "url_hash": "3a7ab06e6a3e47c19ba09619"
+  },
+  "guid:6b157e6b31292b0008f07f45": {
+   "attempts": [
+    {
+     "at": "2026-12-06T15:30:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1564499105700980",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Parintins",
+   "description": "Mostra reuniu apresentações de dança, música, percussão e exposição de trabalhos, destacando o talento de crianças e jovens e a valorização da cultura amazônica",
+   "discovered_at": "2026-12-06T15:30:19+00:00",
+   "fb_post_id": "107393769293726_1564499105700980",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b157e6b31292b0008f07f45",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/93a092d5-ff50-45ae-ae6d-17803305464b.jpeg",
+   "key": "guid:6b157e6b31292b0008f07f45",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1564499105700980"
+   },
+   "source_published_at": "2026-12-06T15:27:05+00:00",
+   "status": "published",
+   "title": "Escola de Artes do Caprichoso apresenta resultados de formação artística",
+   "updated_at": "2026-12-06T15:30:22+00:00",
+   "url": "https://marioadolfo.com/escola-de-artes-do-caprichoso-apresenta-resultados-de-formacao-artistica/",
+   "url_hash": "163f45df9aa261eeeeaa4f12"
+  },
+  "guid:6b157f0731292b0008f07f5a": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Alunos de 7 a 17 anos participaram de apresentações de dança, violão e percussão no Convention Center",
+   "discovered_at": "2026-12-06T15:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b157f0731292b0008f07f5a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce84096a-afe2-4a6a-993b-b2b2499bc26d.jpg",
+   "key": "guid:6b157f0731292b0008f07f5a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-06T15:29:29+00:00",
+   "status": "pending",
+   "title": "Crianças e jovens do Garantido apresentam talentos em mostra cultural em Parintins",
+   "updated_at": "2026-12-06T15:30:19+00:00",
+   "url": "https://marioadolfo.com/criancas-e-jovens-do-garantido-apresentam-talentos-em-mostra-cultural-em-parintins/",
+   "url_hash": "6ea6200a6765cf2e8a0333ee"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-06T15:20:16+00:00",
+  "last_run_at": "2026-12-06T15:30:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-06T15:20:16+00:00"
+  "saved_at": "2026-12-06T15:30:22+00:00"
  },
  "schema": 1
 }
