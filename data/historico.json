@@ -44184,14 +44184,35 @@
    "updated_at": "2026-12-07T20:10:21+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-realiza-desassoreamento-de-igarapes-para-prevenir-alagamentos/",
    "url_hash": "6b71cd4d0dbc351f57ffcefd"
+  },
+  "guid:6b173c7d31292b0008f082bf": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Segundo a Coluna Cena Política, a juíza atua como subordinada em uma instituição de ensino administrada pela empresária",
+   "discovered_at": "2026-12-07T23:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b173c7d31292b0008f082bf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c377554f-0dd9-4e77-aff2-e331b30cbfb0.jpeg",
+   "key": "guid:6b173c7d31292b0008f082bf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T23:11:51+00:00",
+   "status": "pending",
+   "title": "‘Juíza de paz’ é suspeita de tentar fazer lobby no TJAM para beneficiar empresária",
+   "updated_at": "2026-12-07T23:20:18+00:00",
+   "url": "https://marioadolfo.com/juiza-de-paz-e-suspeita-de-tentar-fazer-lobby-no-tjam-para-beneficiar-empresaria/",
+   "url_hash": "627678338e63fdf4ecf566ce"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T23:10:15+00:00",
+  "last_run_at": "2026-12-07T23:20:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T23:10:15+00:00"
+  "saved_at": "2026-12-07T23:20:18+00:00"
  },
  "schema": 1
 }
