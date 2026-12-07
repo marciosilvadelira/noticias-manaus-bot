@@ -43530,14 +43530,45 @@
    "updated_at": "2026-12-07T11:50:22+00:00",
    "url": "https://marioadolfo.com/ifam-abre-60-vagas-em-formacao-em-ia-com-bolsas-de-ate-r-1-5-mil/",
    "url_hash": "c54665858a09947d1899f460"
+  },
+  "guid:6b160c8131292b0008f07fe0": {
+   "attempts": [
+    {
+     "at": "2026-12-07T12:10:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565496952267862",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Programa Reforma Casa Brasil já contabiliza 2.526 contratos no estado em um ano de funcionamento",
+   "discovered_at": "2026-12-07T12:10:15+00:00",
+   "fb_post_id": "107393769293726_1565496952267862",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b160c8131292b0008f07fe0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/348812fe-c361-44ed-bb81-f0a1d9911576.jpeg",
+   "key": "guid:6b160c8131292b0008f07fe0",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565496952267862"
+   },
+   "source_published_at": "2026-12-07T12:00:16+00:00",
+   "status": "published",
+   "title": "Amazonas soma R$ 55,3 milhões em financiamentos para reforma de moradias",
+   "updated_at": "2026-12-07T12:10:21+00:00",
+   "url": "https://marioadolfo.com/amazonas-soma-r-55-3-milhoes-em-financiamentos-para-reforma-de-moradias/",
+   "url_hash": "01625efce246deb1f10edd5c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T12:00:24+00:00",
+  "last_run_at": "2026-12-07T12:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T12:00:25+00:00"
+  "saved_at": "2026-12-07T12:10:21+00:00"
  },
  "schema": 1
 }
