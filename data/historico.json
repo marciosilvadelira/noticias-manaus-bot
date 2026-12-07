@@ -43716,14 +43716,45 @@
    "updated_at": "2026-12-07T13:50:21+00:00",
    "url": "https://marioadolfo.com/video-incendio-destroi-oficina-e-queima-sete-carros-na-praca-14-de-janeiro/",
    "url_hash": "4e7604b13d4d376b110ea0df"
+  },
+  "guid:6b16b8ff31292b0008f08079": {
+   "attempts": [
+    {
+     "at": "2026-12-07T14:00:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565601488924075",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Um carro de passeio e um veículo que transportava peixes colidiram, deixando duas vítimas fatais, na manhã desta segunda-feira",
+   "discovered_at": "2026-12-07T14:00:32+00:00",
+   "fb_post_id": "107393769293726_1565601488924075",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16b8ff31292b0008f08079",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7e775121-77fe-49fe-9300-3818677f81ed.jpg",
+   "key": "guid:6b16b8ff31292b0008f08079",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565601488924075"
+   },
+   "source_published_at": "2026-12-07T13:54:01+00:00",
+   "status": "published",
+   "title": "Vídeo: duas pessoas morrem em acidente grave na BR-319",
+   "updated_at": "2026-12-07T14:00:37+00:00",
+   "url": "https://marioadolfo.com/video-duas-pessoas-morrem-em-acidente-grave-na-br-319/",
+   "url_hash": "064f0495e7c7ebe77183142d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T13:52:32+00:00",
+  "last_run_at": "2026-12-07T14:00:31+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T13:52:33+00:00"
+  "saved_at": "2026-12-07T14:00:37+00:00"
  },
  "schema": 1
 }
