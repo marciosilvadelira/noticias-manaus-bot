@@ -43561,14 +43561,107 @@
    "updated_at": "2026-12-07T12:10:21+00:00",
    "url": "https://marioadolfo.com/amazonas-soma-r-55-3-milhoes-em-financiamentos-para-reforma-de-moradias/",
    "url_hash": "01625efce246deb1f10edd5c"
+  },
+  "guid:6b16af2431292b0008f07ffe": {
+   "attempts": [
+    {
+     "at": "2026-12-07T13:20:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565564112261146",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Inscrições seguem até 15 de janeiro de 2027",
+   "discovered_at": "2026-12-07T13:20:23+00:00",
+   "fb_post_id": "107393769293726_1565564112261146",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16af2431292b0008f07ffe",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/003ed78c-8e57-40af-b74d-b766f7b1075d.jpeg",
+   "key": "guid:6b16af2431292b0008f07ffe",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565564112261146"
+   },
+   "source_published_at": "2026-12-07T13:07:46+00:00",
+   "status": "published",
+   "title": "Instituto abre vagas para formação gratuita em empreendedorismo feminino",
+   "updated_at": "2026-12-07T13:20:33+00:00",
+   "url": "https://marioadolfo.com/instituto-abre-vagas-para-formacao-gratuita-em-empreendedorismo-feminino/",
+   "url_hash": "beac83a7f5bb8bce105697ac"
+  },
+  "guid:6b16afd731292b0008f08019": {
+   "attempts": [
+    {
+     "at": "2026-12-07T13:20:58+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565564628927761",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Com atuação e dramaturgia de Sahel Oliveira, solo do Grupo Fome será apresentado às 20h, como parte da programação do Festival Criativa Hub",
+   "discovered_at": "2026-12-07T13:20:23+00:00",
+   "fb_post_id": "107393769293726_1565564628927761",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16afd731292b0008f08019",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b8644b45-e7e4-44ab-ade0-798d22ca7191.webp",
+   "key": "guid:6b16afd731292b0008f08019",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565564628927761"
+   },
+   "source_published_at": "2026-12-07T13:12:51+00:00",
+   "status": "published",
+   "title": "Espetáculo ‘Terra de Sal’ tem apresentação gratuita no Teatro Gebes Medeiros",
+   "updated_at": "2026-12-07T13:20:58+00:00",
+   "url": "https://marioadolfo.com/espetaculo-terra-de-sal-tem-apresentacao-gratuita-no-teatro-gebes-medeiros/",
+   "url_hash": "c6e1908645d4d37f88c5f650"
+  },
+  "guid:6b16b11431292b0008f08031": {
+   "attempts": [
+    {
+     "at": "2026-12-07T13:21:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565565072261050",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Ambos têm como princípio ativo a semaglutida",
+   "discovered_at": "2026-12-07T13:20:23+00:00",
+   "fb_post_id": "107393769293726_1565565072261050",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16b11431292b0008f08031",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d558d41c-22b8-4ca1-970b-c85ee4cee621.webp",
+   "key": "guid:6b16b11431292b0008f08031",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565565072261050"
+   },
+   "source_published_at": "2026-12-07T13:17:03+00:00",
+   "status": "published",
+   "title": "Anvisa aprova duas novas canetas emagrecedoras",
+   "updated_at": "2026-12-07T13:21:21+00:00",
+   "url": "https://marioadolfo.com/anvisa-aprova-duas-novas-canetas-emagrecedoras-2/",
+   "url_hash": "fd00b1560b12900359d70a77"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T13:10:14+00:00",
+  "last_run_at": "2026-12-07T13:20:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T13:10:37+00:00"
+  "saved_at": "2026-12-07T13:21:21+00:00"
  },
  "schema": 1
 }
