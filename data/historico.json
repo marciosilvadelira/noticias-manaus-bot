@@ -43902,14 +43902,107 @@
    "updated_at": "2026-12-07T16:40:34+00:00",
    "url": "https://marioadolfo.com/serie-sabor-tradicao-valoriza-culinaria-e-saberes-ancestrais-dos-povos-indigenas-da-amazonia/",
    "url_hash": "29d6a2019647efd8f6160eae"
+  },
+  "guid:6b16e18631292b0008f08131": {
+   "attempts": [
+    {
+     "at": "2026-12-07T16:50:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565770858907138",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Conduzida pela artista Talita Queiroz, atividade reúne fotografia, colagem e escrita na Ponta Negra, com inscrições a R$ 25 e material incluso",
+   "discovered_at": "2026-12-07T16:50:18+00:00",
+   "fb_post_id": "107393769293726_1565770858907138",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16e18631292b0008f08131",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9410c70c-1c65-45e0-aeb9-6760f813cebe.jpeg",
+   "key": "guid:6b16e18631292b0008f08131",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565770858907138"
+   },
+   "source_published_at": "2026-12-07T16:43:43+00:00",
+   "status": "published",
+   "title": "Oficina em Manaus transforma memórias do ano em cartões-postais de Natal",
+   "updated_at": "2026-12-07T16:50:28+00:00",
+   "url": "https://marioadolfo.com/oficina-em-manaus-transforma-memorias-do-ano-em-cartoes-postais-de-natal/",
+   "url_hash": "cde09dffcf6f2101ed8d1956"
+  },
+  "guid:6b16e27c31292b0008f08148": {
+   "attempts": [
+    {
+     "at": "2026-12-07T16:50:51+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565771198907104",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Ao todo, são 44 milhões de dívidas podem ser negociadas por até R$ 50",
+   "discovered_at": "2026-12-07T16:50:18+00:00",
+   "fb_post_id": "107393769293726_1565771198907104",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16e27c31292b0008f08148",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b6511fd9-e6dd-4d96-9ad9-2964fb342849.webp",
+   "key": "guid:6b16e27c31292b0008f08148",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565771198907104"
+   },
+   "source_published_at": "2026-12-07T16:47:26+00:00",
+   "status": "published",
+   "title": "Feirão Serasa Limpa Nome é prorrogado até 18 de dezembro para negociação de dívidas",
+   "updated_at": "2026-12-07T16:50:51+00:00",
+   "url": "https://marioadolfo.com/feirao-serasa-limpa-nome-e-prorrogado-ate-18-de-dezembro-para-negociacao-de-dividas/",
+   "url_hash": "db27ae94d68bd1e3c764b6ca"
+  },
+  "guid:6b16e35131292b0008f08165": {
+   "attempts": [
+    {
+     "at": "2026-12-07T16:51:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565771568907067",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Montagem reuniu teatro, música e dança em duas sessões gratuitas e trouxe ao palco a história de Elphaba e Glinda",
+   "discovered_at": "2026-12-07T16:50:18+00:00",
+   "fb_post_id": "107393769293726_1565771568907067",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16e35131292b0008f08165",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ef1860ef-69bf-4efd-b2f2-6881e6698d13.jpeg",
+   "key": "guid:6b16e35131292b0008f08165",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565771568907067"
+   },
+   "source_published_at": "2026-12-07T16:49:49+00:00",
+   "status": "published",
+   "title": "Corpo de Dança LIGFM apresenta versão amazônica de ‘Wicked’ no Teatro Amazonas",
+   "updated_at": "2026-12-07T16:51:14+00:00",
+   "url": "https://marioadolfo.com/corpo-de-danca-ligfm-apresenta-versao-amazonica-de-wicked-no-teatro-amazonas/",
+   "url_hash": "837c321fdd03fb8d544eac46"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T16:40:25+00:00",
+  "last_run_at": "2026-12-07T16:50:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T16:40:34+00:00"
+  "saved_at": "2026-12-07T16:51:14+00:00"
  },
  "schema": 1
 }
