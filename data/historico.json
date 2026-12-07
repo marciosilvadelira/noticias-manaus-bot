@@ -43499,14 +43499,45 @@
    "updated_at": "2026-12-07T11:40:26+00:00",
    "url": "https://marioadolfo.com/saude-da-mulher-veja-os-locais-de-atendimento-das-unidades-moveis-em-manaus/",
    "url_hash": "b036bb038894b2ebce833176"
+  },
+  "guid:6b1609fc31292b0008f07fc1": {
+   "attempts": [
+    {
+     "at": "2026-12-07T11:50:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565478605603030",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Inscrições gratuitas começam nesta segunda-feira (7) e seguem até 20 de dezembro.",
+   "discovered_at": "2026-12-07T11:50:17+00:00",
+   "fb_post_id": "107393769293726_1565478605603030",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1609fc31292b0008f07fc1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fc0b22c6-efef-44c2-9af4-40cb4eac494f.jpg",
+   "key": "guid:6b1609fc31292b0008f07fc1",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565478605603030"
+   },
+   "source_published_at": "2026-12-07T11:45:48+00:00",
+   "status": "published",
+   "title": "IFAM abre 60 vagas em formação em IA com bolsas de até R$ 1,5 mil",
+   "updated_at": "2026-12-07T11:50:22+00:00",
+   "url": "https://marioadolfo.com/ifam-abre-60-vagas-em-formacao-em-ia-com-bolsas-de-ate-r-1-5-mil/",
+   "url_hash": "c54665858a09947d1899f460"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T11:40:15+00:00",
+  "last_run_at": "2026-12-07T11:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T11:40:26+00:00"
+  "saved_at": "2026-12-07T11:50:22+00:00"
  },
  "schema": 1
 }
