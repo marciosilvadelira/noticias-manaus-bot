@@ -44037,14 +44037,56 @@
    "updated_at": "2026-12-07T17:00:27+00:00",
    "url": "https://marioadolfo.com/ex-jogador-robinho-consegue-progressao-para-o-regime-semiaberto/",
    "url_hash": "a2ae9f905b91d4a83ffc7667"
+  },
+  "guid:6b17082f31292b0008f081b6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Tribunal entendeu que candidatura com registro indeferido, mas que participou efetivamente da campanha enquanto aguardava decisão definitiva, não configura fraude automática",
+   "discovered_at": "2026-12-07T19:34:41+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b17082f31292b0008f081b6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/763e1f0f-24c6-4675-aa5d-38e7a49734ad.jpeg",
+   "key": "guid:6b17082f31292b0008f081b6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T19:26:30+00:00",
+   "status": "pending",
+   "title": "TRE-AM mantém decisão que afasta fraude à cota de gênero em Itacoatiara",
+   "updated_at": "2026-12-07T19:34:41+00:00",
+   "url": "https://marioadolfo.com/tre-am-mantem-decisao-que-afasta-fraude-a-cota-de-genero-em-itacoatiara/",
+   "url_hash": "ccc2ba97b095f91c8fa2a682"
+  },
+  "guid:6b1708a931292b0008f081cb": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "ocalizada no arquipélago de Anavilhanas, no Rio Negro, a comunidade recebeu em novembro sistemas individuais de energia solar",
+   "discovered_at": "2026-12-07T19:34:41+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1708a931292b0008f081cb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c66187c3-4249-436b-8662-c17744347cce.jpeg",
+   "key": "guid:6b1708a931292b0008f081cb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T19:28:47+00:00",
+   "status": "pending",
+   "title": "Âmbar Energia leva energia solar 24 horas a comunidade ribeirinha de Novo Airão",
+   "updated_at": "2026-12-07T19:34:41+00:00",
+   "url": "https://marioadolfo.com/ambar-energia-leva-energia-solar-24-horas-a-comunidade-ribeirinha-de-novo-airao/",
+   "url_hash": "3d0631c26ba36a392ee46e1a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T19:10:16+00:00",
+  "last_run_at": "2026-12-07T19:34:40+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T19:10:35+00:00"
+  "saved_at": "2026-12-07T19:34:42+00:00"
  },
  "schema": 1
 }
