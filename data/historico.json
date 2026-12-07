@@ -44163,14 +44163,35 @@
    "updated_at": "2026-12-07T20:00:37+00:00",
    "url": "https://marioadolfo.com/mulher-e-encontrada-morta-em-area-de-mata-na-am-010/",
    "url_hash": "24fefa0bb569e6a1d660f252"
+  },
+  "guid:6b17115831292b0008f0829b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Renato Junior vistoriou o serviço de desassoreamento de igarapé na comunidade Santa Marta, no bairro Colônia Terra Nova",
+   "discovered_at": "2026-12-07T20:10:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b17115831292b0008f0829b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a3d0563d-d7fe-44fa-9189-c7a4409a273e.jpeg",
+   "key": "guid:6b17115831292b0008f0829b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T20:06:37+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus realiza desassoreamento de igarapés para prevenir alagamentos",
+   "updated_at": "2026-12-07T20:10:21+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-realiza-desassoreamento-de-igarapes-para-prevenir-alagamentos/",
+   "url_hash": "6b71cd4d0dbc351f57ffcefd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T20:00:35+00:00",
+  "last_run_at": "2026-12-07T20:10:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T20:00:37+00:00"
+  "saved_at": "2026-12-07T20:10:22+00:00"
  },
  "schema": 1
 }
