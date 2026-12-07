@@ -44121,14 +44121,56 @@
    "updated_at": "2026-12-07T19:50:16+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-mais-de-mil-localidades-indigenas-sem-posto-de-saude/",
    "url_hash": "348474e8dad487225f07485b"
+  },
+  "guid:6b170e9831292b0008f08252": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A mostra ficará aberta à visitação até o dia 14 de dezembro e integra a programação de lançamento das revistas científicas da Corte",
+   "discovered_at": "2026-12-07T20:00:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b170e9831292b0008f08252",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2923792c-465e-4748-8243-0b9ae3f22a07.jpeg",
+   "key": "guid:6b170e9831292b0008f08252",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T19:54:11+00:00",
+   "status": "pending",
+   "title": "TCE-AM terá exposição de obras do artista Nailson Novato no Museu do Tribunal",
+   "updated_at": "2026-12-07T20:00:37+00:00",
+   "url": "https://marioadolfo.com/tce-am-tera-exposicao-de-obras-do-artista-nailson-novato-no-museu-do-tribunal/",
+   "url_hash": "19511654597f222a9323969c"
+  },
+  "guid:6b170ff431292b0008f08283": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Corpo foi localizado por moradores perto do Beco do Cacuta, no quilômetro 37 da rodovia",
+   "discovered_at": "2026-12-07T20:00:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b170ff431292b0008f08283",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60a95fb8-5151-49dc-84c8-7f92c0ce6389.png",
+   "key": "guid:6b170ff431292b0008f08283",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T19:00:00+00:00",
+   "status": "pending",
+   "title": "Mulher é encontrada morta em área de mata na AM-010",
+   "updated_at": "2026-12-07T20:00:37+00:00",
+   "url": "https://marioadolfo.com/mulher-e-encontrada-morta-em-area-de-mata-na-am-010/",
+   "url_hash": "24fefa0bb569e6a1d660f252"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T19:50:15+00:00",
+  "last_run_at": "2026-12-07T20:00:35+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T19:50:17+00:00"
+  "saved_at": "2026-12-07T20:00:37+00:00"
  },
  "schema": 1
 }
