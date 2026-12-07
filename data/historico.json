@@ -43995,14 +43995,56 @@
    "updated_at": "2026-12-07T16:51:14+00:00",
    "url": "https://marioadolfo.com/corpo-de-danca-ligfm-apresenta-versao-amazonica-de-wicked-no-teatro-amazonas/",
    "url_hash": "837c321fdd03fb8d544eac46"
+  },
+  "guid:6b16e3bd31292b0008f0817d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento será realizado na Arena Amadeu Teixeira, a partir das 15h, com finais das modalidades queimada e futsal",
+   "discovered_at": "2026-12-07T17:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16e3bd31292b0008f0817d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6ff6cc38-037c-4528-8921-025f226ee37a.jpeg",
+   "key": "guid:6b16e3bd31292b0008f0817d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T16:51:43+00:00",
+   "status": "pending",
+   "title": "Jogos dos Servidores Públicos do AM encerram nesta terça com finais e cerimônia de premiação",
+   "updated_at": "2026-12-07T17:00:27+00:00",
+   "url": "https://marioadolfo.com/jogos-dos-servidores-publicos-do-am-encerram-nesta-terca-com-finais-e-cerimonia-de-premiacao/",
+   "url_hash": "43dfda6933a4ff9985f2b793"
+  },
+  "guid:6b16e4ae31292b0008f08198": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "A medida só entra em vigor caso o detento mantenha o “bom comportamento”",
+   "discovered_at": "2026-12-07T17:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16e4ae31292b0008f08198",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/55cdc561-d63c-4529-9294-1a0899f4a646.png",
+   "key": "guid:6b16e4ae31292b0008f08198",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-07T16:57:18+00:00",
+   "status": "pending",
+   "title": "Ex-jogador Robinho consegue progressão para o regime semiaberto",
+   "updated_at": "2026-12-07T17:00:27+00:00",
+   "url": "https://marioadolfo.com/ex-jogador-robinho-consegue-progressao-para-o-regime-semiaberto/",
+   "url_hash": "a2ae9f905b91d4a83ffc7667"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T16:50:14+00:00",
+  "last_run_at": "2026-12-07T17:00:26+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T16:51:14+00:00"
+  "saved_at": "2026-12-07T17:00:27+00:00"
  },
  "schema": 1
 }
