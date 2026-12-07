@@ -43747,14 +43747,107 @@
    "updated_at": "2026-12-07T14:00:37+00:00",
    "url": "https://marioadolfo.com/video-duas-pessoas-morrem-em-acidente-grave-na-br-319/",
    "url_hash": "064f0495e7c7ebe77183142d"
+  },
+  "guid:6b16baab31292b0008f080a7": {
+   "attempts": [
+    {
+     "at": "2026-12-07T14:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565612545589636",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Dois homens ficaram feridos após a colisão. Polícia apura suspeita de que o pedestre estaria envolvido em um assalto ocorrido nas proximidades",
+   "discovered_at": "2026-12-07T14:10:19+00:00",
+   "fb_post_id": "107393769293726_1565612545589636",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16baab31292b0008f080a7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b56b9c7d-c0f1-418b-8c10-2cd1aca2f622.jpg",
+   "key": "guid:6b16baab31292b0008f080a7",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565612545589636"
+   },
+   "source_published_at": "2026-12-07T14:02:23+00:00",
+   "status": "published",
+   "title": "Suspeito de assalto é atropelado por motociclista na zona Oeste de Manaus",
+   "updated_at": "2026-12-07T14:10:23+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-assalto-e-atropelado-por-motociclista-na-zona-oeste-de-manaus/",
+   "url_hash": "c0497801b0859c048a6b39e7"
+  },
+  "guid:6b16bc7431292b0008f080d1": {
+   "attempts": [
+    {
+     "at": "2026-12-07T14:10:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565613088922915",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Plenário virtual do TSE aprova por unanimidade e sem ressalvas",
+   "discovered_at": "2026-12-07T14:10:19+00:00",
+   "fb_post_id": "107393769293726_1565613088922915",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16bc7431292b0008f080d1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2c5c894e-0a84-4d86-a735-062e0e34d1e5.jpg",
+   "key": "guid:6b16bc7431292b0008f080d1",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565613088922915"
+   },
+   "source_published_at": "2026-12-07T14:03:57+00:00",
+   "status": "published",
+   "title": "TSE aprova contas de Lula e Alckmin; diplomação será na quinta-feira (10)",
+   "updated_at": "2026-12-07T14:10:47+00:00",
+   "url": "https://marioadolfo.com/tse-aprova-contas-de-lula-e-alckmin-diplomacao-sera-na-quinta-feira-10/",
+   "url_hash": "f2f76ca10178472af8498d71"
+  },
+  "guid:6b16bd2831292b0008f080e7": {
+   "attempts": [
+    {
+     "at": "2026-12-07T14:11:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565613768922847",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Prefeitura de Manaus alertou para riscos de afogamento e a proibição para o banho no local",
+   "discovered_at": "2026-12-07T14:10:19+00:00",
+   "fb_post_id": "107393769293726_1565613768922847",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16bd2831292b0008f080e7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7256100-6bd2-4ca5-a66a-da9beafa0a41.jpg",
+   "key": "guid:6b16bd2831292b0008f080e7",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565613768922847"
+   },
+   "source_published_at": "2026-12-07T14:08:59+00:00",
+   "status": "published",
+   "title": "Vídeo: Rio Negro ultrapassa 2 metros de profundidade próximo à margem da Ponta Negra",
+   "updated_at": "2026-12-07T14:11:10+00:00",
+   "url": "https://marioadolfo.com/video-rio-negro-ultrapassa-2-metros-de-profundidade-proximo-a-margem-da-ponta-negra/",
+   "url_hash": "0c5f5de5eb5af487dd7e9e3e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T14:00:31+00:00",
+  "last_run_at": "2026-12-07T14:10:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T14:00:37+00:00"
+  "saved_at": "2026-12-07T14:11:10+00:00"
  },
  "schema": 1
 }
