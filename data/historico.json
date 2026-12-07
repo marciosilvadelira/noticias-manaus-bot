@@ -43871,14 +43871,45 @@
    "updated_at": "2026-12-07T14:20:21+00:00",
    "url": "https://marioadolfo.com/coral-comunitario-do-claudio-santoro-estreia-no-teatro-gebes-medeiros-com-repertorio-natalino/",
    "url_hash": "9474ead33c9630f92913ab34"
+  },
+  "guid:6b16de0a31292b0008f0811b": {
+   "attempts": [
+    {
+     "at": "2026-12-07T16:40:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565760532241504",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "A produção audiovisual revela receitas tradicionais, artesanato, histórias e conhecimentos transmitidos entre gerações do Alto Rio Negro",
+   "discovered_at": "2026-12-07T16:40:29+00:00",
+   "fb_post_id": "107393769293726_1565760532241504",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16de0a31292b0008f0811b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6da1a9d6-8069-48df-acd6-e34d14d04be7.png",
+   "key": "guid:6b16de0a31292b0008f0811b",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565760532241504"
+   },
+   "source_published_at": "2026-12-07T16:39:20+00:00",
+   "status": "published",
+   "title": "Série “Sabor & Tradição” valoriza culinária e saberes ancestrais dos povos indígenas da Amazônia",
+   "updated_at": "2026-12-07T16:40:34+00:00",
+   "url": "https://marioadolfo.com/serie-sabor-tradicao-valoriza-culinaria-e-saberes-ancestrais-dos-povos-indigenas-da-amazonia/",
+   "url_hash": "29d6a2019647efd8f6160eae"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T16:30:21+00:00",
+  "last_run_at": "2026-12-07T16:40:25+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T16:30:31+00:00"
+  "saved_at": "2026-12-07T16:40:34+00:00"
  },
  "schema": 1
 }
