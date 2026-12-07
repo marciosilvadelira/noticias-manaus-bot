@@ -43377,11 +43377,19 @@
    "url_hash": "163f45df9aa261eeeeaa4f12"
   },
   "guid:6b157f0731292b0008f07f5a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-07T04:00:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565105512307006",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Alunos de 7 a 17 anos participaram de apresentações de dança, violão e percussão no Convention Center",
    "discovered_at": "2026-12-06T15:30:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1565105512307006",
    "formats": [
     "link"
    ],
@@ -43389,20 +43397,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce84096a-afe2-4a6a-993b-b2b2499bc26d.jpg",
    "key": "guid:6b157f0731292b0008f07f5a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1565105512307006"
+   },
    "source_published_at": "2026-12-06T15:29:29+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Crianças e jovens do Garantido apresentam talentos em mostra cultural em Parintins",
-   "updated_at": "2026-12-06T15:30:19+00:00",
+   "updated_at": "2026-12-07T04:00:36+00:00",
    "url": "https://marioadolfo.com/criancas-e-jovens-do-garantido-apresentam-talentos-em-mostra-cultural-em-parintins/",
    "url_hash": "6ea6200a6765cf2e8a0333ee"
   },
   "guid:6b158b2731292b0008f07f71": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-07T04:01:04+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565105922306965",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Neste domingo, cerca de 200 toneladas de lixo foram encaminhados ao aterro sanitário municipal",
    "discovered_at": "2026-12-06T16:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1565105922306965",
    "formats": [
     "link"
    ],
@@ -43410,20 +43428,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aa7cadd1-cb33-4996-99bf-03b542eb3120.jpg",
    "key": "guid:6b158b2731292b0008f07f71",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1565105922306965"
+   },
    "source_published_at": "2026-12-06T16:24:40+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura retira mais de 3,5 mil toneladas de resíduos da orla do rio Negro e dos igarapés em 2026",
-   "updated_at": "2026-12-06T16:30:22+00:00",
+   "updated_at": "2026-12-07T04:01:04+00:00",
    "url": "https://marioadolfo.com/prefeitura-retira-mais-de-3-5-mil-toneladas-de-residuos-da-orla-do-rio-negro-e-dos-igarapes-em-2026/",
    "url_hash": "cf4c9ec5089b104d79f0a59e"
   },
   "guid:6b15ab6031292b0008f07f93": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-07T04:01:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565106342306923",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "De acordo com ele, até a posse, estará com time de ministros completo",
    "discovered_at": "2026-12-06T18:40:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1565106342306923",
    "formats": [
     "link"
    ],
@@ -43431,11 +43459,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b49a9250-5328-4851-a08a-3f6f005b4c48.jpg",
    "key": "guid:6b15ab6031292b0008f07f93",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1565106342306923"
+   },
    "source_published_at": "2026-12-06T18:38:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
-   "updated_at": "2026-12-06T18:40:15+00:00",
+   "updated_at": "2026-12-07T04:01:41+00:00",
    "url": "https://marioadolfo.com/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato/",
    "url_hash": "eda9f2d1145331655ecd0b89"
   }
@@ -43443,9 +43473,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T03:50:14+00:00",
+  "last_run_at": "2026-12-07T04:00:29+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T03:50:19+00:00"
+  "saved_at": "2026-12-07T04:01:41+00:00"
  },
  "schema": 1
 }
