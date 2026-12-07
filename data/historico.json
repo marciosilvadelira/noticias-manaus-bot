@@ -43685,14 +43685,45 @@
    "updated_at": "2026-12-07T13:40:23+00:00",
    "url": "https://marioadolfo.com/industria-precisara-qualificar-20-3-milhoes-de-trabalhadores-ate-2030/",
    "url_hash": "81d0e2ad70669e2605fcb9e5"
+  },
+  "guid:6b16b7a031292b0008f08059": {
+   "attempts": [
+    {
+     "at": "2026-12-07T13:50:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565592105591680",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "O imóvel funcionava como oficina especializada em pintura, lanternagem e estofamento de veículos",
+   "discovered_at": "2026-12-07T13:50:17+00:00",
+   "fb_post_id": "107393769293726_1565592105591680",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b16b7a031292b0008f08059",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6201f497-ba03-4d9e-a1a1-9f8770c5ed5c.jpg",
+   "key": "guid:6b16b7a031292b0008f08059",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565592105591680"
+   },
+   "source_published_at": "2026-12-07T13:46:32+00:00",
+   "status": "published",
+   "title": "Vídeo: incêndio destrói oficina e queima sete carros na Praça 14 de Janeiro",
+   "updated_at": "2026-12-07T13:50:21+00:00",
+   "url": "https://marioadolfo.com/video-incendio-destroi-oficina-e-queima-sete-carros-na-praca-14-de-janeiro/",
+   "url_hash": "4e7604b13d4d376b110ea0df"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T13:40:15+00:00",
+  "last_run_at": "2026-12-07T13:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T13:40:23+00:00"
+  "saved_at": "2026-12-07T13:50:21+00:00"
  },
  "schema": 1
 }
