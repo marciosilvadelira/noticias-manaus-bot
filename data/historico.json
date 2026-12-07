@@ -43468,14 +43468,45 @@
    "updated_at": "2026-12-07T04:01:41+00:00",
    "url": "https://marioadolfo.com/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato/",
    "url_hash": "eda9f2d1145331655ecd0b89"
+  },
+  "guid:6b1607a831292b0008f07fa8": {
+   "attempts": [
+    {
+     "at": "2026-12-07T11:40:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1565469895603901",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Estruturas percorrem diferentes bairros da capital durante o mês de dezembro",
+   "discovered_at": "2026-12-07T11:40:15+00:00",
+   "fb_post_id": "107393769293726_1565469895603901",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1607a831292b0008f07fa8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/89dea662-112f-4e4c-9079-025d20acb57d.jpg",
+   "key": "guid:6b1607a831292b0008f07fa8",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1565469895603901"
+   },
+   "source_published_at": "2026-12-07T11:30:28+00:00",
+   "status": "published",
+   "title": "Saúde da mulher: veja os locais de atendimento das unidades móveis em Manaus",
+   "updated_at": "2026-12-07T11:40:26+00:00",
+   "url": "https://marioadolfo.com/saude-da-mulher-veja-os-locais-de-atendimento-das-unidades-moveis-em-manaus/",
+   "url_hash": "b036bb038894b2ebce833176"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-07T11:30:18+00:00",
+  "last_run_at": "2026-12-07T11:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-07T11:30:21+00:00"
+  "saved_at": "2026-12-07T11:40:26+00:00"
  },
  "schema": 1
 }
