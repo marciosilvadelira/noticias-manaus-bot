@@ -44584,14 +44584,45 @@
    "updated_at": "2026-12-08T17:30:24+00:00",
    "url": "https://marioadolfo.com/novos-radares-e-detectores-comecam-a-funcionar-em-manaus-veja-os-locais/",
    "url_hash": "cc23c58845b74e51da291bb8"
+  },
+  "guid:6b18576d31292b0008f083c2": {
+   "attempts": [
+    {
+     "at": "2026-12-08T19:21:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567098635441027",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Relatado por Eduardo Braga, projeto autoriza operação com o BIRD para reestruturação de dívidas estaduais",
+   "discovered_at": "2026-12-08T19:20:53+00:00",
+   "fb_post_id": "107393769293726_1567098635441027",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b18576d31292b0008f083c2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a1dc78b4-96ba-401d-a563-de9fc9af2249.jpeg",
+   "key": "guid:6b18576d31292b0008f083c2",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567098635441027"
+   },
+   "source_published_at": "2026-12-08T19:17:19+00:00",
+   "status": "published",
+   "title": "Comissão do Senado aprova empréstimo de US$ 585 milhões ao Amazonas",
+   "updated_at": "2026-12-08T19:21:09+00:00",
+   "url": "https://marioadolfo.com/comissao-do-senado-aprova-emprestimo-de-us-585-milhoes-ao-amazonas/",
+   "url_hash": "53685889158a937cad4a990c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T19:10:24+00:00",
+  "last_run_at": "2026-12-08T19:20:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T19:10:25+00:00"
+  "saved_at": "2026-12-08T19:21:09+00:00"
  },
  "schema": 1
 }
