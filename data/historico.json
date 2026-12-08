@@ -44553,14 +44553,45 @@
    "updated_at": "2026-12-08T17:20:37+00:00",
    "url": "https://marioadolfo.com/dito-feito-o-amo-do-boi-diz-adeus-e-vai-embora/",
    "url_hash": "d0cadcfe109125098d4eef1b"
+  },
+  "guid:6b183bed31292b0008f083a3": {
+   "attempts": [
+    {
+     "at": "2026-12-08T17:30:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567001045450786",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Equipamentos começam a operar nesta terça-feira e vão fiscalizar velocidade, avanço de sinal vermelho, circulação de veículos de grande porte e limite de altura",
+   "discovered_at": "2026-12-08T17:30:19+00:00",
+   "fb_post_id": "107393769293726_1567001045450786",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b183bed31292b0008f083a3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d18d2b62-4567-43ce-95b7-8ff86f26315c.jpeg",
+   "key": "guid:6b183bed31292b0008f083a3",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567001045450786"
+   },
+   "source_published_at": "2026-12-08T17:21:32+00:00",
+   "status": "published",
+   "title": "Novos radares e detectores começam a funcionar em Manaus; veja os locais",
+   "updated_at": "2026-12-08T17:30:24+00:00",
+   "url": "https://marioadolfo.com/novos-radares-e-detectores-comecam-a-funcionar-em-manaus-veja-os-locais/",
+   "url_hash": "cc23c58845b74e51da291bb8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T17:20:15+00:00",
+  "last_run_at": "2026-12-08T17:30:19+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T17:20:37+00:00"
+  "saved_at": "2026-12-08T17:30:24+00:00"
  },
  "schema": 1
 }
