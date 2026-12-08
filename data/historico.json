@@ -44522,14 +44522,45 @@
    "updated_at": "2026-12-08T15:10:52+00:00",
    "url": "https://marioadolfo.com/video-pm-e-baleado-durante-abordagem-a-suspeitos-no-viver-melhor-3/",
    "url_hash": "5c0d64b434745961249a23b3"
+  },
+  "guid:6b18397331292b0008f0836f": {
+   "attempts": [
+    {
+     "at": "2026-12-08T17:20:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566992658784958",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Dito & Feito",
+   "description": "João Paulo anuncia saída do Garantido e  revela que a questão “nunca foi dinheiro”",
+   "discovered_at": "2026-12-08T17:20:23+00:00",
+   "fb_post_id": "107393769293726_1566992658784958",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b18397331292b0008f0836f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ec23a02-d624-4114-8b1e-ae6754e90418.webp",
+   "key": "guid:6b18397331292b0008f0836f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566992658784958"
+   },
+   "source_published_at": "2026-12-08T17:17:13+00:00",
+   "status": "published",
+   "title": "Dito & Feito: O AMO DO BOI DIZ ADEUS E VAI EMBORA",
+   "updated_at": "2026-12-08T17:20:37+00:00",
+   "url": "https://marioadolfo.com/dito-feito-o-amo-do-boi-diz-adeus-e-vai-embora/",
+   "url_hash": "d0cadcfe109125098d4eef1b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T17:10:16+00:00",
+  "last_run_at": "2026-12-08T17:20:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T17:10:17+00:00"
+  "saved_at": "2026-12-08T17:20:37+00:00"
  },
  "schema": 1
 }
