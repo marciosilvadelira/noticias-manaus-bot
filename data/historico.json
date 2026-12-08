@@ -43997,11 +43997,19 @@
    "url_hash": "837c321fdd03fb8d544eac46"
   },
   "guid:6b16e3bd31292b0008f0817d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566308465520044",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Evento será realizado na Arena Amadeu Teixeira, a partir das 15h, com finais das modalidades queimada e futsal",
    "discovered_at": "2026-12-07T17:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566308465520044",
    "formats": [
     "link"
    ],
@@ -44009,20 +44017,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6ff6cc38-037c-4528-8921-025f226ee37a.jpeg",
    "key": "guid:6b16e3bd31292b0008f0817d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566308465520044"
+   },
    "source_published_at": "2026-12-07T16:51:43+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Jogos dos Servidores Públicos do AM encerram nesta terça com finais e cerimônia de premiação",
-   "updated_at": "2026-12-07T17:00:27+00:00",
+   "updated_at": "2026-12-08T04:00:29+00:00",
    "url": "https://marioadolfo.com/jogos-dos-servidores-publicos-do-am-encerram-nesta-terca-com-finais-e-cerimonia-de-premiacao/",
    "url_hash": "43dfda6933a4ff9985f2b793"
   },
   "guid:6b16e4ae31292b0008f08198": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:00:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566308802186677",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "A medida só entra em vigor caso o detento mantenha o “bom comportamento”",
    "discovered_at": "2026-12-07T17:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566308802186677",
    "formats": [
     "link"
    ],
@@ -44030,20 +44048,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/55cdc561-d63c-4529-9294-1a0899f4a646.png",
    "key": "guid:6b16e4ae31292b0008f08198",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566308802186677"
+   },
    "source_published_at": "2026-12-07T16:57:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ex-jogador Robinho consegue progressão para o regime semiaberto",
-   "updated_at": "2026-12-07T17:00:27+00:00",
+   "updated_at": "2026-12-08T04:00:54+00:00",
    "url": "https://marioadolfo.com/ex-jogador-robinho-consegue-progressao-para-o-regime-semiaberto/",
    "url_hash": "a2ae9f905b91d4a83ffc7667"
   },
   "guid:6b17082f31292b0008f081b6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:01:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566309502186607",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Tribunal entendeu que candidatura com registro indeferido, mas que participou efetivamente da campanha enquanto aguardava decisão definitiva, não configura fraude automática",
    "discovered_at": "2026-12-07T19:34:41+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566309502186607",
    "formats": [
     "link"
    ],
@@ -44051,20 +44079,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/763e1f0f-24c6-4675-aa5d-38e7a49734ad.jpeg",
    "key": "guid:6b17082f31292b0008f081b6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566309502186607"
+   },
    "source_published_at": "2026-12-07T19:26:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TRE-AM mantém decisão que afasta fraude à cota de gênero em Itacoatiara",
-   "updated_at": "2026-12-07T19:34:41+00:00",
+   "updated_at": "2026-12-08T04:01:44+00:00",
    "url": "https://marioadolfo.com/tre-am-mantem-decisao-que-afasta-fraude-a-cota-de-genero-em-itacoatiara/",
    "url_hash": "ccc2ba97b095f91c8fa2a682"
   },
   "guid:6b1708a931292b0008f081cb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:02:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566309932186564",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "ocalizada no arquipélago de Anavilhanas, no Rio Negro, a comunidade recebeu em novembro sistemas individuais de energia solar",
    "discovered_at": "2026-12-07T19:34:41+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566309932186564",
    "formats": [
     "link"
    ],
@@ -44072,11 +44110,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c66187c3-4249-436b-8662-c17744347cce.jpeg",
    "key": "guid:6b1708a931292b0008f081cb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566309932186564"
+   },
    "source_published_at": "2026-12-07T19:28:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Âmbar Energia leva energia solar 24 horas a comunidade ribeirinha de Novo Airão",
-   "updated_at": "2026-12-07T19:34:41+00:00",
+   "updated_at": "2026-12-08T04:02:08+00:00",
    "url": "https://marioadolfo.com/ambar-energia-leva-energia-solar-24-horas-a-comunidade-ribeirinha-de-novo-airao/",
    "url_hash": "3d0631c26ba36a392ee46e1a"
   },
@@ -44144,11 +44184,19 @@
    "url_hash": "19511654597f222a9323969c"
   },
   "guid:6b170ff431292b0008f08283": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:01:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566309092186648",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Corpo foi localizado por moradores perto do Beco do Cacuta, no quilômetro 37 da rodovia",
    "discovered_at": "2026-12-07T20:00:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566309092186648",
    "formats": [
     "link"
    ],
@@ -44156,11 +44204,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60a95fb8-5151-49dc-84c8-7f92c0ce6389.png",
    "key": "guid:6b170ff431292b0008f08283",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566309092186648"
+   },
    "source_published_at": "2026-12-07T19:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mulher é encontrada morta em área de mata na AM-010",
-   "updated_at": "2026-12-07T20:00:37+00:00",
+   "updated_at": "2026-12-08T04:01:19+00:00",
    "url": "https://marioadolfo.com/mulher-e-encontrada-morta-em-area-de-mata-na-am-010/",
    "url_hash": "24fefa0bb569e6a1d660f252"
   },
@@ -44231,9 +44281,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T03:50:23+00:00",
+  "last_run_at": "2026-12-08T04:00:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T03:50:24+00:00"
+  "saved_at": "2026-12-08T04:02:08+00:00"
  },
  "schema": 1
 }
