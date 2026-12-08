@@ -44244,6 +44244,37 @@
    "url": "https://marioadolfo.com/tce-am-tera-exposicao-de-obras-do-artista-nailson-novato-no-museu-do-tribunal/",
    "url_hash": "19511654597f222a9323969c"
   },
+  "guid:6b170f1e31292b0008f08269": {
+   "attempts": [
+    {
+     "at": "2026-12-08T12:00:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566684402149117",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Durante a apreciação, os membros da Corte analisarão as contas anuais da gestão do ex-governador Wilson Lima",
+   "discovered_at": "2026-12-08T12:00:24+00:00",
+   "fb_post_id": "107393769293726_1566684402149117",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b170f1e31292b0008f08269",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64d83842-60db-42e9-b082-d579a29ea9f2.jpeg",
+   "key": "guid:6b170f1e31292b0008f08269",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566684402149117"
+   },
+   "source_published_at": "2026-12-08T12:00:01+00:00",
+   "status": "published",
+   "title": "TCE-AM analisa contas de 2025 do Governo do Amazonas nesta quarta-feira (9)",
+   "updated_at": "2026-12-08T12:00:32+00:00",
+   "url": "https://marioadolfo.com/tce-am-analisa-contas-de-2025-do-governo-do-amazonas-nesta-quarta-feira-9/",
+   "url_hash": "e51cd3e86c9b4e56a41748a6"
+  },
   "guid:6b170ff431292b0008f08283": {
    "attempts": [
     {
@@ -44372,9 +44403,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T11:50:15+00:00",
+  "last_run_at": "2026-12-08T12:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T11:50:22+00:00"
+  "saved_at": "2026-12-08T12:00:32+00:00"
  },
  "schema": 1
 }
