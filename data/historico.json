@@ -44368,6 +44368,37 @@
    "url": "https://marioadolfo.com/juiza-de-paz-e-suspeita-de-tentar-fazer-lobby-no-tjam-para-beneficiar-empresaria/",
    "url_hash": "627678338e63fdf4ecf566ce"
   },
+  "guid:6b173daa31292b0008f082d6": {
+   "attempts": [
+    {
+     "at": "2026-12-08T12:10:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566693532148204",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Entre as mulheres, percentual sobe para 72%",
+   "discovered_at": "2026-12-08T12:10:16+00:00",
+   "fb_post_id": "107393769293726_1566693532148204",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b173daa31292b0008f082d6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d76f0c4d-343a-4db7-beac-e44e8b9d3bb7.webp",
+   "key": "guid:6b173daa31292b0008f082d6",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566693532148204"
+   },
+   "source_published_at": "2026-12-08T12:00:54+00:00",
+   "status": "published",
+   "title": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+   "updated_at": "2026-12-08T12:10:47+00:00",
+   "url": "https://marioadolfo.com/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa/",
+   "url_hash": "9a347727092dddc7ad189e7c"
+  },
   "guid:6b17627b31292b0008f082ee": {
    "attempts": [
     {
@@ -44398,14 +44429,45 @@
    "updated_at": "2026-12-08T04:20:19+00:00",
    "url": "https://marioadolfo.com/detran-am-amplia-acessibilidade-no-atendimento-a-pessoas-surdas/",
    "url_hash": "c578be512166e54291fae0c1"
+  },
+  "guid:6b1773b231292b0008f0830b": {
+   "attempts": [
+    {
+     "at": "2026-12-08T12:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566693175481573",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Consumidores podem aproveitar o atendimento presencial gratuito e os descontos que podem chegar a 99%",
+   "discovered_at": "2026-12-08T12:10:16+00:00",
+   "fb_post_id": "107393769293726_1566693175481573",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1773b231292b0008f0830b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14badf09-bd94-4a6e-a24d-dfeafaae9e0c.webp",
+   "key": "guid:6b1773b231292b0008f0830b",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566693175481573"
+   },
+   "source_published_at": "2026-12-08T12:00:49+00:00",
+   "status": "published",
+   "title": "Feirão Serasa Limpa Nome é prorrogado até 18 de dezembro nas agências dos Correios",
+   "updated_at": "2026-12-08T12:10:22+00:00",
+   "url": "https://marioadolfo.com/feirao-serasa-limpa-nome-e-prorrogado-ate-18-de-dezembro-nas-agencias-dos-correios/",
+   "url_hash": "1ac7226f0100fae41a443ee6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T12:00:24+00:00",
+  "last_run_at": "2026-12-08T12:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T12:00:32+00:00"
+  "saved_at": "2026-12-08T12:10:47+00:00"
  },
  "schema": 1
 }
