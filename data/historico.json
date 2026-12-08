@@ -44182,6 +44182,37 @@
    "url": "https://marioadolfo.com/amazonas-tem-mais-de-mil-localidades-indigenas-sem-posto-de-saude/",
    "url_hash": "348474e8dad487225f07485b"
   },
+  "guid:6b170de231292b0008f08233": {
+   "attempts": [
+    {
+     "at": "2026-12-08T11:50:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566675498816674",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Na terça-feira (08/12), não haverá atendimento em razão do feriado de Nossa Senhora da Conceição",
+   "discovered_at": "2026-12-08T11:50:16+00:00",
+   "fb_post_id": "107393769293726_1566675498816674",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b170de231292b0008f08233",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/003f8c43-5d38-414a-b554-e5283390b430.jpeg",
+   "key": "guid:6b170de231292b0008f08233",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566675498816674"
+   },
+   "source_published_at": "2026-12-08T11:40:18+00:00",
+   "status": "published",
+   "title": "Atendimento móvel da Âmbar chega a oito bairros de Manaus nesta  semana",
+   "updated_at": "2026-12-08T11:50:22+00:00",
+   "url": "https://marioadolfo.com/atendimento-movel-da-ambar-energia-chega-a-oito-bairros-de-manaus-ate-sexta/",
+   "url_hash": "c73ae7049aeb801e7dd3a0eb"
+  },
   "guid:6b170e9831292b0008f08252": {
    "attempts": [
     {
@@ -44341,9 +44372,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T11:40:14+00:00",
+  "last_run_at": "2026-12-08T11:50:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T11:40:16+00:00"
+  "saved_at": "2026-12-08T11:50:22+00:00"
  },
  "schema": 1
 }
