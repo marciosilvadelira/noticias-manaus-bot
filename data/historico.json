@@ -44460,14 +44460,76 @@
    "updated_at": "2026-12-08T12:10:22+00:00",
    "url": "https://marioadolfo.com/feirao-serasa-limpa-nome-e-prorrogado-ate-18-de-dezembro-nas-agencias-dos-correios/",
    "url_hash": "1ac7226f0100fae41a443ee6"
+  },
+  "guid:6b181b3631292b0008f0832d": {
+   "attempts": [
+    {
+     "at": "2026-12-08T15:10:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566860555464835",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Central no Fórum Eleitoral volta a funcionar das 8h às 14h, com serviços de emissão do primeiro título, transferência e atualização cadastral",
+   "discovered_at": "2026-12-08T15:10:22+00:00",
+   "fb_post_id": "107393769293726_1566860555464835",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b181b3631292b0008f0832d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/46830903-4bbd-463c-b8b6-12d5063d7b7d.jpg",
+   "key": "guid:6b181b3631292b0008f0832d",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566860555464835"
+   },
+   "source_published_at": "2026-12-08T15:00:45+00:00",
+   "status": "published",
+   "title": "TRE-AM retoma atendimento presencial ao eleitor nesta quarta-feira em Manaus",
+   "updated_at": "2026-12-08T15:10:28+00:00",
+   "url": "https://marioadolfo.com/tre-am-retoma-atendimento-presencial-ao-eleitor-nesta-quarta-feira-em-manaus/",
+   "url_hash": "fe382ceb1b85a52fe1994871"
+  },
+  "guid:6b181bdf31292b0008f08342": {
+   "attempts": [
+    {
+     "at": "2026-12-08T15:10:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566860898798134",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Militar foi socorrido pelos colegas e levado ao Hospital e Pronto-Socorro Dr. Platão Araújo",
+   "discovered_at": "2026-12-08T15:10:22+00:00",
+   "fb_post_id": "107393769293726_1566860898798134",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b181bdf31292b0008f08342",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9f377df3-e934-4c4d-9019-fd1ba415fd7b.jpg",
+   "key": "guid:6b181bdf31292b0008f08342",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1566860898798134"
+   },
+   "source_published_at": "2026-12-08T15:07:13+00:00",
+   "status": "published",
+   "title": "Vídeo: PM é baleado durante abordagem a suspeitos no Viver Melhor 3",
+   "updated_at": "2026-12-08T15:10:52+00:00",
+   "url": "https://marioadolfo.com/video-pm-e-baleado-durante-abordagem-a-suspeitos-no-viver-melhor-3/",
+   "url_hash": "5c0d64b434745961249a23b3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T15:00:24+00:00",
+  "last_run_at": "2026-12-08T15:10:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T15:00:25+00:00"
+  "saved_at": "2026-12-08T15:10:52+00:00"
  },
  "schema": 1
 }
