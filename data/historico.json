@@ -44121,11 +44121,19 @@
    "url_hash": "3d0631c26ba36a392ee46e1a"
   },
   "guid:6b1709f231292b0008f081e2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:10:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566315795519311",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "O amo do Boi Garantido afirmou que decisão não tem relação com dinheiro e critica cláusulas impostas aos artistas",
    "discovered_at": "2026-12-07T19:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566315795519311",
    "formats": [
     "link"
    ],
@@ -44133,20 +44141,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aa6aecc3-ea95-4908-acc4-352a5d68f533.jpg",
    "key": "guid:6b1709f231292b0008f081e2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566315795519311"
+   },
    "source_published_at": "2026-12-07T19:43:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "João Paulo Faria anuncia que não assinará contrato com o Garantido para 2027",
-   "updated_at": "2026-12-07T19:50:16+00:00",
+   "updated_at": "2026-12-08T04:10:20+00:00",
    "url": "https://marioadolfo.com/joao-paulo-faria-anuncia-que-nao-assinara-contrato-com-boi-garantido-para-2027/",
    "url_hash": "bd67e1221c9378d0971494f8"
   },
   "guid:6b170cc231292b0008f08214": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:10:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566316032185954",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Levantamento do Censo Demográfico 2022 revelou apenas 361 localidades tinham a a estrutura no estado",
    "discovered_at": "2026-12-07T19:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566316032185954",
    "formats": [
     "link"
    ],
@@ -44154,20 +44172,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d37f22a1-2ba0-4a2e-8d3d-799560458634.jpg",
    "key": "guid:6b170cc231292b0008f08214",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566316032185954"
+   },
    "source_published_at": "2026-12-07T19:49:33+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas tem mais de mil localidades indígenas sem posto de saúde",
-   "updated_at": "2026-12-07T19:50:16+00:00",
+   "updated_at": "2026-12-08T04:10:45+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-mais-de-mil-localidades-indigenas-sem-posto-de-saude/",
    "url_hash": "348474e8dad487225f07485b"
   },
   "guid:6b170e9831292b0008f08252": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:11:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566316395519251",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A mostra ficará aberta à visitação até o dia 14 de dezembro e integra a programação de lançamento das revistas científicas da Corte",
    "discovered_at": "2026-12-07T20:00:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566316395519251",
    "formats": [
     "link"
    ],
@@ -44175,11 +44203,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2923792c-465e-4748-8243-0b9ae3f22a07.jpeg",
    "key": "guid:6b170e9831292b0008f08252",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566316395519251"
+   },
    "source_published_at": "2026-12-07T19:54:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TCE-AM terá exposição de obras do artista Nailson Novato no Museu do Tribunal",
-   "updated_at": "2026-12-07T20:00:37+00:00",
+   "updated_at": "2026-12-08T04:11:12+00:00",
    "url": "https://marioadolfo.com/tce-am-tera-exposicao-de-obras-do-artista-nailson-novato-no-museu-do-tribunal/",
    "url_hash": "19511654597f222a9323969c"
   },
@@ -44215,11 +44245,19 @@
    "url_hash": "24fefa0bb569e6a1d660f252"
   },
   "guid:6b17115831292b0008f0829b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:11:38+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566316788852545",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Renato Junior vistoriou o serviço de desassoreamento de igarapé na comunidade Santa Marta, no bairro Colônia Terra Nova",
    "discovered_at": "2026-12-07T20:10:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566316788852545",
    "formats": [
     "link"
    ],
@@ -44227,20 +44265,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a3d0563d-d7fe-44fa-9189-c7a4409a273e.jpeg",
    "key": "guid:6b17115831292b0008f0829b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566316788852545"
+   },
    "source_published_at": "2026-12-07T20:06:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus realiza desassoreamento de igarapés para prevenir alagamentos",
-   "updated_at": "2026-12-07T20:10:21+00:00",
+   "updated_at": "2026-12-08T04:11:38+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-realiza-desassoreamento-de-igarapes-para-prevenir-alagamentos/",
    "url_hash": "6b71cd4d0dbc351f57ffcefd"
   },
   "guid:6b173c7d31292b0008f082bf": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:12:03+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566317055519185",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Segundo a Coluna Cena Política, a juíza atua como subordinada em uma instituição de ensino administrada pela empresária",
    "discovered_at": "2026-12-07T23:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566317055519185",
    "formats": [
     "link"
    ],
@@ -44248,11 +44296,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c377554f-0dd9-4e77-aff2-e331b30cbfb0.jpeg",
    "key": "guid:6b173c7d31292b0008f082bf",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566317055519185"
+   },
    "source_published_at": "2026-12-07T23:11:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "‘Juíza de paz’ é suspeita de tentar fazer lobby no TJAM para beneficiar empresária",
-   "updated_at": "2026-12-07T23:20:18+00:00",
+   "updated_at": "2026-12-08T04:12:03+00:00",
    "url": "https://marioadolfo.com/juiza-de-paz-e-suspeita-de-tentar-fazer-lobby-no-tjam-para-beneficiar-empresaria/",
    "url_hash": "627678338e63fdf4ecf566ce"
   },
@@ -44281,9 +44331,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T04:00:20+00:00",
+  "last_run_at": "2026-12-08T04:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T04:02:08+00:00"
+  "saved_at": "2026-12-08T04:12:03+00:00"
  },
  "schema": 1
 }
