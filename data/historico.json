@@ -44307,11 +44307,19 @@
    "url_hash": "627678338e63fdf4ecf566ce"
   },
   "guid:6b17627b31292b0008f082ee": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-08T04:20:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1566323702185187",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Medidas incluem capacitação de servidores em Libras e tradução de provas teóricas para obtenção da CNH",
    "discovered_at": "2026-12-08T02:00:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1566323702185187",
    "formats": [
     "link"
    ],
@@ -44319,11 +44327,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7cbb00de-4b29-4a96-a7e3-134373017aa7.jpg",
    "key": "guid:6b17627b31292b0008f082ee",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1566323702185187"
+   },
    "source_published_at": "2026-12-08T01:54:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Detran-AM amplia acessibilidade no atendimento a pessoas surdas",
-   "updated_at": "2026-12-08T02:00:25+00:00",
+   "updated_at": "2026-12-08T04:20:19+00:00",
    "url": "https://marioadolfo.com/detran-am-amplia-acessibilidade-no-atendimento-a-pessoas-surdas/",
    "url_hash": "c578be512166e54291fae0c1"
   }
@@ -44331,9 +44341,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T04:10:14+00:00",
+  "last_run_at": "2026-12-08T04:20:13+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T04:12:03+00:00"
+  "saved_at": "2026-12-08T04:20:19+00:00"
  },
  "schema": 1
 }
