@@ -44615,14 +44615,35 @@
    "updated_at": "2026-12-08T19:21:09+00:00",
    "url": "https://marioadolfo.com/comissao-do-senado-aprova-emprestimo-de-us-585-milhoes-ao-amazonas/",
    "url_hash": "53685889158a937cad4a990c"
+  },
+  "guid:6b186f1231292b0008f083d7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Deputado federal reeleito é o primeiro nome confirmado pelo governador eleito para o novo secretariado",
+   "discovered_at": "2026-12-08T21:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b186f1231292b0008f083d7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7fc754ce-d22d-41d7-aa31-14b783c049d2.jpg",
+   "key": "guid:6b186f1231292b0008f083d7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-08T20:59:15+00:00",
+   "status": "pending",
+   "title": "Omar Aziz confirma Sidney Leite como secretário de Saúde e anuncia mutirão de cirurgias",
+   "updated_at": "2026-12-08T21:00:23+00:00",
+   "url": "https://marioadolfo.com/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-anuncia-mutirao-de-cirurgias/",
+   "url_hash": "9ce72cda394e7cd386e6bcc1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-08T20:50:16+00:00",
+  "last_run_at": "2026-12-08T21:00:23+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-08T20:50:16+00:00"
+  "saved_at": "2026-12-08T21:00:24+00:00"
  },
  "schema": 1
 }
