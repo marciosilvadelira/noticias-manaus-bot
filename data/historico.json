@@ -45256,14 +45256,35 @@
    "updated_at": "2026-12-09T17:10:28+00:00",
    "url": "https://marioadolfo.com/pf-prende-dois-passageiros-por-trafico-de-drogas-no-aeroporto-de-manaus/",
    "url_hash": "a20bde5c0e43e13d885c42f8"
+  },
+  "guid:6b198cbb31292b0008f085e3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Estado apresenta desempenho inferior ao nacional nas quatro principais bases de comparação da pesquisa",
+   "discovered_at": "2026-12-09T17:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b198cbb31292b0008f085e3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b64d161e-8c6d-4cba-ab5d-cc6771e3654c.jpeg",
+   "key": "guid:6b198cbb31292b0008f085e3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T17:19:38+00:00",
+   "status": "pending",
+   "title": "Produção industrial do Amazonas recua 2,5% em outubro, aponta IBGE",
+   "updated_at": "2026-12-09T17:20:18+00:00",
+   "url": "https://marioadolfo.com/producao-industrial-do-amazonas-recua-2-5-em-outubro-aponta-ibge/",
+   "url_hash": "0c2250f87faac1c3b064d1ca"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T17:10:27+00:00",
+  "last_run_at": "2026-12-09T17:20:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T17:10:34+00:00"
+  "saved_at": "2026-12-09T17:20:18+00:00"
  },
  "schema": 1
 }
