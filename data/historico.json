@@ -44801,14 +44801,45 @@
    "updated_at": "2026-12-09T13:40:25+00:00",
    "url": "https://marioadolfo.com/mulher-e-presa-com-300-kg-de-skunk-apos-perseguicao-policial-em-manaus/",
    "url_hash": "df4aa89bea718852c3839620"
+  },
+  "guid:6b195b5231292b0008f0847f": {
+   "attempts": [
+    {
+     "at": "2026-12-09T13:51:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567987675352123",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Apreciação referente ao exercício de 2025 foi adiada; sessão ocorrerá às 9h",
+   "discovered_at": "2026-12-09T13:50:52+00:00",
+   "fb_post_id": "107393769293726_1567987675352123",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b195b5231292b0008f0847f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f3b534af-4cd3-4c39-877a-c8b8060b623f.jpg",
+   "key": "guid:6b195b5231292b0008f0847f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567987675352123"
+   },
+   "source_published_at": "2026-12-09T13:46:22+00:00",
+   "status": "published",
+   "title": "Contas de Wilson Lima serão analisadas pelo TCE-AM no dia 15",
+   "updated_at": "2026-12-09T13:51:06+00:00",
+   "url": "https://marioadolfo.com/contas-de-wilson-lima-serao-analisadas-pelo-tce-am-no-dia-15/",
+   "url_hash": "d014c07f7b6f78d753afd41a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T13:40:16+00:00",
+  "last_run_at": "2026-12-09T13:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T13:40:25+00:00"
+  "saved_at": "2026-12-09T13:51:06+00:00"
  },
  "schema": 1
 }
