@@ -45018,14 +45018,45 @@
    "updated_at": "2026-12-09T15:30:33+00:00",
    "url": "https://marioadolfo.com/mercado-de-origem-da-amazonia-recebe-feira-de-natal-2026/",
    "url_hash": "bd317bbec745a5a1f6dab962"
+  },
+  "guid:6b19743531292b0008f0851a": {
+   "attempts": [
+    {
+     "at": "2026-12-09T15:40:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568098375341053",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Balanço de setembro a novembro reúne 12 municípios, entre áreas com casos registrados e localidades onde a vacinação foi ampliada como medida de prevenção",
+   "discovered_at": "2026-12-09T15:40:18+00:00",
+   "fb_post_id": "107393769293726_1568098375341053",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19743531292b0008f0851a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed1867c8-eab7-47be-99c6-496d6c39fe97.jpeg",
+   "key": "guid:6b19743531292b0008f0851a",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568098375341053"
+   },
+   "source_published_at": "2026-12-09T15:32:59+00:00",
+   "status": "published",
+   "title": "Vacinação contra o sarampo chega a 58,9 mil doses no Alto e Médio Solimões",
+   "updated_at": "2026-12-09T15:40:26+00:00",
+   "url": "https://marioadolfo.com/vacinacao-contra-o-sarampo-chega-a-58-9-mil-doses-no-alto-e-medio-solimoes/",
+   "url_hash": "0fe0f1d8fe4bc7d6a38b7f33"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T15:30:21+00:00",
+  "last_run_at": "2026-12-09T15:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T15:30:33+00:00"
+  "saved_at": "2026-12-09T15:40:26+00:00"
  },
  "schema": 1
 }
