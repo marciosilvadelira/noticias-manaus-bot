@@ -45382,14 +45382,77 @@
    "updated_at": "2026-12-09T18:20:19+00:00",
    "url": "https://marioadolfo.com/navio-volendam-atraca-no-porto-de-manaus-com-mais-de-2-mil-turistas/",
    "url_hash": "0251e70631a300f80ebbecb6"
+  },
+  "guid:6b19a4c131292b0008f086c2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Professora da Afya Educação Médica destaca a importância de preparar ambientes mais tranquilos para garantir o bem-estar dos pequenos",
+   "discovered_at": "2026-12-09T19:10:38+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19a4c131292b0008f086c2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/378fc037-354e-4b82-8444-57492abc8944.jpeg",
+   "key": "guid:6b19a4c131292b0008f086c2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:00:10+00:00",
+   "status": "pending",
+   "title": "Neuropediatra indica cuidados com sensibilidade sensorial nas festas de fim de ano",
+   "updated_at": "2026-12-09T19:10:38+00:00",
+   "url": "https://marioadolfo.com/neuropediatra-indica-cuidados-com-sensibilidade-sensorial-nas-festas-de-fim-de-ano/",
+   "url_hash": "a1da67098f2815be2a89311d"
+  },
+  "guid:6b19a50c31292b0008f086d2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Governador eleito do Amazonas, Omar chamou atenção para o alcance do PL 2.720/2023, que vai além de políticos com mandato e abrange diferentes categorias de agentes públicos",
+   "discovered_at": "2026-12-09T19:10:38+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19a50c31292b0008f086d2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd853619-1717-446c-9713-f83ac924b744.jpeg",
+   "key": "guid:6b19a50c31292b0008f086d2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:01:38+00:00",
+   "status": "pending",
+   "title": "Omar Aziz defende transparência e responsabilidade em debate sobre projeto no Senado",
+   "updated_at": "2026-12-09T19:10:38+00:00",
+   "url": "https://marioadolfo.com/omar-aziz-defende-transparencia-e-responsabilidade-em-debate-sobre-projeto-no-senado/",
+   "url_hash": "5cea92b513ae274bd44e62fc"
+  },
+  "guid:6b19a58331292b0008f086ed": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Governador eleito do Amazonas chamou atenção para o alcance do PL 2.720/2023, que vai além de políticos com mandato e abrange diferentes categorias de agentes públicos",
+   "discovered_at": "2026-12-09T19:10:38+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19a58331292b0008f086ed",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a00389a-4bb1-4b53-958b-fdc74b3c4f24.jpeg",
+   "key": "guid:6b19a58331292b0008f086ed",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:05:56+00:00",
+   "status": "pending",
+   "title": "Omar defende responsabilidade em projeto que pune discriminação bancária contra políticos",
+   "updated_at": "2026-12-09T19:10:38+00:00",
+   "url": "https://marioadolfo.com/omar-defende-transparencia-e-responsabilidade-projeto-no-senado/",
+   "url_hash": "cb375c5c0bf827446feb10fd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T19:00:23+00:00",
+  "last_run_at": "2026-12-09T19:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T19:00:24+00:00"
+  "saved_at": "2026-12-09T19:10:38+00:00"
  },
  "schema": 1
 }
