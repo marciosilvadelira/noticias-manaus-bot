@@ -45111,14 +45111,45 @@
    "updated_at": "2026-12-09T16:00:29+00:00",
    "url": "https://marioadolfo.com/video-pai-e-madrasta-sao-presos-por-manter-crianca-acorrentada-dentro-de-casa-em-manaus/",
    "url_hash": "40eaac1a7f336e0e9186b944"
+  },
+  "guid:6b19817531292b0008f08573": {
+   "attempts": [
+    {
+     "at": "2026-12-09T16:30:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568145815336309",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Âmbar Energia, ONS e Aneel deverão prestar esclarecimentos sobre os prejuízos aos consumidores e as medidas para prevenir novas interrupções no fornecimento de energia",
+   "discovered_at": "2026-12-09T16:30:22+00:00",
+   "fb_post_id": "107393769293726_1568145815336309",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19817531292b0008f08573",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/427f28c9-3033-4ce2-b499-53ceba4b8640.jpeg",
+   "key": "guid:6b19817531292b0008f08573",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568145815336309"
+   },
+   "source_published_at": "2026-12-09T16:30:09+00:00",
+   "status": "published",
+   "title": "Defensoria apura interrupção de energia elétrica que atingiu Manaus e outros sete municípios",
+   "updated_at": "2026-12-09T16:30:35+00:00",
+   "url": "https://marioadolfo.com/defensoria-apura-interrupcao-de-energia-eletrica-que-atingiu-manaus-e-outros-sete-municipios/",
+   "url_hash": "44e59c9744880734ebb77dc5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T16:20:15+00:00",
+  "last_run_at": "2026-12-09T16:30:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T16:20:15+00:00"
+  "saved_at": "2026-12-09T16:30:35+00:00"
  },
  "schema": 1
 }
