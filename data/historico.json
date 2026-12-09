@@ -45592,14 +45592,35 @@
    "updated_at": "2026-12-09T21:00:23+00:00",
    "url": "https://marioadolfo.com/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis/",
    "url_hash": "5d1cf6da5539144d2160355f"
+  },
+  "guid:6b19e6ba31292b0008f087df": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Novas regras ampliam a isenção para motocicletas, restabelecem alíquotas para automóveis e mantêm benefícios fiscais já existentes.",
+   "discovered_at": "2026-12-09T23:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19e6ba31292b0008f087df",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9d271bc9-9846-4c74-a93e-07aef68e0ff9.webp",
+   "key": "guid:6b19e6ba31292b0008f087df",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T23:41:46+00:00",
+   "status": "pending",
+   "title": "Aleam divulga esclarecimentos sobre mudanças na cobrança do IPVA no Amazonas",
+   "updated_at": "2026-12-09T23:50:17+00:00",
+   "url": "https://marioadolfo.com/aleam-divulga-esclarecimentos-sobre-mudancas-na-cobranca-do-ipva-no-amazonas/",
+   "url_hash": "47d1dd3b790aeb1aec1f8986"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T23:40:17+00:00",
+  "last_run_at": "2026-12-09T23:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T23:40:19+00:00"
+  "saved_at": "2026-12-09T23:50:18+00:00"
  },
  "schema": 1
 }
