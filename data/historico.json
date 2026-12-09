@@ -45445,14 +45445,56 @@
    "updated_at": "2026-12-09T19:10:38+00:00",
    "url": "https://marioadolfo.com/omar-defende-transparencia-e-responsabilidade-projeto-no-senado/",
    "url_hash": "cb375c5c0bf827446feb10fd"
+  },
+  "guid:6b19a6c031292b0008f0871e": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Segundo a PC-AM, esquema investigado teria causado R$ 12 milhões em prejuízos fiscais e movimentado cerca de R$ 3 milhões em propina",
+   "discovered_at": "2026-12-09T19:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19a6c031292b0008f0871e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7af4fbf-fa51-4371-8992-9a65e37ac428.jpeg",
+   "key": "guid:6b19a6c031292b0008f0871e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:15:20+00:00",
+   "status": "pending",
+   "title": "Servidora do Detran-AM é presa por sonegação fiscal e pagamento de propina",
+   "updated_at": "2026-12-09T19:20:18+00:00",
+   "url": "https://marioadolfo.com/servidora-do-detran-am-e-presa-por-sonegacao-fiscal-e-pagamento-de-propina/",
+   "url_hash": "cf0fbee084a3810092ed8f32"
+  },
+  "guid:6b19a96731292b0008f08758": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Decisão unânime confirmou a nulidade dos votos do partido nas Eleições 2024, a cassação dos diplomas dos candidatos vinculados à chapa e a inelegibilidade, por oito anos, da candidata considerada fictícia",
+   "discovered_at": "2026-12-09T19:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19a96731292b0008f08758",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fddde15a-1dd2-4ee0-a413-3469ad42455f.jpeg",
+   "key": "guid:6b19a96731292b0008f08758",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:19:55+00:00",
+   "status": "pending",
+   "title": "TRE-AM mantém cassação da chapa do Avante em Itacoatiara por fraude à cota de gênero",
+   "updated_at": "2026-12-09T19:20:18+00:00",
+   "url": "https://marioadolfo.com/tre-am-mantem-cassacao-da-chapa-do-avante-em-itacoatiara-por-fraude-a-cota-de-genero/",
+   "url_hash": "15ee14d5af3e63f0f23d3c92"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T19:10:15+00:00",
+  "last_run_at": "2026-12-09T19:20:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T19:10:38+00:00"
+  "saved_at": "2026-12-09T19:20:18+00:00"
  },
  "schema": 1
 }
