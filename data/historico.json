@@ -44770,14 +44770,45 @@
    "updated_at": "2026-12-09T13:30:31+00:00",
    "url": "https://marioadolfo.com/lei-rouanet-autoriza-captacao-de-r-1-2-milhao-para-shows-de-garantido-e-caprichoso-em-sp/",
    "url_hash": "4836c758a3b4e571ce6ba812"
+  },
+  "guid:6b1958f531292b0008f0846a": {
+   "attempts": [
+    {
+     "at": "2026-12-09T13:40:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567977522019805",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "O veículo havia sido perseguido por policiais militares e colidiu com uma motocicleta ocupada por um homem, a esposa e a filha do casal",
+   "discovered_at": "2026-12-09T13:40:17+00:00",
+   "fb_post_id": "107393769293726_1567977522019805",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1958f531292b0008f0846a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d898f1fb-3e54-491e-9045-6fe8fc441005.webp",
+   "key": "guid:6b1958f531292b0008f0846a",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567977522019805"
+   },
+   "source_published_at": "2026-12-09T13:36:12+00:00",
+   "status": "published",
+   "title": "Mulher é presa com 300 kg de skunk após perseguição policial em Manaus",
+   "updated_at": "2026-12-09T13:40:25+00:00",
+   "url": "https://marioadolfo.com/mulher-e-presa-com-300-kg-de-skunk-apos-perseguicao-policial-em-manaus/",
+   "url_hash": "df4aa89bea718852c3839620"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T13:30:20+00:00",
+  "last_run_at": "2026-12-09T13:40:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T13:30:31+00:00"
+  "saved_at": "2026-12-09T13:40:25+00:00"
  },
  "schema": 1
 }
