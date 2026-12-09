@@ -45487,14 +45487,56 @@
    "updated_at": "2026-12-09T19:20:18+00:00",
    "url": "https://marioadolfo.com/tre-am-mantem-cassacao-da-chapa-do-avante-em-itacoatiara-por-fraude-a-cota-de-genero/",
    "url_hash": "15ee14d5af3e63f0f23d3c92"
+  },
+  "guid:6b19aa0431292b0008f08772": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com a entrada de cinco cidades, o estado passa a ter mais de 50% dos municípios na plataforma e fortalece governança turística regional",
+   "discovered_at": "2026-12-09T19:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19aa0431292b0008f08772",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a9d1adb3-dd9f-4945-9548-392abbd3960f.jpeg",
+   "key": "guid:6b19aa0431292b0008f08772",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:22:52+00:00",
+   "status": "pending",
+   "title": "Amazonas tem recorde de 32 municípios inseridos no Mapa do Turismo Brasileiro",
+   "updated_at": "2026-12-09T19:30:23+00:00",
+   "url": "https://marioadolfo.com/amazonas-tem-recorde-de-32-municipios-inseridos-no-mapa-do-turismo-brasileiro/",
+   "url_hash": "3cbdda81d3a1cb0adb8d4bd3"
+  },
+  "guid:6b19aaaa31292b0008f0878e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Unidade móvel terá capacidade para realizar mais de 5,2 mil consultas ginecológicas e exames de ultrassonografia por mês",
+   "discovered_at": "2026-12-09T19:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19aaaa31292b0008f0878e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b72b2356-0ade-49a7-a580-929b0692c77b.jpeg",
+   "key": "guid:6b19aaaa31292b0008f0878e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T19:25:31+00:00",
+   "status": "pending",
+   "title": "Nova Carreta da Mulher amplia oferta de serviços especializados em ginecologia",
+   "updated_at": "2026-12-09T19:30:23+00:00",
+   "url": "https://marioadolfo.com/nova-carreta-da-mulher-amplia-oferta-de-servicos-especializados-em-ginecologia/",
+   "url_hash": "e9a68ad040afd245a71f9f2b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T19:20:17+00:00",
+  "last_run_at": "2026-12-09T19:30:22+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T19:20:18+00:00"
+  "saved_at": "2026-12-09T19:30:23+00:00"
  },
  "schema": 1
 }
