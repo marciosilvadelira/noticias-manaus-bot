@@ -45550,14 +45550,35 @@
    "updated_at": "2026-12-09T20:50:18+00:00",
    "url": "https://marioadolfo.com/bombeiro-mirim-forma-976-criancas-e-adolescentes-no-amazonas/",
    "url_hash": "ee4da2e129f0e4ce0c0d4de7"
+  },
+  "guid:6b19bebd31292b0008f087c2": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Texto altera o Código Penal e segue agora para a Câmara dos Deputado",
+   "discovered_at": "2026-12-09T21:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19bebd31292b0008f087c2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/19549ba2-675e-4819-b8ff-18333e28f069.webp",
+   "key": "guid:6b19bebd31292b0008f087c2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T20:51:10+00:00",
+   "status": "pending",
+   "title": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+   "updated_at": "2026-12-09T21:00:23+00:00",
+   "url": "https://marioadolfo.com/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis/",
+   "url_hash": "5d1cf6da5539144d2160355f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T20:50:16+00:00",
+  "last_run_at": "2026-12-09T21:00:23+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T20:50:18+00:00"
+  "saved_at": "2026-12-09T21:00:24+00:00"
  },
  "schema": 1
 }
