@@ -45049,14 +45049,45 @@
    "updated_at": "2026-12-09T15:40:26+00:00",
    "url": "https://marioadolfo.com/vacinacao-contra-o-sarampo-chega-a-58-9-mil-doses-no-alto-e-medio-solimoes/",
    "url_hash": "0fe0f1d8fe4bc7d6a38b7f33"
+  },
+  "guid:6b19751c31292b0008f08538": {
+   "attempts": [
+    {
+     "at": "2026-12-09T15:50:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568109302006627",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Nos posts colhidos pela AGU, todos publicados após a proibição, perfis com centenas de milhares e até milhões de seguidores divulgaram sites ilegais de apostas",
+   "discovered_at": "2026-12-09T15:50:40+00:00",
+   "fb_post_id": "107393769293726_1568109302006627",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19751c31292b0008f08538",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/be75502b-e89a-40db-ab84-e1aa17bf6e97.webp",
+   "key": "guid:6b19751c31292b0008f08538",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568109302006627"
+   },
+   "source_published_at": "2026-12-09T15:41:03+00:00",
+   "status": "published",
+   "title": "AGU quer R$ 30 milhões de influenciadores que divulgaram bets",
+   "updated_at": "2026-12-09T15:50:49+00:00",
+   "url": "https://marioadolfo.com/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets-2/",
+   "url_hash": "c6e7effc1a5a5bea976a98ec"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T15:40:15+00:00",
+  "last_run_at": "2026-12-09T15:50:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T15:40:26+00:00"
+  "saved_at": "2026-12-09T15:50:49+00:00"
  },
  "schema": 1
 }
