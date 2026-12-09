@@ -44646,14 +44646,45 @@
    "updated_at": "2026-12-09T04:00:34+00:00",
    "url": "https://marioadolfo.com/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-anuncia-mutirao-de-cirurgias/",
    "url_hash": "9ce72cda394e7cd386e6bcc1"
+  },
+  "guid:6b19434c31292b0008f083fa": {
+   "attempts": [
+    {
+     "at": "2026-12-09T12:10:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567891808695043",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Relatado pelo senador Eduardo Braga (MDB-AM), o projeto autoriza a contratação para reestruturar débitos estaduais.",
+   "discovered_at": "2026-12-09T12:10:15+00:00",
+   "fb_post_id": "107393769293726_1567891808695043",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19434c31292b0008f083fa",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30139ffe-19ea-4cf0-80c4-58879cccabdb.jpg",
+   "key": "guid:6b19434c31292b0008f083fa",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567891808695043"
+   },
+   "source_published_at": "2026-12-09T12:04:53+00:00",
+   "status": "published",
+   "title": "Senado aprova empréstimo de US$ 585 milhões ao Amazonas",
+   "updated_at": "2026-12-09T12:10:21+00:00",
+   "url": "https://marioadolfo.com/senado-aprova-emprestimo-de-us-585-milhoes-ao-amazonas/",
+   "url_hash": "a4c2f8cdec5488f655ed0704"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T12:00:23+00:00",
+  "last_run_at": "2026-12-09T12:10:14+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T12:00:23+00:00"
+  "saved_at": "2026-12-09T12:10:21+00:00"
  },
  "schema": 1
 }
