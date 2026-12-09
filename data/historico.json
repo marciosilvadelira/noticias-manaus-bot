@@ -45319,14 +45319,35 @@
    "updated_at": "2026-12-09T17:30:29+00:00",
    "url": "https://marioadolfo.com/espetaculo-retrato-legado-artistico-e-cultural/",
    "url_hash": "f73f0beb22a2458807dc1286"
+  },
+  "guid:6b1991e331292b0008f0863f": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Parecer altera cálculo do TCU, define redutor de 39,6% para compras governamentais e segue para votação no Plenário do Senado",
+   "discovered_at": "2026-12-09T17:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1991e331292b0008f0863f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db88530e-a565-4dd0-8f64-280e8d025ab4.jpeg",
+   "key": "guid:6b1991e331292b0008f0863f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T17:39:27+00:00",
+   "status": "pending",
+   "title": "Comissão do Senado aprova relatório de Braga que fixa alíquota da CBS em 10,5%",
+   "updated_at": "2026-12-09T17:40:20+00:00",
+   "url": "https://marioadolfo.com/comissao-do-senado-aprova-relatorio-de-braga-que-fixa-aliquota-da-cbs-em-10-5/",
+   "url_hash": "39f63c12bae368fa54f54b1f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T17:30:20+00:00",
+  "last_run_at": "2026-12-09T17:40:17+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T17:30:30+00:00"
+  "saved_at": "2026-12-09T17:40:21+00:00"
  },
  "schema": 1
 }
