@@ -44925,14 +44925,76 @@
    "updated_at": "2026-12-09T14:10:22+00:00",
    "url": "https://marioadolfo.com/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal/",
    "url_hash": "7616b931f1bde7b901e74349"
+  },
+  "guid:6b196bde31292b0008f084d8": {
+   "attempts": [
+    {
+     "at": "2026-12-09T15:10:38+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568067932010764",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "O ex-lateral do Barcelona, que havia sido condenado em primeira instância a quatro anos e seis meses de prisão por estupro, foi absolvido no fim de março do ano passado",
+   "discovered_at": "2026-12-09T15:10:22+00:00",
+   "fb_post_id": "107393769293726_1568067932010764",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b196bde31292b0008f084d8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bfc22b6d-f925-44f2-916a-bd0d87a8648b.webp",
+   "key": "guid:6b196bde31292b0008f084d8",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568067932010764"
+   },
+   "source_published_at": "2026-12-09T15:01:47+00:00",
+   "status": "published",
+   "title": "Justiça espanhola confirma absolvição de Daniel Alves",
+   "updated_at": "2026-12-09T15:10:38+00:00",
+   "url": "https://marioadolfo.com/justica-espanhola-confirma-absolvicao-de-daniel-alves/",
+   "url_hash": "1f836783dcb0bfe25de254cc"
+  },
+  "guid:6b196d6b31292b0008f084ed": {
+   "attempts": [
+    {
+     "at": "2026-12-09T15:11:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568068652010692",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Programação começa nesta quarta-feira (09/12) e contempla diferentes zonas de Manaus, com oferta de produtos regionais e itens da economia solidária",
+   "discovered_at": "2026-12-09T15:10:22+00:00",
+   "fb_post_id": "107393769293726_1568068652010692",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b196d6b31292b0008f084ed",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4bf6863f-2ce9-4bae-b471-3b44c14bf442.jpeg",
+   "key": "guid:6b196d6b31292b0008f084ed",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568068652010692"
+   },
+   "source_published_at": "2026-12-09T15:02:59+00:00",
+   "status": "published",
+   "title": "ADS realiza sete edições das Feiras de Produtos Regionais até domingo",
+   "updated_at": "2026-12-09T15:11:06+00:00",
+   "url": "https://marioadolfo.com/ads-realiza-sete-edicoes-das-feiras-de-produtos-regionais-ate-domingo/",
+   "url_hash": "ad402a65b3b570ef8bbae400"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T15:00:30+00:00",
+  "last_run_at": "2026-12-09T15:10:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T15:00:31+00:00"
+  "saved_at": "2026-12-09T15:11:06+00:00"
  },
  "schema": 1
 }
