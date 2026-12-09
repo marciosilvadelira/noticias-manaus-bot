@@ -44894,14 +44894,45 @@
    "updated_at": "2026-12-09T14:01:01+00:00",
    "url": "https://marioadolfo.com/aguas-de-manaus-usa-ia-para-projetar-nivel-do-rio-negro-e-garantir-abastecimento/",
    "url_hash": "f21695278a55028b0bc0ca68"
+  },
+  "guid:6b195fbb31292b0008f084be": {
+   "attempts": [
+    {
+     "at": "2026-12-09T14:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568006495350241",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Segundo ele, os pisos de saúde e educação, garantidos pela Constituição, e programas sociais são pontos inegociáveis",
+   "discovered_at": "2026-12-09T14:10:16+00:00",
+   "fb_post_id": "107393769293726_1568006495350241",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b195fbb31292b0008f084be",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c55c841a-0d20-4300-a3c3-d837d273ef2c.jpg",
+   "key": "guid:6b195fbb31292b0008f084be",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568006495350241"
+   },
+   "source_published_at": "2026-12-09T14:05:41+00:00",
+   "status": "published",
+   "title": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
+   "updated_at": "2026-12-09T14:10:22+00:00",
+   "url": "https://marioadolfo.com/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal/",
+   "url_hash": "7616b931f1bde7b901e74349"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T14:00:27+00:00",
+  "last_run_at": "2026-12-09T14:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T14:01:01+00:00"
+  "saved_at": "2026-12-09T14:10:22+00:00"
  },
  "schema": 1
 }
