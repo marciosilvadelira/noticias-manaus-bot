@@ -45277,14 +45277,56 @@
    "updated_at": "2026-12-09T17:20:18+00:00",
    "url": "https://marioadolfo.com/producao-industrial-do-amazonas-recua-2-5-em-outubro-aponta-ibge/",
    "url_hash": "0c2250f87faac1c3b064d1ca"
+  },
+  "guid:6b198de631292b0008f0860b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Segundo o prefeito, a meta é entregar o conjunto nos próximos dois anos",
+   "discovered_at": "2026-12-09T17:30:29+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b198de631292b0008f0860b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a11f9fb-0620-4937-92a2-60c1e776816c.jpeg",
+   "key": "guid:6b198de631292b0008f0860b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T17:23:06+00:00",
+   "status": "pending",
+   "title": "Prefeito vistoria avanço das obras de conjunto com 736 apartamentos no Monte Horebe",
+   "updated_at": "2026-12-09T17:30:29+00:00",
+   "url": "https://marioadolfo.com/prefeito-vistoria-avanco-das-obras-de-conjunto-com-736-apartamentos-no-monte-horebe/",
+   "url_hash": "a18d087f4ea374685738c99a"
+  },
+  "guid:6b198eba31292b0008f08626": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Há 130 anos, “La Gioconda” inaugurava a temporada lírica do Teatro Amazonas, uma memória preservada até os dias atuais",
+   "discovered_at": "2026-12-09T17:30:29+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b198eba31292b0008f08626",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4039dd69-d85d-406d-9ce0-440d86d28348.jpeg",
+   "key": "guid:6b198eba31292b0008f08626",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T17:29:34+00:00",
+   "status": "pending",
+   "title": "Espetáculo retrato legado artístico e cultural do Teatro Amazonas",
+   "updated_at": "2026-12-09T17:30:29+00:00",
+   "url": "https://marioadolfo.com/espetaculo-retrato-legado-artistico-e-cultural/",
+   "url_hash": "f73f0beb22a2458807dc1286"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T17:20:16+00:00",
+  "last_run_at": "2026-12-09T17:30:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T17:20:18+00:00"
+  "saved_at": "2026-12-09T17:30:30+00:00"
  },
  "schema": 1
 }
