@@ -45204,14 +45204,66 @@
    "updated_at": "2026-12-09T16:40:55+00:00",
    "url": "https://marioadolfo.com/suframa-promove-seminario-hibrido-sobre-regulamentacao-e-operacionalizacao-da-reforma-tributaria-na-zfm/",
    "url_hash": "0f212f0c95ca83fbf55d08cd"
+  },
+  "guid:6b1989f331292b0008f085b5": {
+   "attempts": [
+    {
+     "at": "2026-12-09T17:10:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568180668666157",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "O evento acontecerá no auditório da Corte e reconhecerá instituições amazonenses",
+   "discovered_at": "2026-12-09T17:10:28+00:00",
+   "fb_post_id": "107393769293726_1568180668666157",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1989f331292b0008f085b5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62181272-058e-4cea-91c2-9dc935dee8fc.jpeg",
+   "key": "guid:6b1989f331292b0008f085b5",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568180668666157"
+   },
+   "source_published_at": "2026-12-09T17:05:47+00:00",
+   "status": "published",
+   "title": "TCE-AM realiza entrega dos Selos de Qualidade da Transparência Pública nesta quinta-feira",
+   "updated_at": "2026-12-09T17:10:34+00:00",
+   "url": "https://marioadolfo.com/tce-am-realiza-entrega-dos-selos-de-qualidade-da-transparencia-publica-nesta-quinta-feira/",
+   "url_hash": "f6de1c3106fd5087fa9df3ca"
+  },
+  "guid:6b198aa031292b0008f085cd": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeitos transportavam maconha e haxixe ocultos junto ao corpo durante tentativas de embarque para Fortaleza",
+   "discovered_at": "2026-12-09T17:10:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b198aa031292b0008f085cd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5ffa281f-424b-47fe-88cc-f2c96c1089cd.jpeg",
+   "key": "guid:6b198aa031292b0008f085cd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T17:09:42+00:00",
+   "status": "pending",
+   "title": "PF prende dois passageiros por tráfico de drogas no Aeroporto de Manaus",
+   "updated_at": "2026-12-09T17:10:28+00:00",
+   "url": "https://marioadolfo.com/pf-prende-dois-passageiros-por-trafico-de-drogas-no-aeroporto-de-manaus/",
+   "url_hash": "a20bde5c0e43e13d885c42f8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T17:00:24+00:00",
+  "last_run_at": "2026-12-09T17:10:27+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T17:00:29+00:00"
+  "saved_at": "2026-12-09T17:10:34+00:00"
  },
  "schema": 1
 }
