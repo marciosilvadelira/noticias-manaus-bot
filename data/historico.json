@@ -45080,14 +45080,45 @@
    "updated_at": "2026-12-09T15:50:49+00:00",
    "url": "https://marioadolfo.com/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets-2/",
    "url_hash": "c6e7effc1a5a5bea976a98ec"
+  },
+  "guid:6b19777b31292b0008f08552": {
+   "attempts": [
+    {
+     "at": "2026-12-09T16:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568119152005642",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "A menina foi encontrada sozinha, com fome e com sede. Ela relatou agressões do pai e da madrasta",
+   "discovered_at": "2026-12-09T16:00:25+00:00",
+   "fb_post_id": "107393769293726_1568119152005642",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19777b31292b0008f08552",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d9862a06-43f9-4aa0-84c7-ce34dbf5c559.jpeg",
+   "key": "guid:6b19777b31292b0008f08552",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568119152005642"
+   },
+   "source_published_at": "2026-12-09T15:51:21+00:00",
+   "status": "published",
+   "title": "Vídeo: pai e madrasta são presos por manter criança acorrentada dentro de casa em Manaus",
+   "updated_at": "2026-12-09T16:00:29+00:00",
+   "url": "https://marioadolfo.com/video-pai-e-madrasta-sao-presos-por-manter-crianca-acorrentada-dentro-de-casa-em-manaus/",
+   "url_hash": "40eaac1a7f336e0e9186b944"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T15:50:17+00:00",
+  "last_run_at": "2026-12-09T16:00:24+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T15:50:49+00:00"
+  "saved_at": "2026-12-09T16:00:29+00:00"
  },
  "schema": 1
 }
