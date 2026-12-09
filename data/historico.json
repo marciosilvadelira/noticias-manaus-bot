@@ -44987,14 +44987,45 @@
    "updated_at": "2026-12-09T15:11:06+00:00",
    "url": "https://marioadolfo.com/ads-realiza-sete-edicoes-das-feiras-de-produtos-regionais-ate-domingo/",
    "url_hash": "ad402a65b3b570ef8bbae400"
+  },
+  "guid:6b196e1b31292b0008f08501": {
+   "attempts": [
+    {
+     "at": "2026-12-09T15:30:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568088412008716",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Com entrada gratuita no Centro Histórico de Manaus, evento reúne empreendedores, mais de 15 atrações artísticas e área gourmet de 11 a 20 de dezembro",
+   "discovered_at": "2026-12-09T15:30:24+00:00",
+   "fb_post_id": "107393769293726_1568088412008716",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b196e1b31292b0008f08501",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/23e20ba3-18af-4731-b449-befb17659f0f.jpg",
+   "key": "guid:6b196e1b31292b0008f08501",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568088412008716"
+   },
+   "source_published_at": "2026-12-09T15:27:00+00:00",
+   "status": "published",
+   "title": "Mercado de Origem da Amazônia recebe Feira de Natal 2026",
+   "updated_at": "2026-12-09T15:30:33+00:00",
+   "url": "https://marioadolfo.com/mercado-de-origem-da-amazonia-recebe-feira-de-natal-2026/",
+   "url_hash": "bd317bbec745a5a1f6dab962"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T15:20:17+00:00",
+  "last_run_at": "2026-12-09T15:30:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T15:20:18+00:00"
+  "saved_at": "2026-12-09T15:30:33+00:00"
  },
  "schema": 1
 }
