@@ -45142,14 +45142,76 @@
    "updated_at": "2026-12-09T16:30:35+00:00",
    "url": "https://marioadolfo.com/defensoria-apura-interrupcao-de-energia-eletrica-que-atingiu-manaus-e-outros-sete-municipios/",
    "url_hash": "44e59c9744880734ebb77dc5"
+  },
+  "guid:6b19824331292b0008f0858d": {
+   "attempts": [
+    {
+     "at": "2026-12-09T16:40:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568154538668770",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Governou federal disparou mensagens com orientações de saúde",
+   "discovered_at": "2026-12-09T16:40:16+00:00",
+   "fb_post_id": "107393769293726_1568154538668770",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19824331292b0008f0858d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/04bc7a90-3c53-44ba-8707-6d9d986a10f7.jpeg",
+   "key": "guid:6b19824331292b0008f0858d",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568154538668770"
+   },
+   "source_published_at": "2026-12-09T16:32:36+00:00",
+   "status": "published",
+   "title": "Moradores do AM recebem alerta nos celulares sobre fumaça de queimadas",
+   "updated_at": "2026-12-09T16:40:26+00:00",
+   "url": "https://marioadolfo.com/moradores-do-am-recebem-alerta-nos-celulares-sobre-fumaca-de-queimadas/",
+   "url_hash": "641beeca200c673e2946ac8c"
+  },
+  "guid:6b1982db31292b0008f085a2": {
+   "attempts": [
+    {
+     "at": "2026-12-09T16:40:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568154938668730",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "As inscrições são gratuitas e podem ser feitas por meio do link https://doity.com.br/seminario-reforma-tributaria-zfm",
+   "discovered_at": "2026-12-09T16:40:16+00:00",
+   "fb_post_id": "107393769293726_1568154938668730",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1982db31292b0008f085a2",
+   "image_url": "",
+   "key": "guid:6b1982db31292b0008f085a2",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1568154938668730"
+   },
+   "source_published_at": "2026-12-09T16:35:03+00:00",
+   "status": "published",
+   "title": "Suframa promove seminário híbrido sobre regulamentação e operacionalização da Reforma Tributária na ZFM",
+   "updated_at": "2026-12-09T16:40:55+00:00",
+   "url": "https://marioadolfo.com/suframa-promove-seminario-hibrido-sobre-regulamentacao-e-operacionalizacao-da-reforma-tributaria-na-zfm/",
+   "url_hash": "0f212f0c95ca83fbf55d08cd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T16:30:22+00:00",
+  "last_run_at": "2026-12-09T16:40:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T16:30:35+00:00"
+  "saved_at": "2026-12-09T16:40:55+00:00"
  },
  "schema": 1
 }
