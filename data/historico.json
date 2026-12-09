@@ -44677,14 +44677,76 @@
    "updated_at": "2026-12-09T12:10:21+00:00",
    "url": "https://marioadolfo.com/senado-aprova-emprestimo-de-us-585-milhoes-ao-amazonas/",
    "url_hash": "a4c2f8cdec5488f655ed0704"
+  },
+  "guid:6b19507231292b0008f08416": {
+   "attempts": [
+    {
+     "at": "2026-12-09T13:11:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567947775356113",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Indicado para comandar a SES-AM na próxima gestão, Sidney afirmou que pretende realizar um diagnóstico da rede antes de anunciar medidas administrativas",
+   "discovered_at": "2026-12-09T13:10:52+00:00",
+   "fb_post_id": "107393769293726_1567947775356113",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19507231292b0008f08416",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4a3c4835-d47d-4a91-ad55-ff8872ae7bc9.jpg",
+   "key": "guid:6b19507231292b0008f08416",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567947775356113"
+   },
+   "source_published_at": "2026-12-09T13:01:01+00:00",
+   "status": "published",
+   "title": "Sidney Leite aponta filas e falta de remédios para pacientes com câncer como prioridades",
+   "updated_at": "2026-12-09T13:11:01+00:00",
+   "url": "https://marioadolfo.com/sidney-leite-aponta-filas-e-falta-de-remedios-para-pacientes-com-cancer-como-prioridades/",
+   "url_hash": "814ee74621cca80e90a7d55d"
+  },
+  "guid:6b19513031292b0008f0842e": {
+   "attempts": [
+    {
+     "at": "2026-12-09T13:11:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567948248689399",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Caso aconteceu no dia 19 de novembro.  Corporação encaminhou à Justiça um pedido de medidas protetivas de urgência",
+   "discovered_at": "2026-12-09T13:10:52+00:00",
+   "fb_post_id": "107393769293726_1567948248689399",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19513031292b0008f0842e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/762c14b3-6768-4f51-a4c9-abae14fe62ec.jpg",
+   "key": "guid:6b19513031292b0008f0842e",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567948248689399"
+   },
+   "source_published_at": "2026-12-09T13:07:46+00:00",
+   "status": "published",
+   "title": "Estagiária da PC-AM denuncia estupro dentro de delegacia em Manaus",
+   "updated_at": "2026-12-09T13:11:27+00:00",
+   "url": "https://marioadolfo.com/estagiaria-da-pc-am-denuncia-estupro-dentro-de-delegacia-em-manaus/",
+   "url_hash": "246299c483054fdc4602ac6c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T13:00:30+00:00",
+  "last_run_at": "2026-12-09T13:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T13:00:31+00:00"
+  "saved_at": "2026-12-09T13:11:27+00:00"
  },
  "schema": 1
 }
