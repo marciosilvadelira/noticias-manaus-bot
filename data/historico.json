@@ -45361,14 +45361,35 @@
    "updated_at": "2026-12-09T18:10:16+00:00",
    "url": "https://marioadolfo.com/operacao-natal-mais-seguro-completa-um-mes-com-30-prisoes-no-centro-de-manaus/",
    "url_hash": "c1e442e60c5e33d910d7c1e5"
+  },
+  "guid:6b199a1c31292b0008f0868a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A chegada dos cruzeiros internacionais contribui diretamente para a movimentação da cadeia produtiva do turismo",
+   "discovered_at": "2026-12-09T18:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b199a1c31292b0008f0868a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9743a80c-efa3-4cce-a375-3bf676615872.jpeg",
+   "key": "guid:6b199a1c31292b0008f0868a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T18:15:57+00:00",
+   "status": "pending",
+   "title": "Navio Volendam atraca no porto de Manaus com mais de 2 mil turistas",
+   "updated_at": "2026-12-09T18:20:19+00:00",
+   "url": "https://marioadolfo.com/navio-volendam-atraca-no-porto-de-manaus-com-mais-de-2-mil-turistas/",
+   "url_hash": "0251e70631a300f80ebbecb6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T18:10:15+00:00",
+  "last_run_at": "2026-12-09T18:20:18+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T18:10:16+00:00"
+  "saved_at": "2026-12-09T18:20:20+00:00"
  },
  "schema": 1
 }
