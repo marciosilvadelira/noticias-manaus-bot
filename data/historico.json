@@ -45340,14 +45340,35 @@
    "updated_at": "2026-12-09T17:40:20+00:00",
    "url": "https://marioadolfo.com/comissao-do-senado-aprova-relatorio-de-braga-que-fixa-aliquota-da-cbs-em-10-5/",
    "url_hash": "39f63c12bae368fa54f54b1f"
+  },
+  "guid:6b1996d131292b0008f0866b": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Policiamento mobiliza 2 mil policiais militares, sendo 1,6 mil na capital e 400 no interior, com ações preventivas e ostensivas durante as festividades de fim de ano",
+   "discovered_at": "2026-12-09T18:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1996d131292b0008f0866b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db912aba-1b5e-404a-8749-96f09e4b40ec.jpeg",
+   "key": "guid:6b1996d131292b0008f0866b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T18:02:12+00:00",
+   "status": "pending",
+   "title": "Operação Natal Mais Seguro completa um mês com 30 prisões no Centro de Manaus",
+   "updated_at": "2026-12-09T18:10:16+00:00",
+   "url": "https://marioadolfo.com/operacao-natal-mais-seguro-completa-um-mes-com-30-prisoes-no-centro-de-manaus/",
+   "url_hash": "c1e442e60c5e33d910d7c1e5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T18:00:23+00:00",
+  "last_run_at": "2026-12-09T18:10:15+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T18:00:28+00:00"
+  "saved_at": "2026-12-09T18:10:16+00:00"
  },
  "schema": 1
 }
