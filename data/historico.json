@@ -45529,14 +45529,35 @@
    "updated_at": "2026-12-09T19:30:23+00:00",
    "url": "https://marioadolfo.com/nova-carreta-da-mulher-amplia-oferta-de-servicos-especializados-em-ginecologia/",
    "url_hash": "e9a68ad040afd245a71f9f2b"
+  },
+  "guid:6b19be5b31292b0008f087ac": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Em 2026, o programa esteve presente em 21 unidades do Corpo de Bombeiros",
+   "discovered_at": "2026-12-09T20:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19be5b31292b0008f087ac",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2926435a-b978-4d5f-9117-fb3587a4f366.jpeg",
+   "key": "guid:6b19be5b31292b0008f087ac",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T20:48:32+00:00",
+   "status": "pending",
+   "title": "Bombeiro Mirim forma 976 crianças e adolescentes no Amazonas",
+   "updated_at": "2026-12-09T20:50:18+00:00",
+   "url": "https://marioadolfo.com/bombeiro-mirim-forma-976-criancas-e-adolescentes-no-amazonas/",
+   "url_hash": "ee4da2e129f0e4ce0c0d4de7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T20:40:24+00:00",
+  "last_run_at": "2026-12-09T20:50:16+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T20:40:25+00:00"
+  "saved_at": "2026-12-09T20:50:18+00:00"
  },
  "schema": 1
 }
