@@ -44739,14 +44739,45 @@
    "updated_at": "2026-12-09T13:11:27+00:00",
    "url": "https://marioadolfo.com/estagiaria-da-pc-am-denuncia-estupro-dentro-de-delegacia-em-manaus/",
    "url_hash": "246299c483054fdc4602ac6c"
+  },
+  "guid:6b19556531292b0008f08452": {
+   "attempts": [
+    {
+     "at": "2026-12-09T13:30:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567967972020760",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Parintins",
+   "description": "Intitulado Sampa Tribal 2027, o projeto também prevê oficinas de dança voltadas à tradição dos bumbás do Festival de Parintins",
+   "discovered_at": "2026-12-09T13:30:23+00:00",
+   "fb_post_id": "107393769293726_1567967972020760",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19556531292b0008f08452",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c7826824-1a8b-44f4-84cc-8e9e03ca7022.jpg",
+   "key": "guid:6b19556531292b0008f08452",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567967972020760"
+   },
+   "source_published_at": "2026-12-09T13:23:16+00:00",
+   "status": "published",
+   "title": "Lei Rouanet autoriza captação de R$ 1,2 milhão para shows de Garantido e Caprichoso em SP",
+   "updated_at": "2026-12-09T13:30:31+00:00",
+   "url": "https://marioadolfo.com/lei-rouanet-autoriza-captacao-de-r-1-2-milhao-para-shows-de-garantido-e-caprichoso-em-sp/",
+   "url_hash": "4836c758a3b4e571ce6ba812"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T13:20:16+00:00",
+  "last_run_at": "2026-12-09T13:30:20+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T13:20:16+00:00"
+  "saved_at": "2026-12-09T13:30:31+00:00"
  },
  "schema": 1
 }
