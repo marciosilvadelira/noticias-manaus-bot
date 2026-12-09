@@ -45341,6 +45341,27 @@
    "url": "https://marioadolfo.com/comissao-do-senado-aprova-relatorio-de-braga-que-fixa-aliquota-da-cbs-em-10-5/",
    "url_hash": "39f63c12bae368fa54f54b1f"
   },
+  "guid:6b19926231292b0008f0865b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O estado apresentou a segunda maior proporção do País, atrás apenas do Acre (20,1%), e superou a média nacional (11,2%) em 8,3 pontos percentuais",
+   "discovered_at": "2026-12-09T21:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b19926231292b0008f0865b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9946a75c-19f8-4921-ab29-5a1e235609c9.jpeg",
+   "key": "guid:6b19926231292b0008f0865b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-09T21:30:21+00:00",
+   "status": "pending",
+   "title": "Amazonas ocupa segundo lugar no país em nascimentos de mães adolescentes",
+   "updated_at": "2026-12-09T21:30:22+00:00",
+   "url": "https://marioadolfo.com/amazonas-ocupa-segundo-lugar-no-pais-em-nascimentos-de-maes-adolescentes/",
+   "url_hash": "5a325d8aa8085cfdac145f2d"
+  },
   "guid:6b1996d131292b0008f0866b": {
    "attempts": [],
    "category": "Polícia",
@@ -45576,9 +45597,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T21:20:15+00:00",
+  "last_run_at": "2026-12-09T21:30:21+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T21:20:38+00:00"
+  "saved_at": "2026-12-09T21:30:24+00:00"
  },
  "schema": 1
 }
