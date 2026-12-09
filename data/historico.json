@@ -44832,14 +44832,76 @@
    "updated_at": "2026-12-09T13:51:06+00:00",
    "url": "https://marioadolfo.com/contas-de-wilson-lima-serao-analisadas-pelo-tce-am-no-dia-15/",
    "url_hash": "d014c07f7b6f78d753afd41a"
+  },
+  "guid:6b195ce031292b0008f08494": {
+   "attempts": [
+    {
+     "at": "2026-12-09T14:00:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567996918684532",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Rodovia receberá um exercício simulado, das 14h às 16h, na comunidade Nossa Senhora de Fátima, em Itapiranga",
+   "discovered_at": "2026-12-09T14:00:28+00:00",
+   "fb_post_id": "107393769293726_1567996918684532",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b195ce031292b0008f08494",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4bc01113-0e9c-4f94-8b5d-9b755c02e71f.jpeg",
+   "key": "guid:6b195ce031292b0008f08494",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567996918684532"
+   },
+   "source_published_at": "2026-12-09T13:53:24+00:00",
+   "status": "published",
+   "title": "Seinfra informa bloqueio temporário na rodovia AM-363, nesta quarta-feira",
+   "updated_at": "2026-12-09T14:00:34+00:00",
+   "url": "https://marioadolfo.com/seinfra-informa-bloqueio-temporario-na-rodovia-am-363-nesta-quarta-feira/",
+   "url_hash": "1ac081a17ca8772ef37b8000"
+  },
+  "guid:6b195e2731292b0008f084a9": {
+   "attempts": [
+    {
+     "at": "2026-12-09T14:01:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1567997442017813",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Ferramenta antecipa, com até 30 dias de antecedência, cenários de cheia e estiagem e auxilia no planejamento operacional da concessionária",
+   "discovered_at": "2026-12-09T14:00:28+00:00",
+   "fb_post_id": "107393769293726_1567997442017813",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b195e2731292b0008f084a9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e43c455a-57c5-4c81-8935-d702477a060a.jpeg",
+   "key": "guid:6b195e2731292b0008f084a9",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1567997442017813"
+   },
+   "source_published_at": "2026-12-09T13:58:16+00:00",
+   "status": "published",
+   "title": "Águas de Manaus usa IA para projetar nível do rio Negro e garantir abastecimento",
+   "updated_at": "2026-12-09T14:01:01+00:00",
+   "url": "https://marioadolfo.com/aguas-de-manaus-usa-ia-para-projetar-nivel-do-rio-negro-e-garantir-abastecimento/",
+   "url_hash": "f21695278a55028b0bc0ca68"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-09T13:50:16+00:00",
+  "last_run_at": "2026-12-09T14:00:27+00:00",
   "last_source_error": "Fonte respondeu HTTP 500 em https://marioadolfo.com/latest/rss/.",
-  "saved_at": "2026-12-09T13:51:06+00:00"
+  "saved_at": "2026-12-09T14:01:01+00:00"
  },
  "schema": 1
 }
