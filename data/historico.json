@@ -45981,14 +45981,35 @@
    "updated_at": "2026-12-10T15:00:25+00:00",
    "url": "https://marioadolfo.com/idam-realiza-a-primeira-reproducao-artificial-induzida-de-tambaqui-em-eirunepe/",
    "url_hash": "b853c742a9cb4b3a741b2ab0"
+  },
+  "guid:6b1ae4ff9f01b000088e352e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Além da retirada dos postes, projeto inclui novo revestimento, drenagem, iluminação cênica e paisagismo no Centro Histórico.",
+   "discovered_at": "2026-12-10T17:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ae4ff9f01b000088e352e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ae2543a9-9540-4f93-aba2-6483e72430af.jpg",
+   "key": "guid:6b1ae4ff9f01b000088e352e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T17:46:14+00:00",
+   "status": "pending",
+   "title": "Requalificação da Ferreira Pena avança após retirada dos últimos postes",
+   "updated_at": "2026-12-10T17:50:15+00:00",
+   "url": "https://marioadolfo.com/requalificacao-da-ferreira-pena-avanca-apos-retirada-dos-ultimos-postes/",
+   "url_hash": "0da03635f4700180876bc958"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T17:40:17+00:00",
+  "last_run_at": "2026-12-10T17:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T17:40:18+00:00"
+  "saved_at": "2026-12-10T17:50:16+00:00"
  },
  "schema": 1
 }
