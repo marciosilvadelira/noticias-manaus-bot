@@ -45960,14 +45960,35 @@
    "updated_at": "2026-12-10T14:40:26+00:00",
    "url": "https://marioadolfo.com/projeto-da-uea-contribui-para-reconhecimento-do-teatro-amazonas-como-patrimonio-mundial/",
    "url_hash": "3aecf335063a34213a86e682"
+  },
+  "guid:6b1ab85a64670a0008ca8bdd": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Iniciativa resultou em mais de 700 gramas de ovas de tambaqui",
+   "discovered_at": "2026-12-10T15:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ab85a64670a0008ca8bdd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7bff702-f510-4940-bca8-c8d4aa4e77b6.jpg",
+   "key": "guid:6b1ab85a64670a0008ca8bdd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T14:49:13+00:00",
+   "status": "pending",
+   "title": "Idam realiza a primeira reprodução artificial induzida de tambaqui em Eirunepé",
+   "updated_at": "2026-12-10T15:00:25+00:00",
+   "url": "https://marioadolfo.com/idam-realiza-a-primeira-reproducao-artificial-induzida-de-tambaqui-em-eirunepe/",
+   "url_hash": "b853c742a9cb4b3a741b2ab0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T14:50:22+00:00",
+  "last_run_at": "2026-12-10T15:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T14:50:23+00:00"
+  "saved_at": "2026-12-10T15:00:26+00:00"
  },
  "schema": 1
 }
