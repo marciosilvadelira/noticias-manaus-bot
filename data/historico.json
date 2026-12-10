@@ -46233,14 +46233,56 @@
    "updated_at": "2026-12-10T19:40:17+00:00",
    "url": "https://marioadolfo.com/boi-caprichoso-leva-a-cultura-de-parintins-ao-psica-2026-em-belem/",
    "url_hash": "f2b1a8e8dc0839e9f5c0154b"
+  },
+  "guid:6b1afee229680a0008f6bf4a": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A ação teria sido motivada por o homem culpar os genitores pelo fim de seu relacionamento",
+   "discovered_at": "2026-12-10T19:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1afee229680a0008f6bf4a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/294be2a2-86d5-4354-a739-f0a0b86fb3bf.jpg",
+   "key": "guid:6b1afee229680a0008f6bf4a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:39:56+00:00",
+   "status": "pending",
+   "title": "Filho é preso por tentar incendiar casa dos pais em Manacapuru",
+   "updated_at": "2026-12-10T19:50:17+00:00",
+   "url": "https://marioadolfo.com/filho-e-preso-por-tentar-incendiar-casa-dos-pais-em-manacapuru/",
+   "url_hash": "4cb771f51b7427896139bfdb"
+  },
+  "guid:6b1b002229680a0008f6bf64": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A vítima de 17 anos ficou embriagada e desorientada, e o homem aproveitou a situação para cometer o crime",
+   "discovered_at": "2026-12-10T19:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b002229680a0008f6bf64",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/53ad9357-ea0f-4959-8dd2-42459f030e15.jpg",
+   "key": "guid:6b1b002229680a0008f6bf64",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:43:33+00:00",
+   "status": "pending",
+   "title": "Jovem é preso suspeito de estuprar adolescente autista em Manaus",
+   "updated_at": "2026-12-10T19:50:17+00:00",
+   "url": "https://marioadolfo.com/jovem-e-preso-por-estuprar-adolescente-autista-em-manaus/",
+   "url_hash": "0ad75b54768a4bf7cb933fa5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T19:40:17+00:00",
+  "last_run_at": "2026-12-10T19:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T19:40:18+00:00"
+  "saved_at": "2026-12-10T19:50:17+00:00"
  },
  "schema": 1
 }
