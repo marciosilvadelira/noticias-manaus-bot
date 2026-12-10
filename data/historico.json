@@ -46066,6 +46066,27 @@
    "url": "https://marioadolfo.com/governo-libera-r-1-milhao-para-ajuda-no-combate-a-queimadas-no-para/",
    "url_hash": "057d9cf96ceb186593f83993"
   },
+  "guid:6b1ae6df9f01b000088e357b": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Expectativa é de que proposta seja votada até o final da tarde de hoje",
+   "discovered_at": "2026-12-10T19:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ae6df9f01b000088e357b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/867fb69f-f0bc-4c0b-b793-765aee4303c8.jpg",
+   "key": "guid:6b1ae6df9f01b000088e357b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:11:27+00:00",
+   "status": "pending",
+   "title": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
+   "updated_at": "2026-12-10T19:20:15+00:00",
+   "url": "https://marioadolfo.com/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara/",
+   "url_hash": "d3eed419a73536f1db03e398"
+  },
   "guid:6b1ae7629f01b000088e3595": {
    "attempts": [],
    "category": "Amazonas",
@@ -46086,14 +46107,35 @@
    "updated_at": "2026-12-10T18:30:24+00:00",
    "url": "https://marioadolfo.com/emissao-da-credencial-de-estacionamento-para-idosos-e-pcds-pode-ser-feita-on-line/",
    "url_hash": "78d6f85adaa8b41abea7f18a"
+  },
+  "guid:6b1af98829680a0008f6bea5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Balanço semanal mostra que estado zerou alertas graves de poluição atmosférica, superou 100 mil hectares embargados pelo Ipaam",
+   "discovered_at": "2026-12-10T19:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1af98829680a0008f6bea5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9139cac2-2792-49c9-bdf4-14be15ed95d7.jpg",
+   "key": "guid:6b1af98829680a0008f6bea5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:15:59+00:00",
+   "status": "pending",
+   "title": "Força-tarefa reduz queimadas e amplia atendimento a famílias na estiagem",
+   "updated_at": "2026-12-10T19:20:15+00:00",
+   "url": "https://marioadolfo.com/forca-tarefa-reduz-queimadas-e-amplia-atendimento-a-familias-na-estiagem/",
+   "url_hash": "77e0e6c36d90946d758b556b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T19:10:17+00:00",
+  "last_run_at": "2026-12-10T19:20:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T19:10:18+00:00"
+  "saved_at": "2026-12-10T19:20:15+00:00"
  },
  "schema": 1
 }
