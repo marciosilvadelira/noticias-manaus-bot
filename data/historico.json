@@ -46275,14 +46275,56 @@
    "updated_at": "2026-12-10T19:50:17+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-por-estuprar-adolescente-autista-em-manaus/",
    "url_hash": "0ad75b54768a4bf7cb933fa5"
+  },
+  "guid:6b1b020429680a0008f6bf84": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "A confirmação foi feita pelo presidente do Garantido, Marialvo Brandão. Ele afirmou que eles \"firmaram um entendimento\"",
+   "discovered_at": "2026-12-10T20:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b020429680a0008f6bf84",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce9254b6-cacf-4c0d-8d41-f35991d56513.jpg",
+   "key": "guid:6b1b020429680a0008f6bf84",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T18:00:00+00:00",
+   "status": "pending",
+   "title": "João Paulo Faria segue como amo do Boi Garantido em 2027",
+   "updated_at": "2026-12-10T20:00:24+00:00",
+   "url": "https://marioadolfo.com/joao-paulo-faria-segue-como-amo-do-boi-garantido-em-2027/",
+   "url_hash": "a667f9da5f5be2653f0c1455"
+  },
+  "guid:6b1b035929680a0008f6bfa0": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Influenciadora relata ferimentos, danos materiais e afirma ter medida protetiva contra o suspeito",
+   "discovered_at": "2026-12-10T20:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b035929680a0008f6bfa0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/892daddc-08ab-4491-b64e-c7a9d02613f4.jpg",
+   "key": "guid:6b1b035929680a0008f6bfa0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:57:38+00:00",
+   "status": "pending",
+   "title": "Vídeos: influencer Magrinha Ellen denuncia agressões do ex-marido",
+   "updated_at": "2026-12-10T20:00:24+00:00",
+   "url": "https://marioadolfo.com/videos-influencer-magrinha-ellen-denuncia-agressoes-do-ex-marido/",
+   "url_hash": "2638707fae797cacd04d9e71"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T19:50:16+00:00",
+  "last_run_at": "2026-12-10T20:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T19:50:17+00:00"
+  "saved_at": "2026-12-10T20:00:24+00:00"
  },
  "schema": 1
 }
