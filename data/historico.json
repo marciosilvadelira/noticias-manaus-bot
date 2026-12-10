@@ -45985,10 +45985,10 @@
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
-  "consecutive_source_failures": 3,
-  "last_run_at": "2026-12-10T16:50:16+00:00",
+  "consecutive_source_failures": 4,
+  "last_run_at": "2026-12-10T17:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T16:50:22+00:00"
+  "saved_at": "2026-12-10T17:00:32+00:00"
  },
  "schema": 1
 }
