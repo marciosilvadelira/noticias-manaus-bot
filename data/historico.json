@@ -45824,14 +45824,45 @@
    "updated_at": "2026-12-10T11:40:35+00:00",
    "url": "https://marioadolfo.com/senado-aprova-parecer-de-braga-que-define-aliquota-de-10-5-para-a-cbs/",
    "url_hash": "51d7a3ba3cc5a63c43cffda1"
+  },
+  "guid:6b1a901b64670a0008ca8b4a": {
+   "attempts": [
+    {
+     "at": "2026-12-10T11:50:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569007465250144",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Investigação começou após apreensão de 1,3 tonelada de skunk e haxixe em embarcação camuflada em Santa Isabel do Rio Negro",
+   "discovered_at": "2026-12-10T11:50:18+00:00",
+   "fb_post_id": "107393769293726_1569007465250144",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1a901b64670a0008ca8b4a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bc4c4462-5bc2-4572-b0f8-3ff7d9a03bb5.jpg",
+   "key": "guid:6b1a901b64670a0008ca8b4a",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1569007465250144"
+   },
+   "source_published_at": "2026-12-10T11:44:24+00:00",
+   "status": "published",
+   "title": "Operação prende dois suspeitos de transportar drogas pelo Rio Negro",
+   "updated_at": "2026-12-10T11:50:41+00:00",
+   "url": "https://marioadolfo.com/operacao-prende-dois-suspeitos-de-transportar-drogas-pelo-rio-negro/",
+   "url_hash": "38c57b6fa2a8e4c7148d849b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T11:40:16+00:00",
+  "last_run_at": "2026-12-10T11:50:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T11:40:35+00:00"
+  "saved_at": "2026-12-10T11:50:41+00:00"
  },
  "schema": 1
 }
