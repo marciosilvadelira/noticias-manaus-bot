@@ -46128,14 +46128,77 @@
    "updated_at": "2026-12-10T19:20:15+00:00",
    "url": "https://marioadolfo.com/forca-tarefa-reduz-queimadas-e-amplia-atendimento-a-familias-na-estiagem/",
    "url_hash": "77e0e6c36d90946d758b556b"
+  },
+  "guid:6b1afa7729680a0008f6bec4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programa Nacional de Transparência Pública (PNTP) certificou as instituições com os Selos Diamante, Ouro e Prata",
+   "discovered_at": "2026-12-10T19:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1afa7729680a0008f6bec4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8e410314-d0bc-4ef0-8fd9-3de08e279b92.jpeg",
+   "key": "guid:6b1afa7729680a0008f6bec4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:17:54+00:00",
+   "status": "pending",
+   "title": "TCE-AM celebra transparência pública e reconhece 13 instituições",
+   "updated_at": "2026-12-10T19:30:21+00:00",
+   "url": "https://marioadolfo.com/tce-am-celebra-transparencia-publica-e-reconhece-13-instituicoes/",
+   "url_hash": "d5e1255f19b00b2672fadf3d"
+  },
+  "guid:6b1afb3029680a0008f6bedb": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As rematrículas automáticas para alunos da rede estadual do Amazonas já iniciam no próximo dia 15 de dezembro e seguirão até o dia 5 de janeiro de 2027",
+   "discovered_at": "2026-12-10T19:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1afb3029680a0008f6bedb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/53ce6849-1011-42d3-a360-e58f44920afe.jpg",
+   "key": "guid:6b1afb3029680a0008f6bedb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:23:24+00:00",
+   "status": "pending",
+   "title": "Matrículas: rede pública de ensino oferece mais de 350 mil vagas para 2027",
+   "updated_at": "2026-12-10T19:30:21+00:00",
+   "url": "https://marioadolfo.com/matriculas-rede-publica-de-ensino-oferece-mais-de-350-mil-vagas-para-2027/",
+   "url_hash": "d86ca6566ddbe8f0289f0fcb"
+  },
+  "guid:6b1afc7729680a0008f6bf00": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento reúne música, poesia, dança e performances e marca a estreia do Coro Sinfônico Comunitário do Liceu Claudio Santoro",
+   "discovered_at": "2026-12-10T19:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1afc7729680a0008f6bf00",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e9b6f28c-9d94-49cb-947b-061729d8382e.jpeg",
+   "key": "guid:6b1afc7729680a0008f6bf00",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:25:51+00:00",
+   "status": "pending",
+   "title": "Casa da Economia Criativa recebe 3ª edição do Sarau das Artes no Teatro Gebes Medeiros",
+   "updated_at": "2026-12-10T19:30:21+00:00",
+   "url": "https://marioadolfo.com/casa-da-economia-criativa-recebe-3a-edicao-do-sarau-das-artes-no-teatro-gebes-medeiros/",
+   "url_hash": "8f7d2dbbc12db11d435c2846"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T19:20:15+00:00",
+  "last_run_at": "2026-12-10T19:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T19:20:15+00:00"
+  "saved_at": "2026-12-10T19:30:21+00:00"
  },
  "schema": 1
 }
