@@ -46002,14 +46002,98 @@
    "updated_at": "2026-12-10T17:50:15+00:00",
    "url": "https://marioadolfo.com/requalificacao-da-ferreira-pena-avanca-apos-retirada-dos-ultimos-postes/",
    "url_hash": "0da03635f4700180876bc958"
+  },
+  "guid:6b1ae64c9f01b000088e3547": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O crime foi praticado na segunda-feira (07/12), na avenida Constantino Nery, bairro Chapada, zona centro-sul de Manaus",
+   "discovered_at": "2026-12-10T18:30:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ae64c9f01b000088e3547",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f2c238ae-9229-4fea-89f9-68e435954d50.jpg",
+   "key": "guid:6b1ae64c9f01b000088e3547",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T17:51:48+00:00",
+   "status": "pending",
+   "title": "Dupla é procurada por roubo a ônibus da linha 640 em Manaus",
+   "updated_at": "2026-12-10T18:30:24+00:00",
+   "url": "https://marioadolfo.com/dupla-e-procurada-por-roubo-a-onibus-da-linha-640-em-manaus/",
+   "url_hash": "841d5e5a06532abc342490c9"
+  },
+  "guid:6b1ae6709f01b000088e354d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Crédito será feito de acordo com o mês de nascimento",
+   "discovered_at": "2026-12-10T18:30:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ae6709f01b000088e354d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7c6a37dc-a143-4677-b92c-97e259653f7b.jpeg",
+   "key": "guid:6b1ae6709f01b000088e354d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T17:51:25+00:00",
+   "status": "pending",
+   "title": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro",
+   "updated_at": "2026-12-10T18:30:24+00:00",
+   "url": "https://marioadolfo.com/abono-salarial-2027-comeca-a-ser-pago-dia-15-de-fevereiro/",
+   "url_hash": "20b07399556ae86be97acf2b"
+  },
+  "guid:6b1ae6d69f01b000088e3574": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Ministério da Saúde enviou agentes para auxiliar o estado",
+   "discovered_at": "2026-12-10T18:30:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ae6d69f01b000088e3574",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/71ea0787-6aac-4782-95d5-b7f14fdc5315.webp",
+   "key": "guid:6b1ae6d69f01b000088e3574",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T17:53:45+00:00",
+   "status": "pending",
+   "title": "Governo libera R$ 1 milhão para ajuda no combate a queimadas no Pará",
+   "updated_at": "2026-12-10T18:30:24+00:00",
+   "url": "https://marioadolfo.com/governo-libera-r-1-milhao-para-ajuda-no-combate-a-queimadas-no-para/",
+   "url_hash": "057d9cf96ceb186593f83993"
+  },
+  "guid:6b1ae7629f01b000088e3595": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Para acessar o serviço, basta entrar o site: www.manaus.am.gov.br/immu",
+   "discovered_at": "2026-12-10T18:30:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ae7629f01b000088e3595",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9ead384f-ac9c-4d31-898b-cc117d79ea39.jpeg",
+   "key": "guid:6b1ae7629f01b000088e3595",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T17:56:50+00:00",
+   "status": "pending",
+   "title": "Emissão da credencial de estacionamento para idosos e PcDs pode ser feita on-line",
+   "updated_at": "2026-12-10T18:30:24+00:00",
+   "url": "https://marioadolfo.com/emissao-da-credencial-de-estacionamento-para-idosos-e-pcds-pode-ser-feita-on-line/",
+   "url_hash": "78d6f85adaa8b41abea7f18a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
-  "consecutive_source_failures": 3,
-  "last_run_at": "2026-12-10T18:20:30+00:00",
+  "consecutive_source_failures": 0,
+  "last_run_at": "2026-12-10T18:30:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T18:20:36+00:00"
+  "saved_at": "2026-12-10T18:30:24+00:00"
  },
  "schema": 1
 }
