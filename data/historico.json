@@ -45413,11 +45413,19 @@
    "url_hash": "5a325d8aa8085cfdac145f2d"
   },
   "guid:6b1996d131292b0008f0866b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:10:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568653871952170",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Policiamento mobiliza 2 mil policiais militares, sendo 1,6 mil na capital e 400 no interior, com ações preventivas e ostensivas durante as festividades de fim de ano",
    "discovered_at": "2026-12-09T18:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568653871952170",
    "formats": [
     "link"
    ],
@@ -45425,20 +45433,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db912aba-1b5e-404a-8749-96f09e4b40ec.jpeg",
    "key": "guid:6b1996d131292b0008f0866b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568653871952170"
+   },
    "source_published_at": "2026-12-09T18:02:12+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Operação Natal Mais Seguro completa um mês com 30 prisões no Centro de Manaus",
-   "updated_at": "2026-12-09T18:10:16+00:00",
+   "updated_at": "2026-12-10T04:10:28+00:00",
    "url": "https://marioadolfo.com/operacao-natal-mais-seguro-completa-um-mes-com-30-prisoes-no-centro-de-manaus/",
    "url_hash": "c1e442e60c5e33d910d7c1e5"
   },
   "guid:6b199a1c31292b0008f0868a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:10:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568654138618810",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A chegada dos cruzeiros internacionais contribui diretamente para a movimentação da cadeia produtiva do turismo",
    "discovered_at": "2026-12-09T18:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568654138618810",
    "formats": [
     "link"
    ],
@@ -45446,20 +45464,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9743a80c-efa3-4cce-a375-3bf676615872.jpeg",
    "key": "guid:6b199a1c31292b0008f0868a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568654138618810"
+   },
    "source_published_at": "2026-12-09T18:15:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Navio Volendam atraca no porto de Manaus com mais de 2 mil turistas",
-   "updated_at": "2026-12-09T18:20:19+00:00",
+   "updated_at": "2026-12-10T04:10:52+00:00",
    "url": "https://marioadolfo.com/navio-volendam-atraca-no-porto-de-manaus-com-mais-de-2-mil-turistas/",
    "url_hash": "0251e70631a300f80ebbecb6"
   },
   "guid:6b19a4c131292b0008f086c2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:11:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568654338618790",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Professora da Afya Educação Médica destaca a importância de preparar ambientes mais tranquilos para garantir o bem-estar dos pequenos",
    "discovered_at": "2026-12-09T19:10:38+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568654338618790",
    "formats": [
     "link"
    ],
@@ -45467,20 +45495,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/378fc037-354e-4b82-8444-57492abc8944.jpeg",
    "key": "guid:6b19a4c131292b0008f086c2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568654338618790"
+   },
    "source_published_at": "2026-12-09T19:00:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Neuropediatra indica cuidados com sensibilidade sensorial nas festas de fim de ano",
-   "updated_at": "2026-12-09T19:10:38+00:00",
+   "updated_at": "2026-12-10T04:11:15+00:00",
    "url": "https://marioadolfo.com/neuropediatra-indica-cuidados-com-sensibilidade-sensorial-nas-festas-de-fim-de-ano/",
    "url_hash": "a1da67098f2815be2a89311d"
   },
   "guid:6b19a50c31292b0008f086d2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:11:39+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568654555285435",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Governador eleito do Amazonas, Omar chamou atenção para o alcance do PL 2.720/2023, que vai além de políticos com mandato e abrange diferentes categorias de agentes públicos",
    "discovered_at": "2026-12-09T19:10:38+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568654555285435",
    "formats": [
     "link"
    ],
@@ -45488,20 +45526,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd853619-1717-446c-9713-f83ac924b744.jpeg",
    "key": "guid:6b19a50c31292b0008f086d2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568654555285435"
+   },
    "source_published_at": "2026-12-09T19:01:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Omar Aziz defende transparência e responsabilidade em debate sobre projeto no Senado",
-   "updated_at": "2026-12-09T19:10:38+00:00",
+   "updated_at": "2026-12-10T04:11:39+00:00",
    "url": "https://marioadolfo.com/omar-aziz-defende-transparencia-e-responsabilidade-em-debate-sobre-projeto-no-senado/",
    "url_hash": "5cea92b513ae274bd44e62fc"
   },
   "guid:6b19a58331292b0008f086ed": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:12:04+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568654851952072",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Governador eleito do Amazonas chamou atenção para o alcance do PL 2.720/2023, que vai além de políticos com mandato e abrange diferentes categorias de agentes públicos",
    "discovered_at": "2026-12-09T19:10:38+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568654851952072",
    "formats": [
     "link"
    ],
@@ -45509,11 +45557,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a00389a-4bb1-4b53-958b-fdc74b3c4f24.jpeg",
    "key": "guid:6b19a58331292b0008f086ed",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568654851952072"
+   },
    "source_published_at": "2026-12-09T19:05:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Omar defende responsabilidade em projeto que pune discriminação bancária contra políticos",
-   "updated_at": "2026-12-09T19:10:38+00:00",
+   "updated_at": "2026-12-10T04:12:04+00:00",
    "url": "https://marioadolfo.com/omar-defende-transparencia-e-responsabilidade-projeto-no-senado/",
    "url_hash": "cb375c5c0bf827446feb10fd"
   },
@@ -45668,9 +45718,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T04:00:22+00:00",
+  "last_run_at": "2026-12-10T04:10:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T04:02:11+00:00"
+  "saved_at": "2026-12-10T04:12:04+00:00"
  },
  "schema": 1
 }
