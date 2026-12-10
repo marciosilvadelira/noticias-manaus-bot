@@ -45897,14 +45897,35 @@
    "updated_at": "2026-12-10T11:50:41+00:00",
    "url": "https://marioadolfo.com/operacao-prende-dois-suspeitos-de-transportar-drogas-pelo-rio-negro/",
    "url_hash": "38c57b6fa2a8e4c7148d849b"
+  },
+  "guid:6b1ab0a564670a0008ca8b9e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A cerimônia foi realizada no comando-geral do CBMAM, localizado na Av. Codajás, bairro Petrópolis, zona Sul de Manaus.",
+   "discovered_at": "2026-12-10T14:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ab0a564670a0008ca8b9e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/52083a44-d12a-4f38-a92b-b5734646472c.jpeg",
+   "key": "guid:6b1ab0a564670a0008ca8b9e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T14:02:50+00:00",
+   "status": "pending",
+   "title": "Corpo de Bombeiros do AM forma 528 militares em três cursos de aperfeiçoamento",
+   "updated_at": "2026-12-10T14:10:18+00:00",
+   "url": "https://marioadolfo.com/corpo-de-bombeiros-do-am-forma-528-militares-em-tres-cursos-de-aperfeicoamento/",
+   "url_hash": "419b1c90322153e734bfed8d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T14:00:22+00:00",
+  "last_run_at": "2026-12-10T14:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T14:00:23+00:00"
+  "saved_at": "2026-12-10T14:10:19+00:00"
  },
  "schema": 1
 }
