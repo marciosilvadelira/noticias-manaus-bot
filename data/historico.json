@@ -45918,14 +45918,35 @@
    "updated_at": "2026-12-10T14:10:18+00:00",
    "url": "https://marioadolfo.com/corpo-de-bombeiros-do-am-forma-528-militares-em-tres-cursos-de-aperfeicoamento/",
    "url_hash": "419b1c90322153e734bfed8d"
+  },
+  "guid:6b1ab3b564670a0008ca8bb3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "MPF também negocia medidas de saúde e monitoramento da água com representantes do povo Waimiri Atroari",
+   "discovered_at": "2026-12-10T14:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ab3b564670a0008ca8bb3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5808d7d5-9518-4e79-91f5-d0214743f704.jpg",
+   "key": "guid:6b1ab3b564670a0008ca8bb3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T14:15:52+00:00",
+   "status": "pending",
+   "title": "Mineradora tem dez dias para explicar contenção de rejeitos em rios no AM",
+   "updated_at": "2026-12-10T14:20:19+00:00",
+   "url": "https://marioadolfo.com/mineradora-tem-dez-dias-para-explicar-contencao-de-rejeitos-em-rios-no-am/",
+   "url_hash": "e2c4c86aa9d83266fe9495ac"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T14:10:17+00:00",
+  "last_run_at": "2026-12-10T14:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T14:10:19+00:00"
+  "saved_at": "2026-12-10T14:20:20+00:00"
  },
  "schema": 1
 }
