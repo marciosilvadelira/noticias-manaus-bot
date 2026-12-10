@@ -45392,11 +45392,19 @@
    "url_hash": "39f63c12bae368fa54f54b1f"
   },
   "guid:6b19926231292b0008f0865b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:30:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568668155284075",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O estado apresentou a segunda maior proporção do País, atrás apenas do Acre (20,1%), e superou a média nacional (11,2%) em 8,3 pontos percentuais",
    "discovered_at": "2026-12-09T21:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568668155284075",
    "formats": [
     "link"
    ],
@@ -45404,11 +45412,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9946a75c-19f8-4921-ab29-5a1e235609c9.jpeg",
    "key": "guid:6b19926231292b0008f0865b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568668155284075"
+   },
    "source_published_at": "2026-12-09T21:30:21+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas ocupa segundo lugar no país em nascimentos de mães adolescentes",
-   "updated_at": "2026-12-09T21:30:22+00:00",
+   "updated_at": "2026-12-10T04:30:55+00:00",
    "url": "https://marioadolfo.com/amazonas-ocupa-segundo-lugar-no-pais-em-nascimentos-de-maes-adolescentes/",
    "url_hash": "5a325d8aa8085cfdac145f2d"
   },
@@ -45723,11 +45733,19 @@
    "url_hash": "ee4da2e129f0e4ce0c0d4de7"
   },
   "guid:6b19bebd31292b0008f087c2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:30:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568667108617513",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Texto altera o Código Penal e segue agora para a Câmara dos Deputado",
    "discovered_at": "2026-12-09T21:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568667108617513",
    "formats": [
     "link"
    ],
@@ -45735,20 +45753,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/19549ba2-675e-4819-b8ff-18333e28f069.webp",
    "key": "guid:6b19bebd31292b0008f087c2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568667108617513"
+   },
    "source_published_at": "2026-12-09T20:51:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
-   "updated_at": "2026-12-09T21:00:23+00:00",
+   "updated_at": "2026-12-10T04:30:30+00:00",
    "url": "https://marioadolfo.com/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis/",
    "url_hash": "5d1cf6da5539144d2160355f"
   },
   "guid:6b19e6ba31292b0008f087df": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:31:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568668501950707",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Novas regras ampliam a isenção para motocicletas, restabelecem alíquotas para automóveis e mantêm benefícios fiscais já existentes.",
    "discovered_at": "2026-12-09T23:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568668501950707",
    "formats": [
     "link"
    ],
@@ -45756,11 +45784,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9d271bc9-9846-4c74-a93e-07aef68e0ff9.webp",
    "key": "guid:6b19e6ba31292b0008f087df",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568668501950707"
+   },
    "source_published_at": "2026-12-09T23:41:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Aleam divulga esclarecimentos sobre mudanças na cobrança do IPVA no Amazonas",
-   "updated_at": "2026-12-09T23:50:17+00:00",
+   "updated_at": "2026-12-10T04:31:20+00:00",
    "url": "https://marioadolfo.com/aleam-divulga-esclarecimentos-sobre-mudancas-na-cobranca-do-ipva-no-amazonas/",
    "url_hash": "47d1dd3b790aeb1aec1f8986"
   }
@@ -45768,9 +45798,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T04:20:16+00:00",
+  "last_run_at": "2026-12-10T04:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T04:22:24+00:00"
+  "saved_at": "2026-12-10T04:31:20+00:00"
  },
  "schema": 1
 }
