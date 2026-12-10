@@ -46338,14 +46338,77 @@
    "updated_at": "2026-12-10T21:00:25+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-a-maior-proporcao-de-patrulhamentos-entre-nove-estados-diz-estudo/",
    "url_hash": "1577501a45e620b1881ea54b"
+  },
+  "guid:6b1b11b529680a0008f6bffe": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Sâmela Hidalgo foi anunciada como a laureada com a Homenagem Especial na 38ª edição do Troféu HQMIX",
+   "discovered_at": "2026-12-10T21:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b11b529680a0008f6bffe",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/600f541d-7984-4b61-86fa-f720f36cfef2.jpeg",
+   "key": "guid:6b1b11b529680a0008f6bffe",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T21:00:20+00:00",
+   "status": "pending",
+   "title": "Conheça a história da amazonense que rompeu o eixo Sul-Sudeste e colocou o Norte no mapa das HQs",
+   "updated_at": "2026-12-10T21:10:18+00:00",
+   "url": "https://marioadolfo.com/conheca-a-historia-da-amazonense-que-rompeu-o-eixo-sul-sudeste-e-colocou-o-norte-no-mapa-das-hqs/",
+   "url_hash": "cbcb403da130841d2188608f"
+  },
+  "guid:6b1b135729680a0008f6c019": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Texto faz parte do pacote fiscal do governo e eleva imposto de bancos",
+   "discovered_at": "2026-12-10T21:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b135729680a0008f6c019",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d43980d4-e892-44ae-8eb1-6eaafcfb04b5.webp",
+   "key": "guid:6b1b135729680a0008f6c019",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T21:03:56+00:00",
+   "status": "pending",
+   "title": "Texto faz parte do pacote fiscal do governo e eleva imposto de bancos",
+   "updated_at": "2026-12-10T21:10:18+00:00",
+   "url": "https://marioadolfo.com/texto-faz-parte-do-pacote-fiscal-do-governo-e-eleva-imposto-de-bancos/",
+   "url_hash": "10184e6dba111f49e278be39"
+  },
+  "guid:6b1b13e129680a0008f6c032": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Setor registra segunda alta consecutiva na comparação com o mês anterior, mas acumula retração de 4,5% nos dez primeiros meses de 2026",
+   "discovered_at": "2026-12-10T21:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b13e129680a0008f6c032",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4b641f9-5161-4750-ade2-6b41ea9d1883.webp",
+   "key": "guid:6b1b13e129680a0008f6c032",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T21:08:10+00:00",
+   "status": "pending",
+   "title": "Volume de serviços cresce 1% em outubro no Amazonas, aponta IBGE",
+   "updated_at": "2026-12-10T21:10:18+00:00",
+   "url": "https://marioadolfo.com/volume-de-servicos-cresce-1-em-outubro-no-amazonas-aponta-ibge/",
+   "url_hash": "739d6d94656a32ead346ceeb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T21:00:24+00:00",
+  "last_run_at": "2026-12-10T21:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T21:00:26+00:00"
+  "saved_at": "2026-12-10T21:10:18+00:00"
  },
  "schema": 1
 }
