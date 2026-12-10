@@ -46317,14 +46317,35 @@
    "updated_at": "2026-12-10T20:00:24+00:00",
    "url": "https://marioadolfo.com/videos-influencer-magrinha-ellen-denuncia-agressoes-do-ex-marido/",
    "url_hash": "2638707fae797cacd04d9e71"
+  },
+  "guid:6b1b10fc29680a0008f6bfda": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Levantamento identificou que 82,5% das ações policiais monitoradas no estado foram de patrulhamento",
+   "discovered_at": "2026-12-10T21:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b10fc29680a0008f6bfda",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/13e3f91c-1d14-496e-b7e8-51250447729e.jpeg",
+   "key": "guid:6b1b10fc29680a0008f6bfda",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T20:54:22+00:00",
+   "status": "pending",
+   "title": "Amazonas tem a maior proporção de patrulhamentos entre nove estados, diz estudo",
+   "updated_at": "2026-12-10T21:00:25+00:00",
+   "url": "https://marioadolfo.com/amazonas-tem-a-maior-proporcao-de-patrulhamentos-entre-nove-estados-diz-estudo/",
+   "url_hash": "1577501a45e620b1881ea54b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T20:50:17+00:00",
+  "last_run_at": "2026-12-10T21:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T20:50:17+00:00"
+  "saved_at": "2026-12-10T21:00:26+00:00"
  },
  "schema": 1
 }
