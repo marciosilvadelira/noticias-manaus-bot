@@ -46191,14 +46191,56 @@
    "updated_at": "2026-12-10T19:30:21+00:00",
    "url": "https://marioadolfo.com/casa-da-economia-criativa-recebe-3a-edicao-do-sarau-das-artes-no-teatro-gebes-medeiros/",
    "url_hash": "8f7d2dbbc12db11d435c2846"
+  },
+  "guid:6b1afd0529680a0008f6bf19": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Senado aprova PEC 26 do ajuste fiscal. Senador avalia alterações no texto e cita prazo orçamentário",
+   "discovered_at": "2026-12-10T19:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1afd0529680a0008f6bf19",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2ac90859-40ad-43c6-a917-79cdc3925b7e.jpeg",
+   "key": "guid:6b1afd0529680a0008f6bf19",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:28:15+00:00",
+   "status": "pending",
+   "title": "'O que votamos foi o possível', diz  Braga sobre PEC do ajuste fiscal",
+   "updated_at": "2026-12-10T19:40:17+00:00",
+   "url": "https://marioadolfo.com/o-que-votamos-foi-o-possivel-diz-braga-sobre-pec-do-ajuste-fiscal/",
+   "url_hash": "1cdb1749ca48b33e3de1dad8"
+  },
+  "guid:6b1afde429680a0008f6bf33": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Bumbá se apresenta no dia 13 de dezembro, no Estádio Olímpico do Pará, com seis itens oficiais e participação na programação de um dos maiores festivais de música e cultura da Amazônia",
+   "discovered_at": "2026-12-10T19:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1afde429680a0008f6bf33",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7af83294-d3da-4ac2-8dfb-2318d6149b48.jpeg",
+   "key": "guid:6b1afde429680a0008f6bf33",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T19:33:50+00:00",
+   "status": "pending",
+   "title": "Boi Caprichoso leva a cultura de Parintins ao Psica 2026, em Belém",
+   "updated_at": "2026-12-10T19:40:17+00:00",
+   "url": "https://marioadolfo.com/boi-caprichoso-leva-a-cultura-de-parintins-ao-psica-2026-em-belem/",
+   "url_hash": "f2b1a8e8dc0839e9f5c0154b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T19:30:20+00:00",
+  "last_run_at": "2026-12-10T19:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T19:30:21+00:00"
+  "saved_at": "2026-12-10T19:40:18+00:00"
  },
  "schema": 1
 }
