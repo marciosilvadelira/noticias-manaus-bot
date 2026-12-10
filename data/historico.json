@@ -45237,11 +45237,19 @@
    "url_hash": "f6de1c3106fd5087fa9df3ca"
   },
   "guid:6b198aa031292b0008f085cd": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:00:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568645825286308",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeitos transportavam maconha e haxixe ocultos junto ao corpo durante tentativas de embarque para Fortaleza",
    "discovered_at": "2026-12-09T17:10:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568645825286308",
    "formats": [
     "link"
    ],
@@ -45249,20 +45257,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5ffa281f-424b-47fe-88cc-f2c96c1089cd.jpeg",
    "key": "guid:6b198aa031292b0008f085cd",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568645825286308"
+   },
    "source_published_at": "2026-12-09T17:09:42+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PF prende dois passageiros por tráfico de drogas no Aeroporto de Manaus",
-   "updated_at": "2026-12-09T17:10:28+00:00",
+   "updated_at": "2026-12-10T04:00:28+00:00",
    "url": "https://marioadolfo.com/pf-prende-dois-passageiros-por-trafico-de-drogas-no-aeroporto-de-manaus/",
    "url_hash": "a20bde5c0e43e13d885c42f8"
   },
   "guid:6b198cbb31292b0008f085e3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:00:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568646238619600",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Estado apresenta desempenho inferior ao nacional nas quatro principais bases de comparação da pesquisa",
    "discovered_at": "2026-12-09T17:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568646238619600",
    "formats": [
     "link"
    ],
@@ -45270,20 +45288,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b64d161e-8c6d-4cba-ab5d-cc6771e3654c.jpeg",
    "key": "guid:6b198cbb31292b0008f085e3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568646238619600"
+   },
    "source_published_at": "2026-12-09T17:19:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Produção industrial do Amazonas recua 2,5% em outubro, aponta IBGE",
-   "updated_at": "2026-12-09T17:20:18+00:00",
+   "updated_at": "2026-12-10T04:00:52+00:00",
    "url": "https://marioadolfo.com/producao-industrial-do-amazonas-recua-2-5-em-outubro-aponta-ibge/",
    "url_hash": "0c2250f87faac1c3b064d1ca"
   },
   "guid:6b198de631292b0008f0860b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:01:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568646951952862",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Segundo o prefeito, a meta é entregar o conjunto nos próximos dois anos",
    "discovered_at": "2026-12-09T17:30:29+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568646951952862",
    "formats": [
     "link"
    ],
@@ -45291,20 +45319,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a11f9fb-0620-4937-92a2-60c1e776816c.jpeg",
    "key": "guid:6b198de631292b0008f0860b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568646951952862"
+   },
    "source_published_at": "2026-12-09T17:23:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeito vistoria avanço das obras de conjunto com 736 apartamentos no Monte Horebe",
-   "updated_at": "2026-12-09T17:30:29+00:00",
+   "updated_at": "2026-12-10T04:01:20+00:00",
    "url": "https://marioadolfo.com/prefeito-vistoria-avanco-das-obras-de-conjunto-com-736-apartamentos-no-monte-horebe/",
    "url_hash": "a18d087f4ea374685738c99a"
   },
   "guid:6b198eba31292b0008f08626": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:01:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568647318619492",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Há 130 anos, “La Gioconda” inaugurava a temporada lírica do Teatro Amazonas, uma memória preservada até os dias atuais",
    "discovered_at": "2026-12-09T17:30:29+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568647318619492",
    "formats": [
     "link"
    ],
@@ -45312,20 +45350,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4039dd69-d85d-406d-9ce0-440d86d28348.jpeg",
    "key": "guid:6b198eba31292b0008f08626",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568647318619492"
+   },
    "source_published_at": "2026-12-09T17:29:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Espetáculo retrato legado artístico e cultural do Teatro Amazonas",
-   "updated_at": "2026-12-09T17:30:29+00:00",
+   "updated_at": "2026-12-10T04:01:44+00:00",
    "url": "https://marioadolfo.com/espetaculo-retrato-legado-artistico-e-cultural/",
    "url_hash": "f73f0beb22a2458807dc1286"
   },
   "guid:6b1991e331292b0008f0863f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:02:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568647591952798",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Parecer altera cálculo do TCU, define redutor de 39,6% para compras governamentais e segue para votação no Plenário do Senado",
    "discovered_at": "2026-12-09T17:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568647591952798",
    "formats": [
     "link"
    ],
@@ -45333,11 +45381,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db88530e-a565-4dd0-8f64-280e8d025ab4.jpeg",
    "key": "guid:6b1991e331292b0008f0863f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568647591952798"
+   },
    "source_published_at": "2026-12-09T17:39:27+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Comissão do Senado aprova relatório de Braga que fixa alíquota da CBS em 10,5%",
-   "updated_at": "2026-12-09T17:40:20+00:00",
+   "updated_at": "2026-12-10T04:02:11+00:00",
    "url": "https://marioadolfo.com/comissao-do-senado-aprova-relatorio-de-braga-que-fixa-aliquota-da-cbs-em-10-5/",
    "url_hash": "39f63c12bae368fa54f54b1f"
   },
@@ -45617,10 +45667,10 @@
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
-  "consecutive_source_failures": 1,
-  "last_run_at": "2026-12-10T03:50:17+00:00",
+  "consecutive_source_failures": 0,
+  "last_run_at": "2026-12-10T04:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T03:50:23+00:00"
+  "saved_at": "2026-12-10T04:02:11+00:00"
  },
  "schema": 1
 }
