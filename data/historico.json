@@ -45568,11 +45568,19 @@
    "url_hash": "cb375c5c0bf827446feb10fd"
   },
   "guid:6b19a6c031292b0008f0871e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:20:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568660095284881",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Segundo a PC-AM, esquema investigado teria causado R$ 12 milhões em prejuízos fiscais e movimentado cerca de R$ 3 milhões em propina",
    "discovered_at": "2026-12-09T19:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568660095284881",
    "formats": [
     "link"
    ],
@@ -45580,20 +45588,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7af4fbf-fa51-4371-8992-9a65e37ac428.jpeg",
    "key": "guid:6b19a6c031292b0008f0871e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568660095284881"
+   },
    "source_published_at": "2026-12-09T19:15:20+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Servidora do Detran-AM é presa por sonegação fiscal e pagamento de propina",
-   "updated_at": "2026-12-09T19:20:18+00:00",
+   "updated_at": "2026-12-10T04:20:22+00:00",
    "url": "https://marioadolfo.com/servidora-do-detran-am-e-presa-por-sonegacao-fiscal-e-pagamento-de-propina/",
    "url_hash": "cf0fbee084a3810092ed8f32"
   },
   "guid:6b19a96731292b0008f08758": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:20:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568660345284856",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Decisão unânime confirmou a nulidade dos votos do partido nas Eleições 2024, a cassação dos diplomas dos candidatos vinculados à chapa e a inelegibilidade, por oito anos, da candidata considerada fictícia",
    "discovered_at": "2026-12-09T19:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568660345284856",
    "formats": [
     "link"
    ],
@@ -45601,20 +45619,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fddde15a-1dd2-4ee0-a413-3469ad42455f.jpeg",
    "key": "guid:6b19a96731292b0008f08758",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568660345284856"
+   },
    "source_published_at": "2026-12-09T19:19:55+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TRE-AM mantém cassação da chapa do Avante em Itacoatiara por fraude à cota de gênero",
-   "updated_at": "2026-12-09T19:20:18+00:00",
+   "updated_at": "2026-12-10T04:20:47+00:00",
    "url": "https://marioadolfo.com/tre-am-mantem-cassacao-da-chapa-do-avante-em-itacoatiara-por-fraude-a-cota-de-genero/",
    "url_hash": "15ee14d5af3e63f0f23d3c92"
   },
   "guid:6b19aa0431292b0008f08772": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:21:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568660695284821",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com a entrada de cinco cidades, o estado passa a ter mais de 50% dos municípios na plataforma e fortalece governança turística regional",
    "discovered_at": "2026-12-09T19:30:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568660695284821",
    "formats": [
     "link"
    ],
@@ -45622,20 +45650,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a9d1adb3-dd9f-4945-9548-392abbd3960f.jpeg",
    "key": "guid:6b19aa0431292b0008f08772",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568660695284821"
+   },
    "source_published_at": "2026-12-09T19:22:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas tem recorde de 32 municípios inseridos no Mapa do Turismo Brasileiro",
-   "updated_at": "2026-12-09T19:30:23+00:00",
+   "updated_at": "2026-12-10T04:21:21+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-recorde-de-32-municipios-inseridos-no-mapa-do-turismo-brasileiro/",
    "url_hash": "3cbdda81d3a1cb0adb8d4bd3"
   },
   "guid:6b19aaaa31292b0008f0878e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:21:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568661081951449",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Unidade móvel terá capacidade para realizar mais de 5,2 mil consultas ginecológicas e exames de ultrassonografia por mês",
    "discovered_at": "2026-12-09T19:30:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568661081951449",
    "formats": [
     "link"
    ],
@@ -45643,20 +45681,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b72b2356-0ade-49a7-a580-929b0692c77b.jpeg",
    "key": "guid:6b19aaaa31292b0008f0878e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568661081951449"
+   },
    "source_published_at": "2026-12-09T19:25:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Nova Carreta da Mulher amplia oferta de serviços especializados em ginecologia",
-   "updated_at": "2026-12-09T19:30:23+00:00",
+   "updated_at": "2026-12-10T04:21:55+00:00",
    "url": "https://marioadolfo.com/nova-carreta-da-mulher-amplia-oferta-de-servicos-especializados-em-ginecologia/",
    "url_hash": "e9a68ad040afd245a71f9f2b"
   },
   "guid:6b19be5b31292b0008f087ac": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-10T04:22:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1568661571951400",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Em 2026, o programa esteve presente em 21 unidades do Corpo de Bombeiros",
    "discovered_at": "2026-12-09T20:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1568661571951400",
    "formats": [
     "link"
    ],
@@ -45664,11 +45712,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2926435a-b978-4d5f-9117-fb3587a4f366.jpeg",
    "key": "guid:6b19be5b31292b0008f087ac",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1568661571951400"
+   },
    "source_published_at": "2026-12-09T20:48:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Bombeiro Mirim forma 976 crianças e adolescentes no Amazonas",
-   "updated_at": "2026-12-09T20:50:18+00:00",
+   "updated_at": "2026-12-10T04:22:24+00:00",
    "url": "https://marioadolfo.com/bombeiro-mirim-forma-976-criancas-e-adolescentes-no-amazonas/",
    "url_hash": "ee4da2e129f0e4ce0c0d4de7"
   },
@@ -45718,9 +45768,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T04:10:23+00:00",
+  "last_run_at": "2026-12-10T04:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T04:12:04+00:00"
+  "saved_at": "2026-12-10T04:22:24+00:00"
  },
  "schema": 1
 }
