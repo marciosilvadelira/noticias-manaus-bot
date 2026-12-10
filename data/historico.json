@@ -45939,14 +45939,35 @@
    "updated_at": "2026-12-10T14:20:19+00:00",
    "url": "https://marioadolfo.com/mineradora-tem-dez-dias-para-explicar-contencao-de-rejeitos-em-rios-no-am/",
    "url_hash": "e2c4c86aa9d83266fe9495ac"
+  },
+  "guid:6b1ab75e64670a0008ca8bc8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Iniciativa do Observatório de Turismo pesquisou ruas do entorno do monumento e colaborou com os estudos que integraram o dossiê de candidatura dos “Teatros da Amazônia”",
+   "discovered_at": "2026-12-10T14:40:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ab75e64670a0008ca8bc8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7f13e205-a6b8-464d-909e-79c5f8b6a7da.jpeg",
+   "key": "guid:6b1ab75e64670a0008ca8bc8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-10T14:32:39+00:00",
+   "status": "pending",
+   "title": "Projeto da UEA contribui para reconhecimento do Teatro Amazonas como Patrimônio Mundial",
+   "updated_at": "2026-12-10T14:40:26+00:00",
+   "url": "https://marioadolfo.com/projeto-da-uea-contribui-para-reconhecimento-do-teatro-amazonas-como-patrimonio-mundial/",
+   "url_hash": "3aecf335063a34213a86e682"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-10T14:30:19+00:00",
+  "last_run_at": "2026-12-10T14:40:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-10T14:30:20+00:00"
+  "saved_at": "2026-12-10T14:40:27+00:00"
  },
  "schema": 1
 }
