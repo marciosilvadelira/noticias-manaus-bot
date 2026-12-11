@@ -47147,14 +47147,56 @@
    "updated_at": "2026-12-11T20:00:20+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-estupro-contra-adolescente-de-16-anos-em-manaus/",
    "url_hash": "1be45b452af089201d3e7374"
+  },
+  "guid:6b1c5ab7c665ec000859b7ed": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Espaço PF é mais um ponto de atendimento da instituição em Manaus, com serviços para brasileiros e estrangeiros",
+   "discovered_at": "2026-12-11T20:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c5ab7c665ec000859b7ed",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8d76597e-626b-4a3a-bf6f-a782bacb553b.jpeg",
+   "key": "guid:6b1c5ab7c665ec000859b7ed",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T20:21:02+00:00",
+   "status": "pending",
+   "title": "Shopping Ponta Negra inaugura unidade da PF com serviços de passaporte e imigração",
+   "updated_at": "2026-12-11T20:30:19+00:00",
+   "url": "https://marioadolfo.com/shopping-ponta-negra-inaugura-unidade-da-pf-com-servicos-de-passaporte-e-imigracao/",
+   "url_hash": "07911c729b1b760ef26f09de"
+  },
+  "guid:6b1c5bc4c665ec000859b803": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Pedido recebeu parecer favorável da Procuradoria-Geral da República",
+   "discovered_at": "2026-12-11T20:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c5bc4c665ec000859b803",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7dde512-754b-4a44-89c5-70fd0598f8f9.webp",
+   "key": "guid:6b1c5bc4c665ec000859b803",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T20:25:03+00:00",
+   "status": "pending",
+   "title": "Dino envia a Fachin pedido da PF para investigar instituto de Mendonça",
+   "updated_at": "2026-12-11T20:30:19+00:00",
+   "url": "https://marioadolfo.com/dino-envia-a-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca/",
+   "url_hash": "3359ebe20e61fc247935eaf1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T20:20:15+00:00",
+  "last_run_at": "2026-12-11T20:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T20:20:15+00:00"
+  "saved_at": "2026-12-11T20:30:19+00:00"
  },
  "schema": 1
 }
