@@ -46602,6 +46602,27 @@
    "url": "https://marioadolfo.com/volume-de-servicos-cresce-1-em-outubro-no-amazonas-aponta-ibge/",
    "url_hash": "739d6d94656a32ead346ceeb"
   },
+  "guid:6b1b4c8129680a0008f6c053": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Benefício contempla 36.958 servidores municipais e soma R$ 69,4 milhões líquidos.",
+   "discovered_at": "2026-12-11T11:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b4c8129680a0008f6c053",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86762772-6e7d-4e74-9921-776875b5d48f.jpg",
+   "key": "guid:6b1b4c8129680a0008f6c053",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T11:30:00+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus paga segunda parcela do 13º nesta sexta",
+   "updated_at": "2026-12-11T11:40:16+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-paga-segunda-parcela-do-13o-nesta-sexta/",
+   "url_hash": "b4931c23b63d1775ca4f744a"
+  },
   "guid:6b1b4fe429680a0008f6c084": {
    "attempts": [],
    "category": "Brasil",
@@ -46622,14 +46643,35 @@
    "updated_at": "2026-12-11T11:30:20+00:00",
    "url": "https://marioadolfo.com/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano/",
    "url_hash": "b152b25be34c7c2e2e68b7ee"
+  },
+  "guid:6b1b52b129680a0008f6c0b0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Resultado é o melhor desde 2011 para o período e supera em 8,6% o registrado no ano passado",
+   "discovered_at": "2026-12-11T11:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b52b129680a0008f6c0b0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8431327c-4f3f-4d39-a2ac-95ad13f26662.jpg",
+   "key": "guid:6b1b52b129680a0008f6c0b0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T11:30:00+00:00",
+   "status": "pending",
+   "title": "PIM produz 1,8 milhão de motocicletas em dez meses",
+   "updated_at": "2026-12-11T11:40:16+00:00",
+   "url": "https://marioadolfo.com/pim-produz-1-8-milhao-de-motocicletas-em-dez-meses/",
+   "url_hash": "6a3a09a385384103bd03c195"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T11:30:20+00:00",
+  "last_run_at": "2026-12-11T11:40:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T11:30:21+00:00"
+  "saved_at": "2026-12-11T11:40:17+00:00"
  },
  "schema": 1
 }
