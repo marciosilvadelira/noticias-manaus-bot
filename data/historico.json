@@ -47189,14 +47189,35 @@
    "updated_at": "2026-12-11T20:30:19+00:00",
    "url": "https://marioadolfo.com/dino-envia-a-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca/",
    "url_hash": "3359ebe20e61fc247935eaf1"
+  },
+  "guid:6b1c5c81c665ec000859b81c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Investimento do Governo Federal para atender os 62 municípios amazonenses supera R$ 518,5 milhões",
+   "discovered_at": "2026-12-11T21:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c5c81c665ec000859b81c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/04e30f12-68f5-4abc-a312-45d3a42cf37b.png",
+   "key": "guid:6b1c5c81c665ec000859b81c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T21:30:00+00:00",
+   "status": "pending",
+   "title": "Bolsa Família chega a mais de 623 mil famílias do Amazonas",
+   "updated_at": "2026-12-11T21:40:15+00:00",
+   "url": "https://marioadolfo.com/bolsa-familia-chega-a-mais-de-623-mil-familias-do-amazonas/",
+   "url_hash": "3738abdab4895028740ef77c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T21:30:21+00:00",
+  "last_run_at": "2026-12-11T21:40:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T21:30:21+00:00"
+  "saved_at": "2026-12-11T21:40:16+00:00"
  },
  "schema": 1
 }
