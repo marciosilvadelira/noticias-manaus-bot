@@ -46291,11 +46291,19 @@
    "url_hash": "d5e1255f19b00b2672fadf3d"
   },
   "guid:6b1afb3029680a0008f6bedb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:30:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569814021836155",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As rematrículas automáticas para alunos da rede estadual do Amazonas já iniciam no próximo dia 15 de dezembro e seguirão até o dia 5 de janeiro de 2027",
    "discovered_at": "2026-12-10T19:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569814021836155",
    "formats": [
     "link"
    ],
@@ -46303,20 +46311,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/53ce6849-1011-42d3-a360-e58f44920afe.jpg",
    "key": "guid:6b1afb3029680a0008f6bedb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569814021836155"
+   },
    "source_published_at": "2026-12-10T19:23:24+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Matrículas: rede pública de ensino oferece mais de 350 mil vagas para 2027",
-   "updated_at": "2026-12-10T19:30:21+00:00",
+   "updated_at": "2026-12-11T04:30:23+00:00",
    "url": "https://marioadolfo.com/matriculas-rede-publica-de-ensino-oferece-mais-de-350-mil-vagas-para-2027/",
    "url_hash": "d86ca6566ddbe8f0289f0fcb"
   },
   "guid:6b1afc7729680a0008f6bf00": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:30:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569814325169458",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Evento reúne música, poesia, dança e performances e marca a estreia do Coro Sinfônico Comunitário do Liceu Claudio Santoro",
    "discovered_at": "2026-12-10T19:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569814325169458",
    "formats": [
     "link"
    ],
@@ -46324,20 +46342,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e9b6f28c-9d94-49cb-947b-061729d8382e.jpeg",
    "key": "guid:6b1afc7729680a0008f6bf00",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569814325169458"
+   },
    "source_published_at": "2026-12-10T19:25:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Casa da Economia Criativa recebe 3ª edição do Sarau das Artes no Teatro Gebes Medeiros",
-   "updated_at": "2026-12-10T19:30:21+00:00",
+   "updated_at": "2026-12-11T04:30:48+00:00",
    "url": "https://marioadolfo.com/casa-da-economia-criativa-recebe-3a-edicao-do-sarau-das-artes-no-teatro-gebes-medeiros/",
    "url_hash": "8f7d2dbbc12db11d435c2846"
   },
   "guid:6b1afd0529680a0008f6bf19": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:31:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569814765169414",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Senado aprova PEC 26 do ajuste fiscal. Senador avalia alterações no texto e cita prazo orçamentário",
    "discovered_at": "2026-12-10T19:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569814765169414",
    "formats": [
     "link"
    ],
@@ -46345,20 +46373,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2ac90859-40ad-43c6-a917-79cdc3925b7e.jpeg",
    "key": "guid:6b1afd0529680a0008f6bf19",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569814765169414"
+   },
    "source_published_at": "2026-12-10T19:28:15+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "'O que votamos foi o possível', diz  Braga sobre PEC do ajuste fiscal",
-   "updated_at": "2026-12-10T19:40:17+00:00",
+   "updated_at": "2026-12-11T04:31:12+00:00",
    "url": "https://marioadolfo.com/o-que-votamos-foi-o-possivel-diz-braga-sobre-pec-do-ajuste-fiscal/",
    "url_hash": "1cdb1749ca48b33e3de1dad8"
   },
   "guid:6b1afde429680a0008f6bf33": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:31:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569815028502721",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Bumbá se apresenta no dia 13 de dezembro, no Estádio Olímpico do Pará, com seis itens oficiais e participação na programação de um dos maiores festivais de música e cultura da Amazônia",
    "discovered_at": "2026-12-10T19:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569815028502721",
    "formats": [
     "link"
    ],
@@ -46366,20 +46404,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7af83294-d3da-4ac2-8dfb-2318d6149b48.jpeg",
    "key": "guid:6b1afde429680a0008f6bf33",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569815028502721"
+   },
    "source_published_at": "2026-12-10T19:33:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Boi Caprichoso leva a cultura de Parintins ao Psica 2026, em Belém",
-   "updated_at": "2026-12-10T19:40:17+00:00",
+   "updated_at": "2026-12-11T04:31:37+00:00",
    "url": "https://marioadolfo.com/boi-caprichoso-leva-a-cultura-de-parintins-ao-psica-2026-em-belem/",
    "url_hash": "f2b1a8e8dc0839e9f5c0154b"
   },
   "guid:6b1afee229680a0008f6bf4a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:32:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569815345169356",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A ação teria sido motivada por o homem culpar os genitores pelo fim de seu relacionamento",
    "discovered_at": "2026-12-10T19:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569815345169356",
    "formats": [
     "link"
    ],
@@ -46387,11 +46435,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/294be2a2-86d5-4354-a739-f0a0b86fb3bf.jpg",
    "key": "guid:6b1afee229680a0008f6bf4a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569815345169356"
+   },
    "source_published_at": "2026-12-10T19:39:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Filho é preso por tentar incendiar casa dos pais em Manacapuru",
-   "updated_at": "2026-12-10T19:50:17+00:00",
+   "updated_at": "2026-12-11T04:32:01+00:00",
    "url": "https://marioadolfo.com/filho-e-preso-por-tentar-incendiar-casa-dos-pais-em-manacapuru/",
    "url_hash": "4cb771f51b7427896139bfdb"
   },
@@ -46556,9 +46606,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T04:20:23+00:00",
+  "last_run_at": "2026-12-11T04:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T04:22:08+00:00"
+  "saved_at": "2026-12-11T04:32:01+00:00"
  },
  "schema": 1
 }
