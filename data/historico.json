@@ -46748,14 +46748,35 @@
    "updated_at": "2026-12-11T14:50:17+00:00",
    "url": "https://marioadolfo.com/tre-am-realiza-cerimonia-de-diplomacao-dos-eleitos-em-18-de-dezembro/",
    "url_hash": "787a74ef31d2e5118398cd9f"
+  },
+  "guid:6b1c0ecfc665ec000859b60d": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Investigação começou após a apreensão de 144 unidades de medicamento com tirzepatida sem documentação fiscal e sanitária.",
+   "discovered_at": "2026-12-11T15:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c0ecfc665ec000859b60d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/855b2e79-71f8-4ada-b6f9-28d0cc145d4d.jpg",
+   "key": "guid:6b1c0ecfc665ec000859b60d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T14:56:38+00:00",
+   "status": "pending",
+   "title": "PF investiga esquema de distribuição irregular de medicamentos em Manaus",
+   "updated_at": "2026-12-11T15:00:23+00:00",
+   "url": "https://marioadolfo.com/pf-investiga-esquema-de-distribuicao-irregular-de-medicamentos-em-manaus/",
+   "url_hash": "088b8a9756df2c13c568866f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T14:50:17+00:00",
+  "last_run_at": "2026-12-11T15:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T14:50:18+00:00"
+  "saved_at": "2026-12-11T15:00:24+00:00"
  },
  "schema": 1
 }
