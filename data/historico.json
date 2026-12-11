@@ -47042,14 +47042,77 @@
    "updated_at": "2026-12-11T17:50:16+00:00",
    "url": "https://marioadolfo.com/caprichoso-inicia-reorganizacao-do-galpao-de-alegorias-para-festival-de-2027/",
    "url_hash": "f1fe710a2c7dde1cb31d58f3"
+  },
+  "guid:6b1c3b59c665ec000859b760": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A intervenção busca ampliar a capacidade de escoamento das águas das chuvas e prevenir alagamentos na região",
+   "discovered_at": "2026-12-11T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c3b59c665ec000859b760",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eab24487-6223-4eb7-b473-024caa834686.jpeg",
+   "key": "guid:6b1c3b59c665ec000859b760",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T18:07:26+00:00",
+   "status": "pending",
+   "title": "Rua gastronômica recebe 125 metros de nova rede de drenagem",
+   "updated_at": "2026-12-11T18:20:17+00:00",
+   "url": "https://marioadolfo.com/rua-gastronomica-recebe-125-metros-de-nova-rede-de-drenagem/",
+   "url_hash": "d44ea13d7af25821c5242b27"
+  },
+  "guid:6b1c3bf6c665ec000859b774": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Montagem gratuita será apresentada neste sábado (12/12), às 19h, com uma história que une a linguagem circense ao espírito natalino",
+   "discovered_at": "2026-12-11T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c3bf6c665ec000859b774",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bcdcf3d9-3f10-4288-a49c-0d2b5c06922d.jpeg",
+   "key": "guid:6b1c3bf6c665ec000859b774",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T18:09:09+00:00",
+   "status": "pending",
+   "title": "Espetáculo ‘O Circo do Natal’ leva magia, humor e encantamento ao Teatro Gebes Medeiros",
+   "updated_at": "2026-12-11T18:20:17+00:00",
+   "url": "https://marioadolfo.com/espetaculo-o-circo-do-natal-leva-magia-humor-e-encantamento-ao-teatro-gebes-medeiros/",
+   "url_hash": "f2daf6bff5019a055708db81"
+  },
+  "guid:6b1c3ca4c665ec000859b78c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Alerta não aponta risco de cenário similar ao período de pandemia, segundo Infogripe da Fiocruz, mas reforça cuidados e a importância de crianças, idosos e gestantes se vacinarem",
+   "discovered_at": "2026-12-11T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c3ca4c665ec000859b78c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/465f763b-8274-4fdb-bf2a-102210556e4e.webp",
+   "key": "guid:6b1c3ca4c665ec000859b78c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T18:12:31+00:00",
+   "status": "pending",
+   "title": "Ministério mantém alerta para aumento de casos de Covid-19 e reforça vacinação",
+   "updated_at": "2026-12-11T18:20:17+00:00",
+   "url": "https://marioadolfo.com/ministerio-mantem-alerta-para-aumento-de-casos-de-covid-19-e-reforca-vacinacao/",
+   "url_hash": "7f52286409c7265499be82a3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T18:10:22+00:00",
+  "last_run_at": "2026-12-11T18:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T18:10:23+00:00"
+  "saved_at": "2026-12-11T18:20:17+00:00"
  },
  "schema": 1
 }
