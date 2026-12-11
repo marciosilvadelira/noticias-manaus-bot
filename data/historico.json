@@ -45795,11 +45795,19 @@
    "url_hash": "47d1dd3b790aeb1aec1f8986"
   },
   "guid:6b1a0c2831292b0008f087fb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:00:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569791785171712",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Redistribuição foi autorizada pelo Ministério da Educação e pode viabilizar a realização de novos concursos públicos na universidade",
    "discovered_at": "2026-12-10T12:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569791785171712",
    "formats": [
     "link"
    ],
@@ -45807,20 +45815,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b9a7287a-2fb8-4faf-925d-168e1a92bad9.jpeg",
    "key": "guid:6b1a0c2831292b0008f087fb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569791785171712"
+   },
    "source_published_at": "2026-12-10T12:00:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MEC anuncia 313 novos cargos para professores e técnicos administrativos na Ufam",
-   "updated_at": "2026-12-10T12:10:15+00:00",
+   "updated_at": "2026-12-11T04:00:30+00:00",
    "url": "https://marioadolfo.com/mec-anuncia-313-novos-cargos-para-professores-e-tecnicos-administrativos-na-ufam/",
    "url_hash": "c7ee698c0c2d82b91fe0d3f4"
   },
   "guid:6b1a0d8e31292b0008f08819": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:00:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569792191838338",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Os apartamentos são destinados a famílias da faixa 1 do “Minha Casa, Minha Vida”, com renda de até R$ 3.200",
    "discovered_at": "2026-12-10T12:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569792191838338",
    "formats": [
     "link"
    ],
@@ -45828,11 +45846,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5419f53a-2553-40b6-9b26-d7d5c67faba9.jpeg",
    "key": "guid:6b1a0d8e31292b0008f08819",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569792191838338"
+   },
    "source_published_at": "2026-12-10T12:00:33+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Construção de residenciais no bairro Tarumã alcança 40% de execução",
-   "updated_at": "2026-12-10T12:10:15+00:00",
+   "updated_at": "2026-12-11T04:00:55+00:00",
    "url": "https://marioadolfo.com/construcao-de-residenciais-no-bairro-taruma-alcanca-40-de-execucao/",
    "url_hash": "c2e2fd5b188be49c2e5dabb5"
   },
@@ -45899,11 +45919,19 @@
    "url_hash": "38c57b6fa2a8e4c7148d849b"
   },
   "guid:6b1ab0a564670a0008ca8b9e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:01:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569792671838290",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A cerimônia foi realizada no comando-geral do CBMAM, localizado na Av. Codajás, bairro Petrópolis, zona Sul de Manaus.",
    "discovered_at": "2026-12-10T14:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569792671838290",
    "formats": [
     "link"
    ],
@@ -45911,20 +45939,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/52083a44-d12a-4f38-a92b-b5734646472c.jpeg",
    "key": "guid:6b1ab0a564670a0008ca8b9e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569792671838290"
+   },
    "source_published_at": "2026-12-10T14:02:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Corpo de Bombeiros do AM forma 528 militares em três cursos de aperfeiçoamento",
-   "updated_at": "2026-12-10T14:10:18+00:00",
+   "updated_at": "2026-12-11T04:01:20+00:00",
    "url": "https://marioadolfo.com/corpo-de-bombeiros-do-am-forma-528-militares-em-tres-cursos-de-aperfeicoamento/",
    "url_hash": "419b1c90322153e734bfed8d"
   },
   "guid:6b1ab3b564670a0008ca8bb3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:01:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569793151838242",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "MPF também negocia medidas de saúde e monitoramento da água com representantes do povo Waimiri Atroari",
    "discovered_at": "2026-12-10T14:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569793151838242",
    "formats": [
     "link"
    ],
@@ -45932,20 +45970,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5808d7d5-9518-4e79-91f5-d0214743f704.jpg",
    "key": "guid:6b1ab3b564670a0008ca8bb3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569793151838242"
+   },
    "source_published_at": "2026-12-10T14:15:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mineradora tem dez dias para explicar contenção de rejeitos em rios no AM",
-   "updated_at": "2026-12-10T14:20:19+00:00",
+   "updated_at": "2026-12-11T04:01:45+00:00",
    "url": "https://marioadolfo.com/mineradora-tem-dez-dias-para-explicar-contencao-de-rejeitos-em-rios-no-am/",
    "url_hash": "e2c4c86aa9d83266fe9495ac"
   },
   "guid:6b1ab75e64670a0008ca8bc8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:02:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569793428504881",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Iniciativa do Observatório de Turismo pesquisou ruas do entorno do monumento e colaborou com os estudos que integraram o dossiê de candidatura dos “Teatros da Amazônia”",
    "discovered_at": "2026-12-10T14:40:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569793428504881",
    "formats": [
     "link"
    ],
@@ -45953,11 +46001,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7f13e205-a6b8-464d-909e-79c5f8b6a7da.jpeg",
    "key": "guid:6b1ab75e64670a0008ca8bc8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569793428504881"
+   },
    "source_published_at": "2026-12-10T14:32:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Projeto da UEA contribui para reconhecimento do Teatro Amazonas como Patrimônio Mundial",
-   "updated_at": "2026-12-10T14:40:26+00:00",
+   "updated_at": "2026-12-11T04:02:10+00:00",
    "url": "https://marioadolfo.com/projeto-da-uea-contribui-para-reconhecimento-do-teatro-amazonas-como-patrimonio-mundial/",
    "url_hash": "3aecf335063a34213a86e682"
   },
@@ -46406,9 +46456,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T03:50:15+00:00",
+  "last_run_at": "2026-12-11T04:00:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T03:50:16+00:00"
+  "saved_at": "2026-12-11T04:02:10+00:00"
  },
  "schema": 1
 }
