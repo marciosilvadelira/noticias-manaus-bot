@@ -47021,14 +47021,35 @@
    "updated_at": "2026-12-11T17:40:18+00:00",
    "url": "https://marioadolfo.com/defesa-civil-do-am-aponta-transicao-gradual-da-vazante-para-a-enchente-dos-rios/",
    "url_hash": "5874dcf0c42f914d4069207d"
+  },
+  "guid:6b1c35a8c665ec000859b748": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Trabalho envolve reposicionamento dos módulos alegóricos, recuperação do piso e reativação do Clube de Campo",
+   "discovered_at": "2026-12-11T17:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c35a8c665ec000859b748",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5fb2ee72-8f92-4f50-800e-b40e3a9cb733.jpeg",
+   "key": "guid:6b1c35a8c665ec000859b748",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T17:47:54+00:00",
+   "status": "pending",
+   "title": "Caprichoso inicia reorganização do galpão de alegorias para Festival de 2027",
+   "updated_at": "2026-12-11T17:50:16+00:00",
+   "url": "https://marioadolfo.com/caprichoso-inicia-reorganizacao-do-galpao-de-alegorias-para-festival-de-2027/",
+   "url_hash": "f1fe710a2c7dde1cb31d58f3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T17:40:17+00:00",
+  "last_run_at": "2026-12-11T17:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T17:40:19+00:00"
+  "saved_at": "2026-12-11T17:50:16+00:00"
  },
  "schema": 1
 }
