@@ -47000,14 +47000,35 @@
    "updated_at": "2026-12-11T17:30:30+00:00",
    "url": "https://marioadolfo.com/empresario-e-preso-apos-denuncias-de-tortura-contra-funcionarios-em-manaus/",
    "url_hash": "9f92fff801d7181ba3a84384"
+  },
+  "guid:6b1c32b3c665ec000859b72e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Das nove calhas hidrográficas monitoradas, seis estão em transição, duas em enchente e apenas uma permanece em vazante",
+   "discovered_at": "2026-12-11T17:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c32b3c665ec000859b72e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3cac2be7-c258-4921-82b4-6432d5623eb2.jpeg",
+   "key": "guid:6b1c32b3c665ec000859b72e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T17:31:09+00:00",
+   "status": "pending",
+   "title": "Defesa Civil do AM aponta transição gradual da vazante para a enchente dos rios",
+   "updated_at": "2026-12-11T17:40:18+00:00",
+   "url": "https://marioadolfo.com/defesa-civil-do-am-aponta-transicao-gradual-da-vazante-para-a-enchente-dos-rios/",
+   "url_hash": "5874dcf0c42f914d4069207d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T17:30:29+00:00",
+  "last_run_at": "2026-12-11T17:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T17:30:30+00:00"
+  "saved_at": "2026-12-11T17:40:19+00:00"
  },
  "schema": 1
 }
