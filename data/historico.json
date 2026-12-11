@@ -46916,14 +46916,35 @@
    "updated_at": "2026-12-11T15:30:22+00:00",
    "url": "https://marioadolfo.com/prefeitura-prorroga-prazo-para-inscricao-de-propostas-de-bandas-e-blocos-no-carnaval-2027/",
    "url_hash": "32d32af5999b6eb84ec99bab"
+  },
+  "guid:6b1c18afc665ec000859b6c5": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Base Arpão 2 apreendeu 4,3 quilos de skunk durante fiscalização em ferryboat que seguia para Manaus.",
+   "discovered_at": "2026-12-11T15:40:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c18afc665ec000859b6c5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/085d2c5a-4e23-4270-adf2-b4655153cd41.jpg",
+   "key": "guid:6b1c18afc665ec000859b6c5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T15:39:32+00:00",
+   "status": "pending",
+   "title": "Drogas são encontradas escondidas dentro de gerador em embarcação no AM",
+   "updated_at": "2026-12-11T15:40:27+00:00",
+   "url": "https://marioadolfo.com/drogas-sao-encontradas-escondidas-dentro-de-gerador-em-embarcacao-no-am/",
+   "url_hash": "4b1f9906872ae3647cf5f141"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T15:30:21+00:00",
+  "last_run_at": "2026-12-11T15:40:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T15:30:22+00:00"
+  "saved_at": "2026-12-11T15:40:27+00:00"
  },
  "schema": 1
 }
