@@ -46706,14 +46706,35 @@
    "updated_at": "2026-12-11T11:40:16+00:00",
    "url": "https://marioadolfo.com/pim-produz-1-8-milhao-de-motocicletas-em-dez-meses/",
    "url_hash": "6a3a09a385384103bd03c195"
+  },
+  "guid:6b1bef86c665ec000859b592": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "O velho “raposa felpuda” da política baré está mais viva do que nunca e deve retornar ao  Congresso Nacional em janeiro",
+   "discovered_at": "2026-12-11T13:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1bef86c665ec000859b592",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/644ef7b3-af39-4780-af5d-2459ae462600.jpeg",
+   "key": "guid:6b1bef86c665ec000859b592",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T12:51:18+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: O TEMPO PASSA, O TEMPO VOA – Mas o 10º mandato do Átila Lins continua numa boa",
+   "updated_at": "2026-12-11T13:00:22+00:00",
+   "url": "https://marioadolfo.com/dito-feito-o-tempo-passa-o-tempo-voa-mas-o-10o-mandato-do-atila-lins-continua-numa-boa/",
+   "url_hash": "69d82812242c6c23f5dc68d7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T12:50:22+00:00",
+  "last_run_at": "2026-12-11T13:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T12:50:23+00:00"
+  "saved_at": "2026-12-11T13:00:23+00:00"
  },
  "schema": 1
 }
