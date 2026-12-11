@@ -46938,6 +46938,27 @@
    "url": "https://marioadolfo.com/drogas-sao-encontradas-escondidas-dentro-de-gerador-em-embarcacao-no-am/",
    "url_hash": "4b1f9906872ae3647cf5f141"
   },
+  "guid:6b1c194bc665ec000859b6dc": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Segundo monitoramento do Porto de Manaus, o rio atingiu 16,06 metros nesta sexta-feira (11)",
+   "discovered_at": "2026-12-11T17:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c194bc665ec000859b6dc",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a3fec33-9154-46e4-8265-78fcb02375da.jpeg",
+   "key": "guid:6b1c194bc665ec000859b6dc",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T17:00:00+00:00",
+   "status": "pending",
+   "title": "Rio Negro sobe 20 centímetros em uma semana e inicia cheia em Manaus",
+   "updated_at": "2026-12-11T17:10:15+00:00",
+   "url": "https://marioadolfo.com/rio-negro-sobe-20-centimetros-em-uma-semana-e-inicia-cheia-em-manaus/",
+   "url_hash": "f4b91c024d927d3afcf12667"
+  },
   "guid:6b1c23cbc665ec000859b6f6": {
    "attempts": [],
    "category": "Amazonas",
@@ -46963,9 +46984,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T17:00:23+00:00",
+  "last_run_at": "2026-12-11T17:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T17:00:24+00:00"
+  "saved_at": "2026-12-11T17:10:15+00:00"
  },
  "schema": 1
 }
