@@ -46167,11 +46167,19 @@
    "url_hash": "057d9cf96ceb186593f83993"
   },
   "guid:6b1ae6df9f01b000088e357b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:21:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569807481836809",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Expectativa é de que proposta seja votada até o final da tarde de hoje",
    "discovered_at": "2026-12-10T19:20:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569807481836809",
    "formats": [
     "link"
    ],
@@ -46179,20 +46187,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/867fb69f-f0bc-4c0b-b793-765aee4303c8.jpg",
    "key": "guid:6b1ae6df9f01b000088e357b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569807481836809"
+   },
    "source_published_at": "2026-12-10T19:11:27+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
-   "updated_at": "2026-12-10T19:20:15+00:00",
+   "updated_at": "2026-12-11T04:21:19+00:00",
    "url": "https://marioadolfo.com/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara/",
    "url_hash": "d3eed419a73536f1db03e398"
   },
   "guid:6b1ae7629f01b000088e3595": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:20:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569806871836870",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Para acessar o serviço, basta entrar o site: www.manaus.am.gov.br/immu",
    "discovered_at": "2026-12-10T18:30:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569806871836870",
    "formats": [
     "link"
    ],
@@ -46200,20 +46218,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9ead384f-ac9c-4d31-898b-cc117d79ea39.jpeg",
    "key": "guid:6b1ae7629f01b000088e3595",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569806871836870"
+   },
    "source_published_at": "2026-12-10T17:56:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Emissão da credencial de estacionamento para idosos e PcDs pode ser feita on-line",
-   "updated_at": "2026-12-10T18:30:24+00:00",
+   "updated_at": "2026-12-11T04:20:28+00:00",
    "url": "https://marioadolfo.com/emissao-da-credencial-de-estacionamento-para-idosos-e-pcds-pode-ser-feita-on-line/",
    "url_hash": "78d6f85adaa8b41abea7f18a"
   },
   "guid:6b1af98829680a0008f6bea5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:21:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569807751836782",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Balanço semanal mostra que estado zerou alertas graves de poluição atmosférica, superou 100 mil hectares embargados pelo Ipaam",
    "discovered_at": "2026-12-10T19:20:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569807751836782",
    "formats": [
     "link"
    ],
@@ -46221,20 +46249,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9139cac2-2792-49c9-bdf4-14be15ed95d7.jpg",
    "key": "guid:6b1af98829680a0008f6bea5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569807751836782"
+   },
    "source_published_at": "2026-12-10T19:15:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Força-tarefa reduz queimadas e amplia atendimento a famílias na estiagem",
-   "updated_at": "2026-12-10T19:20:15+00:00",
+   "updated_at": "2026-12-11T04:21:44+00:00",
    "url": "https://marioadolfo.com/forca-tarefa-reduz-queimadas-e-amplia-atendimento-a-familias-na-estiagem/",
    "url_hash": "77e0e6c36d90946d758b556b"
   },
   "guid:6b1afa7729680a0008f6bec4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:22:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569808128503411",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Programa Nacional de Transparência Pública (PNTP) certificou as instituições com os Selos Diamante, Ouro e Prata",
    "discovered_at": "2026-12-10T19:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569808128503411",
    "formats": [
     "link"
    ],
@@ -46242,11 +46280,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8e410314-d0bc-4ef0-8fd9-3de08e279b92.jpeg",
    "key": "guid:6b1afa7729680a0008f6bec4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569808128503411"
+   },
    "source_published_at": "2026-12-10T19:17:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TCE-AM celebra transparência pública e reconhece 13 instituições",
-   "updated_at": "2026-12-10T19:30:21+00:00",
+   "updated_at": "2026-12-11T04:22:08+00:00",
    "url": "https://marioadolfo.com/tce-am-celebra-transparencia-publica-e-reconhece-13-instituicoes/",
    "url_hash": "d5e1255f19b00b2672fadf3d"
   },
@@ -46377,11 +46417,19 @@
    "url_hash": "0ad75b54768a4bf7cb933fa5"
   },
   "guid:6b1b020429680a0008f6bf84": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-11T04:20:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1569807161836841",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "A confirmação foi feita pelo presidente do Garantido, Marialvo Brandão. Ele afirmou que eles \"firmaram um entendimento\"",
    "discovered_at": "2026-12-10T20:00:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1569807161836841",
    "formats": [
     "link"
    ],
@@ -46389,11 +46437,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce9254b6-cacf-4c0d-8d41-f35991d56513.jpg",
    "key": "guid:6b1b020429680a0008f6bf84",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1569807161836841"
+   },
    "source_published_at": "2026-12-10T18:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "João Paulo Faria segue como amo do Boi Garantido em 2027",
-   "updated_at": "2026-12-10T20:00:24+00:00",
+   "updated_at": "2026-12-11T04:20:52+00:00",
    "url": "https://marioadolfo.com/joao-paulo-faria-segue-como-amo-do-boi-garantido-em-2027/",
    "url_hash": "a667f9da5f5be2653f0c1455"
   },
@@ -46506,9 +46556,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T04:10:14+00:00",
+  "last_run_at": "2026-12-11T04:20:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T04:12:04+00:00"
+  "saved_at": "2026-12-11T04:22:08+00:00"
  },
  "schema": 1
 }
