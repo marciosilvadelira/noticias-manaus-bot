@@ -46509,12 +46509,12 @@
    "guid": "6b1b035929680a0008f6bfa0",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/892daddc-08ab-4491-b64e-c7a9d02613f4.jpg",
    "key": "guid:6b1b035929680a0008f6bfa0",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-10T19:57:38+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Vídeos: influencer Magrinha Ellen denuncia agressões do ex-marido",
-   "updated_at": "2026-12-10T20:00:24+00:00",
+   "updated_at": "2026-12-11T20:00:20+00:00",
    "url": "https://marioadolfo.com/videos-influencer-magrinha-ellen-denuncia-agressoes-do-ex-marido/",
    "url_hash": "2638707fae797cacd04d9e71"
   },
@@ -47126,14 +47126,35 @@
    "updated_at": "2026-12-11T19:30:28+00:00",
    "url": "https://marioadolfo.com/centro-de-manaus-recebe-festival-com-mais-de-30-atracoes-gratuitas-e-brindes/",
    "url_hash": "ff836585fa8223fc8d6d65fc"
+  },
+  "guid:6b1c51f3c665ec000859b7d1": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O autor mantinha uma relação de amizade com a família da vítima e frequentava o lugar nos fins de semana",
+   "discovered_at": "2026-12-11T20:00:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c51f3c665ec000859b7d1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a4605f2-2a22-4f32-9d3b-7ea9d7047a46.png",
+   "key": "guid:6b1c51f3c665ec000859b7d1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T19:46:43+00:00",
+   "status": "pending",
+   "title": "Homem é preso suspeito de estupro contra adolescente de 16 anos em Manaus",
+   "updated_at": "2026-12-11T20:00:20+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-estupro-contra-adolescente-de-16-anos-em-manaus/",
+   "url_hash": "1be45b452af089201d3e7374"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T19:50:16+00:00",
+  "last_run_at": "2026-12-11T20:00:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T19:50:17+00:00"
+  "saved_at": "2026-12-11T20:00:21+00:00"
  },
  "schema": 1
 }
