@@ -46749,6 +46749,27 @@
    "url": "https://marioadolfo.com/tre-am-realiza-cerimonia-de-diplomacao-dos-eleitos-em-18-de-dezembro/",
    "url_hash": "787a74ef31d2e5118398cd9f"
   },
+  "guid:6b1c0df5c665ec000859b5f6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programa prepara profissionais para desenvolverem competências complementares à prática clínica. Inscrições podem ser realizadas até 26 de janeiro de 2027",
+   "discovered_at": "2026-12-11T15:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c0df5c665ec000859b5f6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/270771c7-e744-4098-9ab0-77826f1bba62.jpeg",
+   "key": "guid:6b1c0df5c665ec000859b5f6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T14:58:14+00:00",
+   "status": "pending",
+   "title": "Amazonenses podem concorrer a 3 mil vagas em programa gratuito que capacita médicos e alunos de medicina",
+   "updated_at": "2026-12-11T15:10:16+00:00",
+   "url": "https://marioadolfo.com/amazonenses-podem-concorrer-a-3-mil-vagas-em-programa-gratuito-que-capacita-medicos-e-alunos-de-medicina/",
+   "url_hash": "963afeb622965bbfa928892f"
+  },
   "guid:6b1c0ecfc665ec000859b60d": {
    "attempts": [],
    "category": "Polícia",
@@ -46774,9 +46795,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T15:00:23+00:00",
+  "last_run_at": "2026-12-11T15:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T15:00:24+00:00"
+  "saved_at": "2026-12-11T15:10:16+00:00"
  },
  "schema": 1
 }
