@@ -46937,14 +46937,35 @@
    "updated_at": "2026-12-11T15:40:27+00:00",
    "url": "https://marioadolfo.com/drogas-sao-encontradas-escondidas-dentro-de-gerador-em-embarcacao-no-am/",
    "url_hash": "4b1f9906872ae3647cf5f141"
+  },
+  "guid:6b1c23cbc665ec000859b6f6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Mesmo quem possui parcelas em atraso ainda pode regularizar a situação dentro do prazo e participar dos sorteios.",
+   "discovered_at": "2026-12-11T16:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c23cbc665ec000859b6f6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6eee40b-2fcb-4d62-b06c-15df9484a0c3.jpeg",
+   "key": "guid:6b1c23cbc665ec000859b6f6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T16:25:58+00:00",
+   "status": "pending",
+   "title": "Contribuintes têm até terça-feira para quitar última parcela do IPTU de 2026",
+   "updated_at": "2026-12-11T16:30:22+00:00",
+   "url": "https://marioadolfo.com/contribuintes-tem-ate-terca-feira-para-quitar-ultima-parcela-do-iptu-de-2026/",
+   "url_hash": "515180dccce0e7c6db630545"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T16:20:15+00:00",
+  "last_run_at": "2026-12-11T16:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T16:20:16+00:00"
+  "saved_at": "2026-12-11T16:30:22+00:00"
  },
  "schema": 1
 }
