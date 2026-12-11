@@ -47105,14 +47105,35 @@
    "updated_at": "2026-12-11T18:20:17+00:00",
    "url": "https://marioadolfo.com/ministerio-mantem-alerta-para-aumento-de-casos-de-covid-19-e-reforca-vacinacao/",
    "url_hash": "7f52286409c7265499be82a3"
+  },
+  "guid:6b1c4c0cc665ec000859b7ba": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Nesta sexta-feira (11), às 20h, acontece o espetáculo “Terra de Sal”, do grupo Fome de Teatro, no Teatro Gebes Medeiros",
+   "discovered_at": "2026-12-11T19:30:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c4c0cc665ec000859b7ba",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6209d237-fbe2-49e2-8cc8-8f2297e4b836.jpeg",
+   "key": "guid:6b1c4c0cc665ec000859b7ba",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T19:18:23+00:00",
+   "status": "pending",
+   "title": "Centro de Manaus recebe festival com mais de 30 atrações gratuitas e brindes",
+   "updated_at": "2026-12-11T19:30:28+00:00",
+   "url": "https://marioadolfo.com/centro-de-manaus-recebe-festival-com-mais-de-30-atracoes-gratuitas-e-brindes/",
+   "url_hash": "ff836585fa8223fc8d6d65fc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T19:20:23+00:00",
+  "last_run_at": "2026-12-11T19:30:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T19:20:24+00:00"
+  "saved_at": "2026-12-11T19:30:29+00:00"
  },
  "schema": 1
 }
