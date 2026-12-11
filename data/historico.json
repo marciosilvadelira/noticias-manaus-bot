@@ -46665,6 +46665,27 @@
    "url": "https://marioadolfo.com/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano/",
    "url_hash": "b152b25be34c7c2e2e68b7ee"
   },
+  "guid:6b1b517829680a0008f6c098": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento será realizado neste sábado (12), a partir das 7h, no bairro Parque Dez, com diferentes cortes e preços.",
+   "discovered_at": "2026-12-11T12:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b517829680a0008f6c098",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/103d17f6-9d13-4464-88b5-2cf0f122fa07.jpeg",
+   "key": "guid:6b1b517829680a0008f6c098",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T11:50:00+00:00",
+   "status": "pending",
+   "title": "Última Feira do Pirarucu do ano terá mais de 8 toneladas de pescado fresco e seco em Manaus",
+   "updated_at": "2026-12-11T12:00:28+00:00",
+   "url": "https://marioadolfo.com/ultima-feira-do-pirarucu-do-ano-tera-mais-de-8-toneladas-de-pescado-fresco-e-seco-em-manaus/",
+   "url_hash": "faa2220f522455723caa0c94"
+  },
   "guid:6b1b52b129680a0008f6c0b0": {
    "attempts": [],
    "category": "Amazonas",
@@ -46690,9 +46711,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T11:50:16+00:00",
+  "last_run_at": "2026-12-11T12:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T11:50:17+00:00"
+  "saved_at": "2026-12-11T12:00:28+00:00"
  },
  "schema": 1
 }
