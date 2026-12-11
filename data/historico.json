@@ -46601,14 +46601,35 @@
    "updated_at": "2026-12-10T21:10:18+00:00",
    "url": "https://marioadolfo.com/volume-de-servicos-cresce-1-em-outubro-no-amazonas-aponta-ibge/",
    "url_hash": "739d6d94656a32ead346ceeb"
+  },
+  "guid:6b1b4fe429680a0008f6c084": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Impacto de R$ 2,44 bilhões será compensado por receitas do petróleo",
+   "discovered_at": "2026-12-11T11:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b4fe429680a0008f6c084",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d1c112ae-da38-43c5-a0e4-77e277a3dda0.jpg",
+   "key": "guid:6b1b4fe429680a0008f6c084",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T11:20:00+00:00",
+   "status": "pending",
+   "title": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+   "updated_at": "2026-12-11T11:30:20+00:00",
+   "url": "https://marioadolfo.com/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano/",
+   "url_hash": "b152b25be34c7c2e2e68b7ee"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T11:20:15+00:00",
+  "last_run_at": "2026-12-11T11:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T11:20:16+00:00"
+  "saved_at": "2026-12-11T11:30:21+00:00"
  },
  "schema": 1
 }
