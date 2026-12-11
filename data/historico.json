@@ -46623,6 +46623,27 @@
    "url": "https://marioadolfo.com/prefeitura-de-manaus-paga-segunda-parcela-do-13o-nesta-sexta/",
    "url_hash": "b4931c23b63d1775ca4f744a"
   },
+  "guid:6b1b4ea829680a0008f6c06c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Representantes do Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE) estiveram na Aurtarquia, nesta quinta-feira (10), para a apresentação e entrega do quarto e último status report do projeto Suframa Digital.",
+   "discovered_at": "2026-12-11T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1b4ea829680a0008f6c06c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a017a217-fe5e-4cbe-966d-e7fd645345ac.jpg",
+   "key": "guid:6b1b4ea829680a0008f6c06c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-11T11:45:00+00:00",
+   "status": "pending",
+   "title": "Suframa avança na modernização dos sistemas de informações e processos de fiscalização",
+   "updated_at": "2026-12-11T11:50:16+00:00",
+   "url": "https://marioadolfo.com/suframa-digital-avanca-na-modernizacao-dos-sistemas-de-informacoes-e-processos-de-fiscalizacao/",
+   "url_hash": "1f16a7c4cce84bc1c98dfa32"
+  },
   "guid:6b1b4fe429680a0008f6c084": {
    "attempts": [],
    "category": "Brasil",
@@ -46669,9 +46690,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T11:40:16+00:00",
+  "last_run_at": "2026-12-11T11:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T11:40:17+00:00"
+  "saved_at": "2026-12-11T11:50:17+00:00"
  },
  "schema": 1
 }
