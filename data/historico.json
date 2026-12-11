@@ -46572,12 +46572,12 @@
    "guid": "6b1b135729680a0008f6c019",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d43980d4-e892-44ae-8eb1-6eaafcfb04b5.webp",
    "key": "guid:6b1b135729680a0008f6c019",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-10T21:03:56+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Texto faz parte do pacote fiscal do governo e eleva imposto de bancos",
-   "updated_at": "2026-12-10T21:10:18+00:00",
+   "updated_at": "2026-12-11T21:10:15+00:00",
    "url": "https://marioadolfo.com/texto-faz-parte-do-pacote-fiscal-do-governo-e-eleva-imposto-de-bancos/",
    "url_hash": "10184e6dba111f49e278be39"
   },
@@ -46593,12 +46593,12 @@
    "guid": "6b1b13e129680a0008f6c032",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4b641f9-5161-4750-ade2-6b41ea9d1883.webp",
    "key": "guid:6b1b13e129680a0008f6c032",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-10T21:08:10+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Volume de serviços cresce 1% em outubro no Amazonas, aponta IBGE",
-   "updated_at": "2026-12-10T21:10:18+00:00",
+   "updated_at": "2026-12-11T21:10:15+00:00",
    "url": "https://marioadolfo.com/volume-de-servicos-cresce-1-em-outubro-no-amazonas-aponta-ibge/",
    "url_hash": "739d6d94656a32ead346ceeb"
   },
@@ -47194,9 +47194,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-11T21:00:25+00:00",
+  "last_run_at": "2026-12-11T21:10:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-11T21:00:26+00:00"
+  "saved_at": "2026-12-11T21:10:15+00:00"
  },
  "schema": 1
 }
