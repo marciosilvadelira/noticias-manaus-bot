@@ -46603,11 +46603,19 @@
    "url_hash": "739d6d94656a32ead346ceeb"
   },
   "guid:6b1b4c8129680a0008f6c053": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:00:51+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570924281725129",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Benefício contempla 36.958 servidores municipais e soma R$ 69,4 milhões líquidos.",
    "discovered_at": "2026-12-11T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570924281725129",
    "formats": [
     "link"
    ],
@@ -46615,20 +46623,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86762772-6e7d-4e74-9921-776875b5d48f.jpg",
    "key": "guid:6b1b4c8129680a0008f6c053",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570924281725129"
+   },
    "source_published_at": "2026-12-11T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus paga segunda parcela do 13º nesta sexta",
-   "updated_at": "2026-12-11T11:40:16+00:00",
+   "updated_at": "2026-12-12T04:00:51+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-paga-segunda-parcela-do-13o-nesta-sexta/",
    "url_hash": "b4931c23b63d1775ca4f744a"
   },
   "guid:6b1b4ea829680a0008f6c06c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:01:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570924771725080",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Representantes do Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE) estiveram na Aurtarquia, nesta quinta-feira (10), para a apresentação e entrega do quarto e último status report do projeto Suframa Digital.",
    "discovered_at": "2026-12-11T11:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570924771725080",
    "formats": [
     "link"
    ],
@@ -46636,20 +46654,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a017a217-fe5e-4cbe-966d-e7fd645345ac.jpg",
    "key": "guid:6b1b4ea829680a0008f6c06c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570924771725080"
+   },
    "source_published_at": "2026-12-11T11:45:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suframa avança na modernização dos sistemas de informações e processos de fiscalização",
-   "updated_at": "2026-12-11T11:50:16+00:00",
+   "updated_at": "2026-12-12T04:01:42+00:00",
    "url": "https://marioadolfo.com/suframa-digital-avanca-na-modernizacao-dos-sistemas-de-informacoes-e-processos-de-fiscalizacao/",
    "url_hash": "1f16a7c4cce84bc1c98dfa32"
   },
   "guid:6b1b4fe429680a0008f6c084": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:00:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570924021725155",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Impacto de R$ 2,44 bilhões será compensado por receitas do petróleo",
    "discovered_at": "2026-12-11T11:30:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570924021725155",
    "formats": [
     "link"
    ],
@@ -46657,20 +46685,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d1c112ae-da38-43c5-a0e4-77e277a3dda0.jpg",
    "key": "guid:6b1b4fe429680a0008f6c084",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570924021725155"
+   },
    "source_published_at": "2026-12-11T11:20:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-   "updated_at": "2026-12-11T11:30:20+00:00",
+   "updated_at": "2026-12-12T04:00:28+00:00",
    "url": "https://marioadolfo.com/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano/",
    "url_hash": "b152b25be34c7c2e2e68b7ee"
   },
   "guid:6b1b517829680a0008f6c098": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:02:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570925031725054",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Evento será realizado neste sábado (12), a partir das 7h, no bairro Parque Dez, com diferentes cortes e preços.",
    "discovered_at": "2026-12-11T12:00:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570925031725054",
    "formats": [
     "link"
    ],
@@ -46678,20 +46716,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/103d17f6-9d13-4464-88b5-2cf0f122fa07.jpeg",
    "key": "guid:6b1b517829680a0008f6c098",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570925031725054"
+   },
    "source_published_at": "2026-12-11T11:50:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Última Feira do Pirarucu do ano terá mais de 8 toneladas de pescado fresco e seco em Manaus",
-   "updated_at": "2026-12-11T12:00:28+00:00",
+   "updated_at": "2026-12-12T04:02:06+00:00",
    "url": "https://marioadolfo.com/ultima-feira-do-pirarucu-do-ano-tera-mais-de-8-toneladas-de-pescado-fresco-e-seco-em-manaus/",
    "url_hash": "faa2220f522455723caa0c94"
   },
   "guid:6b1b52b129680a0008f6c0b0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:01:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570924531725104",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Resultado é o melhor desde 2011 para o período e supera em 8,6% o registrado no ano passado",
    "discovered_at": "2026-12-11T11:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570924531725104",
    "formats": [
     "link"
    ],
@@ -46699,11 +46747,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8431327c-4f3f-4d39-a2ac-95ad13f26662.jpg",
    "key": "guid:6b1b52b129680a0008f6c0b0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570924531725104"
+   },
    "source_published_at": "2026-12-11T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PIM produz 1,8 milhão de motocicletas em dez meses",
-   "updated_at": "2026-12-11T11:40:16+00:00",
+   "updated_at": "2026-12-12T04:01:17+00:00",
    "url": "https://marioadolfo.com/pim-produz-1-8-milhao-de-motocicletas-em-dez-meses/",
    "url_hash": "6a3a09a385384103bd03c195"
   },
@@ -47215,9 +47265,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T03:50:15+00:00",
+  "last_run_at": "2026-12-12T04:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T03:50:16+00:00"
+  "saved_at": "2026-12-12T04:02:06+00:00"
  },
  "schema": 1
 }
