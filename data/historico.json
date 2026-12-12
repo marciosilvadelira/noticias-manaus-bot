@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6aceb5d452c09500099dc655": {
-   "attempts": [
-    {
-     "at": "2026-10-13T22:59:55+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1506974844786740",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Pesquisa divulgada nesta terça-feira (13) aponta vantagem de 14 pontos percentuais para Omar Aziz na disputa pelo governo do estado; votação será em 25 de outubro",
-   "discovered_at": "2026-10-13T22:59:47+00:00",
-   "fb_post_id": "107393769293726_1506974844786740",
-   "formats": [
-    "link"
-   ],
-   "guid": "6aceb5d452c09500099dc655",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3e115d1a-3718-4584-8f0f-0cca0164ec1e.jpg",
-   "key": "guid:6aceb5d452c09500099dc655",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1506974844786740"
-   },
-   "source_published_at": "2026-10-13T22:54:11+00:00",
-   "status": "published",
-   "title": "Quaest: Omar Aziz tem 51% e Maria do Carmo, 37%, no 2º turno no Amazonas",
-   "updated_at": "2026-10-13T22:59:55+00:00",
-   "url": "https://marioadolfo.com/quaest-omar-aziz-tem-51-e-maria-do-carmo-37-no-2o-turno-no-amazonas/",
-   "url_hash": "d4ad4cdeb4bbd9d3b0fba150"
-  },
   "guid:6acf668a52c09500099dc681": {
    "attempts": [
     {
@@ -47092,9 +47061,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T22:50:16+00:00",
+  "last_run_at": "2026-12-12T23:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T22:50:17+00:00"
+  "saved_at": "2026-12-12T23:00:24+00:00"
  },
  "schema": 1
 }
