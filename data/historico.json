@@ -47440,14 +47440,56 @@
    "updated_at": "2026-12-12T17:50:15+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-roubo-a-posto-de-combustivel-no-interior-do-am/",
    "url_hash": "f99768ff2d7466ccead54da6"
+  },
+  "guid:6b1d98e9c665ec000859b9d2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com inauguração nesta segunda-feira, às 11h, a 38ª unidade da Defensoria no interior do Amazonas é voltada a um município de mais de 35 mil habitantes",
+   "discovered_at": "2026-12-12T19:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d98e9c665ec000859b9d2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/12062a79-4c35-4655-bc90-180f68a6b7bf.jpeg",
+   "key": "guid:6b1d98e9c665ec000859b9d2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T18:58:15+00:00",
+   "status": "pending",
+   "title": "Boca do Acre ganha unidade da Defensoria para aproximar a Justiça dos moradores",
+   "updated_at": "2026-12-12T19:10:17+00:00",
+   "url": "https://marioadolfo.com/boca-do-acre-ganha-unidade-da-defensoria-para-aproximar-a-justica-dos-moradores/",
+   "url_hash": "710381576055312550b84fe7"
+  },
+  "guid:6b1d9997c665ec000859b9e9": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O cientista participará de uma sessão plenária dedicada ao futuro da Amazônia, reunindo especialistas para discutir os desafios ambientais da região",
+   "discovered_at": "2026-12-12T19:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d9997c665ec000859b9e9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/432d8766-2dd8-4f2d-a62c-8ff7dd0167f3.jpeg",
+   "key": "guid:6b1d9997c665ec000859b9e9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T19:01:00+00:00",
+   "status": "pending",
+   "title": "Carlos Nobre debate futuro da Amazônia em lançamento de revistas científicas do TCE-AM",
+   "updated_at": "2026-12-12T19:10:17+00:00",
+   "url": "https://marioadolfo.com/carlos-nobre-debate-futuro-da-amazonia-em-lancamento-de-revistas-cientificas-do-tce-am/",
+   "url_hash": "551b03bac2a2549dca327d49"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T19:00:20+00:00",
+  "last_run_at": "2026-12-12T19:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T19:00:20+00:00"
+  "saved_at": "2026-12-12T19:10:17+00:00"
  },
  "schema": 1
 }
