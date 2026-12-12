@@ -47578,14 +47578,56 @@
    "updated_at": "2026-12-12T13:30:18+00:00",
    "url": "https://marioadolfo.com/operacao-investiga-braco-financeiro-do-comando-vermelho-no-amazonas/",
    "url_hash": "9886ec310c20588e200bc53d"
+  },
+  "guid:6b1d4bd7c665ec000859b924": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O canteiro central será aberto para a implantação de um trecho em contrafluxo, por onde deverão circular carros e ônibus",
+   "discovered_at": "2026-12-12T13:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d4bd7c665ec000859b924",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/607d717c-b683-4e24-beb4-0338bb23cd9b.jpeg",
+   "key": "guid:6b1d4bd7c665ec000859b924",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T13:30:06+00:00",
+   "status": "pending",
+   "title": "Trecho da avenida Autaz Mirim é interditado para reconstrução de ponte",
+   "updated_at": "2026-12-12T13:40:21+00:00",
+   "url": "https://marioadolfo.com/trecho-da-avenida-autaz-mirim-e-interditado-para-reconstrucao-de-ponte/",
+   "url_hash": "473d2ef1d703ec5a677efbe1"
+  },
+  "guid:6b1d4c78c665ec000859b93b": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O delegado Adriano Félix é acusado de usar a estrutura da PC-AM para tentar recuperar uma carga de cassiterita extraída ilegalmente da Terra Yanomami, em Roraima",
+   "discovered_at": "2026-12-12T13:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d4c78c665ec000859b93b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3e93a26b-a87d-43fb-89be-47198b71cde1.jpeg",
+   "key": "guid:6b1d4c78c665ec000859b93b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T13:34:17+00:00",
+   "status": "pending",
+   "title": "Delegado e dois policiais civis do AM são indiciados por sequestro e tortura",
+   "updated_at": "2026-12-12T13:40:21+00:00",
+   "url": "https://marioadolfo.com/delegado-e-dois-policiais-civis-do-am-sao-indiciados-por-sequestro-e-tortura/",
+   "url_hash": "01b23cb7316626dd92cbd247"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T13:30:18+00:00",
+  "last_run_at": "2026-12-12T13:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T13:30:19+00:00"
+  "saved_at": "2026-12-12T13:40:21+00:00"
  },
  "schema": 1
 }
