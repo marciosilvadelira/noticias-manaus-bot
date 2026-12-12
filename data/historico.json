@@ -46938,12 +46938,12 @@
    "guid": "6b1c51f3c665ec000859b7d1",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a4605f2-2a22-4f32-9d3b-7ea9d7047a46.png",
    "key": "guid:6b1c51f3c665ec000859b7d1",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-11T19:46:43+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Homem é preso suspeito de estupro contra adolescente de 16 anos em Manaus",
-   "updated_at": "2026-12-11T20:00:20+00:00",
+   "updated_at": "2026-12-12T19:50:16+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-estupro-contra-adolescente-de-16-anos-em-manaus/",
    "url_hash": "1be45b452af089201d3e7374"
   },
@@ -47371,9 +47371,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T19:40:14+00:00",
+  "last_run_at": "2026-12-12T19:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T19:40:15+00:00"
+  "saved_at": "2026-12-12T19:50:16+00:00"
  },
  "schema": 1
 }
