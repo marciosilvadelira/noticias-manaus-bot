@@ -47415,9 +47415,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T05:30:17+00:00",
+  "last_run_at": "2026-12-12T05:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T05:30:19+00:00"
+  "saved_at": "2026-12-12T05:40:19+00:00"
  },
  "schema": 1
 }
