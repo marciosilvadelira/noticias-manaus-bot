@@ -47662,14 +47662,35 @@
    "updated_at": "2026-12-12T17:00:27+00:00",
    "url": "https://marioadolfo.com/rio-negro-chega-a-16-metros-em-manaus-mas-banho-na-ponta-negra-segue-proibido/",
    "url_hash": "5653c21901dc3a816d67c9e8"
+  },
+  "guid:6b1d8533c665ec000859b9a0": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Outros 7 artistas já garantiram presença, incluindo Roger Waters",
+   "discovered_at": "2026-12-12T17:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d8533c665ec000859b9a0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6975829f-0466-4d09-b724-55a1829dab5c.webp",
+   "key": "guid:6b1d8533c665ec000859b9a0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T17:33:41+00:00",
+   "status": "pending",
+   "title": "Governo confirma mais 31 atrações musicais para a posse de Lula",
+   "updated_at": "2026-12-12T17:40:16+00:00",
+   "url": "https://marioadolfo.com/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula/",
+   "url_hash": "6a909b6fbe16c61e89c22389"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T17:30:20+00:00",
+  "last_run_at": "2026-12-12T17:40:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T17:30:21+00:00"
+  "saved_at": "2026-12-12T17:40:16+00:00"
  },
  "schema": 1
 }
