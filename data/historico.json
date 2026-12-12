@@ -47620,14 +47620,35 @@
    "updated_at": "2026-12-12T13:40:21+00:00",
    "url": "https://marioadolfo.com/delegado-e-dois-policiais-civis-do-am-sao-indiciados-por-sequestro-e-tortura/",
    "url_hash": "01b23cb7316626dd92cbd247"
+  },
+  "guid:6b1d529fc665ec000859b955": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Além do tema, foram apresentados o vídeo oficial do tema e a camisa que será utilizada na temporada de 2027",
+   "discovered_at": "2026-12-12T14:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d529fc665ec000859b955",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7be574c2-8d23-46b7-b8b4-3e7d1c55cfd3.jpeg",
+   "key": "guid:6b1d529fc665ec000859b955",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T14:01:13+00:00",
+   "status": "pending",
+   "title": "Garantido anuncia ‘A Cara do Brasil Ancestral’ como tema para o Festival de 2027",
+   "updated_at": "2026-12-12T14:10:15+00:00",
+   "url": "https://marioadolfo.com/garantido-anuncia-a-cara-do-brasil-ancestral-como-tema-para-o-festival-de-2027/",
+   "url_hash": "80935d4ff64d02b98bf105e7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T14:00:29+00:00",
+  "last_run_at": "2026-12-12T14:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T14:00:30+00:00"
+  "saved_at": "2026-12-12T14:10:15+00:00"
  },
  "schema": 1
 }
