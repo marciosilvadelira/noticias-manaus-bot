@@ -46913,11 +46913,19 @@
    "url_hash": "3e02a4bc073d44216e8f2d1e"
   },
   "guid:6b1c1331c665ec000859b640": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:20:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570938978390326",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Careiro, Lábrea, Apuí, Tapauá e Boca do Acre concentram 69,6% das autuações, incluindo desmatamento ilegal e uso irregular do fogo",
    "discovered_at": "2026-12-11T15:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570938978390326",
    "formats": [
     "link"
    ],
@@ -46925,20 +46933,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/94cb5dd3-6cfc-419c-a3e3-8d4b815d0687.jpeg",
    "key": "guid:6b1c1331c665ec000859b640",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570938978390326"
+   },
    "source_published_at": "2026-12-11T15:15:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ipaam aplica R$ 8,1 milhões em multas nos primeiros dez dias de dezembro",
-   "updated_at": "2026-12-11T15:20:17+00:00",
+   "updated_at": "2026-12-12T04:20:19+00:00",
    "url": "https://marioadolfo.com/ipaam-aplica-r-8-1-milhoes-em-multas-nos-primeiros-dez-dias-de-dezembro/",
    "url_hash": "3d15683f9e8f6f90cd68fde9"
   },
   "guid:6b1c1402c665ec000859b658": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:20:43+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570939605056930",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A maioria dos atendimentos nessa especialidade foi em decorrência de acidentes de trânsito ou quedas",
    "discovered_at": "2026-12-11T15:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570939605056930",
    "formats": [
     "link"
    ],
@@ -46946,20 +46964,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ddbe6204-39e3-4c7b-803b-56b329e1d941.jpeg",
    "key": "guid:6b1c1402c665ec000859b658",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570939605056930"
+   },
    "source_published_at": "2026-12-11T15:19:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Platão Araújo realizou mais de 7,6 mil cirurgias de janeiro a novembro de 2026",
-   "updated_at": "2026-12-11T15:30:22+00:00",
+   "updated_at": "2026-12-12T04:20:43+00:00",
    "url": "https://marioadolfo.com/platao-araujo-realizou-mais-de-7-6-mil-cirurgias-de-janeiro-a-novembro-de-2026/",
    "url_hash": "b2d735d3e90cd41768f9d277"
   },
   "guid:6b1c14e0c665ec000859b66e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:21:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570939875056903",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Ataque ocorreu durante viagem entre Benjamin Constant e Manaus; buscas foram mobilizadas para localizar o trabalhador.",
    "discovered_at": "2026-12-11T15:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570939875056903",
    "formats": [
     "link"
    ],
@@ -46967,20 +46995,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d1fe038d-ca31-4ec1-b406-e020036d3743.png",
    "key": "guid:6b1c14e0c665ec000859b66e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570939875056903"
+   },
    "source_published_at": "2026-12-11T15:25:01+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Criminosos atacam balsa e jogam tripulante baleado no Rio Solimões",
-   "updated_at": "2026-12-11T15:30:22+00:00",
+   "updated_at": "2026-12-12T04:21:06+00:00",
    "url": "https://marioadolfo.com/criminosos-atacam-balsa-e-jogam-tripulante-baleado-no-rio-solimoes/",
    "url_hash": "772efccaa48189d054777181"
   },
   "guid:6b1c15eac665ec000859b693": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:21:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570940178390206",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O cadáver estava em avançado estágio de decomposição e foi achado por populares",
    "discovered_at": "2026-12-11T15:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570940178390206",
    "formats": [
     "link"
    ],
@@ -46988,20 +47026,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40b4b460-a96f-444f-91e5-8f3fe7477fb3.webp",
    "key": "guid:6b1c15eac665ec000859b693",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570940178390206"
+   },
    "source_published_at": "2026-12-11T15:28:05+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Corpo de homem é encontrado em área de mata no Distrito Industrial",
-   "updated_at": "2026-12-11T15:30:22+00:00",
+   "updated_at": "2026-12-12T04:21:29+00:00",
    "url": "https://marioadolfo.com/corpo-de-homem-e-encontrado-em-area-de-mata-no-distrito-industrial/",
    "url_hash": "289f1f1dc60c81497773003d"
   },
   "guid:6b1c1606c665ec000859b698": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:21:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570940455056845",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A iniciativa busca fortalecer as manifestações culturais e valorizar a tradição das bandas e dos blocos",
    "discovered_at": "2026-12-11T15:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570940455056845",
    "formats": [
     "link"
    ],
@@ -47009,11 +47057,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b596f10-d1a3-418b-957a-39e12f228b07.jpeg",
    "key": "guid:6b1c1606c665ec000859b698",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570940455056845"
+   },
    "source_published_at": "2026-12-11T15:28:13+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura prorroga prazo para inscrição de propostas de bandas e blocos no Carnaval 2027",
-   "updated_at": "2026-12-11T15:30:22+00:00",
+   "updated_at": "2026-12-12T04:21:53+00:00",
    "url": "https://marioadolfo.com/prefeitura-prorroga-prazo-para-inscricao-de-propostas-de-bandas-e-blocos-no-carnaval-2027/",
    "url_hash": "32d32af5999b6eb84ec99bab"
   },
@@ -47315,9 +47365,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T04:10:14+00:00",
+  "last_run_at": "2026-12-12T04:20:13+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T04:12:00+00:00"
+  "saved_at": "2026-12-12T04:21:53+00:00"
  },
  "schema": 1
 }
