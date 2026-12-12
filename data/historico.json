@@ -47411,6 +47411,48 @@
    "url": "https://marioadolfo.com/bolsa-familia-chega-a-mais-de-623-mil-familias-do-amazonas/",
    "url_hash": "3738abdab4895028740ef77c"
   },
+  "guid:6b1c97b3c665ec000859b847": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Governo garante salários e ajusta pagamentos por hora e tarefa",
+   "discovered_at": "2026-12-12T12:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c97b3c665ec000859b847",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/96bb71f5-86e2-4e7e-91db-73432297e858.jpg",
+   "key": "guid:6b1c97b3c665ec000859b847",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T12:00:00+00:00",
+   "status": "pending",
+   "title": "Nova portaria inclui mais categorias no regime especial da 5x2",
+   "updated_at": "2026-12-12T12:10:15+00:00",
+   "url": "https://marioadolfo.com/nova-portaria-inclui-mais-categorias-no-regime-especial-da-5x2/",
+   "url_hash": "d306251709661f07a48bc701"
+  },
+  "guid:6b1c9867c665ec000859b85b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A medida garante a continuidade do reforço policial nas calhas dos rios Solimões e Negro, nos municípios de Coari e Barcelos",
+   "discovered_at": "2026-12-12T12:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c9867c665ec000859b85b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a538b65-f6a7-4a2d-a91b-cccb037cb5be.jpeg",
+   "key": "guid:6b1c9867c665ec000859b85b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T12:00:00+00:00",
+   "status": "pending",
+   "title": "Força Nacional continuará atuando nas bases Arpão I e II por mais 90 dias",
+   "updated_at": "2026-12-12T12:10:15+00:00",
+   "url": "https://marioadolfo.com/forca-nacional-continuara-atuando-nas-bases-arpao-i-e-ii-por-mais-90-dias/",
+   "url_hash": "159a7a8f22c59fa9d7d0d955"
+  },
   "guid:6b1c9933c665ec000859b879": {
    "attempts": [],
    "category": "Brasil",
@@ -47431,6 +47473,27 @@
    "updated_at": "2026-12-12T12:00:29+00:00",
    "url": "https://marioadolfo.com/mutirao-do-inss-oferece-mais-de-7-mil-vagas-neste-fim-de-semana/",
    "url_hash": "fb02df4716f9c5dfa5e12976"
+  },
+  "guid:6b1c99d0c665ec000859b890": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As medidas foram definidas em reunião com a juíza Rebeca de Mendonça Lima e a promotora de Justiça Ina Veloso, no Juizado da Infância e Juventude Cível",
+   "discovered_at": "2026-12-12T12:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c99d0c665ec000859b890",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f6f02dc-9ac3-4b68-bd63-4850ce7de580.jpeg",
+   "key": "guid:6b1c99d0c665ec000859b890",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T12:05:00+00:00",
+   "status": "pending",
+   "title": "Prefeito anuncia novo abrigo para crianças e adolescentes em Manaus",
+   "updated_at": "2026-12-12T12:10:15+00:00",
+   "url": "https://marioadolfo.com/prefeito-anuncia-novo-abrigo-para-criancas-e-adolescentes-em-manaus/",
+   "url_hash": "736eb4b1234b3545fb899e9e"
   },
   "guid:6b1c9bb2c665ec000859b8aa": {
    "attempts": [],
@@ -47457,9 +47520,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T12:00:28+00:00",
+  "last_run_at": "2026-12-12T12:10:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T12:00:29+00:00"
+  "saved_at": "2026-12-12T12:10:16+00:00"
  },
  "schema": 1
 }
