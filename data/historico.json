@@ -46758,11 +46758,19 @@
    "url_hash": "6a3a09a385384103bd03c195"
   },
   "guid:6b1bef86c665ec000859b592": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:10:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570931501724407",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "O velho “raposa felpuda” da política baré está mais viva do que nunca e deve retornar ao  Congresso Nacional em janeiro",
    "discovered_at": "2026-12-11T13:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570931501724407",
    "formats": [
     "link"
    ],
@@ -46770,20 +46778,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/644ef7b3-af39-4780-af5d-2459ae462600.jpeg",
    "key": "guid:6b1bef86c665ec000859b592",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570931501724407"
+   },
    "source_published_at": "2026-12-11T12:51:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: O TEMPO PASSA, O TEMPO VOA – Mas o 10º mandato do Átila Lins continua numa boa",
-   "updated_at": "2026-12-11T13:00:22+00:00",
+   "updated_at": "2026-12-12T04:10:20+00:00",
    "url": "https://marioadolfo.com/dito-feito-o-tempo-passa-o-tempo-voa-mas-o-10o-mandato-do-atila-lins-continua-numa-boa/",
    "url_hash": "69d82812242c6c23f5dc68d7"
   },
   "guid:6b1c0b48c665ec000859b5dd": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:10:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570931835057707",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Por decisão judicial, o deputado federal eleito Alexandre da Silva Salazar será diplomado em ato separado no mesmo dia, às 10h, na sede do TRE-AM",
    "discovered_at": "2026-12-11T14:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570931835057707",
    "formats": [
     "link"
    ],
@@ -46791,20 +46809,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/44b760cb-4a04-4ab5-a655-bf4ac8b681e8.jpeg",
    "key": "guid:6b1c0b48c665ec000859b5dd",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570931835057707"
+   },
    "source_published_at": "2026-12-11T14:41:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TRE-AM realiza cerimônia de diplomação dos eleitos em 18 de dezembro",
-   "updated_at": "2026-12-11T14:50:17+00:00",
+   "updated_at": "2026-12-12T04:10:44+00:00",
    "url": "https://marioadolfo.com/tre-am-realiza-cerimonia-de-diplomacao-dos-eleitos-em-18-de-dezembro/",
    "url_hash": "787a74ef31d2e5118398cd9f"
   },
   "guid:6b1c0df5c665ec000859b5f6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:11:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570932281724329",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Programa prepara profissionais para desenvolverem competências complementares à prática clínica. Inscrições podem ser realizadas até 26 de janeiro de 2027",
    "discovered_at": "2026-12-11T15:10:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570932281724329",
    "formats": [
     "link"
    ],
@@ -46812,20 +46840,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/270771c7-e744-4098-9ab0-77826f1bba62.jpeg",
    "key": "guid:6b1c0df5c665ec000859b5f6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570932281724329"
+   },
    "source_published_at": "2026-12-11T14:58:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonenses podem concorrer a 3 mil vagas em programa gratuito que capacita médicos e alunos de medicina",
-   "updated_at": "2026-12-11T15:10:16+00:00",
+   "updated_at": "2026-12-12T04:11:34+00:00",
    "url": "https://marioadolfo.com/amazonenses-podem-concorrer-a-3-mil-vagas-em-programa-gratuito-que-capacita-medicos-e-alunos-de-medicina/",
    "url_hash": "963afeb622965bbfa928892f"
   },
   "guid:6b1c0ecfc665ec000859b60d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:11:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570932051724352",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Investigação começou após a apreensão de 144 unidades de medicamento com tirzepatida sem documentação fiscal e sanitária.",
    "discovered_at": "2026-12-11T15:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570932051724352",
    "formats": [
     "link"
    ],
@@ -46833,20 +46871,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/855b2e79-71f8-4ada-b6f9-28d0cc145d4d.jpg",
    "key": "guid:6b1c0ecfc665ec000859b60d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570932051724352"
+   },
    "source_published_at": "2026-12-11T14:56:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PF investiga esquema de distribuição irregular de medicamentos em Manaus",
-   "updated_at": "2026-12-11T15:00:23+00:00",
+   "updated_at": "2026-12-12T04:11:08+00:00",
    "url": "https://marioadolfo.com/pf-investiga-esquema-de-distribuicao-irregular-de-medicamentos-em-manaus/",
    "url_hash": "088b8a9756df2c13c568866f"
   },
   "guid:6b1c1277c665ec000859b628": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:12:00+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570932518390972",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Sessão deve começar às 9h da próxima segunda (14)",
    "discovered_at": "2026-12-11T15:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570932518390972",
    "formats": [
     "link"
    ],
@@ -46854,11 +46902,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0de4996e-e9bd-45b1-8d9f-fa26ba38fe28.jpg",
    "key": "guid:6b1c1277c665ec000859b628",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570932518390972"
+   },
    "source_published_at": "2026-12-11T15:11:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
-   "updated_at": "2026-12-11T15:20:17+00:00",
+   "updated_at": "2026-12-12T04:12:00+00:00",
    "url": "https://marioadolfo.com/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2/",
    "url_hash": "3e02a4bc073d44216e8f2d1e"
   },
@@ -47265,9 +47315,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T04:00:22+00:00",
+  "last_run_at": "2026-12-12T04:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T04:02:06+00:00"
+  "saved_at": "2026-12-12T04:12:00+00:00"
  },
  "schema": 1
 }
