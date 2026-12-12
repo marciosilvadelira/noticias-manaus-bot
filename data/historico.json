@@ -47068,11 +47068,19 @@
    "url_hash": "32d32af5999b6eb84ec99bab"
   },
   "guid:6b1c18afc665ec000859b6c5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:30:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570947218389502",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Base Arpão 2 apreendeu 4,3 quilos de skunk durante fiscalização em ferryboat que seguia para Manaus.",
    "discovered_at": "2026-12-11T15:40:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570947218389502",
    "formats": [
     "link"
    ],
@@ -47080,20 +47088,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/085d2c5a-4e23-4270-adf2-b4655153cd41.jpg",
    "key": "guid:6b1c18afc665ec000859b6c5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570947218389502"
+   },
    "source_published_at": "2026-12-11T15:39:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Drogas são encontradas escondidas dentro de gerador em embarcação no AM",
-   "updated_at": "2026-12-11T15:40:27+00:00",
+   "updated_at": "2026-12-12T04:30:24+00:00",
    "url": "https://marioadolfo.com/drogas-sao-encontradas-escondidas-dentro-de-gerador-em-embarcacao-no-am/",
    "url_hash": "4b1f9906872ae3647cf5f141"
   },
   "guid:6b1c194bc665ec000859b6dc": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:31:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570947771722780",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Segundo monitoramento do Porto de Manaus, o rio atingiu 16,06 metros nesta sexta-feira (11)",
    "discovered_at": "2026-12-11T17:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570947771722780",
    "formats": [
     "link"
    ],
@@ -47101,20 +47119,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a3fec33-9154-46e4-8265-78fcb02375da.jpeg",
    "key": "guid:6b1c194bc665ec000859b6dc",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570947771722780"
+   },
    "source_published_at": "2026-12-11T17:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Rio Negro sobe 20 centímetros em uma semana e inicia cheia em Manaus",
-   "updated_at": "2026-12-11T17:10:15+00:00",
+   "updated_at": "2026-12-12T04:31:15+00:00",
    "url": "https://marioadolfo.com/rio-negro-sobe-20-centimetros-em-uma-semana-e-inicia-cheia-em-manaus/",
    "url_hash": "f4b91c024d927d3afcf12667"
   },
   "guid:6b1c23cbc665ec000859b6f6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:30:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570947535056137",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Mesmo quem possui parcelas em atraso ainda pode regularizar a situação dentro do prazo e participar dos sorteios.",
    "discovered_at": "2026-12-11T16:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570947535056137",
    "formats": [
     "link"
    ],
@@ -47122,20 +47150,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6eee40b-2fcb-4d62-b06c-15df9484a0c3.jpeg",
    "key": "guid:6b1c23cbc665ec000859b6f6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570947535056137"
+   },
    "source_published_at": "2026-12-11T16:25:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Contribuintes têm até terça-feira para quitar última parcela do IPTU de 2026",
-   "updated_at": "2026-12-11T16:30:22+00:00",
+   "updated_at": "2026-12-12T04:30:49+00:00",
    "url": "https://marioadolfo.com/contribuintes-tem-ate-terca-feira-para-quitar-ultima-parcela-do-iptu-de-2026/",
    "url_hash": "515180dccce0e7c6db630545"
   },
   "guid:6b1c3028c665ec000859b711": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:31:39+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570948021722755",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O funcionário foi agredido com pauladas e coronhadas e sofreu lesões nas mãos provocadas por um alicate",
    "discovered_at": "2026-12-11T17:30:30+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570948021722755",
    "formats": [
     "link"
    ],
@@ -47143,20 +47181,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9414c296-bd92-4ce4-af6b-c9468944d099.jpeg",
    "key": "guid:6b1c3028c665ec000859b711",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570948021722755"
+   },
    "source_published_at": "2026-12-11T17:27:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Empresário é preso após denúncias de tortura contra funcionários em Manaus",
-   "updated_at": "2026-12-11T17:30:30+00:00",
+   "updated_at": "2026-12-12T04:31:39+00:00",
    "url": "https://marioadolfo.com/empresario-e-preso-apos-denuncias-de-tortura-contra-funcionarios-em-manaus/",
    "url_hash": "9f92fff801d7181ba3a84384"
   },
   "guid:6b1c32b3c665ec000859b72e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-12T04:32:04+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1570948308389393",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Das nove calhas hidrográficas monitoradas, seis estão em transição, duas em enchente e apenas uma permanece em vazante",
    "discovered_at": "2026-12-11T17:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1570948308389393",
    "formats": [
     "link"
    ],
@@ -47164,11 +47212,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3cac2be7-c258-4921-82b4-6432d5623eb2.jpeg",
    "key": "guid:6b1c32b3c665ec000859b72e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1570948308389393"
+   },
    "source_published_at": "2026-12-11T17:31:09+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defesa Civil do AM aponta transição gradual da vazante para a enchente dos rios",
-   "updated_at": "2026-12-11T17:40:18+00:00",
+   "updated_at": "2026-12-12T04:32:04+00:00",
    "url": "https://marioadolfo.com/defesa-civil-do-am-aponta-transicao-gradual-da-vazante-para-a-enchente-dos-rios/",
    "url_hash": "5874dcf0c42f914d4069207d"
   },
@@ -47365,9 +47415,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T04:20:13+00:00",
+  "last_run_at": "2026-12-12T04:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T04:21:53+00:00"
+  "saved_at": "2026-12-12T04:32:04+00:00"
  },
  "schema": 1
 }
