@@ -47515,14 +47515,56 @@
    "updated_at": "2026-12-12T12:00:29+00:00",
    "url": "https://marioadolfo.com/manaus-recebe-duas-carretas-da-saude-enviadas-pelo-governo-federal/",
    "url_hash": "f7bc50526cb0440135de1471"
+  },
+  "guid:6b1c9e91c665ec000859b8c6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A estimativa representa um crescimento superior a 25% em relação ao ano passado e reforça a expectativa de expansão da atividade industrial",
+   "discovered_at": "2026-12-12T12:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1c9e91c665ec000859b8c6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7d12c15-9db8-4bbb-a0dc-3ca8fe8ea147.jpg",
+   "key": "guid:6b1c9e91c665ec000859b8c6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T12:10:00+00:00",
+   "status": "pending",
+   "title": "Polo Industrial de Manaus pode faturar até R$ 230 bilhões em 2026, projeta Cieam",
+   "updated_at": "2026-12-12T12:20:17+00:00",
+   "url": "https://marioadolfo.com/polo-industrial-de-manaus-pode-faturar-ate-r-230-bilhoes-em-2026-projeta-cieam/",
+   "url_hash": "f6a239a1aceb90b7d39eb43c"
+  },
+  "guid:6b1ca1dec665ec000859b8de": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Nesta primeira etapa, foram contemplados Iranduba, Lábrea, Nova Olinda do Norte, Novo Airão, Silves e Tapauá.",
+   "discovered_at": "2026-12-12T12:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ca1dec665ec000859b8de",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a31fec8-fdcc-47d8-9b0b-db3eda636473.jpg",
+   "key": "guid:6b1ca1dec665ec000859b8de",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T12:15:00+00:00",
+   "status": "pending",
+   "title": "Kits de combate a incêndios florestais são entregues a seis municípios do Amazonas",
+   "updated_at": "2026-12-12T12:20:17+00:00",
+   "url": "https://marioadolfo.com/kits-de-combate-a-incendios-florestais-sao-entregues-a-seis-municipios-do-amazonas/",
+   "url_hash": "906ce176892b0ca4fa10dcdd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T12:10:15+00:00",
+  "last_run_at": "2026-12-12T12:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T12:10:16+00:00"
+  "saved_at": "2026-12-12T12:20:18+00:00"
  },
  "schema": 1
 }
