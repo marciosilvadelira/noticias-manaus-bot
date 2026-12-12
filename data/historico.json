@@ -47557,14 +47557,35 @@
    "updated_at": "2026-12-12T12:20:17+00:00",
    "url": "https://marioadolfo.com/kits-de-combate-a-incendios-florestais-sao-entregues-a-seis-municipios-do-amazonas/",
    "url_hash": "906ce176892b0ca4fa10dcdd"
+  },
+  "guid:6b1d4a8ec665ec000859b90d": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Os mandados de prisão e de busca e apreensão foram cumpridos em Manaus, Tabatinga e São Gabriel da Cachoeira",
+   "discovered_at": "2026-12-12T13:30:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1d4a8ec665ec000859b90d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9158a45f-51bd-48bd-909c-da3dab061f7e.jpeg",
+   "key": "guid:6b1d4a8ec665ec000859b90d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-12T13:25:53+00:00",
+   "status": "pending",
+   "title": "Operação investiga braço financeiro do Comando Vermelho no Amazonas",
+   "updated_at": "2026-12-12T13:30:18+00:00",
+   "url": "https://marioadolfo.com/operacao-investiga-braco-financeiro-do-comando-vermelho-no-amazonas/",
+   "url_hash": "9886ec310c20588e200bc53d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T13:20:13+00:00",
+  "last_run_at": "2026-12-12T13:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T13:20:14+00:00"
+  "saved_at": "2026-12-12T13:30:19+00:00"
  },
  "schema": 1
 }
