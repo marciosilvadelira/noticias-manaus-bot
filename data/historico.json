@@ -47255,12 +47255,12 @@
    "guid": "6b1c3b59c665ec000859b760",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eab24487-6223-4eb7-b473-024caa834686.jpeg",
    "key": "guid:6b1c3b59c665ec000859b760",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-11T18:07:26+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Rua gastronômica recebe 125 metros de nova rede de drenagem",
-   "updated_at": "2026-12-11T18:20:17+00:00",
+   "updated_at": "2026-12-12T18:10:18+00:00",
    "url": "https://marioadolfo.com/rua-gastronomica-recebe-125-metros-de-nova-rede-de-drenagem/",
    "url_hash": "d44ea13d7af25821c5242b27"
   },
@@ -47276,12 +47276,12 @@
    "guid": "6b1c3bf6c665ec000859b774",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bcdcf3d9-3f10-4288-a49c-0d2b5c06922d.jpeg",
    "key": "guid:6b1c3bf6c665ec000859b774",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-11T18:09:09+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Espetáculo ‘O Circo do Natal’ leva magia, humor e encantamento ao Teatro Gebes Medeiros",
-   "updated_at": "2026-12-11T18:20:17+00:00",
+   "updated_at": "2026-12-12T18:10:18+00:00",
    "url": "https://marioadolfo.com/espetaculo-o-circo-do-natal-leva-magia-humor-e-encantamento-ao-teatro-gebes-medeiros/",
    "url_hash": "f2daf6bff5019a055708db81"
   },
@@ -47730,9 +47730,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-12T18:00:22+00:00",
+  "last_run_at": "2026-12-12T18:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-12T18:00:23+00:00"
+  "saved_at": "2026-12-12T18:10:18+00:00"
  },
  "schema": 1
 }
