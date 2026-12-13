@@ -47207,6 +47207,27 @@
    "url": "https://marioadolfo.com/feira-do-pirarucu-e-prorrogada-neste-domingo-em-manaus/",
    "url_hash": "8a8d9c32d7ec40b6ffa5f4a6"
   },
+  "guid:6b1ea000c665ec000859baa8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Iniciativa aberta a toda a população manauara realiza análise individualizada para reajuste mensal do benefício",
+   "discovered_at": "2026-12-13T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ea000c665ec000859baa8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a46404b7-6e45-47b8-8872-6c49842edcab.jpeg",
+   "key": "guid:6b1ea000c665ec000859baa8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T14:00:00+00:00",
+   "status": "pending",
+   "title": "Sindicato dos Metalúrgicos oferece revisão gratuita de aposentadorias do INSS",
+   "updated_at": "2026-12-13T14:10:14+00:00",
+   "url": "https://marioadolfo.com/sindicato-dos-metalurgicos-oferece-revisao-gratuita-de-aposentadorias-do-inss/",
+   "url_hash": "339fcc99876164566b1c846f"
+  },
   "guid:6b1ea075c665ec000859babb": {
    "attempts": [],
    "category": "Amazonas",
@@ -47228,6 +47249,27 @@
    "url": "https://marioadolfo.com/amazonense-diego-lopes-conquista-cinturao-bmf-no-ufc/",
    "url_hash": "8a05dbfbabd3f949311255d9"
   },
+  "guid:6b1ea10dc665ec000859bad3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com mais de 100 presépios, espaços instagramáveis e feira de economia criativa, mostra acontece na Casa da Economia Criativa",
+   "discovered_at": "2026-12-13T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ea10dc665ec000859bad3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67b17308-633d-41a6-86f4-cd6628241369.jpeg",
+   "key": "guid:6b1ea10dc665ec000859bad3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T14:05:00+00:00",
+   "status": "pending",
+   "title": "Exposição de Presépios ‘O Tempo do Tempo Presente’ inicia exibição até janeiro de 2027",
+   "updated_at": "2026-12-13T14:10:14+00:00",
+   "url": "https://marioadolfo.com/exposicao-de-presepios-o-tempo-do-tempo-presente-inicia-exibicao-ate-janeiro-de-2027/",
+   "url_hash": "953e1cced925c3defcd43453"
+  },
   "guid:6b1ea3ffc665ec000859baed": {
    "attempts": [],
    "category": "Polícia",
@@ -47248,14 +47290,35 @@
    "updated_at": "2026-12-13T14:00:23+00:00",
    "url": "https://marioadolfo.com/homem-e-executado-a-tiros-e-outro-fica-ferido-no-bairro-santo-antonio/",
    "url_hash": "b876dd7d005e822def211e10"
+  },
+  "guid:6b1ea572c665ec000859bb11": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente disse que prefere esperar e só realizar o anúncio na próxima semana, quando voltar da viagem aos Estados Unidos",
+   "discovered_at": "2026-12-13T14:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ea572c665ec000859bb11",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5bb82e5d-9706-42b4-82b6-2e8181d17b41.jpg",
+   "key": "guid:6b1ea572c665ec000859bb11",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T14:04:19+00:00",
+   "status": "pending",
+   "title": "Lula adia anúncio de ministros para depois da viagem ao G-20",
+   "updated_at": "2026-12-13T14:10:14+00:00",
+   "url": "https://marioadolfo.com/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20/",
+   "url_hash": "d684ecc165c91f6718f81d7e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T14:00:23+00:00",
+  "last_run_at": "2026-12-13T14:10:13+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T14:00:24+00:00"
+  "saved_at": "2026-12-13T14:10:14+00:00"
  },
  "schema": 1
 }
