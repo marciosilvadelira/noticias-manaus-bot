@@ -47165,6 +47165,37 @@
    "url": "https://marioadolfo.com/carlos-nobre-debate-futuro-da-amazonia-em-lancamento-de-revistas-cientificas-do-tce-am/",
    "url_hash": "551b03bac2a2549dca327d49"
   },
+  "guid:6b1deb3fc665ec000859b9fd": {
+   "attempts": [
+    {
+     "at": "2026-12-13T12:40:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572486061568951",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Parintins",
+   "description": "Imagens mostram incêndios ativos em diferentes áreas da zona rural de Parintins",
+   "discovered_at": "2026-12-13T12:40:14+00:00",
+   "fb_post_id": "107393769293726_1572486061568951",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1deb3fc665ec000859b9fd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aaafe68f-d2f0-476b-bc9c-36ec54d32ba5.webp",
+   "key": "guid:6b1deb3fc665ec000859b9fd",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1572486061568951"
+   },
+   "source_published_at": "2026-12-13T12:30:00+00:00",
+   "status": "published",
+   "title": "Parintins lidera focos de calor no Amazonas em dezembro e segue com fumaça",
+   "updated_at": "2026-12-13T12:40:19+00:00",
+   "url": "https://marioadolfo.com/parintins-lidera-focos-de-calor-no-amazonas-em-dezembro-e-segue-com-fumaca/",
+   "url_hash": "e12ff6982db56e69d8b16378"
+  },
   "guid:6b1deceec665ec000859ba1b": {
    "attempts": [
     {
@@ -47226,14 +47257,35 @@
    "updated_at": "2026-12-13T12:10:21+00:00",
    "url": "https://marioadolfo.com/sine-manaus-oferta-281-vagas-de-emprego-nesta-segunda-feira-14/",
    "url_hash": "c0c0decce3ce67bf67357c0f"
+  },
+  "guid:6b1e9083c665ec000859ba5a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Há pirarucu fresco e seco, com preços a partir de R$ 8 o quilo da carcaça",
+   "discovered_at": "2026-12-13T12:40:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1e9083c665ec000859ba5a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cf6fed7e-158b-4c6e-996d-b87216ed75c3.jpeg",
+   "key": "guid:6b1e9083c665ec000859ba5a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T12:34:46+00:00",
+   "status": "pending",
+   "title": "Feira do Pirarucu é prorrogada neste domingo em Manaus",
+   "updated_at": "2026-12-13T12:40:14+00:00",
+   "url": "https://marioadolfo.com/feira-do-pirarucu-e-prorrogada-neste-domingo-em-manaus/",
+   "url_hash": "8a8d9c32d7ec40b6ffa5f4a6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T12:30:24+00:00",
+  "last_run_at": "2026-12-13T12:40:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T12:30:25+00:00"
+  "saved_at": "2026-12-13T12:40:19+00:00"
  },
  "schema": 1
 }
