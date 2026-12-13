@@ -47226,14 +47226,45 @@
    "updated_at": "2026-12-13T11:40:20+00:00",
    "url": "https://marioadolfo.com/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/",
    "url_hash": "2c1fb463bf40826e1c477103"
+  },
+  "guid:6b1ded88c665ec000859ba36": {
+   "attempts": [
+    {
+     "at": "2026-12-13T12:10:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572455884905302",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Os candidatos devem comparecer a um dos postos do Sine Manaus ou no shopping Phelippe Daou",
+   "discovered_at": "2026-12-13T12:10:15+00:00",
+   "fb_post_id": "107393769293726_1572455884905302",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ded88c665ec000859ba36",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a90096c4-95dd-401b-87de-53831b00c236.jpeg",
+   "key": "guid:6b1ded88c665ec000859ba36",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1572455884905302"
+   },
+   "source_published_at": "2026-12-13T12:00:00+00:00",
+   "status": "published",
+   "title": "Sine Manaus oferta 281 vagas de emprego nesta segunda-feira (14)",
+   "updated_at": "2026-12-13T12:10:21+00:00",
+   "url": "https://marioadolfo.com/sine-manaus-oferta-281-vagas-de-emprego-nesta-segunda-feira-14/",
+   "url_hash": "c0c0decce3ce67bf67357c0f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T12:00:20+00:00",
+  "last_run_at": "2026-12-13T12:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T12:00:20+00:00"
+  "saved_at": "2026-12-13T12:10:21+00:00"
  },
  "schema": 1
 }
