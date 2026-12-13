@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6acfbe5c52c09500099dc86f": {
-   "attempts": [
-    {
-     "at": "2026-10-14T17:50:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1507830998034458",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Travessia no Rio Igapó-Açu foi interrompida nesta quarta-feira (14) após entrada de água em embarcação",
-   "discovered_at": "2026-10-14T17:50:17+00:00",
-   "fb_post_id": "107393769293726_1507830998034458",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfbe5c52c09500099dc86f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3242f88c-3741-4078-ba65-1e81840706e8.jpeg",
-   "key": "guid:6acfbe5c52c09500099dc86f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1507830998034458"
-   },
-   "source_published_at": "2026-10-14T17:47:04+00:00",
-   "status": "published",
-   "title": "Vídeo: travessia de balsa na BR-319 é paralisada pela segunda vez nesta semana",
-   "updated_at": "2026-10-14T17:50:24+00:00",
-   "url": "https://marioadolfo.com/video-travessia-de-balsa-na-br-319-e-paralisada-pela-segunda-vez-nesta-semana/",
-   "url_hash": "566ccd6d3136c0f57e3cf6ca"
-  },
   "guid:6acfc03b52c09500099dc890": {
    "attempts": [
     {
@@ -46940,14 +46909,35 @@
    "updated_at": "2026-12-13T16:10:14+00:00",
    "url": "https://marioadolfo.com/veja-os-locais-das-unidades-moveis-de-saude-da-mulher-em-manaus/",
    "url_hash": "e0f777508463697b9ef82045"
+  },
+  "guid:6b1edb62c665ec000859bb78": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O projeto segue até o dia 23 de dezembro, proporcionando às crianças e às famílias momentos de lazer e criatividade",
+   "discovered_at": "2026-12-13T18:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1edb62c665ec000859bb78",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a5df905-43cb-46ea-82aa-764371db4c1c.jpeg",
+   "key": "guid:6b1edb62c665ec000859bb78",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T17:54:27+00:00",
+   "status": "pending",
+   "title": "‘Natal Encantado dos Curumins e Cunhantãs’ começa no parque Cidade da Criança",
+   "updated_at": "2026-12-13T18:00:26+00:00",
+   "url": "https://marioadolfo.com/natal-encantado-dos-curumins-e-cunhantas-comeca-no-parque-cidade-da-crianca/",
+   "url_hash": "a6cf82981b746c7f7eb7c365"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T17:50:15+00:00",
+  "last_run_at": "2026-12-13T18:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T17:50:16+00:00"
+  "saved_at": "2026-12-13T18:00:26+00:00"
  },
  "schema": 1
 }
