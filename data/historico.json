@@ -46951,14 +46951,56 @@
    "updated_at": "2026-12-13T20:10:18+00:00",
    "url": "https://marioadolfo.com/rede-estadual-de-saude-passa-por-reformas-e-recebe-novos-equipamentos/",
    "url_hash": "91531739ae3c17e1a0231d03"
+  },
+  "guid:6b1efa6ec665ec000859bbaa": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "O espetáculo celebra a força da cultura nortista a partir da meia-noite de hoje (13)",
+   "discovered_at": "2026-12-13T20:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1efa6ec665ec000859bbaa",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7be6a8f-4763-4878-8ce0-033a5433fea3.jpeg",
+   "key": "guid:6b1efa6ec665ec000859bbaa",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T20:06:50+00:00",
+   "status": "pending",
+   "title": "Caprichoso e Garantido comandam noite de boi-bumbã no Festival Psica 2026",
+   "updated_at": "2026-12-13T20:20:16+00:00",
+   "url": "https://marioadolfo.com/caprichoso-e-garantido-comandam-noite-de-boi-bumba-no-festival-psica-2026/",
+   "url_hash": "dc388463390d0bf9b652870b"
+  },
+  "guid:6b1efb2ac665ec000859bbd2": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Nova ferramenta dos Correios integrará dados geográficos e sociais",
+   "discovered_at": "2026-12-13T20:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1efb2ac665ec000859bbd2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/15d94d49-7351-48f0-8d12-3cd97505af71.webp",
+   "key": "guid:6b1efb2ac665ec000859bbd2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T20:09:10+00:00",
+   "status": "pending",
+   "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+   "updated_at": "2026-12-13T20:20:16+00:00",
+   "url": "https://marioadolfo.com/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao/",
+   "url_hash": "7c6475538d185450f4adca30"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T20:10:17+00:00",
+  "last_run_at": "2026-12-13T20:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T20:10:19+00:00"
+  "saved_at": "2026-12-13T20:20:17+00:00"
  },
  "schema": 1
 }
