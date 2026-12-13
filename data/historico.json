@@ -47011,11 +47011,19 @@
    "url_hash": "01b23cb7316626dd92cbd247"
   },
   "guid:6b1d529fc665ec000859b955": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:20:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572058411611716",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Além do tema, foram apresentados o vídeo oficial do tema e a camisa que será utilizada na temporada de 2027",
    "discovered_at": "2026-12-12T14:10:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572058411611716",
    "formats": [
     "link"
    ],
@@ -47023,20 +47031,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7be574c2-8d23-46b7-b8b4-3e7d1c55cfd3.jpeg",
    "key": "guid:6b1d529fc665ec000859b955",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572058411611716"
+   },
    "source_published_at": "2026-12-12T14:01:13+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Garantido anuncia ‘A Cara do Brasil Ancestral’ como tema para o Festival de 2027",
-   "updated_at": "2026-12-12T14:10:15+00:00",
+   "updated_at": "2026-12-13T04:20:21+00:00",
    "url": "https://marioadolfo.com/garantido-anuncia-a-cara-do-brasil-ancestral-como-tema-para-o-festival-de-2027/",
    "url_hash": "80935d4ff64d02b98bf105e7"
   },
   "guid:6b1d608ac665ec000859b972": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:20:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572058651611692",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A Prefeitura informou que monitora subida do rio e aguarda estabilidade do nível das águas para avaliar condições de segurança",
    "discovered_at": "2026-12-12T17:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572058651611692",
    "formats": [
     "link"
    ],
@@ -47044,20 +47062,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bc741c51-a48e-4314-98d7-9568b4cde6d6.jpeg",
    "key": "guid:6b1d608ac665ec000859b972",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572058651611692"
+   },
    "source_published_at": "2026-12-12T17:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Rio Negro chega a 16 metros em Manaus, mas banho na Ponta Negra segue proibido",
-   "updated_at": "2026-12-12T17:00:27+00:00",
+   "updated_at": "2026-12-13T04:20:46+00:00",
    "url": "https://marioadolfo.com/rio-negro-chega-a-16-metros-em-manaus-mas-banho-na-ponta-negra-segue-proibido/",
    "url_hash": "5653c21901dc3a816d67c9e8"
   },
   "guid:6b1d84bcc665ec000859b98b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:21:58+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572059604944930",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "AGU enviou ao Supremo manifestações de Lula sobre o tema",
    "discovered_at": "2026-12-12T17:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572059604944930",
    "formats": [
     "link"
    ],
@@ -47065,20 +47093,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4989c340-d7f5-45d5-ad8f-a9b407f3924d.webp",
    "key": "guid:6b1d84bcc665ec000859b98b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572059604944930"
+   },
    "source_published_at": "2026-12-12T17:41:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-   "updated_at": "2026-12-12T17:50:15+00:00",
+   "updated_at": "2026-12-13T04:21:58+00:00",
    "url": "https://marioadolfo.com/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2/",
    "url_hash": "47a1c01138950916bf4521a3"
   },
   "guid:6b1d8533c665ec000859b9a0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:21:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572058921611665",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Outros 7 artistas já garantiram presença, incluindo Roger Waters",
    "discovered_at": "2026-12-12T17:40:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572058921611665",
    "formats": [
     "link"
    ],
@@ -47086,20 +47124,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6975829f-0466-4d09-b724-55a1829dab5c.webp",
    "key": "guid:6b1d8533c665ec000859b9a0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572058921611665"
+   },
    "source_published_at": "2026-12-12T17:33:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo confirma mais 31 atrações musicais para a posse de Lula",
-   "updated_at": "2026-12-12T17:40:16+00:00",
+   "updated_at": "2026-12-13T04:21:10+00:00",
    "url": "https://marioadolfo.com/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula/",
    "url_hash": "6a909b6fbe16c61e89c22389"
   },
   "guid:6b1d864fc665ec000859b9b9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:21:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572059251611632",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O suspeito ameaçou o funcionário de um posto de combustível com um terçado e roubar aproximadamente R$ 600 do estabelecimento",
    "discovered_at": "2026-12-12T17:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572059251611632",
    "formats": [
     "link"
    ],
@@ -47107,11 +47155,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/495e7eb8-20e2-4d49-ae90-56d4bacf8a27.jpeg",
    "key": "guid:6b1d864fc665ec000859b9b9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572059251611632"
+   },
    "source_published_at": "2026-12-12T17:38:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por roubo a posto de combustível no interior do AM",
-   "updated_at": "2026-12-12T17:50:15+00:00",
+   "updated_at": "2026-12-13T04:21:35+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-roubo-a-posto-de-combustivel-no-interior-do-am/",
    "url_hash": "f99768ff2d7466ccead54da6"
   },
@@ -47161,9 +47211,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T04:10:16+00:00",
+  "last_run_at": "2026-12-13T04:20:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T04:11:57+00:00"
+  "saved_at": "2026-12-13T04:21:58+00:00"
  },
  "schema": 1
 }
