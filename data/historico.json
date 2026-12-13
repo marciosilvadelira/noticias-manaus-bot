@@ -46930,14 +46930,35 @@
    "updated_at": "2026-12-13T18:00:26+00:00",
    "url": "https://marioadolfo.com/natal-encantado-dos-curumins-e-cunhantas-comeca-no-parque-cidade-da-crianca/",
    "url_hash": "a6cf82981b746c7f7eb7c365"
+  },
+  "guid:6b1ef9e1c665ec000859bb8c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Intervenções incluem revitalização de hospitais e prontos-socorros, ampliação de leitos e instalação de equipamentos para exames e tratamentos de alta complexidade.",
+   "discovered_at": "2026-12-13T20:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ef9e1c665ec000859bb8c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4bf4a532-f55a-417c-9a80-38005bebfbbb.jpeg",
+   "key": "guid:6b1ef9e1c665ec000859bb8c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T20:04:10+00:00",
+   "status": "pending",
+   "title": "Rede estadual de saúde passa por reformas e recebe novos equipamentos",
+   "updated_at": "2026-12-13T20:10:18+00:00",
+   "url": "https://marioadolfo.com/rede-estadual-de-saude-passa-por-reformas-e-recebe-novos-equipamentos/",
+   "url_hash": "91531739ae3c17e1a0231d03"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T20:00:23+00:00",
+  "last_run_at": "2026-12-13T20:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T20:00:24+00:00"
+  "saved_at": "2026-12-13T20:10:19+00:00"
  },
  "schema": 1
 }
