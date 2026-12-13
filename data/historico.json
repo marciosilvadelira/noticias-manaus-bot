@@ -1,67 +1,5 @@
 {
  "items": {
-  "guid:6acfa4a952c09500099dc79d": {
-   "attempts": [
-    {
-     "at": "2026-10-14T16:00:33+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1507733368044221",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Na comparação mensal, agosto de 2026 registrou um crescimento de 14,94% no faturamento frente ao mesmo mês do ano anterior.",
-   "discovered_at": "2026-10-14T16:00:24+00:00",
-   "fb_post_id": "107393769293726_1507733368044221",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfa4a952c09500099dc79d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4e1c46a1-bc8e-400c-8198-412b2c9acb59.jpeg",
-   "key": "guid:6acfa4a952c09500099dc79d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1507733368044221"
-   },
-   "source_published_at": "2026-10-14T15:51:47+00:00",
-   "status": "published",
-   "title": "Polo Industrial de Manaus fatura R$ 165,12 bilhões até agosto",
-   "updated_at": "2026-10-14T16:00:33+00:00",
-   "url": "https://marioadolfo.com/polo-industrial-de-manaus-fatura-r-165-12-bilhoes-ate-agosto/",
-   "url_hash": "95adc8e77ea90f0947017aca"
-  },
-  "guid:6acfa53752c09500099dc7bc": {
-   "attempts": [
-    {
-     "at": "2026-10-14T16:00:57+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1507734014710823",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Senador reeleito afirmou que votará no candidato Omar ao Governo do Amazonas e citou experiência e capacidade administrativa como motivos para a decisão",
-   "discovered_at": "2026-10-14T16:00:24+00:00",
-   "fb_post_id": "107393769293726_1507734014710823",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfa53752c09500099dc7bc",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2ca7aa07-e96f-48ba-b4e9-c85e1b21c29c.jpeg",
-   "key": "guid:6acfa53752c09500099dc7bc",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1507734014710823"
-   },
-   "source_published_at": "2026-10-14T15:53:06+00:00",
-   "status": "published",
-   "title": "Omar Aziz recebe o apoio do senador reeleito Plínio Valério",
-   "updated_at": "2026-10-14T16:00:57+00:00",
-   "url": "https://marioadolfo.com/omar-aziz-recebe-o-apoio-do-senador-reeleito-plinio-valerio/",
-   "url_hash": "7e71902fdcf7931069811bd5"
-  },
   "guid:6acfa6f152c09500099dc7d1": {
    "attempts": [
     {
@@ -47156,14 +47094,77 @@
    "updated_at": "2026-12-13T14:10:14+00:00",
    "url": "https://marioadolfo.com/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20/",
    "url_hash": "d684ecc165c91f6718f81d7e"
+  },
+  "guid:6b1ec175c665ec000859bb29": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Instituição atendeu nove pessoas custodiadas e verificou as condições de funcionamento da unidade, que passa por obras de ampliação",
+   "discovered_at": "2026-12-13T16:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ec175c665ec000859bb29",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4c1892aa-6540-4e90-b703-0b18c197d754.jpeg",
+   "key": "guid:6b1ec175c665ec000859bb29",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T16:03:17+00:00",
+   "status": "pending",
+   "title": "Defensoria realiza inspeção carcerária em delegacia de Presidente Figueiredo",
+   "updated_at": "2026-12-13T16:10:14+00:00",
+   "url": "https://marioadolfo.com/defensoria-realiza-inspecao-carceraria-em-delegacia-de-presidente-figueiredo/",
+   "url_hash": "6980e03dd67f483c34530c6f"
+  },
+  "guid:6b1ec1f3c665ec000859bb43": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento promovido pelo Corpo de Bombeiros Militar do Amazonas teve 3 mil atletas inscritos, além de familiares e acompanhantes",
+   "discovered_at": "2026-12-13T16:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ec1f3c665ec000859bb43",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d90afb0c-c09a-4df5-a563-6b0e3c5f6db2.jpeg",
+   "key": "guid:6b1ec1f3c665ec000859bb43",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T16:05:13+00:00",
+   "status": "pending",
+   "title": "Corrida do Fogo reuniu mais de 5 mil pessoas e teve premiação de até R$ 1,5 mil",
+   "updated_at": "2026-12-13T16:10:14+00:00",
+   "url": "https://marioadolfo.com/corrida-do-fogo-reuniu-mais-de-5-mil-pessoas-e-teve-premiacao-de-ate-r-1-5-mil/",
+   "url_hash": "4866c77273628d55b1f02325"
+  },
+  "guid:6b1ec253c665ec000859bb5a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As estruturas móveis de saúde funcionam de segunda a sexta-feira, das 7h às 17h",
+   "discovered_at": "2026-12-13T16:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ec253c665ec000859bb5a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b90b76a-ff19-45c4-8c94-ddb70cbff99e.jpg",
+   "key": "guid:6b1ec253c665ec000859bb5a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T16:07:19+00:00",
+   "status": "pending",
+   "title": "Veja os locais das Unidades Móveis de Saúde da Mulher em Manaus",
+   "updated_at": "2026-12-13T16:10:14+00:00",
+   "url": "https://marioadolfo.com/veja-os-locais-das-unidades-moveis-de-saude-da-mulher-em-manaus/",
+   "url_hash": "e0f777508463697b9ef82045"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T16:00:23+00:00",
+  "last_run_at": "2026-12-13T16:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T16:00:24+00:00"
+  "saved_at": "2026-12-13T16:10:16+00:00"
  },
  "schema": 1
 }
