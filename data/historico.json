@@ -47227,14 +47227,35 @@
    "updated_at": "2026-12-13T13:50:16+00:00",
    "url": "https://marioadolfo.com/amazonense-diego-lopes-conquista-cinturao-bmf-no-ufc/",
    "url_hash": "8a05dbfbabd3f949311255d9"
+  },
+  "guid:6b1ea3ffc665ec000859baed": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A segunda vítima foi baleada na perna e passou por cirurgia",
+   "discovered_at": "2026-12-13T14:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ea3ffc665ec000859baed",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0d96428e-f420-4a6d-99bc-e1567a666e2e.jpg",
+   "key": "guid:6b1ea3ffc665ec000859baed",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T13:58:19+00:00",
+   "status": "pending",
+   "title": "Homem é executado a tiros e outro fica ferido no bairro Santo Antônio",
+   "updated_at": "2026-12-13T14:00:23+00:00",
+   "url": "https://marioadolfo.com/homem-e-executado-a-tiros-e-outro-fica-ferido-no-bairro-santo-antonio/",
+   "url_hash": "b876dd7d005e822def211e10"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T13:50:15+00:00",
+  "last_run_at": "2026-12-13T14:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T13:50:16+00:00"
+  "saved_at": "2026-12-13T14:00:24+00:00"
  },
  "schema": 1
 }
