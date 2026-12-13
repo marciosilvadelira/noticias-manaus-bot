@@ -46856,11 +46856,19 @@
    "url_hash": "f7bc50526cb0440135de1471"
   },
   "guid:6b1c9e91c665ec000859b8c6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:10:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572050671612490",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A estimativa representa um crescimento superior a 25% em relação ao ano passado e reforça a expectativa de expansão da atividade industrial",
    "discovered_at": "2026-12-12T12:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572050671612490",
    "formats": [
     "link"
    ],
@@ -46868,20 +46876,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7d12c15-9db8-4bbb-a0dc-3ca8fe8ea147.jpg",
    "key": "guid:6b1c9e91c665ec000859b8c6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572050671612490"
+   },
    "source_published_at": "2026-12-12T12:10:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Polo Industrial de Manaus pode faturar até R$ 230 bilhões em 2026, projeta Cieam",
-   "updated_at": "2026-12-12T12:20:17+00:00",
+   "updated_at": "2026-12-13T04:10:21+00:00",
    "url": "https://marioadolfo.com/polo-industrial-de-manaus-pode-faturar-ate-r-230-bilhoes-em-2026-projeta-cieam/",
    "url_hash": "f6a239a1aceb90b7d39eb43c"
   },
   "guid:6b1ca1dec665ec000859b8de": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:10:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572051024945788",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Nesta primeira etapa, foram contemplados Iranduba, Lábrea, Nova Olinda do Norte, Novo Airão, Silves e Tapauá.",
    "discovered_at": "2026-12-12T12:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572051024945788",
    "formats": [
     "link"
    ],
@@ -46889,20 +46907,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a31fec8-fdcc-47d8-9b0b-db3eda636473.jpg",
    "key": "guid:6b1ca1dec665ec000859b8de",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572051024945788"
+   },
    "source_published_at": "2026-12-12T12:15:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Kits de combate a incêndios florestais são entregues a seis municípios do Amazonas",
-   "updated_at": "2026-12-12T12:20:17+00:00",
+   "updated_at": "2026-12-13T04:10:45+00:00",
    "url": "https://marioadolfo.com/kits-de-combate-a-incendios-florestais-sao-entregues-a-seis-municipios-do-amazonas/",
    "url_hash": "906ce176892b0ca4fa10dcdd"
   },
   "guid:6b1d4a8ec665ec000859b90d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:11:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572051368279087",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Os mandados de prisão e de busca e apreensão foram cumpridos em Manaus, Tabatinga e São Gabriel da Cachoeira",
    "discovered_at": "2026-12-12T13:30:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572051368279087",
    "formats": [
     "link"
    ],
@@ -46910,20 +46938,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9158a45f-51bd-48bd-909c-da3dab061f7e.jpeg",
    "key": "guid:6b1d4a8ec665ec000859b90d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572051368279087"
+   },
    "source_published_at": "2026-12-12T13:25:53+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Operação investiga braço financeiro do Comando Vermelho no Amazonas",
-   "updated_at": "2026-12-12T13:30:18+00:00",
+   "updated_at": "2026-12-13T04:11:09+00:00",
    "url": "https://marioadolfo.com/operacao-investiga-braco-financeiro-do-comando-vermelho-no-amazonas/",
    "url_hash": "9886ec310c20588e200bc53d"
   },
   "guid:6b1d4bd7c665ec000859b924": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:11:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572051764945714",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O canteiro central será aberto para a implantação de um trecho em contrafluxo, por onde deverão circular carros e ônibus",
    "discovered_at": "2026-12-12T13:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572051764945714",
    "formats": [
     "link"
    ],
@@ -46931,20 +46969,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/607d717c-b683-4e24-beb4-0338bb23cd9b.jpeg",
    "key": "guid:6b1d4bd7c665ec000859b924",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572051764945714"
+   },
    "source_published_at": "2026-12-12T13:30:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Trecho da avenida Autaz Mirim é interditado para reconstrução de ponte",
-   "updated_at": "2026-12-12T13:40:21+00:00",
+   "updated_at": "2026-12-13T04:11:33+00:00",
    "url": "https://marioadolfo.com/trecho-da-avenida-autaz-mirim-e-interditado-para-reconstrucao-de-ponte/",
    "url_hash": "473d2ef1d703ec5a677efbe1"
   },
   "guid:6b1d4c78c665ec000859b93b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-13T04:11:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572052558278968",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O delegado Adriano Félix é acusado de usar a estrutura da PC-AM para tentar recuperar uma carga de cassiterita extraída ilegalmente da Terra Yanomami, em Roraima",
    "discovered_at": "2026-12-12T13:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1572052558278968",
    "formats": [
     "link"
    ],
@@ -46952,11 +47000,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3e93a26b-a87d-43fb-89be-47198b71cde1.jpeg",
    "key": "guid:6b1d4c78c665ec000859b93b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1572052558278968"
+   },
    "source_published_at": "2026-12-12T13:34:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Delegado e dois policiais civis do AM são indiciados por sequestro e tortura",
-   "updated_at": "2026-12-12T13:40:21+00:00",
+   "updated_at": "2026-12-13T04:11:57+00:00",
    "url": "https://marioadolfo.com/delegado-e-dois-policiais-civis-do-am-sao-indiciados-por-sequestro-e-tortura/",
    "url_hash": "01b23cb7316626dd92cbd247"
   },
@@ -47111,9 +47161,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T04:00:21+00:00",
+  "last_run_at": "2026-12-13T04:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T04:02:03+00:00"
+  "saved_at": "2026-12-13T04:11:57+00:00"
  },
  "schema": 1
 }
