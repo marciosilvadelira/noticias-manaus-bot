@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6acf668a52c09500099dc681": {
-   "attempts": [
-    {
-     "at": "2026-10-14T11:30:30+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1507502228067335",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Se a quebra de interstícios for aprovada, há a possibilidade de a PEC ter os dois turnos de votação concluídos ainda na quarta",
-   "discovered_at": "2026-10-14T11:30:24+00:00",
-   "fb_post_id": "107393769293726_1507502228067335",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acf668a52c09500099dc681",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4ef725ee-ae96-41b7-8d82-683804c7e692.jpg",
-   "key": "guid:6acf668a52c09500099dc681",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1507502228067335"
-   },
-   "source_published_at": "2026-10-14T11:28:54+00:00",
-   "status": "published",
-   "title": "PEC do fim da 6x1 pode ser votada nesta quarta",
-   "updated_at": "2026-10-14T11:30:30+00:00",
-   "url": "https://marioadolfo.com/pec-do-fim-da-6x1-pode-ser-votada-nesta-quarta/",
-   "url_hash": "8d239776a016f90f9677d74c"
-  },
   "guid:6acf6eb752c09500099dc69e": {
    "attempts": [
     {
@@ -47226,14 +47195,45 @@
    "updated_at": "2026-12-13T04:30:47+00:00",
    "url": "https://marioadolfo.com/carlos-nobre-debate-futuro-da-amazonia-em-lancamento-de-revistas-cientificas-do-tce-am/",
    "url_hash": "551b03bac2a2549dca327d49"
+  },
+  "guid:6b1deceec665ec000859ba1b": {
+   "attempts": [
+    {
+     "at": "2026-12-13T11:40:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1572428958241328",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Desde novembro, município paraense decretou situação de emergência",
+   "discovered_at": "2026-12-13T11:40:16+00:00",
+   "fb_post_id": "107393769293726_1572428958241328",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1deceec665ec000859ba1b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9d79c448-172e-41c7-be1c-a67a6e34d77e.webp",
+   "key": "guid:6b1deceec665ec000859ba1b",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1572428958241328"
+   },
+   "source_published_at": "2026-12-13T11:30:00+00:00",
+   "status": "published",
+   "title": "Santarém tem segunda morte por intoxicação causada por queimadas",
+   "updated_at": "2026-12-13T11:40:20+00:00",
+   "url": "https://marioadolfo.com/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/",
+   "url_hash": "2c1fb463bf40826e1c477103"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T11:30:18+00:00",
+  "last_run_at": "2026-12-13T11:40:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T11:30:19+00:00"
+  "saved_at": "2026-12-13T11:40:20+00:00"
  },
  "schema": 1
 }
