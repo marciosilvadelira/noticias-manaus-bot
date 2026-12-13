@@ -47206,14 +47206,35 @@
    "updated_at": "2026-12-13T12:40:14+00:00",
    "url": "https://marioadolfo.com/feira-do-pirarucu-e-prorrogada-neste-domingo-em-manaus/",
    "url_hash": "8a8d9c32d7ec40b6ffa5f4a6"
+  },
+  "guid:6b1ea075c665ec000859babb": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com o resultado, Diego conquista seu primeiro título no Ultimate e passa a ocupar o posto de campeão",
+   "discovered_at": "2026-12-13T13:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ea075c665ec000859babb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14492ce8-5cb9-48cf-8ca3-5433d7026075.jpg",
+   "key": "guid:6b1ea075c665ec000859babb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-13T13:42:52+00:00",
+   "status": "pending",
+   "title": "Amazonense Diego Lopes conquista cinturão BMF no UFC",
+   "updated_at": "2026-12-13T13:50:16+00:00",
+   "url": "https://marioadolfo.com/amazonense-diego-lopes-conquista-cinturao-bmf-no-ufc/",
+   "url_hash": "8a05dbfbabd3f949311255d9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-13T13:40:15+00:00",
+  "last_run_at": "2026-12-13T13:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-13T13:40:16+00:00"
+  "saved_at": "2026-12-13T13:50:16+00:00"
  },
  "schema": 1
 }
