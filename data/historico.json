@@ -46846,14 +46846,35 @@
    "updated_at": "2026-12-14T17:10:16+00:00",
    "url": "https://marioadolfo.com/pf-muda-regras-de-emissao-de-passaporte-veja-como-solicitar-o-documento/",
    "url_hash": "a23fbbc3be8666ef570fae45"
+  },
+  "guid:6b2021acc665ec000859bd3a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As empresas Coroado, Via Verde, Vega, Global e São Pedro vão disponibilizar seus veículos temáticos em diferentes linhas a cada dia",
+   "discovered_at": "2026-12-14T17:30:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2021acc665ec000859bd3a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/878f8566-a288-4d75-85b2-c229ef8a925e.jpeg",
+   "key": "guid:6b2021acc665ec000859bd3a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T17:13:25+00:00",
+   "status": "pending",
+   "title": "Ônibus do transporte coletivo de Manaus recebem decoração de Natal",
+   "updated_at": "2026-12-14T17:30:24+00:00",
+   "url": "https://marioadolfo.com/onibus-do-transporte-coletivo-de-manaus-recebem-decoracao-de-natal/",
+   "url_hash": "eef970bab71236b65fbde681"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T17:20:19+00:00",
+  "last_run_at": "2026-12-14T17:30:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T17:20:20+00:00"
+  "saved_at": "2026-12-14T17:30:24+00:00"
  },
  "schema": 1
 }
