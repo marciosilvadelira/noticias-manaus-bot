@@ -46783,14 +46783,35 @@
    "updated_at": "2026-12-14T14:40:17+00:00",
    "url": "https://marioadolfo.com/david-reis-assume-como-prefeito-em-exercicio-de-manaus-ate-quinta-feira/",
    "url_hash": "c2ff13e46447c11f2c49553c"
+  },
+  "guid:6b200069c665ec000859bceb": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Caso ocorreu no bairro Lago Azul, zona norte, e foi denunciado por uma testemunha. Animal foi encaminhado ao Hospital Público Veterinário",
+   "discovered_at": "2026-12-14T14:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b200069c665ec000859bceb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0972362f-c2c1-4720-91f3-d77768a8b642.jpg",
+   "key": "guid:6b200069c665ec000859bceb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T14:44:35+00:00",
+   "status": "pending",
+   "title": "Homem é preso suspeito de praticar zoofilia contra cachorro em Manaus",
+   "updated_at": "2026-12-14T14:50:15+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-praticar-zoofilia-contra-cachorro-em-manaus/",
+   "url_hash": "0bd3646d301ada678c9b2b56"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T14:40:17+00:00",
+  "last_run_at": "2026-12-14T14:50:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T14:40:17+00:00"
+  "saved_at": "2026-12-14T14:50:16+00:00"
  },
  "schema": 1
 }
