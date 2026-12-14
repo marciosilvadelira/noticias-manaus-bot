@@ -46867,14 +46867,35 @@
    "updated_at": "2026-12-14T17:30:24+00:00",
    "url": "https://marioadolfo.com/onibus-do-transporte-coletivo-de-manaus-recebem-decoracao-de-natal/",
    "url_hash": "eef970bab71236b65fbde681"
+  },
+  "guid:6b2029f4c665ec000859bd4e": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Segundo a pesquisa Serasa, 92% já estão se organizando para alcançar tranquilidade financeira",
+   "discovered_at": "2026-12-14T17:50:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2029f4c665ec000859bd4e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/788990fc-72e3-4738-809d-c3037e520414.webp",
+   "key": "guid:6b2029f4c665ec000859bd4e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T17:43:13+00:00",
+   "status": "pending",
+   "title": "Pesquisa: 39% dos brasileiros têm como meta para 2027 limpar o nome e negociar dívidas",
+   "updated_at": "2026-12-14T17:50:22+00:00",
+   "url": "https://marioadolfo.com/pesquisa-39-dos-brasileiros-tem-como-meta-para-2027-limpar-o-nome-e-negociar-dividas/",
+   "url_hash": "5471a62ae12f42bf63b53d3a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T17:40:18+00:00",
+  "last_run_at": "2026-12-14T17:50:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T17:40:19+00:00"
+  "saved_at": "2026-12-14T17:50:22+00:00"
  },
  "schema": 1
 }
