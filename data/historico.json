@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6acfc03b52c09500099dc890": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:01:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508212947996263",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Os interessados podem cadastrar o currículo por meio do formulário disponível no link ou no whatsapp (92) 99261-3782",
-   "discovered_at": "2026-10-14T18:10:15+00:00",
-   "fb_post_id": "107393769293726_1508212947996263",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfc03b52c09500099dc890",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/85cb379a-480f-4bec-87b1-859cca3c136f.jpeg",
-   "key": "guid:6acfc03b52c09500099dc890",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508212947996263"
-   },
-   "source_published_at": "2026-10-14T18:02:16+00:00",
-   "status": "published",
-   "title": "Empresa abre vagas de emprego para nova unidade no bairro Flores",
-   "updated_at": "2026-10-15T04:01:20+00:00",
-   "url": "https://marioadolfo.com/empresa-abre-vagas-de-emprego-para-nova-unidade-no-bairro-flores/",
-   "url_hash": "7ea302dcd2123c5dcf3dd727"
-  },
-  "guid:6acfc0c752c09500099dc8ad": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:00:55+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508212584662966",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Para Estágio, a maior oferta está nas áreas de Administração, Educação, Direito e Contabilidade",
-   "discovered_at": "2026-10-14T18:10:15+00:00",
-   "fb_post_id": "107393769293726_1508212584662966",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfc0c752c09500099dc8ad",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f36e5e99-e371-439b-857a-b4c4cc3ecd16.jpeg",
-   "key": "guid:6acfc0c752c09500099dc8ad",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508212584662966"
-   },
-   "source_published_at": "2026-10-14T18:02:06+00:00",
-   "status": "published",
-   "title": "Expo CIEE 2026 anuncia mais de 25 mil vagas de estágio e aprendizagem",
-   "updated_at": "2026-10-15T04:00:55+00:00",
-   "url": "https://marioadolfo.com/expo-ciee-2026-anuncia-mais-de-25-mil-vagas-de-estagio-e-aprendizagem/",
-   "url_hash": "d28c8bfccc331751ba062a41"
-  },
-  "guid:6acfc7da52c09500099dc8c4": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:01:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508213234662901",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A sentença, proferida na terça-feira (13/10), estabelece que Agenor Tupinambá entregue o animal no prazo de 30 dias, conforme a comunicação oficial da decisão.",
-   "discovered_at": "2026-10-14T18:30:18+00:00",
-   "fb_post_id": "107393769293726_1508213234662901",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfc7da52c09500099dc8c4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67b74848-5669-482b-af9f-464af550eae9.jpeg",
-   "key": "guid:6acfc7da52c09500099dc8c4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508213234662901"
-   },
-   "source_published_at": "2026-10-14T18:21:38+00:00",
-   "status": "published",
-   "title": "Joana Darc repudia decisão que determina retorno da capivara Filó ao Cetas do Ibama",
-   "updated_at": "2026-10-15T04:01:47+00:00",
-   "url": "https://marioadolfo.com/joana-darc-repudia-decisao-que-determina-retorno-da-capivara-filo-ao-cetas-do-ibama/",
-   "url_hash": "805d1bde7530716de86ad21a"
-  },
-  "guid:6acfc8dc52c09500099dc8db": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:02:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508213487996209",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Medida é em razão da manutenção das condições desfavoráveis da qualidade do ar",
-   "discovered_at": "2026-10-14T18:30:18+00:00",
-   "fb_post_id": "107393769293726_1508213487996209",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfc8dc52c09500099dc8db",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/235aca7d-4aed-4f3d-96d0-0bca963b8e56.jpeg",
-   "key": "guid:6acfc8dc52c09500099dc8db",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508213487996209"
-   },
-   "source_published_at": "2026-10-14T18:26:31+00:00",
-   "status": "published",
-   "title": "Fumaça suspende atividades ao ar livre e Feirinha do Boi Manaus até domingo",
-   "updated_at": "2026-10-15T04:02:12+00:00",
-   "url": "https://marioadolfo.com/fumaca-suspende-atividades-ao-ar-livre-e-feirinha-do-boi-manaus-ate-domingo/",
-   "url_hash": "41112fffd85d186f23940763"
-  },
   "guid:6acfc96d52c09500099dc8f6": {
    "attempts": [
     {
@@ -402,37 +278,6 @@
    "updated_at": "2026-10-15T04:21:37+00:00",
    "url": "https://marioadolfo.com/video-suspeito-de-matar-massoterapeuta-a-facadas-e-preso-em-manaus/",
    "url_hash": "4e7d98e738c37044c9af6fc0"
-  },
-  "guid:6acfe5e052c09500099dc9f0": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:00:28+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508212347996323",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Durante o desentendimento, um outro homem de 25 anos foi baleado",
-   "discovered_at": "2026-10-14T20:40:16+00:00",
-   "fb_post_id": "107393769293726_1508212347996323",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfe5e052c09500099dc9f0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a44d93a5-4590-4e4f-bae8-bdd158df45ff.png",
-   "key": "guid:6acfe5e052c09500099dc9f0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508212347996323"
-   },
-   "source_published_at": "2026-10-14T18:00:00+00:00",
-   "status": "published",
-   "title": "Cabo da PMAM é presa suspeita de matar homem em bar no bairro Alvorada",
-   "updated_at": "2026-10-15T04:00:28+00:00",
-   "url": "https://marioadolfo.com/cabo-da-pmam-e-presa-suspeita-de-matar-homem-em-bar-no-bairro-alvorada/",
-   "url_hash": "7e08eb878a5632f1abcf3c1a"
   },
   "guid:6acfe6c052c09500099dca0d": {
    "attempts": [
@@ -46701,11 +46546,19 @@
    "url_hash": "c0c0decce3ce67bf67357c0f"
   },
   "guid:6b1dee79c665ec000859ba4b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:01:03+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573229938161230",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "“Lula tem uma fé inabalável na democracia e no Brasil”, admite o presidente do STF, ministro Nunes Marques",
    "discovered_at": "2026-12-13T13:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573229938161230",
    "formats": [
     "link"
    ],
@@ -46713,20 +46566,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cce131ff-6db2-4361-bdf5-b8d896902130.jpeg",
    "key": "guid:6b1dee79c665ec000859ba4b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573229938161230"
+   },
    "source_published_at": "2026-12-13T13:06:08+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: Quem te viu, quem te vê!",
-   "updated_at": "2026-12-13T13:10:17+00:00",
+   "updated_at": "2026-12-14T04:01:03+00:00",
    "url": "https://marioadolfo.com/dito-feito-quem-te-viu-quem-te-ve/",
    "url_hash": "fb9a468f2237983be0816562"
   },
   "guid:6b1e9083c665ec000859ba5a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:00:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573229428161281",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Há pirarucu fresco e seco, com preços a partir de R$ 8 o quilo da carcaça",
    "discovered_at": "2026-12-13T12:40:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573229428161281",
    "formats": [
     "link"
    ],
@@ -46734,20 +46597,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cf6fed7e-158b-4c6e-996d-b87216ed75c3.jpeg",
    "key": "guid:6b1e9083c665ec000859ba5a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573229428161281"
+   },
    "source_published_at": "2026-12-13T12:34:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Feira do Pirarucu é prorrogada neste domingo em Manaus",
-   "updated_at": "2026-12-13T12:40:14+00:00",
+   "updated_at": "2026-12-14T04:00:36+00:00",
    "url": "https://marioadolfo.com/feira-do-pirarucu-e-prorrogada-neste-domingo-em-manaus/",
    "url_hash": "8a8d9c32d7ec40b6ffa5f4a6"
   },
   "guid:6b1ea000c665ec000859baa8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:02:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573230804827810",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Iniciativa aberta a toda a população manauara realiza análise individualizada para reajuste mensal do benefício",
    "discovered_at": "2026-12-13T14:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573230804827810",
    "formats": [
     "link"
    ],
@@ -46755,20 +46628,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a46404b7-6e45-47b8-8872-6c49842edcab.jpeg",
    "key": "guid:6b1ea000c665ec000859baa8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573230804827810"
+   },
    "source_published_at": "2026-12-13T14:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Sindicato dos Metalúrgicos oferece revisão gratuita de aposentadorias do INSS",
-   "updated_at": "2026-12-13T14:10:14+00:00",
+   "updated_at": "2026-12-14T04:02:35+00:00",
    "url": "https://marioadolfo.com/sindicato-dos-metalurgicos-oferece-revisao-gratuita-de-aposentadorias-do-inss/",
    "url_hash": "339fcc99876164566b1c846f"
   },
   "guid:6b1ea075c665ec000859babb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:01:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573230218161202",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com o resultado, Diego conquista seu primeiro título no Ultimate e passa a ocupar o posto de campeão",
    "discovered_at": "2026-12-13T13:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573230218161202",
    "formats": [
     "link"
    ],
@@ -46776,11 +46659,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14492ce8-5cb9-48cf-8ca3-5433d7026075.jpg",
    "key": "guid:6b1ea075c665ec000859babb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573230218161202"
+   },
    "source_published_at": "2026-12-13T13:42:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonense Diego Lopes conquista cinturão BMF no UFC",
-   "updated_at": "2026-12-13T13:50:16+00:00",
+   "updated_at": "2026-12-14T04:01:27+00:00",
    "url": "https://marioadolfo.com/amazonense-diego-lopes-conquista-cinturao-bmf-no-ufc/",
    "url_hash": "8a05dbfbabd3f949311255d9"
   },
@@ -46806,11 +46691,19 @@
    "url_hash": "953e1cced925c3defcd43453"
   },
   "guid:6b1ea3ffc665ec000859baed": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:01:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573230508161173",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A segunda vítima foi baleada na perna e passou por cirurgia",
    "discovered_at": "2026-12-13T14:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573230508161173",
    "formats": [
     "link"
    ],
@@ -46818,11 +46711,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0d96428e-f420-4a6d-99bc-e1567a666e2e.jpg",
    "key": "guid:6b1ea3ffc665ec000859baed",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573230508161173"
+   },
    "source_published_at": "2026-12-13T13:58:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é executado a tiros e outro fica ferido no bairro Santo Antônio",
-   "updated_at": "2026-12-13T14:00:23+00:00",
+   "updated_at": "2026-12-14T04:01:52+00:00",
    "url": "https://marioadolfo.com/homem-e-executado-a-tiros-e-outro-fica-ferido-no-bairro-santo-antonio/",
    "url_hash": "b876dd7d005e822def211e10"
   },
@@ -46998,9 +46893,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T03:50:15+00:00",
+  "last_run_at": "2026-12-14T04:00:30+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T03:50:16+00:00"
+  "saved_at": "2026-12-14T04:02:35+00:00"
  },
  "schema": 1
 }
