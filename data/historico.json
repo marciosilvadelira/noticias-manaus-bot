@@ -46720,14 +46720,77 @@
    "updated_at": "2026-12-14T14:20:18+00:00",
    "url": "https://marioadolfo.com/apos-recomendacao-do-mpf-ministerio-da-saude-inclui-ecoendoscopia-na-tabela-do-sus/",
    "url_hash": "5a778eca4d41c78a29dc06e6"
+  },
+  "guid:6b1ffa13c665ec000859bca9": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Roupas, sapatos e itens de higiene podem ser doados nos PACs da capital até quinta-feira (17/12). Peças serão entregues à população de rua, na ação natalina Baile do Encanto",
+   "discovered_at": "2026-12-14T14:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ffa13c665ec000859bca9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3595757-d34f-43ae-809b-a17421f12a0a.jpeg",
+   "key": "guid:6b1ffa13c665ec000859bca9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T14:25:45+00:00",
+   "status": "pending",
+   "title": "Campanha de arrecadação da Sejusc encerra na próxima quinta-feira",
+   "updated_at": "2026-12-14T14:40:17+00:00",
+   "url": "https://marioadolfo.com/campanha-de-arrecadacao-da-sejusc-encerra-na-proxima-quinta-feira/",
+   "url_hash": "84febc41f17647f1c6c54ba9"
+  },
+  "guid:6b1ffcd1c665ec000859bcc1": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Mãe localizou a criança após ativar o rastreamento do celular por desconfiar de mudanças de comportamento da menina",
+   "discovered_at": "2026-12-14T14:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ffcd1c665ec000859bcc1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/74e29417-15a9-46dc-820e-741bb37cc5af.jpg",
+   "key": "guid:6b1ffcd1c665ec000859bcc1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T14:30:14+00:00",
+   "status": "pending",
+   "title": "Pai é preso em flagrante após ser encontrado com a filha de 11 anos em motel de Manaus",
+   "updated_at": "2026-12-14T14:40:17+00:00",
+   "url": "https://marioadolfo.com/pai-e-preso-em-flagrante-apos-ser-encontrado-com-a-filha-de-11-anos-em-motel-de-manaus/",
+   "url_hash": "4b72013314dfa525f76e9d1e"
+  },
+  "guid:6b1ffdb7c665ec000859bcd7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Vereador ficará no comando da capital por quatro dias, período em que Renato Junior cumprirá agenda institucional na capital federal",
+   "discovered_at": "2026-12-14T14:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ffdb7c665ec000859bcd7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30c9f540-1eea-4a2a-8ac8-c8bccef64230.jpeg",
+   "key": "guid:6b1ffdb7c665ec000859bcd7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T14:32:33+00:00",
+   "status": "pending",
+   "title": "David Reis assume como prefeito em exercício de Manaus até quinta-feira",
+   "updated_at": "2026-12-14T14:40:17+00:00",
+   "url": "https://marioadolfo.com/david-reis-assume-como-prefeito-em-exercicio-de-manaus-ate-quinta-feira/",
+   "url_hash": "c2ff13e46447c11f2c49553c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T14:30:22+00:00",
+  "last_run_at": "2026-12-14T14:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T14:30:22+00:00"
+  "saved_at": "2026-12-14T14:40:17+00:00"
  },
  "schema": 1
 }
