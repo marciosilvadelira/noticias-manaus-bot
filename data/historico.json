@@ -46606,14 +46606,76 @@
    "updated_at": "2026-12-14T13:00:33+00:00",
    "url": "https://marioadolfo.com/cidade-garantido-acende-as-luzes-do-natal-em-noite-de-festa-e-tradicao/",
    "url_hash": "a3670a28a4c69f7983caf40a"
+  },
+  "guid:6b1ff6bdc665ec000859bc48": {
+   "attempts": [
+    {
+     "at": "2026-12-14T14:10:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573678521449705",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Ação da FICCO cumpre seis mandados de prisão e oito de busca e apreensão em Manaus e no Rio de Janeiro por suspeita de tráfico de drogas e lavagem de dinheiro",
+   "discovered_at": "2026-12-14T14:10:22+00:00",
+   "fb_post_id": "107393769293726_1573678521449705",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ff6bdc665ec000859bc48",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ecf28ac1-1f72-43ba-bbda-46d7b84a6d60.jpeg",
+   "key": "guid:6b1ff6bdc665ec000859bc48",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1573678521449705"
+   },
+   "source_published_at": "2026-12-14T14:03:01+00:00",
+   "status": "published",
+   "title": "Operação investiga grupo que movimentou R$ 200 milhões no AM",
+   "updated_at": "2026-12-14T14:10:29+00:00",
+   "url": "https://marioadolfo.com/operacao-investiga-grupo-que-movimentou-r-200-milhoes-no-am/",
+   "url_hash": "5e200e7ea89a716cb23f6b6b"
+  },
+  "guid:6b1ff750c665ec000859bc69": {
+   "attempts": [
+    {
+     "at": "2026-12-14T14:10:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573679094782981",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Entre os serviços disponíveis está a campanha Âmbar Facilita, que oferece até 80% de desconto para pagamento de dívidas",
+   "discovered_at": "2026-12-14T14:10:22+00:00",
+   "fb_post_id": "107393769293726_1573679094782981",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ff750c665ec000859bc69",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fc3fc78d-bc7e-47ed-b5ee-a0e851d04c9b.jpeg",
+   "key": "guid:6b1ff750c665ec000859bc69",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1573679094782981"
+   },
+   "source_published_at": "2026-12-14T14:06:36+00:00",
+   "status": "published",
+   "title": "Atendimento móvel da Âmbar Energia percorre oito bairros de Manaus nesta semana",
+   "updated_at": "2026-12-14T14:10:52+00:00",
+   "url": "https://marioadolfo.com/atendimento-movel-da-ambar-energia-percorre-oito-bairros-de-manaus-nesta-semana/",
+   "url_hash": "624ae007d0700c0b766f54e3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T14:00:25+00:00",
+  "last_run_at": "2026-12-14T14:10:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T14:00:26+00:00"
+  "saved_at": "2026-12-14T14:10:52+00:00"
  },
  "schema": 1
 }
