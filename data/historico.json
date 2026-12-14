@@ -46668,14 +46668,66 @@
    "updated_at": "2026-12-14T14:10:52+00:00",
    "url": "https://marioadolfo.com/atendimento-movel-da-ambar-energia-percorre-oito-bairros-de-manaus-nesta-semana/",
    "url_hash": "624ae007d0700c0b766f54e3"
+  },
+  "guid:6b1ff877c665ec000859bc81": {
+   "attempts": [
+    {
+     "at": "2026-12-14T14:20:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573687648115459",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Os bombeiros ainda trabalham para controlar as chamas. Pelo menos sete imóveis foram atingidos",
+   "discovered_at": "2026-12-14T14:20:18+00:00",
+   "fb_post_id": "107393769293726_1573687648115459",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ff877c665ec000859bc81",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a8c884a8-2ceb-43a2-8789-f85208f3b18f.jpg",
+   "key": "guid:6b1ff877c665ec000859bc81",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1573687648115459"
+   },
+   "source_published_at": "2026-12-14T14:10:59+00:00",
+   "status": "published",
+   "title": "Defesa Civil de SP começa a avaliar imóveis afetados por incêndio na 25 de Março",
+   "updated_at": "2026-12-14T14:20:25+00:00",
+   "url": "https://marioadolfo.com/defesa-civil-de-sp-comeca-a-avaliar-imoveis-afetados-por-incendio-na-25-de-marco/",
+   "url_hash": "bcc57cf1757d7f5b2a764a57"
+  },
+  "guid:6b1ff95dc665ec000859bc95": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Medida foi publicada após recomendação do MPF, que apontou demora na oferta da ecoendoscopia, já incorporada ao sistema desde 2024",
+   "discovered_at": "2026-12-14T14:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1ff95dc665ec000859bc95",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4c05c80d-3f8f-4b11-a039-fbe5cd8e7b18.jpeg",
+   "key": "guid:6b1ff95dc665ec000859bc95",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T14:14:59+00:00",
+   "status": "pending",
+   "title": "Após recomendação do MPF, Ministério da Saúde inclui ecoendoscopia na tabela do SUS",
+   "updated_at": "2026-12-14T14:20:18+00:00",
+   "url": "https://marioadolfo.com/apos-recomendacao-do-mpf-ministerio-da-saude-inclui-ecoendoscopia-na-tabela-do-sus/",
+   "url_hash": "5a778eca4d41c78a29dc06e6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T14:10:21+00:00",
+  "last_run_at": "2026-12-14T14:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T14:10:52+00:00"
+  "saved_at": "2026-12-14T14:20:25+00:00"
  },
  "schema": 1
 }
