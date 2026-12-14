@@ -46888,14 +46888,56 @@
    "updated_at": "2026-12-14T17:50:22+00:00",
    "url": "https://marioadolfo.com/pesquisa-39-dos-brasileiros-tem-como-meta-para-2027-limpar-o-nome-e-negociar-dividas/",
    "url_hash": "5471a62ae12f42bf63b53d3a"
+  },
+  "guid:6b202bbdc665ec000859bd64": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "TV, celular, bicicleta elétrica e aspirador robô estão entre os prêmios, além de um Honda City 0 km, que também será sorteado na promoção",
+   "discovered_at": "2026-12-14T18:00:33+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b202bbdc665ec000859bd64",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5715e32c-b568-4f1e-a41c-a288bcc20022.jpeg",
+   "key": "guid:6b202bbdc665ec000859bd64",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T17:49:53+00:00",
+   "status": "pending",
+   "title": "Shopping vai sortear R$ 20 mil em produtos da Bemol na campanha de Natal",
+   "updated_at": "2026-12-14T18:00:33+00:00",
+   "url": "https://marioadolfo.com/shopping-vai-sortear-r-20-mil-em-produtos-da-bemol-na-campanha-de-natal/",
+   "url_hash": "b83040ae6ee4a71102b67aa6"
+  },
+  "guid:6b202cd1c665ec000859bd7c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os convocados vão reforçar os quadros da Semsa e a assistência nas unidades da rede municipal",
+   "discovered_at": "2026-12-14T18:00:33+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b202cd1c665ec000859bd7c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a0db7c44-20cb-4b3b-924f-88aae1a35c7f.jpeg",
+   "key": "guid:6b202cd1c665ec000859bd7c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T17:54:49+00:00",
+   "status": "pending",
+   "title": "Semsa Manaus divulga nomeações de 19 aprovados no concurso público",
+   "updated_at": "2026-12-14T18:00:33+00:00",
+   "url": "https://marioadolfo.com/semsa-manaus-divulga-nomeacoes-de-19-aprovados-no-concurso-publico/",
+   "url_hash": "4423714980fdddb775e93e0c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T17:50:22+00:00",
+  "last_run_at": "2026-12-14T18:00:33+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T17:50:22+00:00"
+  "saved_at": "2026-12-14T18:00:33+00:00"
  },
  "schema": 1
 }
