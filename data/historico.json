@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6acfe7cd52c09500099dca2b": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:30:25+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508230957994462",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O escritor amazonense concorre na categoria Romance Literário com o livro Dança de Enganos",
-   "discovered_at": "2026-10-14T20:47:21+00:00",
-   "fb_post_id": "107393769293726_1508230957994462",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfe7cd52c09500099dca2b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/32a5d6a4-69a7-4a37-ab2e-f6b941e4ac8c.webp",
-   "key": "guid:6acfe7cd52c09500099dca2b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508230957994462"
-   },
-   "source_published_at": "2026-10-14T20:40:17+00:00",
-   "status": "published",
-   "title": "Milton Hatoum é um dos finalistas da 68ª edição do Prêmio Jabuti",
-   "updated_at": "2026-10-15T04:30:25+00:00",
-   "url": "https://marioadolfo.com/milton-hatoum-e-um-dos-finalistas-da-68a-edicao-do-premio-jabuti/",
-   "url_hash": "24fbc960a3f6f6aabae30e43"
-  },
   "guid:6acfe91752c09500099dca45": {
    "attempts": [
     {
@@ -46673,9 +46642,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T04:20:14+00:00",
+  "last_run_at": "2026-12-14T04:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T04:23:07+00:00"
+  "saved_at": "2026-12-14T04:30:25+00:00"
  },
  "schema": 1
 }
