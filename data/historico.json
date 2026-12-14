@@ -47077,14 +47077,56 @@
    "updated_at": "2026-12-14T19:10:24+00:00",
    "url": "https://marioadolfo.com/vila-aberta-para-todos-completa-um-ano-com-mais-de-10-mil-participantes/",
    "url_hash": "f7d62de0bcc721b118dab38b"
+  },
+  "guid:6b2041d1c665ec000859be51": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O atendimento será realizado de segunda a quinta-feira, das 8h às 16h. Às sextas-feiras, o funcionamento será das 8h às 15h",
+   "discovered_at": "2026-12-14T19:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2041d1c665ec000859be51",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eb5c2fb3-66d7-4b07-b600-89705c77f2aa.jpeg",
+   "key": "guid:6b2041d1c665ec000859be51",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T19:23:23+00:00",
+   "status": "pending",
+   "title": "Águas de Manaus altera horário de atendimento presencial após fim da escala 6x1",
+   "updated_at": "2026-12-14T19:30:19+00:00",
+   "url": "https://marioadolfo.com/aguas-de-manaus-altera-horario-de-atendimento-presencial-apos-fim-da-escala-6x1/",
+   "url_hash": "b2c54290798c7cfface3d29e"
+  },
+  "guid:6b2042b0c665ec000859be69": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Manaus tem a maior concentração dos profissionais",
+   "discovered_at": "2026-12-14T19:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2042b0c665ec000859be69",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8f4037e5-4e45-492d-a1ad-f1636323fee4.png",
+   "key": "guid:6b2042b0c665ec000859be69",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T19:26:30+00:00",
+   "status": "pending",
+   "title": "Amazonas tem 31 médicos especialistas atuando pelo SUS",
+   "updated_at": "2026-12-14T19:30:19+00:00",
+   "url": "https://marioadolfo.com/amazonas-tem-31-medicos-especialistas-atuando-pelo-sus/",
+   "url_hash": "4699368e168a7dae4c2a515a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T19:20:17+00:00",
+  "last_run_at": "2026-12-14T19:30:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T19:20:18+00:00"
+  "saved_at": "2026-12-14T19:30:20+00:00"
  },
  "schema": 1
 }
