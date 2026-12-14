@@ -47161,14 +47161,35 @@
    "updated_at": "2026-12-14T20:20:15+00:00",
    "url": "https://marioadolfo.com/tce-am-lanca-revistas-cientificas-e-premia-vencedores-do-concurso-de-artigos/",
    "url_hash": "0c5c5e9831777c3ebd4dbbe0"
+  },
+  "guid:6b2059d4c665ec000859beba": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A soma dos preços médios dos 17 itens pesquisados passou de R$ 486,28, em 2025, para R$ 441,27 em 2026, uma economia de R$ 45,01 para o consumidor",
+   "discovered_at": "2026-12-14T21:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2059d4c665ec000859beba",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0a3d2490-9166-4f72-89a2-80ea8325a81e.jpeg",
+   "key": "guid:6b2059d4c665ec000859beba",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T21:06:58+00:00",
+   "status": "pending",
+   "title": "Pesquisa aponta redução de 9,3% no valor médio da ceia de Natal em Manaus",
+   "updated_at": "2026-12-14T21:10:18+00:00",
+   "url": "https://marioadolfo.com/pesquisa-aponta-reducao-de-9-3-no-valor-medio-da-ceia-de-natal-em-manaus/",
+   "url_hash": "b0541ea84ec721ee78a4e12e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T21:00:21+00:00",
+  "last_run_at": "2026-12-14T21:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T21:00:22+00:00"
+  "saved_at": "2026-12-14T21:10:18+00:00"
  },
  "schema": 1
 }
