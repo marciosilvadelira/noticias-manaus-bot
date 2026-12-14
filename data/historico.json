@@ -46930,14 +46930,35 @@
    "updated_at": "2026-12-14T18:00:33+00:00",
    "url": "https://marioadolfo.com/semsa-manaus-divulga-nomeacoes-de-19-aprovados-no-concurso-publico/",
    "url_hash": "4423714980fdddb775e93e0c"
+  },
+  "guid:6b20314cc665ec000859bd91": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "As vagas contemplam candidatos com níveis fundamental, médio e superior, em diferentes áreas da administração municipal",
+   "discovered_at": "2026-12-14T18:20:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b20314cc665ec000859bd91",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/54063cd0-f57b-4a74-8203-1ed7f05d4d34.jpeg",
+   "key": "guid:6b20314cc665ec000859bd91",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T18:15:54+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Parintins lança edital de concurso público; inscrições começam dia 21",
+   "updated_at": "2026-12-14T18:20:25+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-parintins-lanca-edital-de-concurso-publico-inscricoes-comecam-dia-21/",
+   "url_hash": "636303b7a618517823033d8b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T18:10:14+00:00",
+  "last_run_at": "2026-12-14T18:20:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T18:10:15+00:00"
+  "saved_at": "2026-12-14T18:20:25+00:00"
  },
  "schema": 1
 }
