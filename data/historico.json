@@ -46951,14 +46951,56 @@
    "updated_at": "2026-12-14T18:20:25+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-parintins-lanca-edital-de-concurso-publico-inscricoes-comecam-dia-21/",
    "url_hash": "636303b7a618517823033d8b"
+  },
+  "guid:6b2032dbc665ec000859bdb8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A ação está programada para o próximo sábado (19/12), no Centro de Exames de Direção Veicular",
+   "discovered_at": "2026-12-14T18:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2032dbc665ec000859bdb8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e0800ea5-f336-4424-8e8e-552c1e4d5413.jpeg",
+   "key": "guid:6b2032dbc665ec000859bdb8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T18:21:04+00:00",
+   "status": "pending",
+   "title": "Detran-AM promove mutirão de exames práticos para categorias A e B",
+   "updated_at": "2026-12-14T18:30:23+00:00",
+   "url": "https://marioadolfo.com/detran-am-promove-mutirao-de-exames-praticos-para-categorias-a-e-b/",
+   "url_hash": "60002dde16e58df708651b23"
+  },
+  "guid:6b20336ac665ec000859bdc3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A partida na Arena da Amazônia é pela segunda rodada do Campeonato Carioca",
+   "discovered_at": "2026-12-14T18:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b20336ac665ec000859bdc3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c65f1783-d318-4092-ae01-8f034d1a1abb.webp",
+   "key": "guid:6b20336ac665ec000859bdc3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T18:27:42+00:00",
+   "status": "pending",
+   "title": "Flamengo enfrentará a Portuguesa-RJ em Manaus, no dia 17 de janeiro",
+   "updated_at": "2026-12-14T18:30:23+00:00",
+   "url": "https://marioadolfo.com/flamengo-enfrentara-a-portuguesa-rj-em-manaus-no-dia-17-de-janeiro/",
+   "url_hash": "148cddc28b9b06cc25685efc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T18:20:24+00:00",
+  "last_run_at": "2026-12-14T18:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T18:20:25+00:00"
+  "saved_at": "2026-12-14T18:30:24+00:00"
  },
  "schema": 1
 }
