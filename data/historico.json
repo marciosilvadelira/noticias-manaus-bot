@@ -46825,14 +46825,35 @@
    "updated_at": "2026-12-14T15:40:17+00:00",
    "url": "https://marioadolfo.com/ads-realiza-ultimas-10-edicoes-das-feiras-de-produtos-regionais-de-2026-nesta-semana/",
    "url_hash": "a1b35e6609101503dca59a72"
+  },
+  "guid:6b201f39c665ec000859bd16": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Brasileiros precisam ter uma conta individual no gov.br para solicitar a emissão de passaporte",
+   "discovered_at": "2026-12-14T17:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b201f39c665ec000859bd16",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb8ddf3b-26be-4ec1-acbb-05c935a3084b.jpeg",
+   "key": "guid:6b201f39c665ec000859bd16",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T16:58:41+00:00",
+   "status": "pending",
+   "title": "PF muda regras de emissão de passaporte; veja como solicitar o documento",
+   "updated_at": "2026-12-14T17:10:16+00:00",
+   "url": "https://marioadolfo.com/pf-muda-regras-de-emissao-de-passaporte-veja-como-solicitar-o-documento/",
+   "url_hash": "a23fbbc3be8666ef570fae45"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T17:00:23+00:00",
+  "last_run_at": "2026-12-14T17:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T17:00:24+00:00"
+  "saved_at": "2026-12-14T17:10:17+00:00"
  },
  "schema": 1
 }
