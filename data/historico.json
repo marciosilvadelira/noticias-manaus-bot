@@ -47056,14 +47056,35 @@
    "updated_at": "2026-12-14T19:00:22+00:00",
    "url": "https://marioadolfo.com/tre-am-mantem-improcedencia-de-acao-sobre-abuso-de-poder-nas-eleicoes-de-humaita/",
    "url_hash": "7e92e90a08e9686c91c9121a"
+  },
+  "guid:6b203c57c665ec000859be30": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Projeto do Governo do Amazonas, coordenado pela Sedel, oferece atividades esportivas e de lazer gratuitas",
+   "discovered_at": "2026-12-14T19:10:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b203c57c665ec000859be30",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d6ba46dd-4e8a-4461-a361-971811dacbf4.jpeg",
+   "key": "guid:6b203c57c665ec000859be30",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T19:01:50+00:00",
+   "status": "pending",
+   "title": "Vila Aberta para Todos completa um ano com mais de 10 mil participantes",
+   "updated_at": "2026-12-14T19:10:24+00:00",
+   "url": "https://marioadolfo.com/vila-aberta-para-todos-completa-um-ano-com-mais-de-10-mil-participantes/",
+   "url_hash": "f7d62de0bcc721b118dab38b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T19:00:22+00:00",
+  "last_run_at": "2026-12-14T19:10:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T19:00:23+00:00"
+  "saved_at": "2026-12-14T19:10:24+00:00"
  },
  "schema": 1
 }
