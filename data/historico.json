@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6acfdcf752c09500099dc95d": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:20:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508224471328444",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Arrecadação de donativos ocorre até 19 de outubro; confira os locais",
-   "discovered_at": "2026-10-14T20:00:19+00:00",
-   "fb_post_id": "107393769293726_1508224471328444",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfdcf752c09500099dc95d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a2e5b50f-5a8a-4943-89f9-83d27815c429.png",
-   "key": "guid:6acfdcf752c09500099dc95d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508224471328444"
-   },
-   "source_published_at": "2026-10-14T19:55:58+00:00",
-   "status": "published",
-   "title": "TJAM promove campanha solidária para ajudar vítimas de incêndios florestais no Amazonas",
-   "updated_at": "2026-10-15T04:20:21+00:00",
-   "url": "https://marioadolfo.com/tjam-promove-campanha-solidaria-para-ajudar-vitimas-de-incendios-florestais-no-amazonas/",
-   "url_hash": "8ab59aee044bf94fad1dee4d"
-  },
-  "guid:6acfddfc52c09500099dc981": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:20:46+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508224737995084",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Mulher aparece pedindo ajuda antes de conseguir escapar, enquanto a criança permanece com o pai dentro da residência",
-   "discovered_at": "2026-10-14T20:10:17+00:00",
-   "fb_post_id": "107393769293726_1508224737995084",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfddfc52c09500099dc981",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5c0b2a43-1859-40d8-9570-bc0fee06b777.png",
-   "key": "guid:6acfddfc52c09500099dc981",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508224737995084"
-   },
-   "source_published_at": "2026-10-14T20:04:09+00:00",
-   "status": "published",
-   "title": "Vídeo registra fuga de mulher ameaçada pelo ex-companheiro antes de filho ser feito refém",
-   "updated_at": "2026-10-15T04:20:46+00:00",
-   "url": "https://marioadolfo.com/video-registra-fuga-de-mulher-ameacada-pelo-ex-companheiro-antes-de-filho-ser-feito-refem/",
-   "url_hash": "f85219225bd0a814ba7bad3c"
-  },
-  "guid:6acfe04f52c09500099dc9b4": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:21:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508225037995054",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Defensoria Pública e Procon Manaus iniciaram fiscalizações para verificar o cumprimento de recomendação sobre proteção de dados pessoais",
-   "discovered_at": "2026-10-14T20:10:17+00:00",
-   "fb_post_id": "107393769293726_1508225037995054",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfe04f52c09500099dc9b4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9952706f-669a-46ec-b060-6a56193c2a2c.jpeg",
-   "key": "guid:6acfe04f52c09500099dc9b4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508225037995054"
-   },
-   "source_published_at": "2026-10-14T20:05:49+00:00",
-   "status": "published",
-   "title": "Gravação de conversas em farmácia acende alerta sobre privacidade de consumidores",
-   "updated_at": "2026-10-15T04:21:12+00:00",
-   "url": "https://marioadolfo.com/gravacao-de-conversas-em-farmacia-acende-alerta-sobre-privacidade-de-consumidores/",
-   "url_hash": "f2d4ed66514b645d7f28a32b"
-  },
-  "guid:6acfe44152c09500099dc9cf": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:21:37+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508225267995031",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Policiais civis resgataram o suspeito de um cativeiro no bairro São José. A ação policial impediu a execução do investigado",
-   "discovered_at": "2026-10-14T20:30:22+00:00",
-   "fb_post_id": "107393769293726_1508225267995031",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfe44152c09500099dc9cf",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2270ab7-e910-45f5-ba01-d9a62a99b8f0.jpg",
-   "key": "guid:6acfe44152c09500099dc9cf",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508225267995031"
-   },
-   "source_published_at": "2026-10-14T20:25:25+00:00",
-   "status": "published",
-   "title": "Vídeo: suspeito de matar massoterapeuta a facadas é preso em Manaus",
-   "updated_at": "2026-10-15T04:21:37+00:00",
-   "url": "https://marioadolfo.com/video-suspeito-de-matar-massoterapeuta-a-facadas-e-preso-em-manaus/",
-   "url_hash": "4e7d98e738c37044c9af6fc0"
-  },
-  "guid:6acfe6c052c09500099dca0d": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:22:02+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508225561328335",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Algoritmo estaria enviesado para beneficiar Flávio Bolsonaro",
-   "discovered_at": "2026-10-14T20:40:16+00:00",
-   "fb_post_id": "107393769293726_1508225561328335",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfe6c052c09500099dca0d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/12f11c2c-b878-4c35-be29-55a900d07346.jpg",
-   "key": "guid:6acfe6c052c09500099dca0d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508225561328335"
-   },
-   "source_published_at": "2026-10-14T20:34:23+00:00",
-   "status": "published",
-   "title": "Coligação de Lula vai ao TSE após IA da Meta restringir buscas e postagens",
-   "updated_at": "2026-10-15T04:22:02+00:00",
-   "url": "https://marioadolfo.com/coligacao-de-lula-vai-ao-tse-apos-ia-da-meta-restringir-buscas-e-postagens/",
-   "url_hash": "d3334d24efd3b62d5f1c27dc"
-  },
   "guid:6acfe7cd52c09500099dca2b": {
    "attempts": [
     {
@@ -46701,11 +46546,19 @@
    "url_hash": "e0f777508463697b9ef82045"
   },
   "guid:6b1edb62c665ec000859bb78": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:20:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573236941493863",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O projeto segue até o dia 23 de dezembro, proporcionando às crianças e às famílias momentos de lazer e criatividade",
    "discovered_at": "2026-12-13T18:00:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573236941493863",
    "formats": [
     "link"
    ],
@@ -46713,20 +46566,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a5df905-43cb-46ea-82aa-764371db4c1c.jpeg",
    "key": "guid:6b1edb62c665ec000859bb78",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573236941493863"
+   },
    "source_published_at": "2026-12-13T17:54:27+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "‘Natal Encantado dos Curumins e Cunhantãs’ começa no parque Cidade da Criança",
-   "updated_at": "2026-12-13T18:00:26+00:00",
+   "updated_at": "2026-12-14T04:20:45+00:00",
    "url": "https://marioadolfo.com/natal-encantado-dos-curumins-e-cunhantas-comeca-no-parque-cidade-da-crianca/",
    "url_hash": "a6cf82981b746c7f7eb7c365"
   },
   "guid:6b1ef9e1c665ec000859bb8c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:21:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573237228160501",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Intervenções incluem revitalização de hospitais e prontos-socorros, ampliação de leitos e instalação de equipamentos para exames e tratamentos de alta complexidade.",
    "discovered_at": "2026-12-13T20:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573237228160501",
    "formats": [
     "link"
    ],
@@ -46734,20 +46597,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4bf4a532-f55a-417c-9a80-38005bebfbbb.jpeg",
    "key": "guid:6b1ef9e1c665ec000859bb8c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573237228160501"
+   },
    "source_published_at": "2026-12-13T20:04:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Rede estadual de saúde passa por reformas e recebe novos equipamentos",
-   "updated_at": "2026-12-13T20:10:18+00:00",
+   "updated_at": "2026-12-14T04:21:32+00:00",
    "url": "https://marioadolfo.com/rede-estadual-de-saude-passa-por-reformas-e-recebe-novos-equipamentos/",
    "url_hash": "91531739ae3c17e1a0231d03"
   },
   "guid:6b1efa6ec665ec000859bbaa": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:22:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573237478160476",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "O espetáculo celebra a força da cultura nortista a partir da meia-noite de hoje (13)",
    "discovered_at": "2026-12-13T20:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573237478160476",
    "formats": [
     "link"
    ],
@@ -46755,20 +46628,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7be6a8f-4763-4878-8ce0-033a5433fea3.jpeg",
    "key": "guid:6b1efa6ec665ec000859bbaa",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573237478160476"
+   },
    "source_published_at": "2026-12-13T20:06:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caprichoso e Garantido comandam noite de boi-bumbã no Festival Psica 2026",
-   "updated_at": "2026-12-13T20:20:16+00:00",
+   "updated_at": "2026-12-14T04:22:20+00:00",
    "url": "https://marioadolfo.com/caprichoso-e-garantido-comandam-noite-de-boi-bumba-no-festival-psica-2026/",
    "url_hash": "dc388463390d0bf9b652870b"
   },
   "guid:6b1efb2ac665ec000859bbd2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:23:07+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573237768160447",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Nova ferramenta dos Correios integrará dados geográficos e sociais",
    "discovered_at": "2026-12-13T20:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573237768160447",
    "formats": [
     "link"
    ],
@@ -46776,11 +46659,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/15d94d49-7351-48f0-8d12-3cd97505af71.webp",
    "key": "guid:6b1efb2ac665ec000859bbd2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573237768160447"
+   },
    "source_published_at": "2026-12-13T20:09:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
-   "updated_at": "2026-12-13T20:20:16+00:00",
+   "updated_at": "2026-12-14T04:23:07+00:00",
    "url": "https://marioadolfo.com/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao/",
    "url_hash": "7c6475538d185450f4adca30"
   }
@@ -46788,9 +46673,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T04:10:22+00:00",
+  "last_run_at": "2026-12-14T04:20:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T04:13:40+00:00"
+  "saved_at": "2026-12-14T04:23:07+00:00"
  },
  "schema": 1
 }
