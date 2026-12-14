@@ -46993,14 +46993,77 @@
    "updated_at": "2026-12-14T18:30:23+00:00",
    "url": "https://marioadolfo.com/flamengo-enfrentara-a-portuguesa-rj-em-manaus-no-dia-17-de-janeiro/",
    "url_hash": "148cddc28b9b06cc25685efc"
+  },
+  "guid:6b203a36c665ec000859bde8": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Cacique da etnia Kayapó atuou na elaboração da Constituição",
+   "discovered_at": "2026-12-14T19:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b203a36c665ec000859bde8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fbaaf611-320a-4c17-9e0d-d23b23114263.jpg",
+   "key": "guid:6b203a36c665ec000859bde8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T18:53:56+00:00",
+   "status": "pending",
+   "title": "Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas",
+   "updated_at": "2026-12-14T19:00:22+00:00",
+   "url": "https://marioadolfo.com/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas/",
+   "url_hash": "b753a4547c09836178040141"
+  },
+  "guid:6b203b94c665ec000859be05": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As vagas são uma alternativa para quem busca o primeiro contato com o ambiente profissional",
+   "discovered_at": "2026-12-14T19:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b203b94c665ec000859be05",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3ac30cb2-b444-4e8f-97a1-cabb0995df3a.jpg",
+   "key": "guid:6b203b94c665ec000859be05",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T18:56:31+00:00",
+   "status": "pending",
+   "title": "CIEE oferece 93 vagas de estágio e aprendizagem no Amazonas",
+   "updated_at": "2026-12-14T19:00:22+00:00",
+   "url": "https://marioadolfo.com/ciee-oferece-93-vagas-de-estagio-e-aprendizagem-no-amazonas/",
+   "url_hash": "caf2db8e1bbd8e949c6c78aa"
+  },
+  "guid:6b203bf7c665ec000859be19": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Plenário negou recurso do Ministério Público Eleitoral por ausência de provas robustas de abuso de poder econômico, uso indevido dos meios de comunicação e instrumentalização de órgãos públicos",
+   "discovered_at": "2026-12-14T19:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b203bf7c665ec000859be19",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/11ce2e82-2671-4330-91d1-520601444c59.jpeg",
+   "key": "guid:6b203bf7c665ec000859be19",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T18:58:17+00:00",
+   "status": "pending",
+   "title": "TRE-AM mantém improcedência de ação sobre abuso de poder nas eleições de Humaitá",
+   "updated_at": "2026-12-14T19:00:22+00:00",
+   "url": "https://marioadolfo.com/tre-am-mantem-improcedencia-de-acao-sobre-abuso-de-poder-nas-eleicoes-de-humaita/",
+   "url_hash": "7e92e90a08e9686c91c9121a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T18:50:18+00:00",
+  "last_run_at": "2026-12-14T19:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T18:50:18+00:00"
+  "saved_at": "2026-12-14T19:00:23+00:00"
  },
  "schema": 1
 }
