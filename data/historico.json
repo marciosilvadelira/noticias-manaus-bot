@@ -46514,6 +46514,37 @@
    "url": "https://marioadolfo.com/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao/",
    "url_hash": "7c6475538d185450f4adca30"
   },
+  "guid:6b1f5334c665ec000859bbf4": {
+   "attempts": [
+    {
+     "at": "2026-12-14T11:40:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573536154797275",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "STF analisa a partir de segunda (14) se transição para fim da escala 6x1 deverá ser mantida ou se deverá ser adiada",
+   "discovered_at": "2026-12-14T11:40:25+00:00",
+   "fb_post_id": "107393769293726_1573536154797275",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1f5334c665ec000859bbf4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1078aff0-7f54-41d4-9384-7f6e5824b0b5.webp",
+   "key": "guid:6b1f5334c665ec000859bbf4",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1573536154797275"
+   },
+   "source_published_at": "2026-12-14T11:30:00+00:00",
+   "status": "published",
+   "title": "Flávio Dino antecipa voto e defende manter início da escala 5x2 na quarta-feira (16)",
+   "updated_at": "2026-12-14T11:40:31+00:00",
+   "url": "https://marioadolfo.com/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-feira-16/",
+   "url_hash": "0d3a3d4b2d1c7569c75812dd"
+  },
   "guid:6b1f5404c665ec000859bc0f": {
    "attempts": [
     {
@@ -46549,9 +46580,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T11:30:21+00:00",
+  "last_run_at": "2026-12-14T11:40:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T11:30:25+00:00"
+  "saved_at": "2026-12-14T11:40:31+00:00"
  },
  "schema": 1
 }
