@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6acfc96d52c09500099dc8f6": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:10:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508218664662358",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Decisão do ministro Marco Aurélio Bellizze deve ser cumprida em 24h",
-   "discovered_at": "2026-10-14T18:30:18+00:00",
-   "fb_post_id": "107393769293726_1508218664662358",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfc96d52c09500099dc8f6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2141f0f9-ad66-4af3-8926-944c91b093a1.jpg",
-   "key": "guid:6acfc96d52c09500099dc8f6",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508218664662358"
-   },
-   "source_published_at": "2026-10-14T18:28:33+00:00",
-   "status": "published",
-   "title": "TSE ordena que Flávio e Nikolas removam vídeo de crianças contra Lula",
-   "updated_at": "2026-10-15T04:10:24+00:00",
-   "url": "https://marioadolfo.com/tse-ordena-que-flavio-e-nikolas-removam-video-de-criancas-contra-lula/",
-   "url_hash": "159ea0a281e48f2c7b904c00"
-  },
-  "guid:6acfd44a52c09500099dc90c": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:10:53+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508218941328997",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Iniciativa será realizada no dia 26 de outubro e também arrecadará alimentos para a Rede Feminina de Combate ao Câncer",
-   "discovered_at": "2026-10-14T19:20:15+00:00",
-   "fb_post_id": "107393769293726_1508218941328997",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfd44a52c09500099dc90c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/435ee5b9-deba-469c-a1f4-c37dbc5f19b5.jpeg",
-   "key": "guid:6acfd44a52c09500099dc90c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508218941328997"
-   },
-   "source_published_at": "2026-10-14T19:14:14+00:00",
-   "status": "published",
-   "title": "Campanha arrecada doação de cabelo para mulheres em tratamento contra o câncer",
-   "updated_at": "2026-10-15T04:10:53+00:00",
-   "url": "https://marioadolfo.com/campanha-arrecada-doacao-de-cabelo-para-mulheres-em-tratamento-contra-o-cancer/",
-   "url_hash": "8180a98ea34edfd67625a84a"
-  },
-  "guid:6acfd4b252c09500099dc923": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:11:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508219194662305",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Decreto abre mecanismos de fomento cultural aos produtores de games",
-   "discovered_at": "2026-10-14T19:20:15+00:00",
-   "fb_post_id": "107393769293726_1508219194662305",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfd4b252c09500099dc923",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0c7bc517-afab-436d-9c36-ca2145d97741.jpg",
-   "key": "guid:6acfd4b252c09500099dc923",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508219194662305"
-   },
-   "source_published_at": "2026-10-14T19:18:11+00:00",
-   "status": "published",
-   "title": "Governo federal regulamenta Marco Legal dos Jogos Eletrônicos",
-   "updated_at": "2026-10-15T04:11:21+00:00",
-   "url": "https://marioadolfo.com/governo-federal-regulamenta-marco-legal-dos-jogos-eletronicos/",
-   "url_hash": "da0afbc173159c816d6bd19a"
-  },
-  "guid:6acfd9e152c09500099dc938": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:11:50+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508219517995606",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Candidata a vice-governadora afirma ter sido intimidada por gesto de degola nos bastidores da TV Norte/SBT; deputado federal eleito nega ameaça, enquanto Assembleia cobra apuração dos fatos",
-   "discovered_at": "2026-10-14T19:50:16+00:00",
-   "fb_post_id": "107393769293726_1508219517995606",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfd9e152c09500099dc938",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a607900-c3c2-4f09-a569-bd41f7b3f88a.jpg",
-   "key": "guid:6acfd9e152c09500099dc938",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508219517995606"
-   },
-   "source_published_at": "2026-10-14T19:41:01+00:00",
-   "status": "published",
-   "title": "”Pensaram que iam me intimidar, mas aumentaram a minha coragem”, diz Alessandra Campelo após episódio com Kidson e Salazar",
-   "updated_at": "2026-10-15T04:11:50+00:00",
-   "url": "https://marioadolfo.com/pensaram-que-iam-me-intimidar-mas-aumentaram-a-minha-coragem-diz-alessandra-campelo-apos-episodio-com-kidson-e-salazar/",
-   "url_hash": "0c3b1db8caa76175f52c8242"
-  },
   "guid:6acfdcf752c09500099dc95d": {
    "attempts": [
     {
@@ -154,37 +30,6 @@
    "updated_at": "2026-10-15T04:20:21+00:00",
    "url": "https://marioadolfo.com/tjam-promove-campanha-solidaria-para-ajudar-vitimas-de-incendios-florestais-no-amazonas/",
    "url_hash": "8ab59aee044bf94fad1dee4d"
-  },
-  "guid:6acfdd2a52c09500099dc961": {
-   "attempts": [
-    {
-     "at": "2026-10-15T04:12:17+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1508219787995579",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Conforme a denúncia, os abusos contra a vítima ocorreram entre março de 2023 e maio de 2024",
-   "discovered_at": "2026-10-14T20:00:19+00:00",
-   "fb_post_id": "107393769293726_1508219787995579",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfdd2a52c09500099dc961",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4835cd41-2c49-4a6a-908d-7055142c746c.jpg",
-   "key": "guid:6acfdd2a52c09500099dc961",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1508219787995579"
-   },
-   "source_published_at": "2026-10-14T19:52:25+00:00",
-   "status": "published",
-   "title": "Justiça condena mulher por estupro de vulnerável em Itacoatiara",
-   "updated_at": "2026-10-15T04:12:17+00:00",
-   "url": "https://marioadolfo.com/justica-condena-mulher-por-estupro-de-vulneravel-em-itacoatiara/",
-   "url_hash": "4dfb597989bd7e8e6c141ff7"
   },
   "guid:6acfddfc52c09500099dc981": {
    "attempts": [
@@ -46670,11 +46515,19 @@
    "url_hash": "8a05dbfbabd3f949311255d9"
   },
   "guid:6b1ea10dc665ec000859bad3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:11:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573233601494197",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com mais de 100 presépios, espaços instagramáveis e feira de economia criativa, mostra acontece na Casa da Economia Criativa",
    "discovered_at": "2026-12-13T14:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573233601494197",
    "formats": [
     "link"
    ],
@@ -46682,11 +46535,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67b17308-633d-41a6-86f4-cd6628241369.jpeg",
    "key": "guid:6b1ea10dc665ec000859bad3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573233601494197"
+   },
    "source_published_at": "2026-12-13T14:05:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Exposição de Presépios ‘O Tempo do Tempo Presente’ inicia exibição até janeiro de 2027",
-   "updated_at": "2026-12-13T14:10:14+00:00",
+   "updated_at": "2026-12-14T04:11:27+00:00",
    "url": "https://marioadolfo.com/exposicao-de-presepios-o-tempo-do-tempo-presente-inicia-exibicao-ate-janeiro-de-2027/",
    "url_hash": "953e1cced925c3defcd43453"
   },
@@ -46722,11 +46577,19 @@
    "url_hash": "b876dd7d005e822def211e10"
   },
   "guid:6b1ea572c665ec000859bb11": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:10:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573232931494264",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Presidente disse que prefere esperar e só realizar o anúncio na próxima semana, quando voltar da viagem aos Estados Unidos",
    "discovered_at": "2026-12-13T14:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573232931494264",
    "formats": [
     "link"
    ],
@@ -46734,20 +46597,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5bb82e5d-9706-42b4-82b6-2e8181d17b41.jpg",
    "key": "guid:6b1ea572c665ec000859bb11",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573232931494264"
+   },
    "source_published_at": "2026-12-13T14:04:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Lula adia anúncio de ministros para depois da viagem ao G-20",
-   "updated_at": "2026-12-13T14:10:14+00:00",
+   "updated_at": "2026-12-14T04:10:52+00:00",
    "url": "https://marioadolfo.com/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20/",
    "url_hash": "d684ecc165c91f6718f81d7e"
   },
   "guid:6b1ec175c665ec000859bb29": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:12:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573234074827483",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Instituição atendeu nove pessoas custodiadas e verificou as condições de funcionamento da unidade, que passa por obras de ampliação",
    "discovered_at": "2026-12-13T16:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573234074827483",
    "formats": [
     "link"
    ],
@@ -46755,20 +46628,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4c1892aa-6540-4e90-b703-0b18c197d754.jpeg",
    "key": "guid:6b1ec175c665ec000859bb29",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573234074827483"
+   },
    "source_published_at": "2026-12-13T16:03:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria realiza inspeção carcerária em delegacia de Presidente Figueiredo",
-   "updated_at": "2026-12-13T16:10:14+00:00",
+   "updated_at": "2026-12-14T04:12:08+00:00",
    "url": "https://marioadolfo.com/defensoria-realiza-inspecao-carceraria-em-delegacia-de-presidente-figueiredo/",
    "url_hash": "6980e03dd67f483c34530c6f"
   },
   "guid:6b1ec1f3c665ec000859bb43": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:12:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573234371494120",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Evento promovido pelo Corpo de Bombeiros Militar do Amazonas teve 3 mil atletas inscritos, além de familiares e acompanhantes",
    "discovered_at": "2026-12-13T16:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573234371494120",
    "formats": [
     "link"
    ],
@@ -46776,20 +46659,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d90afb0c-c09a-4df5-a563-6b0e3c5f6db2.jpeg",
    "key": "guid:6b1ec1f3c665ec000859bb43",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573234371494120"
+   },
    "source_published_at": "2026-12-13T16:05:13+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Corrida do Fogo reuniu mais de 5 mil pessoas e teve premiação de até R$ 1,5 mil",
-   "updated_at": "2026-12-13T16:10:14+00:00",
+   "updated_at": "2026-12-14T04:12:55+00:00",
    "url": "https://marioadolfo.com/corrida-do-fogo-reuniu-mais-de-5-mil-pessoas-e-teve-premiacao-de-ate-r-1-5-mil/",
    "url_hash": "4866c77273628d55b1f02325"
   },
   "guid:6b1ec253c665ec000859bb5a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-14T04:13:40+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573234641494093",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As estruturas móveis de saúde funcionam de segunda a sexta-feira, das 7h às 17h",
    "discovered_at": "2026-12-13T16:10:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1573234641494093",
    "formats": [
     "link"
    ],
@@ -46797,11 +46690,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b90b76a-ff19-45c4-8c94-ddb70cbff99e.jpg",
    "key": "guid:6b1ec253c665ec000859bb5a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1573234641494093"
+   },
    "source_published_at": "2026-12-13T16:07:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Veja os locais das Unidades Móveis de Saúde da Mulher em Manaus",
-   "updated_at": "2026-12-13T16:10:14+00:00",
+   "updated_at": "2026-12-14T04:13:40+00:00",
    "url": "https://marioadolfo.com/veja-os-locais-das-unidades-moveis-de-saude-da-mulher-em-manaus/",
    "url_hash": "e0f777508463697b9ef82045"
   },
@@ -46893,9 +46788,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T04:00:30+00:00",
+  "last_run_at": "2026-12-14T04:10:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T04:02:35+00:00"
+  "saved_at": "2026-12-14T04:13:40+00:00"
  },
  "schema": 1
 }
