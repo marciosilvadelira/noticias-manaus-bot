@@ -46513,14 +46513,45 @@
    "updated_at": "2026-12-14T04:23:07+00:00",
    "url": "https://marioadolfo.com/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao/",
    "url_hash": "7c6475538d185450f4adca30"
+  },
+  "guid:6b1f5404c665ec000859bc0f": {
+   "attempts": [
+    {
+     "at": "2026-12-14T11:30:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1573527718131452",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "População de Santarém conta com o auxílio de mais 34 profissionais",
+   "discovered_at": "2026-12-14T11:30:21+00:00",
+   "fb_post_id": "107393769293726_1573527718131452",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b1f5404c665ec000859bc0f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c770467b-71d5-4b29-9049-c9fdd88aef64.webp",
+   "key": "guid:6b1f5404c665ec000859bc0f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1573527718131452"
+   },
+   "source_published_at": "2026-12-14T11:20:00+00:00",
+   "status": "published",
+   "title": "Força Nacional do SUS amplia assistência a atingidos por queimadas no Pará",
+   "updated_at": "2026-12-14T11:30:25+00:00",
+   "url": "https://marioadolfo.com/forca-nacional-do-sus-amplia-assistencia-a-atingidos-por-queimadas-no-para/",
+   "url_hash": "20d483b9d35dd24fbd864dbc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T11:20:16+00:00",
+  "last_run_at": "2026-12-14T11:30:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T11:20:16+00:00"
+  "saved_at": "2026-12-14T11:30:25+00:00"
  },
  "schema": 1
 }
