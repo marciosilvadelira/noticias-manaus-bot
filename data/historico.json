@@ -46804,14 +46804,35 @@
    "updated_at": "2026-12-14T14:50:15+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-praticar-zoofilia-contra-cachorro-em-manaus/",
    "url_hash": "0bd3646d301ada678c9b2b56"
+  },
+  "guid:6b200c92c665ec000859bcff": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programação inclui oito edições tradicionais e duas especiais em diferentes pontos de Manaus; atividades deverão ser retomadas no dia 4 de janeiro de 2027",
+   "discovered_at": "2026-12-14T15:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b200c92c665ec000859bcff",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a16af1e-9a52-481e-9838-e0a2c0183d9b.jpeg",
+   "key": "guid:6b200c92c665ec000859bcff",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-14T15:36:26+00:00",
+   "status": "pending",
+   "title": "ADS realiza últimas 10 edições das Feiras de Produtos Regionais de 2026 nesta semana",
+   "updated_at": "2026-12-14T15:40:17+00:00",
+   "url": "https://marioadolfo.com/ads-realiza-ultimas-10-edicoes-das-feiras-de-produtos-regionais-de-2026-nesta-semana/",
+   "url_hash": "a1b35e6609101503dca59a72"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-14T15:30:22+00:00",
+  "last_run_at": "2026-12-14T15:40:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-14T15:30:23+00:00"
+  "saved_at": "2026-12-14T15:40:18+00:00"
  },
  "schema": 1
 }
