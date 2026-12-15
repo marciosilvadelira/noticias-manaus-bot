@@ -47098,14 +47098,56 @@
    "updated_at": "2026-12-15T16:20:18+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-apos-descumprir-medida-protetiva-e-agredir-ex-companheira-no-am/",
    "url_hash": "e58ed4932e71f2ee097b682c"
+  },
+  "guid:6b217471c665ec000859c0b2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O número (92) 9339-5778, vinculado ao perfil comercial “Fabio Santos”, é um dos contatos mais recentes utilizados para aplicar golpes",
+   "discovered_at": "2026-12-15T17:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b217471c665ec000859c0b2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2888af21-2131-49da-b484-880e08dfe015.jpeg",
+   "key": "guid:6b217471c665ec000859c0b2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T17:11:57+00:00",
+   "status": "pending",
+   "title": "Amazonprev alerta sobre falsos contatos do WhatsApp que usam nome e marca da instituição",
+   "updated_at": "2026-12-15T17:20:15+00:00",
+   "url": "https://marioadolfo.com/amazonprev-alerta-sobre-falsos-contatos-do-whatsapp-que-usam-nome-e-marca-da-instituicao/",
+   "url_hash": "d0baac76f7b56a55a16097ff"
+  },
+  "guid:6b2174f3c665ec000859c0ca": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ausência sem justificativa pode gerar multa e pendências na situação eleitoral",
+   "discovered_at": "2026-12-15T17:20:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2174f3c665ec000859c0ca",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b6854539-9137-4a30-90f1-e670c570847d.jpeg",
+   "key": "guid:6b2174f3c665ec000859c0ca",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T17:13:43+00:00",
+   "status": "pending",
+   "title": "Eleitores têm até 8 de janeiro para justificar ausência no 2º turno das Eleições 2026",
+   "updated_at": "2026-12-15T17:20:15+00:00",
+   "url": "https://marioadolfo.com/eleitores-tem-ate-8-de-janeiro-para-justificar-ausencia-no-2o-turno-das-eleicoes-2026/",
+   "url_hash": "3247ffd39068260392ac166e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T17:10:16+00:00",
+  "last_run_at": "2026-12-15T17:20:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T17:10:16+00:00"
+  "saved_at": "2026-12-15T17:20:16+00:00"
  },
  "schema": 1
 }
