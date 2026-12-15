@@ -47329,14 +47329,77 @@
    "updated_at": "2026-12-15T20:50:16+00:00",
    "url": "https://marioadolfo.com/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2/",
    "url_hash": "127293467451ee5b129693fe"
+  },
+  "guid:6b21af74c665ec000859c262": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Apoiada pelo senador Eduardo Braga, Medida Provisória amplia o alcance da renegociação de dívidas e segue para votação nos plenários",
+   "discovered_at": "2026-12-15T21:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21af74c665ec000859c262",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60bf1ebb-346f-4109-8dee-5668d1e15783.jpeg",
+   "key": "guid:6b21af74c665ec000859c262",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T21:22:51+00:00",
+   "status": "pending",
+   "title": "Comissão mista aprova relatório do Desenrola Brasil 3.0 com inclusão de MEIs",
+   "updated_at": "2026-12-15T21:30:20+00:00",
+   "url": "https://marioadolfo.com/comissao-mista-aprova-relatorio-do-desenrola-brasil-3-0-com-inclusao-de-meis/",
+   "url_hash": "329eddce610590ccbec0e646"
+  },
+  "guid:6b21afcbc665ec000859c277": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Balanço destaca novas escolas na capital e no interior e modernização dos currículos",
+   "discovered_at": "2026-12-15T21:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21afcbc665ec000859c277",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/71397331-f7fe-4ad0-8b8c-4991d9572d72.jpeg",
+   "key": "guid:6b21afcbc665ec000859c277",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T21:25:48+00:00",
+   "status": "pending",
+   "title": "Cetam ofereceu mais de 180 mil vagas em cursos profissionalizantes em 2026",
+   "updated_at": "2026-12-15T21:30:20+00:00",
+   "url": "https://marioadolfo.com/cetam-ofereceu-mais-de-180-mil-vagas-em-cursos-profissionalizantes-em-2026/",
+   "url_hash": "64ab316733263f8ef6620fc4"
+  },
+  "guid:6b21b085c665ec000859c293": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Entidade destaca o legado da liderança indígena na defesa da floresta e reafirma o compromisso com a luta pelos direitos dos povos originários",
+   "discovered_at": "2026-12-15T21:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21b085c665ec000859c293",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b49ce7a6-19f9-40ef-a4e0-3f0b759541a4.webp",
+   "key": "guid:6b21b085c665ec000859c293",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T21:28:34+00:00",
+   "status": "pending",
+   "title": "Frente Amazônica divulga nota de pesar e reverência ao cacique Raoni",
+   "updated_at": "2026-12-15T21:30:20+00:00",
+   "url": "https://marioadolfo.com/frente-amazonica-divulga-nota-de-pesar-e-reverencia-ao-cacique-raoni/",
+   "url_hash": "7deeb59c39594fcddc88fa84"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T21:20:17+00:00",
+  "last_run_at": "2026-12-15T21:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T21:20:18+00:00"
+  "saved_at": "2026-12-15T21:30:21+00:00"
  },
  "schema": 1
 }
