@@ -1,191 +1,5 @@
 {
  "items": {
-  "guid:6ad1072152c09500099dcc7e": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:22:05+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509219637895594",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Devastação alcançou 693 mil hectares entre 1985 e 2025",
-   "discovered_at": "2026-10-15T17:10:16+00:00",
-   "fb_post_id": "107393769293726_1509219637895594",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad1072152c09500099dcc7e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ff0b989e-362f-44cc-aac1-e4d347d389e0.webp",
-   "key": "guid:6ad1072152c09500099dcc7e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509219637895594"
-   },
-   "source_published_at": "2026-10-15T17:04:56+00:00",
-   "status": "published",
-   "title": "MapBiomas: Amazônia registra menor nível de desmatamento em 41 anos",
-   "updated_at": "2026-10-16T04:22:05+00:00",
-   "url": "https://marioadolfo.com/mapbiomas-amazonia-registra-menor-nivel-de-desmatamento-em-41-anos/",
-   "url_hash": "53e6c58f46ab7ceb98d02d15"
-  },
-  "guid:6ad10a7452c09500099dcc93": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:30:22+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509225791228312",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Relatório da Polícia Federal aponta que o candidato à presidência da República tinha acesso elevado à conta de holding que detinha um terço da aeronave",
-   "discovered_at": "2026-10-15T17:20:17+00:00",
-   "fb_post_id": "107393769293726_1509225791228312",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad10a7452c09500099dcc93",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8cfdb0c2-9d53-487c-8051-c6ca1a742e53.webp",
-   "key": "guid:6ad10a7452c09500099dcc93",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509225791228312"
-   },
-   "source_published_at": "2026-10-15T17:17:52+00:00",
-   "status": "published",
-   "title": "Flávio era 'usuário master' de conta ligada a jato de Vorcaro, diz PF",
-   "updated_at": "2026-10-16T04:30:22+00:00",
-   "url": "https://marioadolfo.com/flavio-era-usuario-master-de-conta-ligada-a-jato-de-vorcaro-diz-pf/",
-   "url_hash": "0170622241129761a976726e"
-  },
-  "guid:6ad10b5a52c09500099dccab": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:30:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509225997894958",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "MJSP envia mais 29 bombeiros e nove viaturas ao estado para atuar na mitigação dos impactos do El Niño",
-   "discovered_at": "2026-10-15T17:30:17+00:00",
-   "fb_post_id": "107393769293726_1509225997894958",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad10b5a52c09500099dccab",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f19beadd-a785-4d76-b194-4faf3b3b2488.jpeg",
-   "key": "guid:6ad10b5a52c09500099dccab",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509225997894958"
-   },
-   "source_published_at": "2026-10-15T17:22:13+00:00",
-   "status": "published",
-   "title": "Governo mobiliza 160 bombeiros da Força Nacional para combater incêndios no AM",
-   "updated_at": "2026-10-16T04:30:47+00:00",
-   "url": "https://marioadolfo.com/governo-mobiliza-160-bombeiros-da-forca-nacional-para-combater-incendios-no-am/",
-   "url_hash": "908fac2df2955cfe53e3b28c"
-  },
-  "guid:6ad10c6c52c09500099dccc5": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:31:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509226241228267",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Procedimentos abrangem 4.013 urnas em Manaus; no interior, a preparação será realizada nos respectivos municípios",
-   "discovered_at": "2026-10-15T17:30:17+00:00",
-   "fb_post_id": "107393769293726_1509226241228267",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad10c6c52c09500099dccc5",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c4d817b8-1982-453c-b447-c1145dbafbbf.jpeg",
-   "key": "guid:6ad10c6c52c09500099dccc5",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509226241228267"
-   },
-   "source_published_at": "2026-10-15T17:28:24+00:00",
-   "status": "published",
-   "title": "TRE-AM prepara urnas eletrônicas da capital para o segundo turno",
-   "updated_at": "2026-10-16T04:31:12+00:00",
-   "url": "https://marioadolfo.com/tre-am-prepara-urnas-eletronicas-da-capital-para-o-segundo-turno/",
-   "url_hash": "0973e177fe85f9d13e77a0ca"
-  },
-  "guid:6ad10dec52c09500099dccdf": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:31:37+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509226517894906",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O público poderá acompanhar oficinas práticas, demonstrações culinárias e aulas-show com chefs premiados",
-   "discovered_at": "2026-10-15T17:40:16+00:00",
-   "fb_post_id": "107393769293726_1509226517894906",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad10dec52c09500099dccdf",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b45f5713-71d3-441e-9512-02de54c2f0fb.jpeg",
-   "key": "guid:6ad10dec52c09500099dccdf",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509226517894906"
-   },
-   "source_published_at": "2026-10-15T17:34:41+00:00",
-   "status": "published",
-   "title": "Empresa reúne chefs premiados e oficinas com sabores regionais em estande na FIPA 2026",
-   "updated_at": "2026-10-16T04:31:37+00:00",
-   "url": "https://marioadolfo.com/empresa-reune-chefs-premiados-e-oficinas-com-sabores-regionais-em-estande-na-fipa-2026/",
-   "url_hash": "29a19fea2e08d548462df115"
-  },
-  "guid:6ad10f1152c09500099dccf8": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:32:02+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509226784561546",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Serasa lança série sobre renda extra com histórias de consumidores reais",
-   "discovered_at": "2026-10-15T17:40:16+00:00",
-   "fb_post_id": "107393769293726_1509226784561546",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad10f1152c09500099dccf8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4402442d-5b99-4841-a956-ef807a449de7.jpeg",
-   "key": "guid:6ad10f1152c09500099dccf8",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509226784561546"
-   },
-   "source_published_at": "2026-10-15T17:39:58+00:00",
-   "status": "published",
-   "title": "Seis em cada 10 brasileiros têm alguma fonte de renda extra, revela Serasa",
-   "updated_at": "2026-10-16T04:32:02+00:00",
-   "url": "https://marioadolfo.com/seis-em-cada-10-brasileiros-tem-alguma-fonte-de-renda-extra-revela-serasa/",
-   "url_hash": "656d428f74da4f258d16f899"
-  },
   "guid:6ad1101952c09500099dcd18": {
    "attempts": [],
    "category": "Polícia",
@@ -46711,11 +46525,19 @@
    "url_hash": "b753a4547c09836178040141"
   },
   "guid:6b203b94c665ec000859be05": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:30:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574320751385482",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As vagas são uma alternativa para quem busca o primeiro contato com o ambiente profissional",
    "discovered_at": "2026-12-14T19:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574320751385482",
    "formats": [
     "link"
    ],
@@ -46723,20 +46545,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3ac30cb2-b444-4e8f-97a1-cabb0995df3a.jpg",
    "key": "guid:6b203b94c665ec000859be05",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574320751385482"
+   },
    "source_published_at": "2026-12-14T18:56:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "CIEE oferece 93 vagas de estágio e aprendizagem no Amazonas",
-   "updated_at": "2026-12-14T19:00:22+00:00",
+   "updated_at": "2026-12-15T04:30:31+00:00",
    "url": "https://marioadolfo.com/ciee-oferece-93-vagas-de-estagio-e-aprendizagem-no-amazonas/",
    "url_hash": "caf2db8e1bbd8e949c6c78aa"
   },
   "guid:6b203bf7c665ec000859be19": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:30:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574321014718789",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Plenário negou recurso do Ministério Público Eleitoral por ausência de provas robustas de abuso de poder econômico, uso indevido dos meios de comunicação e instrumentalização de órgãos públicos",
    "discovered_at": "2026-12-14T19:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574321014718789",
    "formats": [
     "link"
    ],
@@ -46744,20 +46576,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/11ce2e82-2671-4330-91d1-520601444c59.jpeg",
    "key": "guid:6b203bf7c665ec000859be19",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574321014718789"
+   },
    "source_published_at": "2026-12-14T18:58:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TRE-AM mantém improcedência de ação sobre abuso de poder nas eleições de Humaitá",
-   "updated_at": "2026-12-14T19:00:22+00:00",
+   "updated_at": "2026-12-15T04:30:55+00:00",
    "url": "https://marioadolfo.com/tre-am-mantem-improcedencia-de-acao-sobre-abuso-de-poder-nas-eleicoes-de-humaita/",
    "url_hash": "7e92e90a08e9686c91c9121a"
   },
   "guid:6b203c57c665ec000859be30": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:31:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574321261385431",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Projeto do Governo do Amazonas, coordenado pela Sedel, oferece atividades esportivas e de lazer gratuitas",
    "discovered_at": "2026-12-14T19:10:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574321261385431",
    "formats": [
     "link"
    ],
@@ -46765,20 +46607,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d6ba46dd-4e8a-4461-a361-971811dacbf4.jpeg",
    "key": "guid:6b203c57c665ec000859be30",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574321261385431"
+   },
    "source_published_at": "2026-12-14T19:01:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vila Aberta para Todos completa um ano com mais de 10 mil participantes",
-   "updated_at": "2026-12-14T19:10:24+00:00",
+   "updated_at": "2026-12-15T04:31:20+00:00",
    "url": "https://marioadolfo.com/vila-aberta-para-todos-completa-um-ano-com-mais-de-10-mil-participantes/",
    "url_hash": "f7d62de0bcc721b118dab38b"
   },
   "guid:6b2041d1c665ec000859be51": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:31:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574321661385391",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O atendimento será realizado de segunda a quinta-feira, das 8h às 16h. Às sextas-feiras, o funcionamento será das 8h às 15h",
    "discovered_at": "2026-12-14T19:30:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574321661385391",
    "formats": [
     "link"
    ],
@@ -46786,20 +46638,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eb5c2fb3-66d7-4b07-b600-89705c77f2aa.jpeg",
    "key": "guid:6b2041d1c665ec000859be51",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574321661385391"
+   },
    "source_published_at": "2026-12-14T19:23:23+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Águas de Manaus altera horário de atendimento presencial após fim da escala 6x1",
-   "updated_at": "2026-12-14T19:30:19+00:00",
+   "updated_at": "2026-12-15T04:31:44+00:00",
    "url": "https://marioadolfo.com/aguas-de-manaus-altera-horario-de-atendimento-presencial-apos-fim-da-escala-6x1/",
    "url_hash": "b2c54290798c7cfface3d29e"
   },
   "guid:6b2042b0c665ec000859be69": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:32:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574321951385362",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Manaus tem a maior concentração dos profissionais",
    "discovered_at": "2026-12-14T19:30:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574321951385362",
    "formats": [
     "link"
    ],
@@ -46807,11 +46669,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8f4037e5-4e45-492d-a1ad-f1636323fee4.png",
    "key": "guid:6b2042b0c665ec000859be69",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574321951385362"
+   },
    "source_published_at": "2026-12-14T19:26:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas tem 31 médicos especialistas atuando pelo SUS",
-   "updated_at": "2026-12-14T19:30:19+00:00",
+   "updated_at": "2026-12-15T04:32:09+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-31-medicos-especialistas-atuando-pelo-sus/",
    "url_hash": "4699368e168a7dae4c2a515a"
   },
@@ -46882,9 +46746,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T04:20:15+00:00",
+  "last_run_at": "2026-12-15T04:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T04:21:58+00:00"
+  "saved_at": "2026-12-15T04:32:09+00:00"
  },
  "schema": 1
 }
