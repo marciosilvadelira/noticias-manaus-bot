@@ -47056,14 +47056,35 @@
    "updated_at": "2026-12-15T15:50:17+00:00",
    "url": "https://marioadolfo.com/pib-do-amazonas-cresce-1-4-no-3o-trimestre-de-2026/",
    "url_hash": "8cbba32a63a37428e930c07c"
+  },
+  "guid:6b21618ec665ec000859c07e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "População pode buscar assistência jurídica para questões relacionadas à pensão alimentícia, ao divórcio, à guarda e à regularização de documentos",
+   "discovered_at": "2026-12-15T16:00:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21618ec665ec000859c07e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e15c42e2-0367-4705-9161-8a167ec9a621.jpeg",
+   "key": "guid:6b21618ec665ec000859c07e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T15:51:00+00:00",
+   "status": "pending",
+   "title": "Defensoria Itinerante inicia ação em Humaitá com atendimentos jurídicos gratuitos até sexta-feira",
+   "updated_at": "2026-12-15T16:00:37+00:00",
+   "url": "https://marioadolfo.com/defensoria-itinerante-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta-feira/",
+   "url_hash": "5c472ebf15be8b2133e7e217"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T15:50:16+00:00",
+  "last_run_at": "2026-12-15T16:00:37+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T15:50:17+00:00"
+  "saved_at": "2026-12-15T16:00:38+00:00"
  },
  "schema": 1
 }
