@@ -47140,14 +47140,56 @@
    "updated_at": "2026-12-15T17:20:15+00:00",
    "url": "https://marioadolfo.com/eleitores-tem-ate-8-de-janeiro-para-justificar-ausencia-no-2o-turno-das-eleicoes-2026/",
    "url_hash": "3247ffd39068260392ac166e"
+  },
+  "guid:6b2175dac665ec000859c0e7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "População pode buscar assistência jurídica para questões relacionadas à pensão alimentícia, ao divórcio, à guarda e à regularização de documentos",
+   "discovered_at": "2026-12-15T17:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2175dac665ec000859c0e7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2fd0ef14-10b9-44e5-92ad-d90cc6b9b6bb.jpeg",
+   "key": "guid:6b2175dac665ec000859c0e7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T17:17:59+00:00",
+   "status": "pending",
+   "title": "Defensoria inicia ação em Humaitá com atendimentos jurídicos gratuitos até sexta",
+   "updated_at": "2026-12-15T17:30:19+00:00",
+   "url": "https://marioadolfo.com/defensoria-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta/",
+   "url_hash": "5a8b0203dbb42c84198de3fe"
+  },
+  "guid:6b21778ec665ec000859c0fd": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Durante a homenagem, o pajé do Garantido, Adriano Paketá, representou o líder indígena na arena.",
+   "discovered_at": "2026-12-15T17:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21778ec665ec000859c0fd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec39cc5d-3982-460a-a5c9-b13d7d59ab2b.jpeg",
+   "key": "guid:6b21778ec665ec000859c0fd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T17:24:35+00:00",
+   "status": "pending",
+   "title": "Cacique Raoni foi homenageado no Festival de Parintins em 2023",
+   "updated_at": "2026-12-15T17:30:19+00:00",
+   "url": "https://marioadolfo.com/cacique-raoni-foi-homenageado-no-festival-de-parintins-em-2023/",
+   "url_hash": "0936af10e28c5b9f099d2960"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T17:20:15+00:00",
+  "last_run_at": "2026-12-15T17:30:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T17:20:16+00:00"
+  "saved_at": "2026-12-15T17:30:20+00:00"
  },
  "schema": 1
 }
