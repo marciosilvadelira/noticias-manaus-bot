@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad0e05d52c09500099dcbe3": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:21:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509218857895672",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A 20ª edição reconheceu artistas e espetáculos nas mostras Jurupari Infâncias e Adulto, após duas semanas de programação gratuita em teatros, praças e espaços culturais de Manaus",
-   "discovered_at": "2026-10-15T15:50:17+00:00",
-   "fb_post_id": "107393769293726_1509218857895672",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad0e05d52c09500099dcbe3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c730de60-96ee-4014-91f7-d396cf5e78c0.jpg",
-   "key": "guid:6ad0e05d52c09500099dcbe3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509218857895672"
-   },
-   "source_published_at": "2026-10-15T15:43:39+00:00",
-   "status": "published",
-   "title": "Conheça os vencedores do Festival de Teatro da Amazônia 2026",
-   "updated_at": "2026-10-16T04:21:15+00:00",
-   "url": "https://marioadolfo.com/conheca-os-vencedores-do-festival-de-teatro-da-amazonia-2026/",
-   "url_hash": "5c2782c661ab503d14c84a4b"
-  },
-  "guid:6ad0e5ec52c09500099dcc10": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:12:01+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509212824562942",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Programa Plano Verão e contratações gerais reforçam a operação para a alta temporada e expandem a força de trabalho da companhia nas suas regiões de atuação",
-   "discovered_at": "2026-10-15T14:50:18+00:00",
-   "fb_post_id": "107393769293726_1509212824562942",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad0e5ec52c09500099dcc10",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/59a1ab8d-a078-4dd4-909a-db46691f7494.jpg",
-   "key": "guid:6ad0e5ec52c09500099dcc10",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509212824562942"
-   },
-   "source_published_at": "2026-10-15T14:43:00+00:00",
-   "status": "published",
-   "title": "Solar Coca-Cola abre mais de 90 vagas de emprego no Amazonas",
-   "updated_at": "2026-10-16T04:12:01+00:00",
-   "url": "https://marioadolfo.com/solar-coca-cola-abre-mais-de-90-vagas-de-emprego-no-amazonas/",
-   "url_hash": "9c428ae337d44c13c8a9fa7c"
-  },
-  "guid:6ad0e82152c09500099dcc27": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:20:22+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509218067895751",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Encerramento da unidade autorizada na capital amazonense amplia a preocupação dos proprietários de veículos de luxo",
-   "discovered_at": "2026-10-15T15:00:26+00:00",
-   "fb_post_id": "107393769293726_1509218067895751",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad0e82152c09500099dcc27",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7ba2558-9287-4a25-b998-fd37d45e903d.jpeg",
-   "key": "guid:6ad0e82152c09500099dcc27",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509218067895751"
-   },
-   "source_published_at": "2026-10-15T14:51:35+00:00",
-   "status": "published",
-   "title": "Audi fecha concessionária em Manaus e assistência técnica mais próxima será em Brasília",
-   "updated_at": "2026-10-16T04:20:22+00:00",
-   "url": "https://marioadolfo.com/audi-fecha-concessionaria-em-manaus-e-assistencia-tecnica-mais-proxima-sera-em-brasilia/",
-   "url_hash": "535ed17e2abdbb5a9d1aa3f3"
-  },
-  "guid:6ad0e89752c09500099dcc3e": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:20:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509218384562386",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Uma densa fumaça preta tomou conta do entorno e pôde ser vista de diferentes pontos da região",
-   "discovered_at": "2026-10-15T15:10:18+00:00",
-   "fb_post_id": "107393769293726_1509218384562386",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad0e89752c09500099dcc3e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3440bef4-c332-4b74-9318-24d18c248cd5.webp",
-   "key": "guid:6ad0e89752c09500099dcc3e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509218384562386"
-   },
-   "source_published_at": "2026-10-15T15:07:36+00:00",
-   "status": "published",
-   "title": "Vídeo: incêndio atinge prédio comercial no Centro de Manaus",
-   "updated_at": "2026-10-16T04:20:47+00:00",
-   "url": "https://marioadolfo.com/video-incendio-atinge-predio-comercial-no-centro-de-manaus/",
-   "url_hash": "8467a07f418a19861d8d1fb4"
-  },
-  "guid:6ad1061352c09500099dcc69": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:21:39+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509219114562313",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Plano prevê monitoramento em tempo real, alertas antecipados e integração entre órgãos ambientais e de segurança",
-   "discovered_at": "2026-10-15T17:00:22+00:00",
-   "fb_post_id": "107393769293726_1509219114562313",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad1061352c09500099dcc69",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4800cf07-63e6-494b-81ea-3116b75fceb2.jpeg",
-   "key": "guid:6ad1061352c09500099dcc69",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509219114562313"
-   },
-   "source_published_at": "2026-10-15T17:00:04+00:00",
-   "status": "published",
-   "title": "Omar propõe tecnologia e brigadas para combater queimadas no interior do Amazonas",
-   "updated_at": "2026-10-16T04:21:39+00:00",
-   "url": "https://marioadolfo.com/omar-propoe-tecnologia-e-brigadas-para-combater-queimadas-no-interior-do-amazonas/",
-   "url_hash": "ea8ef2713384171ff807c421"
-  },
   "guid:6ad1072152c09500099dcc7e": {
    "attempts": [
     {
@@ -46711,11 +46556,19 @@
    "url_hash": "b83040ae6ee4a71102b67aa6"
   },
   "guid:6b202cd1c665ec000859bd7c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:20:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574313168052907",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Os convocados vão reforçar os quadros da Semsa e a assistência nas unidades da rede municipal",
    "discovered_at": "2026-12-14T18:00:33+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574313168052907",
    "formats": [
     "link"
    ],
@@ -46723,20 +46576,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a0db7c44-20cb-4b3b-924f-88aae1a35c7f.jpeg",
    "key": "guid:6b202cd1c665ec000859bd7c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574313168052907"
+   },
    "source_published_at": "2026-12-14T17:54:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Semsa Manaus divulga nomeações de 19 aprovados no concurso público",
-   "updated_at": "2026-12-14T18:00:33+00:00",
+   "updated_at": "2026-12-15T04:20:21+00:00",
    "url": "https://marioadolfo.com/semsa-manaus-divulga-nomeacoes-de-19-aprovados-no-concurso-publico/",
    "url_hash": "4423714980fdddb775e93e0c"
   },
   "guid:6b20314cc665ec000859bd91": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:20:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574313484719542",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "As vagas contemplam candidatos com níveis fundamental, médio e superior, em diferentes áreas da administração municipal",
    "discovered_at": "2026-12-14T18:20:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574313484719542",
    "formats": [
     "link"
    ],
@@ -46744,20 +46607,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/54063cd0-f57b-4a74-8203-1ed7f05d4d34.jpeg",
    "key": "guid:6b20314cc665ec000859bd91",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574313484719542"
+   },
    "source_published_at": "2026-12-14T18:15:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Parintins lança edital de concurso público; inscrições começam dia 21",
-   "updated_at": "2026-12-14T18:20:25+00:00",
+   "updated_at": "2026-12-15T04:20:45+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-parintins-lanca-edital-de-concurso-publico-inscricoes-comecam-dia-21/",
    "url_hash": "636303b7a618517823033d8b"
   },
   "guid:6b2032dbc665ec000859bdb8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:21:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574313721386185",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A ação está programada para o próximo sábado (19/12), no Centro de Exames de Direção Veicular",
    "discovered_at": "2026-12-14T18:30:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574313721386185",
    "formats": [
     "link"
    ],
@@ -46765,20 +46638,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e0800ea5-f336-4424-8e8e-552c1e4d5413.jpeg",
    "key": "guid:6b2032dbc665ec000859bdb8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574313721386185"
+   },
    "source_published_at": "2026-12-14T18:21:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Detran-AM promove mutirão de exames práticos para categorias A e B",
-   "updated_at": "2026-12-14T18:30:23+00:00",
+   "updated_at": "2026-12-15T04:21:08+00:00",
    "url": "https://marioadolfo.com/detran-am-promove-mutirao-de-exames-praticos-para-categorias-a-e-b/",
    "url_hash": "60002dde16e58df708651b23"
   },
   "guid:6b20336ac665ec000859bdc3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:21:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574314151386142",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A partida na Arena da Amazônia é pela segunda rodada do Campeonato Carioca",
    "discovered_at": "2026-12-14T18:30:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574314151386142",
    "formats": [
     "link"
    ],
@@ -46786,20 +46669,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c65f1783-d318-4092-ae01-8f034d1a1abb.webp",
    "key": "guid:6b20336ac665ec000859bdc3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574314151386142"
+   },
    "source_published_at": "2026-12-14T18:27:42+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Flamengo enfrentará a Portuguesa-RJ em Manaus, no dia 17 de janeiro",
-   "updated_at": "2026-12-14T18:30:23+00:00",
+   "updated_at": "2026-12-15T04:21:33+00:00",
    "url": "https://marioadolfo.com/flamengo-enfrentara-a-portuguesa-rj-em-manaus-no-dia-17-de-janeiro/",
    "url_hash": "148cddc28b9b06cc25685efc"
   },
   "guid:6b203a36c665ec000859bde8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:21:58+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574314524719438",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Cacique da etnia Kayapó atuou na elaboração da Constituição",
    "discovered_at": "2026-12-14T19:00:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574314524719438",
    "formats": [
     "link"
    ],
@@ -46807,11 +46700,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fbaaf611-320a-4c17-9e0d-d23b23114263.jpg",
    "key": "guid:6b203a36c665ec000859bde8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574314524719438"
+   },
    "source_published_at": "2026-12-14T18:53:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas",
-   "updated_at": "2026-12-14T19:00:22+00:00",
+   "updated_at": "2026-12-15T04:21:58+00:00",
    "url": "https://marioadolfo.com/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas/",
    "url_hash": "b753a4547c09836178040141"
   },
@@ -46987,9 +46882,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T04:10:17+00:00",
+  "last_run_at": "2026-12-15T04:20:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T04:11:58+00:00"
+  "saved_at": "2026-12-15T04:21:58+00:00"
  },
  "schema": 1
 }
