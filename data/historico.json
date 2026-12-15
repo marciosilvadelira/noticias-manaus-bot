@@ -46628,12 +46628,12 @@
    "guid": "6b204e62c665ec000859bea2",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0053a33d-0aa3-41e1-9931-c46f07959c4c.jpeg",
    "key": "guid:6b204e62c665ec000859bea2",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-14T20:17:33+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TCE-AM lança revistas científicas e premia vencedores do Concurso de Artigos",
-   "updated_at": "2026-12-14T20:20:15+00:00",
+   "updated_at": "2026-12-15T20:20:14+00:00",
    "url": "https://marioadolfo.com/tce-am-lanca-revistas-cientificas-e-premia-vencedores-do-concurso-de-artigos/",
    "url_hash": "0c5c5e9831777c3ebd4dbbe0"
   },
@@ -47334,9 +47334,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T20:10:16+00:00",
+  "last_run_at": "2026-12-15T20:20:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T20:10:18+00:00"
+  "saved_at": "2026-12-15T20:20:15+00:00"
  },
  "schema": 1
 }
