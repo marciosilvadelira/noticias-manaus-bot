@@ -46867,14 +46867,35 @@
    "updated_at": "2026-12-15T13:40:17+00:00",
    "url": "https://marioadolfo.com/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero/",
    "url_hash": "4db5bc6c0bf66f084493a390"
+  },
+  "guid:6b214399c665ec000859bf9b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O fogo começou por volta das 22h50, na área do plantão e do setor de vistorias, localizada atrás do Instituto Médico Legal (IML).",
+   "discovered_at": "2026-12-15T13:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b214399c665ec000859bf9b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f985c19d-82e9-44f8-a8f8-70299d830b78.jpg",
+   "key": "guid:6b214399c665ec000859bf9b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T13:47:09+00:00",
+   "status": "pending",
+   "title": "Vídeo: Incêndio atinge prédio do Instituto de Criminalística em Manaus",
+   "updated_at": "2026-12-15T13:50:16+00:00",
+   "url": "https://marioadolfo.com/video-incendio-atinge-predio-do-instituto-de-criminalistica-em-manaus/",
+   "url_hash": "d1c70c8dedcfdacd38cba634"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T13:40:16+00:00",
+  "last_run_at": "2026-12-15T13:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T13:40:17+00:00"
+  "saved_at": "2026-12-15T13:50:17+00:00"
  },
  "schema": 1
 }
