@@ -47308,14 +47308,35 @@
    "updated_at": "2026-12-15T20:40:22+00:00",
    "url": "https://marioadolfo.com/procon-am-orienta-como-evitar-golpes-nas-compras-de-natal/",
    "url_hash": "58570cab8a03a0d7d61438c5"
+  },
+  "guid:6b21a4d2c665ec000859c248": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Em julgamento virtual, ministros acompanharam voto de Dino",
+   "discovered_at": "2026-12-15T20:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21a4d2c665ec000859c248",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d6bb7073-94ca-4f0a-989c-aaf8928bd319.webp",
+   "key": "guid:6b21a4d2c665ec000859c248",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T20:38:17+00:00",
+   "status": "pending",
+   "title": "Maioria do STF mantém para amanhã início da escala 5x2",
+   "updated_at": "2026-12-15T20:50:16+00:00",
+   "url": "https://marioadolfo.com/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2/",
+   "url_hash": "127293467451ee5b129693fe"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T20:40:22+00:00",
+  "last_run_at": "2026-12-15T20:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T20:40:23+00:00"
+  "saved_at": "2026-12-15T20:50:16+00:00"
  },
  "schema": 1
 }
