@@ -47266,14 +47266,56 @@
    "updated_at": "2026-12-15T18:50:26+00:00",
    "url": "https://marioadolfo.com/duas-pessoas-sao-presas-por-trafico-de-drogas-em-embarcacao-no-rio-solimoes/",
    "url_hash": "b55194b3fa7b7611c4b92740"
+  },
+  "guid:6b2192e3c665ec000859c1e0": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Foram escolhidas 40 iniciativas de comunidades e agricultura familiar",
+   "discovered_at": "2026-12-15T19:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2192e3c665ec000859c1e0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4825c65e-0bd1-42b9-b3cd-5df2077cb0b6.jpg",
+   "key": "guid:6b2192e3c665ec000859c1e0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T19:21:40+00:00",
+   "status": "pending",
+   "title": "Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis",
+   "updated_at": "2026-12-15T19:30:19+00:00",
+   "url": "https://marioadolfo.com/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis/",
+   "url_hash": "e3637570abfe96b205aaa9b3"
+  },
+  "guid:6b21937cc665ec000859c1fa": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Antes da instalação dos poços, os moradores precisavam se deslocar até a sede do município para buscar ou comprar água",
+   "discovered_at": "2026-12-15T19:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21937cc665ec000859c1fa",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/39c84181-2d4e-429f-beea-d099b2bf4076.jpeg",
+   "key": "guid:6b21937cc665ec000859c1fa",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T19:24:44+00:00",
+   "status": "pending",
+   "title": "Comunidades ribeirinhas recebem poços para ampliar o acesso à água no Amazonas",
+   "updated_at": "2026-12-15T19:30:19+00:00",
+   "url": "https://marioadolfo.com/comunidades-ribeirinhas-recebem-pocos-para-ampliar-o-acesso-a-agua-no-amazonas/",
+   "url_hash": "d5fe619a13f44375fa88ae58"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T19:20:16+00:00",
+  "last_run_at": "2026-12-15T19:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T19:20:18+00:00"
+  "saved_at": "2026-12-15T19:30:19+00:00"
  },
  "schema": 1
 }
