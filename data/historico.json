@@ -46930,14 +46930,35 @@
    "updated_at": "2026-12-15T14:20:17+00:00",
    "url": "https://marioadolfo.com/corpo-e-encontrado-boiando-no-rio-na-zona-oeste-de-manaus/",
    "url_hash": "018df4a26ffddab13f5bdba0"
+  },
+  "guid:6b214fbec665ec000859bfe2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Se aprovadas as 58 propostas da última reunião, o conselho superará a marca de 320 projetos registrada em 2025.",
+   "discovered_at": "2026-12-15T14:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b214fbec665ec000859bfe2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e680b92f-582e-4665-86ff-84ff44c2b865.jpeg",
+   "key": "guid:6b214fbec665ec000859bfe2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T14:34:48+00:00",
+   "status": "pending",
+   "title": "Codam deve encerrar ano com maior número de projetos aprovados da história",
+   "updated_at": "2026-12-15T14:40:17+00:00",
+   "url": "https://marioadolfo.com/codam-deve-encerrar-ano-com-maior-numero-de-projetos-aprovados-da-historia/",
+   "url_hash": "8907dd176f61e976668cb2ad"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T14:30:28+00:00",
+  "last_run_at": "2026-12-15T14:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T14:30:29+00:00"
+  "saved_at": "2026-12-15T14:40:18+00:00"
  },
  "schema": 1
 }
