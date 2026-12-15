@@ -46741,14 +46741,56 @@
    "updated_at": "2026-12-14T21:10:18+00:00",
    "url": "https://marioadolfo.com/pesquisa-aponta-reducao-de-9-3-no-valor-medio-da-ceia-de-natal-em-manaus/",
    "url_hash": "b0541ea84ec721ee78a4e12e"
+  },
+  "guid:6b20ae04c665ec000859bee0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Agenda em Brasília incluiu reuniões para avaliar ações de 2026 e alinhar novos projetos para Manaus",
+   "discovered_at": "2026-12-15T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b20ae04c665ec000859bee0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2c6908bf-6be6-4bdb-9006-26fde597d6dc.jpeg",
+   "key": "guid:6b20ae04c665ec000859bee0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T11:30:00+00:00",
+   "status": "pending",
+   "title": "Prefeito de Manaus discute projetos para 2027 em Brasília",
+   "updated_at": "2026-12-15T11:50:16+00:00",
+   "url": "https://marioadolfo.com/prefeito-de-manaus-discute-projetos-para-2027-em-brasilia/",
+   "url_hash": "e07cb53d83bcbe3ac12ac32c"
+  },
+  "guid:6b20b05bc665ec000859bef8": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Atentado resultou na morte de oito crianças e adolescentes em 1993",
+   "discovered_at": "2026-12-15T11:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b20b05bc665ec000859bef8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9c5325e7-3587-4658-9912-dd6fb0277945.webp",
+   "key": "guid:6b20b05bc665ec000859bef8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T11:40:00+00:00",
+   "status": "pending",
+   "title": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+   "updated_at": "2026-12-15T11:50:16+00:00",
+   "url": "https://marioadolfo.com/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao/",
+   "url_hash": "ef90080dd6af7b6f52ca9417"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T11:30:22+00:00",
+  "last_run_at": "2026-12-15T11:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T11:30:23+00:00"
+  "saved_at": "2026-12-15T11:50:17+00:00"
  },
  "schema": 1
 }
