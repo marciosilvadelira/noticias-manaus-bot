@@ -47161,14 +47161,56 @@
    "updated_at": "2026-12-15T18:00:25+00:00",
    "url": "https://marioadolfo.com/pedido-de-vista-adia-julgamento-das-contas-de-wilson-lima-de-2025/",
    "url_hash": "3323183d876caf3afc761d4d"
+  },
+  "guid:6b2183b6c665ec000859c15d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Enredo Vivo será apresentado no dia 16 de dezembro e pretende reunir fotografias, vídeos, documentos e relatos de integrantes das escolas de samba",
+   "discovered_at": "2026-12-15T18:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2183b6c665ec000859c15d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e0567fea-4d84-4118-bc8f-43b2ad682f1c.jpeg",
+   "key": "guid:6b2183b6c665ec000859c15d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T18:20:13+00:00",
+   "status": "pending",
+   "title": "Projeto da Ufam cria acervo digital para preservar a memória do samba de Manaus",
+   "updated_at": "2026-12-15T18:30:23+00:00",
+   "url": "https://marioadolfo.com/projeto-da-ufam-cria-acervo-digital-para-preservar-a-memoria-do-samba-de-manaus/",
+   "url_hash": "19258c1789d855e65e396a3e"
+  },
+  "guid:6b218597c665ec000859c173": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Coleta na sede do Hemoam funcionará nos dias 24 e 31 de dezembro, das 7h às 12h",
+   "discovered_at": "2026-12-15T18:30:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b218597c665ec000859c173",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c89c622c-34cd-42ff-aec8-ffa0cd06ae2d.jpeg",
+   "key": "guid:6b218597c665ec000859c173",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T18:25:34+00:00",
+   "status": "pending",
+   "title": "Hemoam abrirá nas vésperas de Natal e Ano Novo para reforçar estoque de sangue",
+   "updated_at": "2026-12-15T18:30:23+00:00",
+   "url": "https://marioadolfo.com/hemoam-abrira-nas-vesperas-de-natal-e-ano-novo-para-reforcar-estoque-de-sangue/",
+   "url_hash": "ea41a9331f8d9421c59627b9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T18:20:16+00:00",
+  "last_run_at": "2026-12-15T18:30:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T18:20:18+00:00"
+  "saved_at": "2026-12-15T18:30:24+00:00"
  },
  "schema": 1
 }
