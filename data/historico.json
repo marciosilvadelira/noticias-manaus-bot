@@ -47182,14 +47182,35 @@
    "updated_at": "2026-12-15T17:30:19+00:00",
    "url": "https://marioadolfo.com/cacique-raoni-foi-homenageado-no-festival-de-parintins-em-2023/",
    "url_hash": "0936af10e28c5b9f099d2960"
+  },
+  "guid:6b2177e7c665ec000859c113": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Em dois dias, fiscalização remota do Ipaam embargou áreas equivalentes a 203 campos de futebol em Lábrea e Manicoré",
+   "discovered_at": "2026-12-15T17:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2177e7c665ec000859c113",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a4d645e2-51a6-486c-b9a2-e85f08eab61c.jpeg",
+   "key": "guid:6b2177e7c665ec000859c113",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T17:27:05+00:00",
+   "status": "pending",
+   "title": "Dois homens são multados em R$ 723 mil por desmatamento flagrado por satélite no AM",
+   "updated_at": "2026-12-15T17:40:18+00:00",
+   "url": "https://marioadolfo.com/dois-homens-sao-multados-em-r-723-mil-por-desmatamento-flagrado-por-satelite-no-am/",
+   "url_hash": "d38d8fda5d7084b4e0a1daab"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T17:30:19+00:00",
+  "last_run_at": "2026-12-15T17:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T17:30:20+00:00"
+  "saved_at": "2026-12-15T17:40:18+00:00"
  },
  "schema": 1
 }
