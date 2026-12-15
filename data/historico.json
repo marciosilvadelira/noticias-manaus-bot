@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad1378952c09500099dcda8": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Iniciativa transforma resíduos orgânicos em biogás e biofertilizante e prevê chegar a 17 escolas públicas e cerca de 5 mil estudantes até o fim do ano",
-   "discovered_at": "2026-10-15T20:40:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad1378952c09500099dcda8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/37450f91-e498-4406-8eee-da5476f1dc96.jpeg",
-   "key": "guid:6ad1378952c09500099dcda8",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-15T20:31:09+00:00",
-   "status": "skipped",
-   "title": "Eneva amplia projeto de biodigestores com novas entregas em escolas de Itapiranga e Silves",
-   "updated_at": "2026-10-16T20:40:16+00:00",
-   "url": "https://marioadolfo.com/eneva-amplia-projeto-de-biodigestores-com-novas-entregas-em-escolas-de-itapiranga-e-silves/",
-   "url_hash": "5b8457a7d89b954ed874e821"
-  },
   "guid:6ad1551752c09500099dcdc1": {
    "attempts": [],
    "category": "Brasil",
@@ -47308,14 +47287,35 @@
    "updated_at": "2026-12-15T19:50:16+00:00",
    "url": "https://marioadolfo.com/deputados-autorizam-omar-aziz-a-fazer-reforma-administrativa-nos-primeiros-180-dias-de-governo/",
    "url_hash": "6ce223eefeb2f33df73a0e6a"
+  },
+  "guid:6b21a415c665ec000859c230": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Fraudes digitais, páginas falsas e atrasos nas entregas crescem em dezembro; veja como identificar armadilhas",
+   "discovered_at": "2026-12-15T20:40:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21a415c665ec000859c230",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7ab31e4f-e312-4e10-8953-a268330c7488.jpeg",
+   "key": "guid:6b21a415c665ec000859c230",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T20:35:14+00:00",
+   "status": "pending",
+   "title": "Procon-AM orienta como evitar golpes nas compras de Natal",
+   "updated_at": "2026-12-15T20:40:22+00:00",
+   "url": "https://marioadolfo.com/procon-am-orienta-como-evitar-golpes-nas-compras-de-natal/",
+   "url_hash": "58570cab8a03a0d7d61438c5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T20:30:21+00:00",
+  "last_run_at": "2026-12-15T20:40:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T20:30:22+00:00"
+  "saved_at": "2026-12-15T20:40:23+00:00"
  },
  "schema": 1
 }
