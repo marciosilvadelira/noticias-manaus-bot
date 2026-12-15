@@ -47035,14 +47035,35 @@
    "updated_at": "2026-12-15T15:20:20+00:00",
    "url": "https://marioadolfo.com/videos-tumulto-marca-inauguracao-de-loja-com-produtos-a-r-25-em-manaus/",
    "url_hash": "1e0eec0c62ab50ad6a1ecfaa"
+  },
+  "guid:6b215f22c665ec000859c06a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Crescimento nominal do Produto Interno Bruto do estado foi de 6% em relação ao mesmo período do ano passado",
+   "discovered_at": "2026-12-15T15:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b215f22c665ec000859c06a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51a769ff-a410-4ce6-bc66-ff97afc43f6b.jpeg",
+   "key": "guid:6b215f22c665ec000859c06a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T15:41:10+00:00",
+   "status": "pending",
+   "title": "PIB do Amazonas cresce 1,4% no 3º trimestre de 2026",
+   "updated_at": "2026-12-15T15:50:17+00:00",
+   "url": "https://marioadolfo.com/pib-do-amazonas-cresce-1-4-no-3o-trimestre-de-2026/",
+   "url_hash": "8cbba32a63a37428e930c07c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T15:40:23+00:00",
+  "last_run_at": "2026-12-15T15:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T15:40:23+00:00"
+  "saved_at": "2026-12-15T15:50:17+00:00"
  },
  "schema": 1
 }
