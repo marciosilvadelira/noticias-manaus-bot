@@ -47015,6 +47015,27 @@
    "url": "https://marioadolfo.com/homem-e-preso-apos-descumprir-medida-protetiva-e-agredir-ex-companheira-no-am/",
    "url_hash": "e58ed4932e71f2ee097b682c"
   },
+  "guid:6b216713c665ec000859c0ab": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Espetáculo une afeto e reflexão em apresentação gratuita na quinta-feira (17/12), às 19h",
+   "discovered_at": "2026-12-15T18:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b216713c665ec000859c0ab",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6d6bbca0-49d8-49aa-a56a-c52b94b63db6.jpeg",
+   "key": "guid:6b216713c665ec000859c0ab",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T18:33:19+00:00",
+   "status": "pending",
+   "title": "Teatro da Instalação recebe espetáculo gratuito 'Um Presente Para o Noel'",
+   "updated_at": "2026-12-15T18:40:16+00:00",
+   "url": "https://marioadolfo.com/teatro-da-instalacao-recebe-espetaculo-gratuito-um-presente-para-o-noel/",
+   "url_hash": "2254f982f35532827df4dc83"
+  },
   "guid:6b217471c665ec000859c0b2": {
    "attempts": [],
    "category": "Amazonas",
@@ -47203,14 +47224,35 @@
    "updated_at": "2026-12-15T18:30:23+00:00",
    "url": "https://marioadolfo.com/hemoam-abrira-nas-vesperas-de-natal-e-ano-novo-para-reforcar-estoque-de-sangue/",
    "url_hash": "ea41a9331f8d9421c59627b9"
+  },
+  "guid:6b2186b4c665ec000859c18c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A decisão foi proferida de forma unânime na manhã desta terça-feira (15), durante a 39ª Sessão Ordinária do Tribunal Pleno",
+   "discovered_at": "2026-12-15T18:40:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2186b4c665ec000859c18c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d1e55a0-7923-4a07-9723-c3d1c9411742.jpeg",
+   "key": "guid:6b2186b4c665ec000859c18c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T18:32:12+00:00",
+   "status": "pending",
+   "title": "TCE-AM reprova contas e aplica multa de R$ 48,3 mil à presidente da Câmara de Maués",
+   "updated_at": "2026-12-15T18:40:16+00:00",
+   "url": "https://marioadolfo.com/tce-am-reprova-contas-e-aplica-multa-de-r-48-3-mil-a-presidente-da-camara-de-maues/",
+   "url_hash": "5b32c83106f8e82bcbcaf9d9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T18:30:23+00:00",
+  "last_run_at": "2026-12-15T18:40:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T18:30:24+00:00"
+  "saved_at": "2026-12-15T18:40:16+00:00"
  },
  "schema": 1
 }
