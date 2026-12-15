@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6acfeb1452c09500099dca6d": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:00:26+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509206164563608",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Contribuintes que optaram pelo pagamento parcelado devem ficar atentos à data para evitar atrasos e possíveis encargos",
-   "discovered_at": "2026-10-15T11:10:15+00:00",
-   "fb_post_id": "107393769293726_1509206164563608",
-   "formats": [
-    "link"
-   ],
-   "guid": "6acfeb1452c09500099dca6d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b5580f9-042c-42c0-930e-46caf05aa707.jpg",
-   "key": "guid:6acfeb1452c09500099dca6d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509206164563608"
-   },
-   "source_published_at": "2026-10-15T11:00:25+00:00",
-   "status": "published",
-   "title": "Oitava parcela do IPTU 2026 vence nesta quinta-feira (15)",
-   "updated_at": "2026-10-16T04:00:26+00:00",
-   "url": "https://marioadolfo.com/oitava-parcela-do-iptu-2026-vence-nesta-quinta-feira-15/",
-   "url_hash": "8cc83877b1df823e52079833"
-  },
-  "guid:6ad029f952c09500099dcaff": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:00:51+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509206367896921",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Equipes já abriram 120 procedimentos para apurar condutas criminosas",
-   "discovered_at": "2026-10-15T11:40:17+00:00",
-   "fb_post_id": "107393769293726_1509206367896921",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad029f952c09500099dcaff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/001a6843-53d2-4e70-a426-df98a13fc322.jpg",
-   "key": "guid:6ad029f952c09500099dcaff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509206367896921"
-   },
-   "source_published_at": "2026-10-15T11:30:39+00:00",
-   "status": "published",
-   "title": "Governo investiga se há organização por trás dos incêndios no Amazonas",
-   "updated_at": "2026-10-16T04:00:51+00:00",
-   "url": "https://marioadolfo.com/governo-investiga-se-ha-organizacao-por-tras-dos-incendios-no-amazonas/",
-   "url_hash": "78a185b7f0fbf8492de95717"
-  },
-  "guid:6ad034f752c09500099dcb1c": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:01:16+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509206671230224",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Os inscritos já podem realizar a consulta individual, acessando o Portal do Candidato",
-   "discovered_at": "2026-10-15T11:50:20+00:00",
-   "fb_post_id": "107393769293726_1509206671230224",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad034f752c09500099dcb1c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a12e759f-f93c-49ad-b0ee-82241a7268d0.jpg",
-   "key": "guid:6ad034f752c09500099dcb1c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509206671230224"
-   },
-   "source_published_at": "2026-10-15T11:40:21+00:00",
-   "status": "published",
-   "title": "Prefeitura de Manaus divulga resultado do Programa Bolsa Universidade 2027",
-   "updated_at": "2026-10-16T04:01:16+00:00",
-   "url": "https://marioadolfo.com/prefeitura-de-manaus-divulga-resultado-do-programa-bolsa-universidade-2027/",
-   "url_hash": "2d1e06525916496138d493e3"
-  },
-  "guid:6ad0358752c09500099dcb33": {
-   "attempts": [
-    {
-     "at": "2026-10-16T04:01:42+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1509206901230201",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Com a mudança na legislação, o trabalhador agora terá dois dias de folga na semana, para cada cinco trabalhados, sem redução de salário.",
-   "discovered_at": "2026-10-15T11:53:33+00:00",
-   "fb_post_id": "107393769293726_1509206901230201",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad0358752c09500099dcb33",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/16bddb16-2e61-483b-be26-8efb24318451.jpg",
-   "key": "guid:6ad0358752c09500099dcb33",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1509206901230201"
-   },
-   "source_published_at": "2026-10-15T11:50:49+00:00",
-   "status": "published",
-   "title": "Fim da 6x1: saiba quando entra em vigor nova jornada de trabalho",
-   "updated_at": "2026-10-16T04:01:42+00:00",
-   "url": "https://marioadolfo.com/fim-da-6x1-saiba-quando-entra-em-vigor-nova-jornada-de-trabalho/",
-   "url_hash": "140b0e517d70fbdf6a9f6e03"
-  },
   "guid:6ad0d33b52c09500099dcb4f": {
    "attempts": [
     {
@@ -46680,11 +46556,19 @@
    "url_hash": "bcc57cf1757d7f5b2a764a57"
   },
   "guid:6b1ff95dc665ec000859bc95": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574298761387681",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Medida foi publicada após recomendação do MPF, que apontou demora na oferta da ecoendoscopia, já incorporada ao sistema desde 2024",
    "discovered_at": "2026-12-14T14:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574298761387681",
    "formats": [
     "link"
    ],
@@ -46692,20 +46576,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4c05c80d-3f8f-4b11-a039-fbe5cd8e7b18.jpeg",
    "key": "guid:6b1ff95dc665ec000859bc95",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574298761387681"
+   },
    "source_published_at": "2026-12-14T14:14:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Após recomendação do MPF, Ministério da Saúde inclui ecoendoscopia na tabela do SUS",
-   "updated_at": "2026-12-14T14:20:18+00:00",
+   "updated_at": "2026-12-15T04:00:29+00:00",
    "url": "https://marioadolfo.com/apos-recomendacao-do-mpf-ministerio-da-saude-inclui-ecoendoscopia-na-tabela-do-sus/",
    "url_hash": "5a778eca4d41c78a29dc06e6"
   },
   "guid:6b1ffa13c665ec000859bca9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:00:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574299078054316",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Roupas, sapatos e itens de higiene podem ser doados nos PACs da capital até quinta-feira (17/12). Peças serão entregues à população de rua, na ação natalina Baile do Encanto",
    "discovered_at": "2026-12-14T14:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574299078054316",
    "formats": [
     "link"
    ],
@@ -46713,20 +46607,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3595757-d34f-43ae-809b-a17421f12a0a.jpeg",
    "key": "guid:6b1ffa13c665ec000859bca9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574299078054316"
+   },
    "source_published_at": "2026-12-14T14:25:45+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Campanha de arrecadação da Sejusc encerra na próxima quinta-feira",
-   "updated_at": "2026-12-14T14:40:17+00:00",
+   "updated_at": "2026-12-15T04:00:53+00:00",
    "url": "https://marioadolfo.com/campanha-de-arrecadacao-da-sejusc-encerra-na-proxima-quinta-feira/",
    "url_hash": "84febc41f17647f1c6c54ba9"
   },
   "guid:6b1ffcd1c665ec000859bcc1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:01:16+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574299444720946",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Mãe localizou a criança após ativar o rastreamento do celular por desconfiar de mudanças de comportamento da menina",
    "discovered_at": "2026-12-14T14:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574299444720946",
    "formats": [
     "link"
    ],
@@ -46734,20 +46638,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/74e29417-15a9-46dc-820e-741bb37cc5af.jpg",
    "key": "guid:6b1ffcd1c665ec000859bcc1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574299444720946"
+   },
    "source_published_at": "2026-12-14T14:30:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Pai é preso em flagrante após ser encontrado com a filha de 11 anos em motel de Manaus",
-   "updated_at": "2026-12-14T14:40:17+00:00",
+   "updated_at": "2026-12-15T04:01:16+00:00",
    "url": "https://marioadolfo.com/pai-e-preso-em-flagrante-apos-ser-encontrado-com-a-filha-de-11-anos-em-motel-de-manaus/",
    "url_hash": "4b72013314dfa525f76e9d1e"
   },
   "guid:6b1ffdb7c665ec000859bcd7": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:01:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574299754720915",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Vereador ficará no comando da capital por quatro dias, período em que Renato Junior cumprirá agenda institucional na capital federal",
    "discovered_at": "2026-12-14T14:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574299754720915",
    "formats": [
     "link"
    ],
@@ -46755,20 +46669,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30c9f540-1eea-4a2a-8ac8-c8bccef64230.jpeg",
    "key": "guid:6b1ffdb7c665ec000859bcd7",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574299754720915"
+   },
    "source_published_at": "2026-12-14T14:32:33+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "David Reis assume como prefeito em exercício de Manaus até quinta-feira",
-   "updated_at": "2026-12-14T14:40:17+00:00",
+   "updated_at": "2026-12-15T04:01:41+00:00",
    "url": "https://marioadolfo.com/david-reis-assume-como-prefeito-em-exercicio-de-manaus-ate-quinta-feira/",
    "url_hash": "c2ff13e46447c11f2c49553c"
   },
   "guid:6b200069c665ec000859bceb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-15T04:02:05+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1574300031387554",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Caso ocorreu no bairro Lago Azul, zona norte, e foi denunciado por uma testemunha. Animal foi encaminhado ao Hospital Público Veterinário",
    "discovered_at": "2026-12-14T14:50:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1574300031387554",
    "formats": [
     "link"
    ],
@@ -46776,11 +46700,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0972362f-c2c1-4720-91f3-d77768a8b642.jpg",
    "key": "guid:6b200069c665ec000859bceb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1574300031387554"
+   },
    "source_published_at": "2026-12-14T14:44:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso suspeito de praticar zoofilia contra cachorro em Manaus",
-   "updated_at": "2026-12-14T14:50:15+00:00",
+   "updated_at": "2026-12-15T04:02:05+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-praticar-zoofilia-contra-cachorro-em-manaus/",
    "url_hash": "0bd3646d301ada678c9b2b56"
   },
@@ -47166,9 +47092,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T03:50:14+00:00",
+  "last_run_at": "2026-12-15T04:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T03:50:16+00:00"
+  "saved_at": "2026-12-15T04:02:05+00:00"
  },
  "schema": 1
 }
