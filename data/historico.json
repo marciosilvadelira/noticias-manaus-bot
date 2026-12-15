@@ -47077,14 +47077,35 @@
    "updated_at": "2026-12-15T16:00:37+00:00",
    "url": "https://marioadolfo.com/defensoria-itinerante-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta-feira/",
    "url_hash": "5c472ebf15be8b2133e7e217"
+  },
+  "guid:6b2164eec665ec000859c096": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito invadiu a casa da vítima durante a madrugada, em Atalaia do Norte, e a atingiu com um soco.",
+   "discovered_at": "2026-12-15T16:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2164eec665ec000859c096",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/68b3df48-5f65-46f3-802c-d13e372fbd51.jpeg",
+   "key": "guid:6b2164eec665ec000859c096",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T16:08:22+00:00",
+   "status": "pending",
+   "title": "Homem é preso após descumprir medida protetiva e agredir ex-companheira no AM",
+   "updated_at": "2026-12-15T16:20:18+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-apos-descumprir-medida-protetiva-e-agredir-ex-companheira-no-am/",
+   "url_hash": "e58ed4932e71f2ee097b682c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T16:10:15+00:00",
+  "last_run_at": "2026-12-15T16:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T16:10:16+00:00"
+  "saved_at": "2026-12-15T16:20:19+00:00"
  },
  "schema": 1
 }
