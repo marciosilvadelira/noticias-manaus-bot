@@ -46994,6 +46994,27 @@
    "url": "https://marioadolfo.com/pib-do-brasil-deve-crescer-0-5-em-2027-projeta-cni/",
    "url_hash": "63ac1ec9d686d82251b99409"
   },
+  "guid:6b2158e3c665ec000859c02c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Veja como vai funcionar a escala 5x2 e fique informado sobre a mudança",
+   "discovered_at": "2026-12-15T15:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2158e3c665ec000859c02c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ac9a2a84-452f-4179-a0d7-fe772c4f7120.jpeg",
+   "key": "guid:6b2158e3c665ec000859c02c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T15:20:13+00:00",
+   "status": "pending",
+   "title": "Semana de 42 horas e dois dias de folga começa a valer nesta quarta-feira",
+   "updated_at": "2026-12-15T15:30:21+00:00",
+   "url": "https://marioadolfo.com/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira/",
+   "url_hash": "199e8da712e085828cf8374d"
+  },
   "guid:6b2158e8c665ec000859c031": {
    "attempts": [],
    "category": "Amazonas",
@@ -47019,9 +47040,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T15:20:19+00:00",
+  "last_run_at": "2026-12-15T15:30:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T15:20:20+00:00"
+  "saved_at": "2026-12-15T15:30:22+00:00"
  },
  "schema": 1
 }
