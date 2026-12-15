@@ -46888,14 +46888,35 @@
    "updated_at": "2026-12-15T13:50:16+00:00",
    "url": "https://marioadolfo.com/video-incendio-atinge-predio-do-instituto-de-criminalistica-em-manaus/",
    "url_hash": "d1c70c8dedcfdacd38cba634"
+  },
+  "guid:6b2144fec665ec000859bfb6": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Pesquisa aponta que mandantes ficaram impunes em 69% dos casos",
+   "discovered_at": "2026-12-15T14:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2144fec665ec000859bfb6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/58622af9-07e3-462a-8c94-1c36223369fb.jpg",
+   "key": "guid:6b2144fec665ec000859bfb6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T13:55:40+00:00",
+   "status": "pending",
+   "title": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
+   "updated_at": "2026-12-15T14:00:26+00:00",
+   "url": "https://marioadolfo.com/amazonia-legal-concentrou-84-5-de-massacres-rurais-entre-1985-e-2022/",
+   "url_hash": "991b5d8ebf5628d1f738e654"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T13:50:16+00:00",
+  "last_run_at": "2026-12-15T14:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T13:50:17+00:00"
+  "saved_at": "2026-12-15T14:00:27+00:00"
  },
  "schema": 1
 }
