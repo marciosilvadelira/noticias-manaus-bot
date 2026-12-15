@@ -46951,14 +46951,35 @@
    "updated_at": "2026-12-15T14:40:17+00:00",
    "url": "https://marioadolfo.com/codam-deve-encerrar-ano-com-maior-numero-de-projetos-aprovados-da-historia/",
    "url_hash": "8907dd176f61e976668cb2ad"
+  },
+  "guid:6b215202c665ec000859bffb": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Inscritos privados de liberdade também fazem provas do Enem PPL",
+   "discovered_at": "2026-12-15T15:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b215202c665ec000859bffb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4240ffc8-b1f9-4e0f-a1b5-e285a3fbe3f4.jpg",
+   "key": "guid:6b215202c665ec000859bffb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T14:52:36+00:00",
+   "status": "pending",
+   "title": "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares",
+   "updated_at": "2026-12-15T15:00:27+00:00",
+   "url": "https://marioadolfo.com/inep-reaplica-enem-a-partir-de-hoje-para-quem-perdeu-provas-regulares/",
+   "url_hash": "d2983ea84722bc1b90ee093c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T14:50:17+00:00",
+  "last_run_at": "2026-12-15T15:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T14:50:18+00:00"
+  "saved_at": "2026-12-15T15:00:28+00:00"
  },
  "schema": 1
 }
