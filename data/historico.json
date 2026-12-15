@@ -46972,14 +46972,56 @@
    "updated_at": "2026-12-15T15:00:27+00:00",
    "url": "https://marioadolfo.com/inep-reaplica-enem-a-partir-de-hoje-para-quem-perdeu-provas-regulares/",
    "url_hash": "d2983ea84722bc1b90ee093c"
+  },
+  "guid:6b215775c665ec000859c012": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Indústria ficará estagnada, e agropecuária deve recuar 1,3%",
+   "discovered_at": "2026-12-15T15:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b215775c665ec000859c012",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e2dbd68a-3fe2-4523-9b58-1e365e82dd15.webp",
+   "key": "guid:6b215775c665ec000859c012",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T15:11:09+00:00",
+   "status": "pending",
+   "title": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
+   "updated_at": "2026-12-15T15:20:20+00:00",
+   "url": "https://marioadolfo.com/pib-do-brasil-deve-crescer-0-5-em-2027-projeta-cni/",
+   "url_hash": "63ac1ec9d686d82251b99409"
+  },
+  "guid:6b2158e8c665ec000859c031": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Confusão ocorreu após horas de espera na Grande Circular; Polícia Militar foi acionada e estabelecimento cancelou a abertura",
+   "discovered_at": "2026-12-15T15:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2158e8c665ec000859c031",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b745aee-1697-4396-b3f5-bd013e47d1ac.jpg",
+   "key": "guid:6b2158e8c665ec000859c031",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T15:15:23+00:00",
+   "status": "pending",
+   "title": "Vídeos: tumulto marca inauguração de loja com produtos a R$ 25 em Manaus",
+   "updated_at": "2026-12-15T15:20:20+00:00",
+   "url": "https://marioadolfo.com/videos-tumulto-marca-inauguracao-de-loja-com-produtos-a-r-25-em-manaus/",
+   "url_hash": "1e0eec0c62ab50ad6a1ecfaa"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T15:10:18+00:00",
+  "last_run_at": "2026-12-15T15:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T15:10:20+00:00"
+  "saved_at": "2026-12-15T15:20:20+00:00"
  },
  "schema": 1
 }
