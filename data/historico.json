@@ -47245,14 +47245,35 @@
    "updated_at": "2026-12-15T18:40:16+00:00",
    "url": "https://marioadolfo.com/tce-am-reprova-contas-e-aplica-multa-de-r-48-3-mil-a-presidente-da-camara-de-maues/",
    "url_hash": "5b32c83106f8e82bcbcaf9d9"
+  },
+  "guid:6b218829c665ec000859c1b1": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "As ações resultaram em um prejuízo de mais de 682 mil reais ao crime organizado",
+   "discovered_at": "2026-12-15T18:50:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b218829c665ec000859c1b1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/376a1837-7012-4d53-b24a-3528baa343c8.png",
+   "key": "guid:6b218829c665ec000859c1b1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T18:37:13+00:00",
+   "status": "pending",
+   "title": "Duas pessoas são presas por tráfico de drogas em embarcação no Rio Solimões",
+   "updated_at": "2026-12-15T18:50:26+00:00",
+   "url": "https://marioadolfo.com/duas-pessoas-sao-presas-por-trafico-de-drogas-em-embarcacao-no-rio-solimoes/",
+   "url_hash": "b55194b3fa7b7611c4b92740"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T18:40:15+00:00",
+  "last_run_at": "2026-12-15T18:50:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T18:40:16+00:00"
+  "saved_at": "2026-12-15T18:50:26+00:00"
  },
  "schema": 1
 }
