@@ -46804,14 +46804,56 @@
    "updated_at": "2026-12-15T12:00:27+00:00",
    "url": "https://marioadolfo.com/enade-2025-cursos-de-administracao-e-direito-da-uea-conquistam-nota-maxima/",
    "url_hash": "1ce30b9aba5676d2b337c3a1"
+  },
+  "guid:6b21375ec665ec000859bf28": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "Tombou o maior líder indígena do mundo. Aquele que “nunca teve medo de morrer”",
+   "discovered_at": "2026-12-15T13:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b21375ec665ec000859bf28",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6feb079-bf87-45c5-a44a-43f574532362.jpeg",
+   "key": "guid:6b21375ec665ec000859bf28",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T12:58:42+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: SILÊNCIO NA FLORESTA",
+   "updated_at": "2026-12-15T13:10:16+00:00",
+   "url": "https://marioadolfo.com/dito-feito-silencio-na-floresta/",
+   "url_hash": "2eed64c2017f0c8236833e32"
+  },
+  "guid:6b213ab2c665ec000859bf6b": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "O Boi Negro da Amazônia levou ao Festival Psica um espetáculo de identidade, ancestralidade e resistência, denunciando as queimadas criminosas e reafirmando a luta pela preservação",
+   "discovered_at": "2026-12-15T13:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b213ab2c665ec000859bf6b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3373dad1-0b36-446f-bdae-7fed331d64cb.jpeg",
+   "key": "guid:6b213ab2c665ec000859bf6b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T13:06:44+00:00",
+   "status": "pending",
+   "title": "No palco do Psica, em Belém, Caprichoso ergue a voz contra as queimadas criminosas na Amazônia",
+   "updated_at": "2026-12-15T13:10:16+00:00",
+   "url": "https://marioadolfo.com/no-palco-do-psica-em-belem-caprichoso-ergue-a-voz-contra-as-queimadas-criminosas-na-amazonia/",
+   "url_hash": "7d8b51486be70956fe4ed128"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T13:00:24+00:00",
+  "last_run_at": "2026-12-15T13:10:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T13:00:25+00:00"
+  "saved_at": "2026-12-15T13:10:17+00:00"
  },
  "schema": 1
 }
