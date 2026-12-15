@@ -46909,14 +46909,35 @@
    "updated_at": "2026-12-15T14:00:26+00:00",
    "url": "https://marioadolfo.com/amazonia-legal-concentrou-84-5-de-massacres-rurais-entre-1985-e-2022/",
    "url_hash": "991b5d8ebf5628d1f738e654"
+  },
+  "guid:6b214b85c665ec000859bfce": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Cadáver foi avistado por funcionária de estaleiro na manhã desta terça-feira (15), no bairro Santo Antônio.",
+   "discovered_at": "2026-12-15T14:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b214b85c665ec000859bfce",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/657d945e-a4f0-4224-824d-bf966b5fed3b.webp",
+   "key": "guid:6b214b85c665ec000859bfce",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T14:16:35+00:00",
+   "status": "pending",
+   "title": "Corpo é encontrado boiando no rio na zona Oeste de Manaus",
+   "updated_at": "2026-12-15T14:20:17+00:00",
+   "url": "https://marioadolfo.com/corpo-e-encontrado-boiando-no-rio-na-zona-oeste-de-manaus/",
+   "url_hash": "018df4a26ffddab13f5bdba0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T14:10:16+00:00",
+  "last_run_at": "2026-12-15T14:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T14:10:16+00:00"
+  "saved_at": "2026-12-15T14:20:17+00:00"
  },
  "schema": 1
 }
