@@ -46783,14 +46783,35 @@
    "updated_at": "2026-12-15T11:50:16+00:00",
    "url": "https://marioadolfo.com/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao/",
    "url_hash": "ef90080dd6af7b6f52ca9417"
+  },
+  "guid:6b20b4d3c665ec000859bf0f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ciências Contábeis alcança conceito 4, enquanto Ciências Econômicas obtém nota 3 na avaliação nacional",
+   "discovered_at": "2026-12-15T12:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b20b4d3c665ec000859bf0f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22d64fef-97cd-460d-bc6e-026bc94071c2.jpg",
+   "key": "guid:6b20b4d3c665ec000859bf0f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-15T11:50:00+00:00",
+   "status": "pending",
+   "title": "Enade 2025: cursos de Administração e Direito da UEA conquistam nota máxima",
+   "updated_at": "2026-12-15T12:00:27+00:00",
+   "url": "https://marioadolfo.com/enade-2025-cursos-de-administracao-e-direito-da-uea-conquistam-nota-maxima/",
+   "url_hash": "1ce30b9aba5676d2b337c3a1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-15T11:50:16+00:00",
+  "last_run_at": "2026-12-15T12:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-15T11:50:17+00:00"
+  "saved_at": "2026-12-15T12:00:27+00:00"
  },
  "schema": 1
 }
