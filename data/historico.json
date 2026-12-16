@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad23b5852c09500099dcefa": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:12:10+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510206851130206",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Serviço gratuito atende cães e gatos em clínicas parceiras e unidades do CCZ, com horários variados.",
-   "discovered_at": "2026-10-16T15:00:22+00:00",
-   "fb_post_id": "107393769293726_1510206851130206",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad23b5852c09500099dcefa",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dc45272d-0cee-40fe-9d35-de89f91f78a3.jpg",
-   "key": "guid:6ad23b5852c09500099dcefa",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510206851130206"
-   },
-   "source_published_at": "2026-10-16T14:59:03+00:00",
-   "status": "published",
-   "title": "Manaus oferece vacina antirrábica em 27 pontos fixos",
-   "updated_at": "2026-10-17T04:12:10+00:00",
-   "url": "https://marioadolfo.com/manaus-oferece-vacina-antirrabica-em-27-pontos-fixos/",
-   "url_hash": "a17233bfb564a7cd789847b4"
-  },
-  "guid:6ad23c8b52c09500099dcf10": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:20:18+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510211994463025",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Após pico de 494 focos há 10 dias, estado contabiliza 188 focos ativos",
-   "discovered_at": "2026-10-16T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1510211994463025",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad23c8b52c09500099dcf10",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7bf5cf00-04a9-4c20-98d8-d0d25c2e18bf.webp",
-   "key": "guid:6ad23c8b52c09500099dcf10",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510211994463025"
-   },
-   "source_published_at": "2026-10-16T15:04:04+00:00",
-   "status": "published",
-   "title": "Focos de incêndio no Amazonas diminuem após ação de força-tarefa",
-   "updated_at": "2026-10-17T04:20:18+00:00",
-   "url": "https://marioadolfo.com/focos-de-incendio-no-amazonas-diminuem-apos-acao-de-forca-tarefa/",
-   "url_hash": "86abf32b42d310a39cd47cb1"
-  },
-  "guid:6ad23dd652c09500099dcf25": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:20:43+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510212204463004",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Vítima foi socorrida e encaminhada ao Hospital e Pronto-Socorro Platão Araújo; estado de saúde não foi informado.",
-   "discovered_at": "2026-10-16T15:20:16+00:00",
-   "fb_post_id": "107393769293726_1510212204463004",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad23dd652c09500099dcf25",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5032f1b3-7a81-4121-b8bb-af71f8a75cd9.jpeg",
-   "key": "guid:6ad23dd652c09500099dcf25",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510212204463004"
-   },
-   "source_published_at": "2026-10-16T15:12:19+00:00",
-   "status": "published",
-   "title": "Homem é ferido a facadas na avenida Autaz Mirim",
-   "updated_at": "2026-10-17T04:20:43+00:00",
-   "url": "https://marioadolfo.com/homem-e-ferido-a-facadas-na-avenida-autaz-mirim/",
-   "url_hash": "0bab57b3a879b0bb919859c7"
-  },
-  "guid:6ad23f2452c09500099dcf40": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:21:08+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510212484462976",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "De acordo com informações preliminares, as vítimas apresentavam ferimentos graves de perfuração, principalmente na região da cabeça",
-   "discovered_at": "2026-10-16T15:30:19+00:00",
-   "fb_post_id": "107393769293726_1510212484462976",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad23f2452c09500099dcf40",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d0f0939d-f3f1-4691-8e4d-26e2df3fb321.webp",
-   "key": "guid:6ad23f2452c09500099dcf40",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510212484462976"
-   },
-   "source_published_at": "2026-10-16T15:25:38+00:00",
-   "status": "published",
-   "title": "Dois homens são encontrados mortos em chácara na AM-010",
-   "updated_at": "2026-10-17T04:21:08+00:00",
-   "url": "https://marioadolfo.com/dois-homens-sao-encontrados-mortos-em-cam-010/",
-   "url_hash": "337799eeabd01b4872e2939b"
-  },
-  "guid:6ad241aa52c09500099dcf56": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:21:34+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510212844462940",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Fumaça de queimadas afeta o Amazonas e governo decreta emergência.",
-   "discovered_at": "2026-10-16T15:30:19+00:00",
-   "fb_post_id": "107393769293726_1510212844462940",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad241aa52c09500099dcf56",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b91e8f7-f4a7-4807-8d2c-0c14664e9f21.webp",
-   "key": "guid:6ad241aa52c09500099dcf56",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510212844462940"
-   },
-   "source_published_at": "2026-10-16T15:25:40+00:00",
-   "status": "published",
-   "title": "Manaus registra pior qualidade do ar entre as capitais brasileiras",
-   "updated_at": "2026-10-17T04:21:34+00:00",
-   "url": "https://marioadolfo.com/manaus-registra-pior-qualidade-do-ar-entre-as-capitais-brasileiras/",
-   "url_hash": "2f9005843fffca8a00da5b70"
-  },
   "guid:6ad2431952c09500099dcf7c": {
    "attempts": [
     {
@@ -46606,11 +46451,19 @@
    "url_hash": "8907dd176f61e976668cb2ad"
   },
   "guid:6b215202c665ec000859bffb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:20:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575397861277771",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Inscritos privados de liberdade também fazem provas do Enem PPL",
    "discovered_at": "2026-12-15T15:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575397861277771",
    "formats": [
     "link"
    ],
@@ -46618,20 +46471,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4240ffc8-b1f9-4e0f-a1b5-e285a3fbe3f4.jpg",
    "key": "guid:6b215202c665ec000859bffb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575397861277771"
+   },
    "source_published_at": "2026-12-15T14:52:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares",
-   "updated_at": "2026-12-15T15:00:27+00:00",
+   "updated_at": "2026-12-16T04:20:21+00:00",
    "url": "https://marioadolfo.com/inep-reaplica-enem-a-partir-de-hoje-para-quem-perdeu-provas-regulares/",
    "url_hash": "d2983ea84722bc1b90ee093c"
   },
   "guid:6b215775c665ec000859c012": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:20:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575398131277744",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Indústria ficará estagnada, e agropecuária deve recuar 1,3%",
    "discovered_at": "2026-12-15T15:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575398131277744",
    "formats": [
     "link"
    ],
@@ -46639,20 +46502,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e2dbd68a-3fe2-4523-9b58-1e365e82dd15.webp",
    "key": "guid:6b215775c665ec000859c012",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575398131277744"
+   },
    "source_published_at": "2026-12-15T15:11:09+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-   "updated_at": "2026-12-15T15:20:20+00:00",
+   "updated_at": "2026-12-16T04:20:44+00:00",
    "url": "https://marioadolfo.com/pib-do-brasil-deve-crescer-0-5-em-2027-projeta-cni/",
    "url_hash": "63ac1ec9d686d82251b99409"
   },
   "guid:6b2158e3c665ec000859c02c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:21:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575398727944351",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Veja como vai funcionar a escala 5x2 e fique informado sobre a mudança",
    "discovered_at": "2026-12-15T15:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575398727944351",
    "formats": [
     "link"
    ],
@@ -46660,20 +46533,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ac9a2a84-452f-4179-a0d7-fe772c4f7120.jpeg",
    "key": "guid:6b2158e3c665ec000859c02c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575398727944351"
+   },
    "source_published_at": "2026-12-15T15:20:13+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Semana de 42 horas e dois dias de folga começa a valer nesta quarta-feira",
-   "updated_at": "2026-12-15T15:30:21+00:00",
+   "updated_at": "2026-12-16T04:21:32+00:00",
    "url": "https://marioadolfo.com/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira/",
    "url_hash": "199e8da712e085828cf8374d"
   },
   "guid:6b2158e8c665ec000859c031": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:21:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575398451277712",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Confusão ocorreu após horas de espera na Grande Circular; Polícia Militar foi acionada e estabelecimento cancelou a abertura",
    "discovered_at": "2026-12-15T15:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575398451277712",
    "formats": [
     "link"
    ],
@@ -46681,20 +46564,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b745aee-1697-4396-b3f5-bd013e47d1ac.jpg",
    "key": "guid:6b2158e8c665ec000859c031",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575398451277712"
+   },
    "source_published_at": "2026-12-15T15:15:23+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeos: tumulto marca inauguração de loja com produtos a R$ 25 em Manaus",
-   "updated_at": "2026-12-15T15:20:20+00:00",
+   "updated_at": "2026-12-16T04:21:08+00:00",
    "url": "https://marioadolfo.com/videos-tumulto-marca-inauguracao-de-loja-com-produtos-a-r-25-em-manaus/",
    "url_hash": "1e0eec0c62ab50ad6a1ecfaa"
   },
   "guid:6b215f22c665ec000859c06a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:21:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575399007944323",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Crescimento nominal do Produto Interno Bruto do estado foi de 6% em relação ao mesmo período do ano passado",
    "discovered_at": "2026-12-15T15:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575399007944323",
    "formats": [
     "link"
    ],
@@ -46702,11 +46595,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51a769ff-a410-4ce6-bc66-ff97afc43f6b.jpeg",
    "key": "guid:6b215f22c665ec000859c06a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575399007944323"
+   },
    "source_published_at": "2026-12-15T15:41:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PIB do Amazonas cresce 1,4% no 3º trimestre de 2026",
-   "updated_at": "2026-12-15T15:50:17+00:00",
+   "updated_at": "2026-12-16T04:21:56+00:00",
    "url": "https://marioadolfo.com/pib-do-amazonas-cresce-1-4-no-3o-trimestre-de-2026/",
    "url_hash": "8cbba32a63a37428e930c07c"
   },
@@ -47176,9 +47071,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T04:10:16+00:00",
+  "last_run_at": "2026-12-16T04:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T04:12:01+00:00"
+  "saved_at": "2026-12-16T04:21:56+00:00"
  },
  "schema": 1
 }
