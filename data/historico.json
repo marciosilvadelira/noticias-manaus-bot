@@ -46930,14 +46930,35 @@
    "updated_at": "2026-12-15T21:30:20+00:00",
    "url": "https://marioadolfo.com/frente-amazonica-divulga-nota-de-pesar-e-reverencia-ao-cacique-raoni/",
    "url_hash": "7deeb59c39594fcddc88fa84"
+  },
+  "guid:6b221223c665ec000859c2a9": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente defendeu respeito ao Brasil e criticou tarifas dos EUA",
+   "discovered_at": "2026-12-16T11:30:29+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b221223c665ec000859c2a9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/caffaf2a-8488-4f18-8147-ba1570bb53f4.webp",
+   "key": "guid:6b221223c665ec000859c2a9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T11:30:00+00:00",
+   "status": "pending",
+   "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
+   "updated_at": "2026-12-16T11:30:29+00:00",
+   "url": "https://marioadolfo.com/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros/",
+   "url_hash": "490945ebc34afd7091722654"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T11:20:16+00:00",
+  "last_run_at": "2026-12-16T11:30:29+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T11:20:17+00:00"
+  "saved_at": "2026-12-16T11:30:30+00:00"
  },
  "schema": 1
 }
