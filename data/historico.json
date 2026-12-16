@@ -46628,12 +46628,12 @@
    "guid": "6b2192e3c665ec000859c1e0",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4825c65e-0bd1-42b9-b3cd-5df2077cb0b6.jpg",
    "key": "guid:6b2192e3c665ec000859c1e0",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T19:21:40+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis",
-   "updated_at": "2026-12-15T19:30:19+00:00",
+   "updated_at": "2026-12-16T19:30:20+00:00",
    "url": "https://marioadolfo.com/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis/",
    "url_hash": "e3637570abfe96b205aaa9b3"
   },
@@ -46649,12 +46649,12 @@
    "guid": "6b21937cc665ec000859c1fa",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/39c84181-2d4e-429f-beea-d099b2bf4076.jpeg",
    "key": "guid:6b21937cc665ec000859c1fa",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T19:24:44+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Comunidades ribeirinhas recebem poços para ampliar o acesso à água no Amazonas",
-   "updated_at": "2026-12-15T19:30:19+00:00",
+   "updated_at": "2026-12-16T19:30:20+00:00",
    "url": "https://marioadolfo.com/comunidades-ribeirinhas-recebem-pocos-para-ampliar-o-acesso-a-agua-no-amazonas/",
    "url_hash": "d5fe619a13f44375fa88ae58"
   },
@@ -47334,9 +47334,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T19:20:20+00:00",
+  "last_run_at": "2026-12-16T19:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T19:20:22+00:00"
+  "saved_at": "2026-12-16T19:30:21+00:00"
  },
  "schema": 1
 }
