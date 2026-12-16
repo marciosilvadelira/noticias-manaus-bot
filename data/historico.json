@@ -47329,14 +47329,35 @@
    "updated_at": "2026-12-16T18:30:28+00:00",
    "url": "https://marioadolfo.com/manausprev-passa-a-exigir-conta-gov-br-para-emissao-de-contracheques/",
    "url_hash": "030a132d2dedc4febb582bbd"
+  },
+  "guid:6b22e7abc665ec000859c541": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Julgamentos envolvendo Nhamundá e Alvarães mostram que a caracterização de candidaturas fictícias exige análise das circunstâncias locais e do cumprimento das regras eleitorais por partidos e federações",
+   "discovered_at": "2026-12-16T19:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22e7abc665ec000859c541",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ad2ea0a8-fae9-4eae-9a6d-eb03c371d248.jpeg",
+   "key": "guid:6b22e7abc665ec000859c541",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T19:35:22+00:00",
+   "status": "pending",
+   "title": "TRE-AM analisa fraude à cota de gênero e destaca importância das provas em cada caso",
+   "updated_at": "2026-12-16T19:40:15+00:00",
+   "url": "https://marioadolfo.com/tre-am-analisa-fraude-a-cota-de-genero-e-destaca-importancia-das-provas-em-cada-caso/",
+   "url_hash": "e5b7c8dea34730d098585787"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T19:30:20+00:00",
+  "last_run_at": "2026-12-16T19:40:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T19:30:21+00:00"
+  "saved_at": "2026-12-16T19:40:16+00:00"
  },
  "schema": 1
 }
