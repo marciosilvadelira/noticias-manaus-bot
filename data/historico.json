@@ -47372,6 +47372,27 @@
    "url": "https://marioadolfo.com/metade-dos-beneficiarios-do-bolsa-familia-em-manaus-tem-acompanhamento-de-saude-pendente/",
    "url_hash": "2a17d0b4d258becc88184986"
   },
+  "guid:6b22e9f2c665ec000859c599": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A partir das 18h, crianças e famílias poderão acompanhar duas apresentações musicais gratuitas",
+   "discovered_at": "2026-12-16T21:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22e9f2c665ec000859c599",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/331948fd-3094-4700-9053-bdbf0eaa3713.jpeg",
+   "key": "guid:6b22e9f2c665ec000859c599",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T21:30:00+00:00",
+   "status": "pending",
+   "title": "Ponta Negra recebe espetáculos musicais e magia do Natal neste sábado (19)",
+   "updated_at": "2026-12-16T21:40:17+00:00",
+   "url": "https://marioadolfo.com/ponta-negra-recebe-espetaculos-musicais-e-magia-do-natal-neste-sabado-19/",
+   "url_hash": "94df40ee624e84f76e0147b9"
+  },
   "guid:6b22eabdc665ec000859c5b0": {
    "attempts": [],
    "category": "Polícia",
@@ -47476,14 +47497,35 @@
    "updated_at": "2026-12-16T21:30:20+00:00",
    "url": "https://marioadolfo.com/deputados-devem-votar-orcamento-do-governo-do-amazonas-para-2027-nesta-quinta-feira/",
    "url_hash": "e5dd54193a55c474af822101"
+  },
+  "guid:6b230230c665ec000859c642": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A Unidade de Guarda Transitória de Vestígios foi atingida por um incêndio na última segunda-feira",
+   "discovered_at": "2026-12-16T21:40:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b230230c665ec000859c642",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/46347a36-9a49-4051-a1ad-bff850854ad1.jpeg",
+   "key": "guid:6b230230c665ec000859c642",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T21:31:48+00:00",
+   "status": "pending",
+   "title": "MPAM abre inquérito para investigar incêndio em Instituto de Criminalística",
+   "updated_at": "2026-12-16T21:40:17+00:00",
+   "url": "https://marioadolfo.com/mpam-abre-inquerito-para-investigar-incendio-em-instituto-de-criminalistica/",
+   "url_hash": "cf3369cac73fb6bbe57e2629"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T21:30:20+00:00",
+  "last_run_at": "2026-12-16T21:40:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T21:30:20+00:00"
+  "saved_at": "2026-12-16T21:40:17+00:00"
  },
  "schema": 1
 }
