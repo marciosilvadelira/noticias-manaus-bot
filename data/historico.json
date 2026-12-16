@@ -47266,14 +47266,35 @@
    "updated_at": "2026-12-16T17:20:17+00:00",
    "url": "https://marioadolfo.com/suspeita-de-matar-homem-encontrado-dentro-de-geladeira-em-manaus-e-presa/",
    "url_hash": "e624716c06310858c57523a7"
+  },
+  "guid:6b22cf1ec665ec000859c4b4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O documento foi entregue pelo secretário-geral de Controle Externo, Mário Roosevelt, ao auditor interno da instituição, Jonathas Chaves da Silva",
+   "discovered_at": "2026-12-16T18:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22cf1ec665ec000859c4b4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/095fe548-bed9-4688-aeaf-6b97a27c9735.jpeg",
+   "key": "guid:6b22cf1ec665ec000859c4b4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T17:52:10+00:00",
+   "status": "pending",
+   "title": "TCE-AM conclui etapa inédita de auditoria financeira realizada na Afeam",
+   "updated_at": "2026-12-16T18:00:27+00:00",
+   "url": "https://marioadolfo.com/tce-am-conclui-etapa-inedita-de-auditoria-financeira-realizada-na-afeam/",
+   "url_hash": "d3fb9d88c18a2ee5e07e28ed"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T17:50:20+00:00",
+  "last_run_at": "2026-12-16T18:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T17:50:21+00:00"
+  "saved_at": "2026-12-16T18:00:27+00:00"
  },
  "schema": 1
 }
