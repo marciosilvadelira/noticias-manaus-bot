@@ -47077,14 +47077,56 @@
    "updated_at": "2026-12-16T14:20:15+00:00",
    "url": "https://marioadolfo.com/afeam-aplica-mais-de-r-263-milhoes-em-credito-em-2026/",
    "url_hash": "1653440ad974f9355ac84712"
+  },
+  "guid:6b229fa9c665ec000859c378": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Vítima foi atraída para uma residência no bairro São José Operário, onde teria sido agredida por um grupo de homens; corpo foi localizado cinco dias depois, em uma área de mata.",
+   "discovered_at": "2026-12-16T14:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b229fa9c665ec000859c378",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/edfdb59b-b228-4fac-bf9d-60c11bc9ca49.jpg",
+   "key": "guid:6b229fa9c665ec000859c378",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T14:30:30+00:00",
+   "status": "pending",
+   "title": "Mulher é presa suspeita de envolvimento em morte de homem encontrado em geladeira em Manaus",
+   "updated_at": "2026-12-16T14:40:20+00:00",
+   "url": "https://marioadolfo.com/mulher-e-presa-suspeita-de-envolvimento-em-morte-de-homem-encontrado-em-geladeira-em-manaus/",
+   "url_hash": "21edfc2af9279d8f5c139bef"
+  },
+  "guid:6b22a0c3c665ec000859c391": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Mulher embarcaria em um voo com destino a Brasília quando foi abordada pela Polícia Federal durante fiscalização.",
+   "discovered_at": "2026-12-16T14:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22a0c3c665ec000859c391",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/225bcdea-a4b9-47c7-8fef-3c99631f6686.jpg",
+   "key": "guid:6b22a0c3c665ec000859c391",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T14:34:57+00:00",
+   "status": "pending",
+   "title": "Passageira é presa com drogas presas ao corpo no aeroporto de Manaus",
+   "updated_at": "2026-12-16T14:40:20+00:00",
+   "url": "https://marioadolfo.com/passageira-e-presa-com-drogas-presas-ao-corpo-no-aeroporto-de-manaus/",
+   "url_hash": "6a55abbdc67a75c176738e69"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T14:30:31+00:00",
+  "last_run_at": "2026-12-16T14:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T14:30:33+00:00"
+  "saved_at": "2026-12-16T14:40:21+00:00"
  },
  "schema": 1
 }
