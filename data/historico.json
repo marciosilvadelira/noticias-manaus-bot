@@ -46712,12 +46712,12 @@
    "guid": "6b21af74c665ec000859c262",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60bf1ebb-346f-4109-8dee-5668d1e15783.jpeg",
    "key": "guid:6b21af74c665ec000859c262",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T21:22:51+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Comissão mista aprova relatório do Desenrola Brasil 3.0 com inclusão de MEIs",
-   "updated_at": "2026-12-15T21:30:20+00:00",
+   "updated_at": "2026-12-16T21:30:20+00:00",
    "url": "https://marioadolfo.com/comissao-mista-aprova-relatorio-do-desenrola-brasil-3-0-com-inclusao-de-meis/",
    "url_hash": "329eddce610590ccbec0e646"
   },
@@ -46733,12 +46733,12 @@
    "guid": "6b21afcbc665ec000859c277",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/71397331-f7fe-4ad0-8b8c-4991d9572d72.jpeg",
    "key": "guid:6b21afcbc665ec000859c277",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T21:25:48+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Cetam ofereceu mais de 180 mil vagas em cursos profissionalizantes em 2026",
-   "updated_at": "2026-12-15T21:30:20+00:00",
+   "updated_at": "2026-12-16T21:30:20+00:00",
    "url": "https://marioadolfo.com/cetam-ofereceu-mais-de-180-mil-vagas-em-cursos-profissionalizantes-em-2026/",
    "url_hash": "64ab316733263f8ef6620fc4"
   },
@@ -46754,12 +46754,12 @@
    "guid": "6b21b085c665ec000859c293",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b49ce7a6-19f9-40ef-a4e0-3f0b759541a4.webp",
    "key": "guid:6b21b085c665ec000859c293",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T21:28:34+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Frente Amazônica divulga nota de pesar e reverência ao cacique Raoni",
-   "updated_at": "2026-12-15T21:30:20+00:00",
+   "updated_at": "2026-12-16T21:30:20+00:00",
    "url": "https://marioadolfo.com/frente-amazonica-divulga-nota-de-pesar-e-reverencia-ao-cacique-raoni/",
    "url_hash": "7deeb59c39594fcddc88fa84"
   },
@@ -47455,14 +47455,35 @@
    "updated_at": "2026-12-16T21:10:15+00:00",
    "url": "https://marioadolfo.com/qualidade-do-ar-coloca-manaus-e-outros-18-municipios-do-am-em-alerta/",
    "url_hash": "3ccd0a69540e4811d697f94d"
+  },
+  "guid:6b2300d3c665ec000859c61c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O Projeto de Lei Orçamentária Anual (PLOA) prevê um orçamento de R$ 37,285 bilhões para o primeiro ano do mandato de Omar Aziz",
+   "discovered_at": "2026-12-16T21:30:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2300d3c665ec000859c61c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a5dd6bec-ecb9-4c19-afe6-1ace0d4ec84b.jpeg",
+   "key": "guid:6b2300d3c665ec000859c61c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T21:24:59+00:00",
+   "status": "pending",
+   "title": "Deputados devem votar orçamento do Governo do Amazonas para 2027 nesta quinta-feira",
+   "updated_at": "2026-12-16T21:30:20+00:00",
+   "url": "https://marioadolfo.com/deputados-devem-votar-orcamento-do-governo-do-amazonas-para-2027-nesta-quinta-feira/",
+   "url_hash": "e5dd54193a55c474af822101"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T21:20:19+00:00",
+  "last_run_at": "2026-12-16T21:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T21:20:19+00:00"
+  "saved_at": "2026-12-16T21:30:20+00:00"
  },
  "schema": 1
 }
