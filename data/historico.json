@@ -47245,14 +47245,56 @@
    "updated_at": "2026-12-16T15:50:24+00:00",
    "url": "https://marioadolfo.com/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr/",
    "url_hash": "b23ff1c662f53ffc45dcfea6"
+  },
+  "guid:6b22b22fc665ec000859c422": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Com essas prisões, todos os quatro envolvidos no crime já se encontram presos",
+   "discovered_at": "2026-12-16T16:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22b22fc665ec000859c422",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d545890d-a1ea-4318-b9ba-6cb3476b76b3.jpeg",
+   "key": "guid:6b22b22fc665ec000859c422",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:51:35+00:00",
+   "status": "pending",
+   "title": "Dois homens são presos por estupro coletivo de adolescente indígena em Itamarati",
+   "updated_at": "2026-12-16T16:00:22+00:00",
+   "url": "https://marioadolfo.com/homens-sao-presos-por-estupro-coletivo-de-adolescente-indigena-em-itamarati/",
+   "url_hash": "607dbd3d583c542be8ded038"
+  },
+  "guid:6b22b3acc665ec000859c448": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O investigado perturbava constantemente e ameaçava a integridade física da vítima e de sua família",
+   "discovered_at": "2026-12-16T16:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22b3acc665ec000859c448",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a79efc7d-5c57-4055-a084-e83bfdd90f20.jpeg",
+   "key": "guid:6b22b3acc665ec000859c448",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:54:50+00:00",
+   "status": "pending",
+   "title": "Homem é preso por ameaça e violação de domicílio contra vizinha grávida, em Tefé",
+   "updated_at": "2026-12-16T16:00:22+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-ameaca-e-violacao-de-domicilio-contra-vizinha-gravida-em-tefe/",
+   "url_hash": "7b7a5b52806bce7542d80079"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T15:50:24+00:00",
+  "last_run_at": "2026-12-16T16:00:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T15:50:25+00:00"
+  "saved_at": "2026-12-16T16:00:22+00:00"
  },
  "schema": 1
 }
