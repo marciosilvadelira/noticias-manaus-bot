@@ -47014,14 +47014,56 @@
    "updated_at": "2026-12-16T13:10:19+00:00",
    "url": "https://marioadolfo.com/escolas-e-faculdades-terao-que-se-adequar-as-novas-regras-do-cne-sobre-o-uso-responsavel-de-ia/",
    "url_hash": "81a9ab3de433231c1b5573c2"
+  },
+  "guid:6b2294abc665ec000859c33a": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "A Lei integra a segunda fase do ajuste fiscal do governo, que reúne medidas para aumentar a arrecadação e reduzir despesas.",
+   "discovered_at": "2026-12-16T13:50:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2294abc665ec000859c33a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f60e72b8-51dd-4bc6-bae6-882a74a0d8a0.jpg",
+   "key": "guid:6b2294abc665ec000859c33a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T13:42:14+00:00",
+   "status": "pending",
+   "title": "Alckmin sanciona lei que institui imposto para big techs",
+   "updated_at": "2026-12-16T13:50:24+00:00",
+   "url": "https://marioadolfo.com/alckmin-sanciona-lei-que-institui-imposto-para-big-techs/",
+   "url_hash": "81d44868b606684dd4544e54"
+  },
+  "guid:6b2295e8c665ec000859c350": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Durante cerimônia do jubileu de prata da universidade, foram inauguradas a Galeria de Ex-reitores e o Memorial da UEA",
+   "discovered_at": "2026-12-16T13:50:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2295e8c665ec000859c350",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/18ef47ff-8b65-474c-b183-edb4065c5755.jpeg",
+   "key": "guid:6b2295e8c665ec000859c350",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T13:46:45+00:00",
+   "status": "pending",
+   "title": "UEA celebra 25 anos de atuação com formação de profissionais da graduação ao doutorado",
+   "updated_at": "2026-12-16T13:50:24+00:00",
+   "url": "https://marioadolfo.com/uea-celebra-25-anos-de-atuacao-com-formacao-de-profissionais-da-graduacao-ao-doutorado/",
+   "url_hash": "358ca446119baad3b0c6e5bd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T13:40:16+00:00",
+  "last_run_at": "2026-12-16T13:50:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T13:40:17+00:00"
+  "saved_at": "2026-12-16T13:50:25+00:00"
  },
  "schema": 1
 }
