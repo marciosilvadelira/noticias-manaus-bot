@@ -47140,14 +47140,35 @@
    "updated_at": "2026-12-16T14:50:44+00:00",
    "url": "https://marioadolfo.com/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
    "url_hash": "a37ca44dd89d10b5ca913675"
+  },
+  "guid:6b22a760c665ec000859c3ba": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Ação cumpre nove mandados de prisão e busca e apreensão em Manicoré e Apuí. Servidores foram agredidos e ameaçados durante fiscalização ambiental.",
+   "discovered_at": "2026-12-16T15:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22a760c665ec000859c3ba",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0aba0b71-d778-44a4-9447-cdde760a3eb2.jpg",
+   "key": "guid:6b22a760c665ec000859c3ba",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:02:34+00:00",
+   "status": "pending",
+   "title": "PF faz operação contra suspeitos de ataque a fiscais do Ibama no Amazonas",
+   "updated_at": "2026-12-16T15:10:19+00:00",
+   "url": "https://marioadolfo.com/pf-faz-operacao-contra-suspeitos-de-ataque-a-fiscais-do-ibama-no-amazonas/",
+   "url_hash": "62bb8828e57d2f97d2b81e82"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T15:00:27+00:00",
+  "last_run_at": "2026-12-16T15:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T15:00:28+00:00"
+  "saved_at": "2026-12-16T15:10:19+00:00"
  },
  "schema": 1
 }
