@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad2684952c09500099dd08a": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Em Manaus, apenas 37,5% dos mais de 487 mil beneficiários realizaram o procedimento no segundo semestre de 2026.",
-   "discovered_at": "2026-10-16T18:20:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2684952c09500099dd08a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b71235f-0805-4747-997a-b4883024fbb7.jpeg",
-   "key": "guid:6ad2684952c09500099dd08a",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T18:10:39+00:00",
-   "status": "skipped",
-   "title": "Prefeitura alerta beneficiários do Bolsa Família sobre acompanhamento de saúde",
-   "updated_at": "2026-10-17T18:20:16+00:00",
-   "url": "https://marioadolfo.com/prefeitura-alerta-beneficiarios-do-bolsa-familia-sobre-acompanhamento-de-saude/",
-   "url_hash": "3b30b768e17db5a3a783cff9"
-  },
   "guid:6ad26bec52c09500099dd09e": {
    "attempts": [],
    "category": "Amazonas",
@@ -46607,12 +46586,12 @@
    "guid": "6b2183b6c665ec000859c15d",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e0567fea-4d84-4118-bc8f-43b2ad682f1c.jpeg",
    "key": "guid:6b2183b6c665ec000859c15d",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T18:20:13+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Projeto da Ufam cria acervo digital para preservar a memória do samba de Manaus",
-   "updated_at": "2026-12-15T18:30:23+00:00",
+   "updated_at": "2026-12-16T18:20:17+00:00",
    "url": "https://marioadolfo.com/projeto-da-ufam-cria-acervo-digital-para-preservar-a-memoria-do-samba-de-manaus/",
    "url_hash": "19258c1789d855e65e396a3e"
   },
@@ -47287,14 +47266,56 @@
    "updated_at": "2026-12-16T18:00:27+00:00",
    "url": "https://marioadolfo.com/tce-am-conclui-etapa-inedita-de-auditoria-financeira-realizada-na-afeam/",
    "url_hash": "d3fb9d88c18a2ee5e07e28ed"
+  },
+  "guid:6b22d303c665ec000859c4c9": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Formação abordou preconceitos explícitos e sutis e destacou a responsabilidade das instituições na garantia de ambientes acessíveis e inclusivos",
+   "discovered_at": "2026-12-16T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22d303c665ec000859c4c9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3f5c2c98-ac08-455f-a72a-ef00aedda16d.jpeg",
+   "key": "guid:6b22d303c665ec000859c4c9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T18:07:09+00:00",
+   "status": "pending",
+   "title": "Defensoria do AM reforça debate sobre enfrentamento ao capacitismo no ambiente de trabalho",
+   "updated_at": "2026-12-16T18:20:17+00:00",
+   "url": "https://marioadolfo.com/defensoria-do-am-reforca-debate-sobre-enfrentamento-ao-capacitismo-no-ambiente-de-trabalho/",
+   "url_hash": "2e6b44110ed0ff41f8744a72"
+  },
+  "guid:6b22d376c665ec000859c4de": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Luiz Marinho considera “mesquinharia” redução de benefícios. Ministro avalia Marinho também avalia que a redução da jornada poderá tornar vagas mais atraentes e aumentar a produtividade.",
+   "discovered_at": "2026-12-16T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22d376c665ec000859c4de",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9e2009e8-968c-43ff-bd15-2c2a24b4dc28.jpg",
+   "key": "guid:6b22d376c665ec000859c4de",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T18:11:38+00:00",
+   "status": "pending",
+   "title": "Ministro critica resistência empresarial à redução da jornada de trabalho",
+   "updated_at": "2026-12-16T18:20:17+00:00",
+   "url": "https://marioadolfo.com/ministro-critica-resistencia-empresarial-a-reducao-da-jornada-de-trabalho/",
+   "url_hash": "2bede2deb58ec66787f36868"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T18:10:23+00:00",
+  "last_run_at": "2026-12-16T18:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T18:10:24+00:00"
+  "saved_at": "2026-12-16T18:20:17+00:00"
  },
  "schema": 1
 }
