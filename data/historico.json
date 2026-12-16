@@ -47308,14 +47308,35 @@
    "updated_at": "2026-12-16T16:10:16+00:00",
    "url": "https://marioadolfo.com/concessionaria-conclui-rede-eletrica-subterranea-na-rua-gastronomica-de-manaus/",
    "url_hash": "fd9a85bde2c7902aa3cd290f"
+  },
+  "guid:6b22c3c5c665ec000859c47a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O bombeiro hidráulico foi encaminhado para o Hospital e Pronto-Socorro 28 de Agosto",
+   "discovered_at": "2026-12-16T17:10:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22c3c5c665ec000859c47a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86af9db6-0abc-4dc7-9e59-171c3b0cc9c8.webp",
+   "key": "guid:6b22c3c5c665ec000859c47a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T17:06:11+00:00",
+   "status": "pending",
+   "title": "Trabalhador fica soterrado até o peito durante obra no bairro Alvorada",
+   "updated_at": "2026-12-16T17:10:24+00:00",
+   "url": "https://marioadolfo.com/trabalhador-fica-soterrado-ate-o-peito-durante-obra-no-bairro-alvorada/",
+   "url_hash": "fec171fb902c410d73f42d75"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T17:00:23+00:00",
+  "last_run_at": "2026-12-16T17:10:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T17:00:25+00:00"
+  "saved_at": "2026-12-16T17:10:24+00:00"
  },
  "schema": 1
 }
