@@ -1,191 +1,5 @@
 {
  "items": {
-  "guid:6ad2431952c09500099dcf7c": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:30:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510217607795797",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A renomeação de Shádia Fraxe foi publicada no Diário Oficial do Município (DOM) da última quarta-feira (14). Ela retomou os trabalhos nesta sexta-feira (16).",
-   "discovered_at": "2026-10-16T15:40:17+00:00",
-   "fb_post_id": "107393769293726_1510217607795797",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2431952c09500099dcf7c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f5f06ab0-d78e-4be4-b1c8-0ab7ce254ddf.webp",
-   "key": "guid:6ad2431952c09500099dcf7c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510217607795797"
-   },
-   "source_published_at": "2026-10-16T15:36:26+00:00",
-   "status": "published",
-   "title": "Shádia Fraxe retorna ao comando da Semsa",
-   "updated_at": "2026-10-17T04:30:23+00:00",
-   "url": "https://marioadolfo.com/shadia-fraxe-retorna-ao-comando-da-semsa/",
-   "url_hash": "0ef470f3ae0dada2afb2beec"
-  },
-  "guid:6ad2437452c09500099dcf86": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:21:59+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510213071129584",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Levantamento mostra a forte participação das importações no comércio exterior",
-   "discovered_at": "2026-10-16T15:40:17+00:00",
-   "fb_post_id": "107393769293726_1510213071129584",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2437452c09500099dcf86",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6d6466fd-c48f-4d3c-b968-e592277f26a9.jpeg",
-   "key": "guid:6ad2437452c09500099dcf86",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510213071129584"
-   },
-   "source_published_at": "2026-10-16T15:35:07+00:00",
-   "status": "published",
-   "title": "Balança comercial do Amazonas movimenta US$ 1,96 bilhão em setembro de 2026",
-   "updated_at": "2026-10-17T04:21:59+00:00",
-   "url": "https://marioadolfo.com/balanca-comercial-do-amazonas-movimenta-us-1-96-bilhao-em-setembro-de-2026/",
-   "url_hash": "f9152c261cbf6f53da6d0e5c"
-  },
-  "guid:6ad245d252c09500099dcfb9": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:30:46+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510217857795772",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "A vantagem de seis pontos percentuais que Flávio Bolsonaro tinha sobre Lula há oito dias desapareceu",
-   "discovered_at": "2026-10-16T15:50:16+00:00",
-   "fb_post_id": "107393769293726_1510217857795772",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad245d252c09500099dcfb9",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e651b198-3484-4954-a80e-1280aadb9838.webp",
-   "key": "guid:6ad245d252c09500099dcfb9",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510217857795772"
-   },
-   "source_published_at": "2026-10-16T15:43:48+00:00",
-   "status": "published",
-   "title": "Lula alcança Flávio Bolsonaro e empata em 50%, diz PoderData",
-   "updated_at": "2026-10-17T04:30:46+00:00",
-   "url": "https://marioadolfo.com/lula-alcanca-flavio-bolsonaro-e-empata-em-50-diz-poderdata/",
-   "url_hash": "b7aec3e58ec760ac823d25c3"
-  },
-  "guid:6ad2487652c09500099dcfe1": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:31:35+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510218491129042",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Plano prevê financiamento com juros reduzidos, fundo garantidor, apoio à formalização e expansão do Crédito Rosa para os 62 municípios",
-   "discovered_at": "2026-10-16T16:00:20+00:00",
-   "fb_post_id": "107393769293726_1510218491129042",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2487652c09500099dcfe1",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/09341616-051f-4c4a-b0db-4b3af004094e.jpeg",
-   "key": "guid:6ad2487652c09500099dcfe1",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510218491129042"
-   },
-   "source_published_at": "2026-10-16T15:55:18+00:00",
-   "status": "published",
-   "title": "Omar propõe ampliar crédito e oportunidades para empreendedores do Amazonas",
-   "updated_at": "2026-10-17T04:31:35+00:00",
-   "url": "https://marioadolfo.com/omar-propoe-ampliar-credito-e-oportunidades-para-empreendedores-do-amazonas/",
-   "url_hash": "7af7022fea60e9216a67c105"
-  },
-  "guid:6ad2487d52c09500099dcfe5": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:31:10+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510218131129078",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Parintins",
-   "description": "O homem foi encontrado morto por volta das 11h desta sexta-feira (16), em Parintins",
-   "discovered_at": "2026-10-16T16:00:20+00:00",
-   "fb_post_id": "107393769293726_1510218131129078",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2487d52c09500099dcfe5",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3940c621-8c93-42d2-8f4a-51bf1b364470.jpeg",
-   "key": "guid:6ad2487d52c09500099dcfe5",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510218131129078"
-   },
-   "source_published_at": "2026-10-16T15:54:42+00:00",
-   "status": "published",
-   "title": "Corpo de homem que caiu de flutuante é encontrado no Rio Amazonas",
-   "updated_at": "2026-10-17T04:31:10+00:00",
-   "url": "https://marioadolfo.com/corpo-de-homem-que-caiu-de-flutuante-e-encontrado-no-rio-amazonas/",
-   "url_hash": "e0665cfcffaa917e80357f61"
-  },
-  "guid:6ad2578452c09500099dd00b": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:32:00+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510218777795680",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Ao todo, são dez residentes da área de Direito e seis de Contabilidade",
-   "discovered_at": "2026-10-16T17:00:20+00:00",
-   "fb_post_id": "107393769293726_1510218777795680",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2578452c09500099dd00b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2bb46605-ccf5-4a72-9706-df394bed54e3.jpeg",
-   "key": "guid:6ad2578452c09500099dd00b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510218777795680"
-   },
-   "source_published_at": "2026-10-16T16:59:08+00:00",
-   "status": "published",
-   "title": "Residentes jurídicos e contábeis aprovados em processo seletivo iniciam atividades no TCE-AM",
-   "updated_at": "2026-10-17T04:32:00+00:00",
-   "url": "https://marioadolfo.com/residentes-juridicos-e-contabeis-aprovados-em-processo-seletivo-iniciam-atividades-no-tce-am/",
-   "url_hash": "747210bfa8cdc4643eb633d6"
-  },
   "guid:6ad259f852c09500099dd020": {
    "attempts": [],
    "category": "Amazonas",
@@ -46606,11 +46420,19 @@
    "url_hash": "8cbba32a63a37428e930c07c"
   },
   "guid:6b21618ec665ec000859c07e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:30:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575406777943546",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "População pode buscar assistência jurídica para questões relacionadas à pensão alimentícia, ao divórcio, à guarda e à regularização de documentos",
    "discovered_at": "2026-12-15T16:00:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575406777943546",
    "formats": [
     "link"
    ],
@@ -46618,20 +46440,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e15c42e2-0367-4705-9161-8a167ec9a621.jpeg",
    "key": "guid:6b21618ec665ec000859c07e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575406777943546"
+   },
    "source_published_at": "2026-12-15T15:51:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria Itinerante inicia ação em Humaitá com atendimentos jurídicos gratuitos até sexta-feira",
-   "updated_at": "2026-12-15T16:00:37+00:00",
+   "updated_at": "2026-12-16T04:30:32+00:00",
    "url": "https://marioadolfo.com/defensoria-itinerante-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta-feira/",
    "url_hash": "5c472ebf15be8b2133e7e217"
   },
   "guid:6b2164eec665ec000859c096": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:30:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575407251276832",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeito invadiu a casa da vítima durante a madrugada, em Atalaia do Norte, e a atingiu com um soco.",
    "discovered_at": "2026-12-15T16:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575407251276832",
    "formats": [
     "link"
    ],
@@ -46639,11 +46471,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/68b3df48-5f65-46f3-802c-d13e372fbd51.jpeg",
    "key": "guid:6b2164eec665ec000859c096",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575407251276832"
+   },
    "source_published_at": "2026-12-15T16:08:22+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso após descumprir medida protetiva e agredir ex-companheira no AM",
-   "updated_at": "2026-12-15T16:20:18+00:00",
+   "updated_at": "2026-12-16T04:30:56+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-apos-descumprir-medida-protetiva-e-agredir-ex-companheira-no-am/",
    "url_hash": "e58ed4932e71f2ee097b682c"
   },
@@ -46669,11 +46503,19 @@
    "url_hash": "2254f982f35532827df4dc83"
   },
   "guid:6b217471c665ec000859c0b2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:31:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575407677943456",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O número (92) 9339-5778, vinculado ao perfil comercial “Fabio Santos”, é um dos contatos mais recentes utilizados para aplicar golpes",
    "discovered_at": "2026-12-15T17:20:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575407677943456",
    "formats": [
     "link"
    ],
@@ -46681,20 +46523,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2888af21-2131-49da-b484-880e08dfe015.jpeg",
    "key": "guid:6b217471c665ec000859c0b2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575407677943456"
+   },
    "source_published_at": "2026-12-15T17:11:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonprev alerta sobre falsos contatos do WhatsApp que usam nome e marca da instituição",
-   "updated_at": "2026-12-15T17:20:15+00:00",
+   "updated_at": "2026-12-16T04:31:19+00:00",
    "url": "https://marioadolfo.com/amazonprev-alerta-sobre-falsos-contatos-do-whatsapp-que-usam-nome-e-marca-da-instituicao/",
    "url_hash": "d0baac76f7b56a55a16097ff"
   },
   "guid:6b2174f3c665ec000859c0ca": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:31:43+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575407977943426",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ausência sem justificativa pode gerar multa e pendências na situação eleitoral",
    "discovered_at": "2026-12-15T17:20:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575407977943426",
    "formats": [
     "link"
    ],
@@ -46702,20 +46554,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b6854539-9137-4a30-90f1-e670c570847d.jpeg",
    "key": "guid:6b2174f3c665ec000859c0ca",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575407977943426"
+   },
    "source_published_at": "2026-12-15T17:13:43+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Eleitores têm até 8 de janeiro para justificar ausência no 2º turno das Eleições 2026",
-   "updated_at": "2026-12-15T17:20:15+00:00",
+   "updated_at": "2026-12-16T04:31:43+00:00",
    "url": "https://marioadolfo.com/eleitores-tem-ate-8-de-janeiro-para-justificar-ausencia-no-2o-turno-das-eleicoes-2026/",
    "url_hash": "3247ffd39068260392ac166e"
   },
   "guid:6b2175dac665ec000859c0e7": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:32:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575408397943384",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "População pode buscar assistência jurídica para questões relacionadas à pensão alimentícia, ao divórcio, à guarda e à regularização de documentos",
    "discovered_at": "2026-12-15T17:30:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575408397943384",
    "formats": [
     "link"
    ],
@@ -46723,11 +46585,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2fd0ef14-10b9-44e5-92ad-d90cc6b9b6bb.jpeg",
    "key": "guid:6b2175dac665ec000859c0e7",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575408397943384"
+   },
    "source_published_at": "2026-12-15T17:17:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria inicia ação em Humaitá com atendimentos jurídicos gratuitos até sexta",
-   "updated_at": "2026-12-15T17:30:19+00:00",
+   "updated_at": "2026-12-16T04:32:06+00:00",
    "url": "https://marioadolfo.com/defensoria-inicia-acao-em-humaita-com-atendimentos-juridicos-gratuitos-ate-sexta/",
    "url_hash": "5a8b0203dbb42c84198de3fe"
   },
@@ -47071,9 +46935,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T04:20:16+00:00",
+  "last_run_at": "2026-12-16T04:30:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T04:21:56+00:00"
+  "saved_at": "2026-12-16T04:32:06+00:00"
  },
  "schema": 1
 }
