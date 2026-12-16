@@ -1,68 +1,5 @@
 {
  "items": {
-  "guid:6ad259f852c09500099dd020": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "A vinda foi anunciada pela candidata ao Governo do Amazonas, Professora Maria do Carmo (PL)",
-   "discovered_at": "2026-10-16T17:20:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad259f852c09500099dd020",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cc9878a3-063b-4a71-a2fe-bc5c32ee37ea.jpeg",
-   "key": "guid:6ad259f852c09500099dd020",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T17:10:26+00:00",
-   "status": "skipped",
-   "title": "Flávio Bolsonaro vem a Manaus na segunda-feira para campanha",
-   "updated_at": "2026-10-17T17:20:16+00:00",
-   "url": "https://marioadolfo.com/flavio-bolsonaro-vem-a-manaus-na-segunda-feira-para-campanha/",
-   "url_hash": "bad99fc255aa9af86de7103f"
-  },
-  "guid:6ad25ac352c09500099dd037": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "Presidente rebateu críticas contra a emenda promulgada nesta sexta-feira",
-   "discovered_at": "2026-10-16T17:20:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad25ac352c09500099dd037",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aa9807d7-accd-4a2b-ad67-5ff9d2740271.webp",
-   "key": "guid:6ad25ac352c09500099dd037",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T17:13:42+00:00",
-   "status": "skipped",
-   "title": "Descanso de trabalhador não quebra empresas, diz Lula após fim da 6x1",
-   "updated_at": "2026-10-17T17:20:16+00:00",
-   "url": "https://marioadolfo.com/descanso-de-trabalhador-nao-quebra-empresas-diz-lula-apos-fim-da-6x1/",
-   "url_hash": "742e54ca504c3207a342ebaf"
-  },
-  "guid:6ad25b7952c09500099dd056": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Segundo o ministério, 12 municípios precisam de suporte no SUS",
-   "discovered_at": "2026-10-16T17:20:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad25b7952c09500099dd056",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd3de9fb-1861-4766-ab69-423556fbbcfe.jpeg",
-   "key": "guid:6ad25b7952c09500099dd056",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T17:19:45+00:00",
-   "status": "skipped",
-   "title": "Governo monitora saúde de amazonenses em locais afetados por queimadas",
-   "updated_at": "2026-10-17T17:20:16+00:00",
-   "url": "https://marioadolfo.com/governo-monitora-saude-de-amazonenses-em-locais-afetados-por-queimadas/",
-   "url_hash": "d3a437aa69e655befdb32c36"
-  },
   "guid:6ad25e8d52c09500099dd075": {
    "attempts": [],
    "category": "Amazonas",
@@ -47329,14 +47266,35 @@
    "updated_at": "2026-12-16T17:10:24+00:00",
    "url": "https://marioadolfo.com/trabalhador-fica-soterrado-ate-o-peito-durante-obra-no-bairro-alvorada/",
    "url_hash": "fec171fb902c410d73f42d75"
+  },
+  "guid:6b22c5c0c665ec000859c497": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O corpo da vítima foi encontrada no dia 11 de dezembro, em uma área de mata utilizada para descarte irregular de lixo",
+   "discovered_at": "2026-12-16T17:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22c5c0c665ec000859c497",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6c96478e-e1a9-4d85-9aa2-6f604a87fdca.jpeg",
+   "key": "guid:6b22c5c0c665ec000859c497",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T17:12:04+00:00",
+   "status": "pending",
+   "title": "Suspeita de matar homem encontrado dentro de geladeira em Manaus é presa",
+   "updated_at": "2026-12-16T17:20:17+00:00",
+   "url": "https://marioadolfo.com/suspeita-de-matar-homem-encontrado-dentro-de-geladeira-em-manaus-e-presa/",
+   "url_hash": "e624716c06310858c57523a7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T17:10:23+00:00",
+  "last_run_at": "2026-12-16T17:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T17:10:24+00:00"
+  "saved_at": "2026-12-16T17:20:17+00:00"
  },
  "schema": 1
 }
