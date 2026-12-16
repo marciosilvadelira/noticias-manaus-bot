@@ -47182,14 +47182,77 @@
    "updated_at": "2026-12-16T15:40:15+00:00",
    "url": "https://marioadolfo.com/trio-tenta-assaltar-loterica-e-foge-apos-funcionarios-trancarem-porta-em-manaus/",
    "url_hash": "efe41ce37d35e3e270051981"
+  },
+  "guid:6b22ae0bc665ec000859c3e1": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Órgão esclarece quando a loja é obrigada a trocar produtos, quais são os prazos para desistência e como garantir a segunda via da nota fiscal",
+   "discovered_at": "2026-12-16T15:50:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22ae0bc665ec000859c3e1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d0880205-cfee-4d8c-8132-f361941920fe.jpeg",
+   "key": "guid:6b22ae0bc665ec000859c3e1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:46:39+00:00",
+   "status": "pending",
+   "title": "Procon-AM orienta sobre troca de produtos, defeitos e segunda via de nota fiscal",
+   "updated_at": "2026-12-16T15:50:24+00:00",
+   "url": "https://marioadolfo.com/procon-am-orienta-sobre-troca-de-produtos-defeitos-e-segunda-via-de-nota-fiscal/",
+   "url_hash": "97e2e72a579f3c5a0ddee58c"
+  },
+  "guid:6b22afd1c665ec000859c3f1": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Deslocamento estratégico de Forças de Segurança e órgãos ambientais mira ilícitos na região e prevê atuação contínua até 2027",
+   "discovered_at": "2026-12-16T15:50:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22afd1c665ec000859c3f1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a25aac0-5108-4b52-9a95-d68fe9a2b09f.jpeg",
+   "key": "guid:6b22afd1c665ec000859c3f1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:39:35+00:00",
+   "status": "pending",
+   "title": "Operação Tamoiotatá reforça combate a incêndios e crimes ambientais em Parintins",
+   "updated_at": "2026-12-16T15:50:24+00:00",
+   "url": "https://marioadolfo.com/operacao-tamoiotata-reforca-combate-a-incendios-e-crimes-ambientais-em-parintins/",
+   "url_hash": "aace15e0f7f424d3c22338f9"
+  },
+  "guid:6b22b0f2c665ec000859c40d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Decisão vale até que TSE julgue recurso contra registro de candidatura",
+   "discovered_at": "2026-12-16T15:50:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22b0f2c665ec000859c40d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/636bf17e-a8a4-418b-a838-782f012bc5ce.jpeg",
+   "key": "guid:6b22b0f2c665ec000859c40d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:45:09+00:00",
+   "status": "pending",
+   "title": "Dino suspende diplomação de Deltan Dallagnol como senador pelo PR",
+   "updated_at": "2026-12-16T15:50:24+00:00",
+   "url": "https://marioadolfo.com/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr/",
+   "url_hash": "b23ff1c662f53ffc45dcfea6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T15:40:15+00:00",
+  "last_run_at": "2026-12-16T15:50:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T15:40:16+00:00"
+  "saved_at": "2026-12-16T15:50:25+00:00"
  },
  "schema": 1
 }
