@@ -47434,14 +47434,35 @@
    "updated_at": "2026-12-16T20:10:16+00:00",
    "url": "https://marioadolfo.com/ceia-segura-cuidados-com-alimentos-previnem-intoxicacoes-no-natal-e-ano-novo/",
    "url_hash": "c24ae27b4b698cce11a267b9"
+  },
+  "guid:6b22eefec665ec000859c5fb": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os avisos da Defesa Civil estão relacionados a incêndios florestais e têm validade até as 9h de quinta-feira (17)",
+   "discovered_at": "2026-12-16T21:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22eefec665ec000859c5fb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/627ef1dd-73d6-4ae3-a5f7-11997d37079b.jpg",
+   "key": "guid:6b22eefec665ec000859c5fb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T21:00:00+00:00",
+   "status": "pending",
+   "title": "Qualidade do ar coloca Manaus e outros 18 municípios do AM em alerta",
+   "updated_at": "2026-12-16T21:10:15+00:00",
+   "url": "https://marioadolfo.com/qualidade-do-ar-coloca-manaus-e-outros-18-municipios-do-am-em-alerta/",
+   "url_hash": "3ccd0a69540e4811d697f94d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T21:00:25+00:00",
+  "last_run_at": "2026-12-16T21:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T21:00:26+00:00"
+  "saved_at": "2026-12-16T21:10:15+00:00"
  },
  "schema": 1
 }
