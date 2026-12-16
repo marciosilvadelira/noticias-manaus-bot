@@ -47161,14 +47161,35 @@
    "updated_at": "2026-12-16T15:10:19+00:00",
    "url": "https://marioadolfo.com/pf-faz-operacao-contra-suspeitos-de-ataque-a-fiscais-do-ibama-no-amazonas/",
    "url_hash": "62bb8828e57d2f97d2b81e82"
+  },
+  "guid:6b22aab6c665ec000859c3ce": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeitos tentaram arrombar a entrada do estabelecimento no bairro Colônia Terra Nova, mas fugiram em duas motocicletas",
+   "discovered_at": "2026-12-16T15:40:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22aab6c665ec000859c3ce",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/faa1a939-8716-4741-97d3-be69e93d293e.webp",
+   "key": "guid:6b22aab6c665ec000859c3ce",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:27:50+00:00",
+   "status": "pending",
+   "title": "Trio tenta assaltar lotérica e foge após funcionários trancarem porta em Manaus",
+   "updated_at": "2026-12-16T15:40:15+00:00",
+   "url": "https://marioadolfo.com/trio-tenta-assaltar-loterica-e-foge-apos-funcionarios-trancarem-porta-em-manaus/",
+   "url_hash": "efe41ce37d35e3e270051981"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T15:30:29+00:00",
+  "last_run_at": "2026-12-16T15:40:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T15:30:30+00:00"
+  "saved_at": "2026-12-16T15:40:16+00:00"
  },
  "schema": 1
 }
