@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad25e8d52c09500099dd075": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "O tráfego na ponte sobre o Igarapé Fortaleza será interrompido das 8h às 14h",
-   "discovered_at": "2026-10-16T17:30:22+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad25e8d52c09500099dd075",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40311d76-a70d-46b2-9b10-bab6cf49c288.jpeg",
-   "key": "guid:6ad25e8d52c09500099dd075",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T17:28:39+00:00",
-   "status": "skipped",
-   "title": "BR-319: ponte será interditada diariamente para obras até 22 de outubro",
-   "updated_at": "2026-10-17T17:30:16+00:00",
-   "url": "https://marioadolfo.com/br-319-ponte-sera-interditada-diariamente-para-obras-ate-22-de-outubro/",
-   "url_hash": "e5545842e3d98c94b2263a1a"
-  },
   "guid:6ad2684952c09500099dd08a": {
    "attempts": [],
    "category": "Amazonas",
@@ -46544,12 +46523,12 @@
    "guid": "6b21778ec665ec000859c0fd",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec39cc5d-3982-460a-a5c9-b13d7d59ab2b.jpeg",
    "key": "guid:6b21778ec665ec000859c0fd",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T17:24:35+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Cacique Raoni foi homenageado no Festival de Parintins em 2023",
-   "updated_at": "2026-12-15T17:30:19+00:00",
+   "updated_at": "2026-12-16T17:30:25+00:00",
    "url": "https://marioadolfo.com/cacique-raoni-foi-homenageado-no-festival-de-parintins-em-2023/",
    "url_hash": "0936af10e28c5b9f099d2960"
   },
@@ -46565,12 +46544,12 @@
    "guid": "6b2177e7c665ec000859c113",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a4d645e2-51a6-486c-b9a2-e85f08eab61c.jpeg",
    "key": "guid:6b2177e7c665ec000859c113",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T17:27:05+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Dois homens são multados em R$ 723 mil por desmatamento flagrado por satélite no AM",
-   "updated_at": "2026-12-15T17:40:18+00:00",
+   "updated_at": "2026-12-16T17:30:25+00:00",
    "url": "https://marioadolfo.com/dois-homens-sao-multados-em-r-723-mil-por-desmatamento-flagrado-por-satelite-no-am/",
    "url_hash": "d38d8fda5d7084b4e0a1daab"
   },
@@ -47292,9 +47271,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T17:20:16+00:00",
+  "last_run_at": "2026-12-16T17:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T17:20:17+00:00"
+  "saved_at": "2026-12-16T17:30:26+00:00"
  },
  "schema": 1
 }
