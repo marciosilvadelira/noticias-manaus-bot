@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad26bec52c09500099dd09e": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Em sua 11ª edição, o NEMA terá percursos de 5 km e 9 km, com kit esportivo e ingresso para o show incluídos na inscrição.",
-   "discovered_at": "2026-10-16T18:30:20+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad26bec52c09500099dd09e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2400feef-7759-4109-b460-817d83cd1f4f.jpeg",
-   "key": "guid:6ad26bec52c09500099dd09e",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T18:26:06+00:00",
-   "status": "skipped",
-   "title": "Corrida ao pôr do sol e show de Samuel Rosa agitam a Ponta Negra em novembro",
-   "updated_at": "2026-10-17T18:30:17+00:00",
-   "url": "https://marioadolfo.com/corrida-ao-por-do-sol-e-show-de-samuel-rosa-agitam-a-ponta-negra-em-novembro/",
-   "url_hash": "183dbe20b8ef0aa0c115d3e2"
-  },
   "guid:6ad2702252c09500099dd0c1": {
    "attempts": [],
    "category": "Amazonas",
@@ -46607,12 +46586,12 @@
    "guid": "6b218597c665ec000859c173",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c89c622c-34cd-42ff-aec8-ffa0cd06ae2d.jpeg",
    "key": "guid:6b218597c665ec000859c173",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T18:25:34+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Hemoam abrirá nas vésperas de Natal e Ano Novo para reforçar estoque de sangue",
-   "updated_at": "2026-12-15T18:30:23+00:00",
+   "updated_at": "2026-12-16T18:30:28+00:00",
    "url": "https://marioadolfo.com/hemoam-abrira-nas-vesperas-de-natal-e-ano-novo-para-reforcar-estoque-de-sangue/",
    "url_hash": "ea41a9331f8d9421c59627b9"
   },
@@ -47308,14 +47287,77 @@
    "updated_at": "2026-12-16T18:20:17+00:00",
    "url": "https://marioadolfo.com/ministro-critica-resistencia-empresarial-a-reducao-da-jornada-de-trabalho/",
    "url_hash": "2bede2deb58ec66787f36868"
+  },
+  "guid:6b22d702c665ec000859c4fb": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Balanço destaca resgate de 10,4 mil trabalhadores da escravidão",
+   "discovered_at": "2026-12-16T18:30:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22d702c665ec000859c4fb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c0a5571c-2025-45a3-82bc-f16adf0114e9.jpg",
+   "key": "guid:6b22d702c665ec000859c4fb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T18:24:31+00:00",
+   "status": "pending",
+   "title": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
+   "updated_at": "2026-12-16T18:30:28+00:00",
+   "url": "https://marioadolfo.com/brasil-criou-5-6-milhoes-de-empregos-com-carteira-desde-2023-diz-mte/",
+   "url_hash": "6f6dfea9646d388acdf18284"
+  },
+  "guid:6b22d769c665ec000859c514": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A empossada destaca trajetória de mais de 20 anos no Direito Eleitoral, atuação no interior do Amazonas e a participação feminina nos espaços de decisão",
+   "discovered_at": "2026-12-16T18:30:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22d769c665ec000859c514",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/904ba2c5-3189-40e4-b871-97670f033289.jpeg",
+   "key": "guid:6b22d769c665ec000859c514",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T18:26:15+00:00",
+   "status": "pending",
+   "title": "Juíza Maria Auxiliadora dos Santos Benigno toma posse como membro titular do TRE-AM",
+   "updated_at": "2026-12-16T18:30:28+00:00",
+   "url": "https://marioadolfo.com/juiza-maria-auxiliadora-dos-santos-benigno-toma-posse-como-membro-titular-do-tre-am/",
+   "url_hash": "9e41ee147e974a252e2d9d23"
+  },
+  "guid:6b22d805c665ec000859c528": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Mudança também vale para a Cédula C de aposentados e pensionistas municipais e foi implantada em 1º de dezembro.",
+   "discovered_at": "2026-12-16T18:30:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22d805c665ec000859c528",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e0d69680-7c7e-4928-8be6-3fe178d70e22.jpeg",
+   "key": "guid:6b22d805c665ec000859c528",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T18:29:02+00:00",
+   "status": "pending",
+   "title": "Manausprev passa a exigir conta gov.br para emissão de contracheques",
+   "updated_at": "2026-12-16T18:30:28+00:00",
+   "url": "https://marioadolfo.com/manausprev-passa-a-exigir-conta-gov-br-para-emissao-de-contracheques/",
+   "url_hash": "030a132d2dedc4febb582bbd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T18:20:16+00:00",
+  "last_run_at": "2026-12-16T18:30:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T18:20:17+00:00"
+  "saved_at": "2026-12-16T18:30:29+00:00"
  },
  "schema": 1
 }
