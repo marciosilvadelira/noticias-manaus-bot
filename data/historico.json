@@ -47119,14 +47119,35 @@
    "updated_at": "2026-12-16T14:40:20+00:00",
    "url": "https://marioadolfo.com/passageira-e-presa-com-drogas-presas-ao-corpo-no-aeroporto-de-manaus/",
    "url_hash": "6a55abbdc67a75c176738e69"
+  },
+  "guid:6b22a32fc665ec000859c3a5": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Ministro sugeriu sessão virtual para discutir o tema",
+   "discovered_at": "2026-12-16T14:50:44+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22a32fc665ec000859c3a5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9829561d-6cba-4aa0-b25f-d609623ffb21.jpg",
+   "key": "guid:6b22a32fc665ec000859c3a5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T14:44:01+00:00",
+   "status": "pending",
+   "title": "Toffoli nega liminar para adiar implementação de reforma tributária",
+   "updated_at": "2026-12-16T14:50:44+00:00",
+   "url": "https://marioadolfo.com/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
+   "url_hash": "a37ca44dd89d10b5ca913675"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T14:40:20+00:00",
+  "last_run_at": "2026-12-16T14:50:42+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T14:40:21+00:00"
+  "saved_at": "2026-12-16T14:50:45+00:00"
  },
  "schema": 1
 }
