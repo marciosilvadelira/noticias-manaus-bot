@@ -46367,12 +46367,12 @@
    "guid": "6b216713c665ec000859c0ab",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6d6bbca0-49d8-49aa-a56a-c52b94b63db6.jpeg",
    "key": "guid:6b216713c665ec000859c0ab",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T18:33:19+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Teatro da Instalação recebe espetáculo gratuito 'Um Presente Para o Noel'",
-   "updated_at": "2026-12-15T18:40:16+00:00",
+   "updated_at": "2026-12-16T18:40:17+00:00",
    "url": "https://marioadolfo.com/teatro-da-instalacao-recebe-espetaculo-gratuito-um-presente-para-o-noel/",
    "url_hash": "2254f982f35532827df4dc83"
   },
@@ -46607,12 +46607,12 @@
    "guid": "6b2186b4c665ec000859c18c",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d1e55a0-7923-4a07-9723-c3d1c9411742.jpeg",
    "key": "guid:6b2186b4c665ec000859c18c",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T18:32:12+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TCE-AM reprova contas e aplica multa de R$ 48,3 mil à presidente da Câmara de Maués",
-   "updated_at": "2026-12-15T18:40:16+00:00",
+   "updated_at": "2026-12-16T18:40:17+00:00",
    "url": "https://marioadolfo.com/tce-am-reprova-contas-e-aplica-multa-de-r-48-3-mil-a-presidente-da-camara-de-maues/",
    "url_hash": "5b32c83106f8e82bcbcaf9d9"
   },
@@ -46628,12 +46628,12 @@
    "guid": "6b218829c665ec000859c1b1",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/376a1837-7012-4d53-b24a-3528baa343c8.png",
    "key": "guid:6b218829c665ec000859c1b1",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T18:37:13+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Duas pessoas são presas por tráfico de drogas em embarcação no Rio Solimões",
-   "updated_at": "2026-12-15T18:50:26+00:00",
+   "updated_at": "2026-12-16T18:40:17+00:00",
    "url": "https://marioadolfo.com/duas-pessoas-sao-presas-por-trafico-de-drogas-em-embarcacao-no-rio-solimoes/",
    "url_hash": "b55194b3fa7b7611c4b92740"
   },
@@ -47355,9 +47355,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T18:30:26+00:00",
+  "last_run_at": "2026-12-16T18:40:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T18:30:29+00:00"
+  "saved_at": "2026-12-16T18:40:17+00:00"
  },
  "schema": 1
 }
