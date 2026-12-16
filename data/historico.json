@@ -46565,12 +46565,12 @@
    "guid": "6b217b83c665ec000859c12d",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/98649329-b467-472b-b8b4-7fca36926716.jpeg",
    "key": "guid:6b217b83c665ec000859c12d",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T17:41:09+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Adolescente de 14 anos sofre queimaduras após ataque com água fervente em Manaus",
-   "updated_at": "2026-12-15T17:50:17+00:00",
+   "updated_at": "2026-12-16T17:50:20+00:00",
    "url": "https://marioadolfo.com/adolescente-de-14-anos-sofre-queimaduras-apos-ataque-com-agua-fervente-em-manaus/",
    "url_hash": "44d95654d6b82f92e7d1ee0d"
   },
@@ -46586,12 +46586,12 @@
    "guid": "6b217be3c665ec000859c142",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2201da50-a807-4773-9d98-5e629ec9b34c.jpeg",
    "key": "guid:6b217be3c665ec000859c142",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T17:45:53+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Pedido de vista adia julgamento das contas de Wilson Lima de 2025",
-   "updated_at": "2026-12-15T18:00:25+00:00",
+   "updated_at": "2026-12-16T17:50:20+00:00",
    "url": "https://marioadolfo.com/pedido-de-vista-adia-julgamento-das-contas-de-wilson-lima-de-2025/",
    "url_hash": "3323183d876caf3afc761d4d"
   },
@@ -47271,9 +47271,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T17:40:14+00:00",
+  "last_run_at": "2026-12-16T17:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T17:40:15+00:00"
+  "saved_at": "2026-12-16T17:50:21+00:00"
  },
  "schema": 1
 }
