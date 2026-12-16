@@ -46972,14 +46972,35 @@
    "updated_at": "2026-12-16T12:20:25+00:00",
    "url": "https://marioadolfo.com/escala-5x2-veja-o-que-muda-a-partir-desta-quarta-feira/",
    "url_hash": "67356c8db1ff244238962015"
+  },
+  "guid:6b2287edc665ec000859c2e9": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "Bilynskyj publicou em 7 de dezembro um vídeo nas redes sociais em que desafiou Lula a fazer um teste de DNA com o próprio filho, Fábio Luís Lula da Lula da Silva, conhecido como Lulinha",
+   "discovered_at": "2026-12-16T13:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2287edc665ec000859c2e9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ea583dec-3a34-45df-a9d9-a62276f67057.jpeg",
+   "key": "guid:6b2287edc665ec000859c2e9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T12:55:05+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: VEJA QUEM E O “CLONE” DO LULA – Mas isso na teoria da conspiração dos bolsonaristas",
+   "updated_at": "2026-12-16T13:00:25+00:00",
+   "url": "https://marioadolfo.com/dito-feito-veja-quem-e-o-clone-do-lula-mas-isso-na-teoria-da-conspiracao-dos-bolsonaristas/",
+   "url_hash": "4b614514bd225d429755c4b5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T12:50:17+00:00",
+  "last_run_at": "2026-12-16T13:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T12:50:17+00:00"
+  "saved_at": "2026-12-16T13:00:26+00:00"
  },
  "schema": 1
 }
