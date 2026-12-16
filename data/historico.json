@@ -47287,14 +47287,35 @@
    "updated_at": "2026-12-16T16:00:22+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-ameaca-e-violacao-de-domicilio-contra-vizinha-gravida-em-tefe/",
    "url_hash": "7b7a5b52806bce7542d80079"
+  },
+  "guid:6b22b4f1c665ec000859c463": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Obra retirou mais de 1,2 km de fiação aérea e oito postes da Rua Ferreira Pena, no Centro histórico, e integra a via ao novo projeto urbanístico da Prefeitura",
+   "discovered_at": "2026-12-16T16:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22b4f1c665ec000859c463",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/510a2ac9-9b3e-443c-877f-7ac12c3d2386.jpeg",
+   "key": "guid:6b22b4f1c665ec000859c463",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T15:59:14+00:00",
+   "status": "pending",
+   "title": "Concessionária conclui rede elétrica subterrânea na Rua Gastronômica de Manaus",
+   "updated_at": "2026-12-16T16:10:16+00:00",
+   "url": "https://marioadolfo.com/concessionaria-conclui-rede-eletrica-subterranea-na-rua-gastronomica-de-manaus/",
+   "url_hash": "fd9a85bde2c7902aa3cd290f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T16:00:21+00:00",
+  "last_run_at": "2026-12-16T16:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T16:00:22+00:00"
+  "saved_at": "2026-12-16T16:10:16+00:00"
  },
  "schema": 1
 }
