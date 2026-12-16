@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad22b1152c09500099dce8e": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:02:14+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510201237797434",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Pesquisa mostra que ainda há 1,5 milhão de pessoas nessa situação",
-   "discovered_at": "2026-10-16T14:00:22+00:00",
-   "fb_post_id": "107393769293726_1510201237797434",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad22b1152c09500099dce8e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c98905a5-144d-48cd-bf0a-7534b700ee18.webp",
-   "key": "guid:6ad22b1152c09500099dce8e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510201237797434"
-   },
-   "source_published_at": "2026-10-16T13:51:31+00:00",
-   "status": "published",
-   "title": "Trabalho infantil no país recua 9,2% de 2024 para 2025, aponta IBGE",
-   "updated_at": "2026-10-17T04:02:14+00:00",
-   "url": "https://marioadolfo.com/trabalho-infantil-no-pais-recua-9-2-de-2024-para-2025-aponta-ibge/",
-   "url_hash": "01438899e0766f83a8e46131"
-  },
-  "guid:6ad22bfe52c09500099dcea7": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:10:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510205687796989",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Entre os materiais incinerados, estavam cocaína, maconha, cocaína e heroína, apreendidos em operações e em procedimentos investigativos",
-   "discovered_at": "2026-10-16T14:00:22+00:00",
-   "fb_post_id": "107393769293726_1510205687796989",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad22bfe52c09500099dcea7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a85da1b5-f006-4767-a290-4888414393ef.jpg",
-   "key": "guid:6ad22bfe52c09500099dcea7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510205687796989"
-   },
-   "source_published_at": "2026-10-16T13:53:50+00:00",
-   "status": "published",
-   "title": "Polícia Federal incinera 777 kg de drogas em Manaus",
-   "updated_at": "2026-10-17T04:10:24+00:00",
-   "url": "https://marioadolfo.com/policia-federal-incinera-777-kg-de-drogas-em-manaus/",
-   "url_hash": "13e5ea155a5289a04bfd61f3"
-  },
-  "guid:6ad235b752c09500099dcebc": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:10:52+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510206014463623",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Projeto IA-FogoBio, financiado pelo Google, será apresentado no dia 22 de outubro, em Manaus, e busca fortalecer a prevenção de queimadas e a preservação da biodiversidade amazônica.",
-   "discovered_at": "2026-10-16T14:40:15+00:00",
-   "fb_post_id": "107393769293726_1510206014463623",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad235b752c09500099dcebc",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5142c3e-392a-43ba-ae7b-efb1be3eca59.jpg",
-   "key": "guid:6ad235b752c09500099dcebc",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510206014463623"
-   },
-   "source_published_at": "2026-10-16T14:39:24+00:00",
-   "status": "published",
-   "title": "IFAM lança sistema de IA que prevê eventos de fogo com até 14 dias de antecedência",
-   "updated_at": "2026-10-17T04:10:52+00:00",
-   "url": "https://marioadolfo.com/ifam-lanca-sistema-de-ia-que-preve-eventos-de-fogo-com-ate-14-dias-de-antecedencia/",
-   "url_hash": "a4a116f678a54303edc7a11d"
-  },
-  "guid:6ad23a1e52c09500099dced1": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:11:18+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510206301130261",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Jovens passaram por imersão de seis meses no dia a dia da concessionária e desenvolveram soluções de saneamento básico.",
-   "discovered_at": "2026-10-16T15:00:22+00:00",
-   "fb_post_id": "107393769293726_1510206301130261",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad23a1e52c09500099dced1",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6e6aa40-12c6-488c-9b07-27de228da50b.JPG",
-   "key": "guid:6ad23a1e52c09500099dced1",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510206301130261"
-   },
-   "source_published_at": "2026-10-16T14:53:36+00:00",
-   "status": "published",
-   "title": "Estudantes de Manaus criam solução para reaproveitamento de água da máquina de lavar",
-   "updated_at": "2026-10-17T04:11:18+00:00",
-   "url": "https://marioadolfo.com/estudantes-de-manaus-criam-solucao-para-reaproveitamento-de-agua-da-maquina-de-lavar/",
-   "url_hash": "7421b9f613f7e0d036f6f528"
-  },
-  "guid:6ad23abf52c09500099dcee6": {
-   "attempts": [
-    {
-     "at": "2026-10-17T04:11:43+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1510206601130231",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Solo de Carol Santa Ana, dirigido por Taciano Soares, também recebeu prêmio de Melhor Iluminação, com Paulo Martins, e marcou o retorno da companhia aos palcos de Manaus após temporada na Europa",
-   "discovered_at": "2026-10-16T15:00:22+00:00",
-   "fb_post_id": "107393769293726_1510206601130231",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad23abf52c09500099dcee6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7fc51013-8ac5-4a2f-9205-844119acb6c6.jpg",
-   "key": "guid:6ad23abf52c09500099dcee6",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1510206601130231"
-   },
-   "source_published_at": "2026-10-16T14:55:49+00:00",
-   "status": "published",
-   "title": "Ateliê 23 conquista prêmio de Melhor Espetáculo no Festival de Teatro da Amazônia",
-   "updated_at": "2026-10-17T04:11:43+00:00",
-   "url": "https://marioadolfo.com/atelie-23-conquista-premio-de-melhor-espetaculo-no-festival-de-teatro-da-amazonia/",
-   "url_hash": "f7b217ecfa9500840dd4fd6f"
-  },
   "guid:6ad23b5852c09500099dcefa": {
    "attempts": [
     {
@@ -46606,11 +46451,19 @@
    "url_hash": "7d8b51486be70956fe4ed128"
   },
   "guid:6b2141bfc665ec000859bf87": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575391541278403",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "PF cumpre 11 mandados de busca e apreensão em Brasília",
    "discovered_at": "2026-12-15T13:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575391541278403",
    "formats": [
     "link"
    ],
@@ -46618,20 +46471,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/089bd0f0-0e27-497c-af43-99efd54133a6.jpg",
    "key": "guid:6b2141bfc665ec000859bf87",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575391541278403"
+   },
    "source_published_at": "2026-12-15T13:36:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ibaneis Rocha é alvo de nova fase da Operação Compliance Zero",
-   "updated_at": "2026-12-15T13:40:17+00:00",
+   "updated_at": "2026-12-16T04:10:22+00:00",
    "url": "https://marioadolfo.com/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero/",
    "url_hash": "4db5bc6c0bf66f084493a390"
   },
   "guid:6b214399c665ec000859bf9b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575391784611712",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O fogo começou por volta das 22h50, na área do plantão e do setor de vistorias, localizada atrás do Instituto Médico Legal (IML).",
    "discovered_at": "2026-12-15T13:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575391784611712",
    "formats": [
     "link"
    ],
@@ -46639,20 +46502,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f985c19d-82e9-44f8-a8f8-70299d830b78.jpg",
    "key": "guid:6b214399c665ec000859bf9b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575391784611712"
+   },
    "source_published_at": "2026-12-15T13:47:09+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: Incêndio atinge prédio do Instituto de Criminalística em Manaus",
-   "updated_at": "2026-12-15T13:50:16+00:00",
+   "updated_at": "2026-12-16T04:10:48+00:00",
    "url": "https://marioadolfo.com/video-incendio-atinge-predio-do-instituto-de-criminalistica-em-manaus/",
    "url_hash": "d1c70c8dedcfdacd38cba634"
   },
   "guid:6b2144fec665ec000859bfb6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:11:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575392037945020",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Pesquisa aponta que mandantes ficaram impunes em 69% dos casos",
    "discovered_at": "2026-12-15T14:00:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575392037945020",
    "formats": [
     "link"
    ],
@@ -46660,20 +46533,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/58622af9-07e3-462a-8c94-1c36223369fb.jpg",
    "key": "guid:6b2144fec665ec000859bfb6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575392037945020"
+   },
    "source_published_at": "2026-12-15T13:55:40+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
-   "updated_at": "2026-12-15T14:00:26+00:00",
+   "updated_at": "2026-12-16T04:11:11+00:00",
    "url": "https://marioadolfo.com/amazonia-legal-concentrou-84-5-de-massacres-rurais-entre-1985-e-2022/",
    "url_hash": "991b5d8ebf5628d1f738e654"
   },
   "guid:6b214b85c665ec000859bfce": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:11:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575392347944989",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Cadáver foi avistado por funcionária de estaleiro na manhã desta terça-feira (15), no bairro Santo Antônio.",
    "discovered_at": "2026-12-15T14:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575392347944989",
    "formats": [
     "link"
    ],
@@ -46681,20 +46564,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/657d945e-a4f0-4224-824d-bf966b5fed3b.webp",
    "key": "guid:6b214b85c665ec000859bfce",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575392347944989"
+   },
    "source_published_at": "2026-12-15T14:16:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Corpo é encontrado boiando no rio na zona Oeste de Manaus",
-   "updated_at": "2026-12-15T14:20:17+00:00",
+   "updated_at": "2026-12-16T04:11:36+00:00",
    "url": "https://marioadolfo.com/corpo-e-encontrado-boiando-no-rio-na-zona-oeste-de-manaus/",
    "url_hash": "018df4a26ffddab13f5bdba0"
   },
   "guid:6b214fbec665ec000859bfe2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-16T04:12:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1575392657944958",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Se aprovadas as 58 propostas da última reunião, o conselho superará a marca de 320 projetos registrada em 2025.",
    "discovered_at": "2026-12-15T14:40:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1575392657944958",
    "formats": [
     "link"
    ],
@@ -46702,11 +46595,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e680b92f-582e-4665-86ff-84ff44c2b865.jpeg",
    "key": "guid:6b214fbec665ec000859bfe2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1575392657944958"
+   },
    "source_published_at": "2026-12-15T14:34:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Codam deve encerrar ano com maior número de projetos aprovados da história",
-   "updated_at": "2026-12-15T14:40:17+00:00",
+   "updated_at": "2026-12-16T04:12:01+00:00",
    "url": "https://marioadolfo.com/codam-deve-encerrar-ano-com-maior-numero-de-projetos-aprovados-da-historia/",
    "url_hash": "8907dd176f61e976668cb2ad"
   },
@@ -47281,9 +47176,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T04:00:29+00:00",
+  "last_run_at": "2026-12-16T04:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T04:02:11+00:00"
+  "saved_at": "2026-12-16T04:12:01+00:00"
  },
  "schema": 1
 }
