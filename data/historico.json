@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad27d0752c09500099dd0e7": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "Com fragrância inspirada na energia e refrescância da fruta, a linha traz soluções funcionais para nova ocasião de uso, com tecnologia antiodor e produto que reduz a temperatura da pele em 2° C* para alívio imediato do calor",
-   "discovered_at": "2026-10-16T19:50:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad27d0752c09500099dd0e7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec4425e4-9b5d-4e10-b0ca-8ff63b0ff932.jpg",
-   "key": "guid:6ad27d0752c09500099dd0e7",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-16T19:40:55+00:00",
-   "status": "skipped",
-   "title": "O Boticário lança “Cuide-se Bem Acerola e Vai” e conecta o autocuidado ao universo do sport care",
-   "updated_at": "2026-10-17T19:50:14+00:00",
-   "url": "https://marioadolfo.com/boticario-lanca-cuide-se-bem-acerola-e-vai-e-conecta-o-autocuidado-ao-universo-do-sport-care/",
-   "url_hash": "2caac777a32650e25df5253e"
-  },
   "guid:6ad2d9e952c09500099dd109": {
    "attempts": [
     {
@@ -46670,12 +46649,12 @@
    "guid": "6b219716c665ec000859c20d",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/486e33fe-edcb-4255-b04d-6ab243829393.webp",
    "key": "guid:6b219716c665ec000859c20d",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-15T19:42:55+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Deputados autorizam Omar Aziz a fazer reforma administrativa nos primeiros 180 dias de governo",
-   "updated_at": "2026-12-15T19:50:16+00:00",
+   "updated_at": "2026-12-16T19:50:15+00:00",
    "url": "https://marioadolfo.com/deputados-autorizam-omar-aziz-a-fazer-reforma-administrativa-nos-primeiros-180-dias-de-governo/",
    "url_hash": "6ce223eefeb2f33df73a0e6a"
   },
@@ -47350,14 +47329,56 @@
    "updated_at": "2026-12-16T19:40:15+00:00",
    "url": "https://marioadolfo.com/tre-am-analisa-fraude-a-cota-de-genero-e-destaca-importancia-das-provas-em-cada-caso/",
    "url_hash": "e5b7c8dea34730d098585787"
+  },
+  "guid:6b22e81cc665ec000859c558": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Quarto maior produtor de pescado do Brasil, estado discute avanços no licenciamento ambiental e incentivo ao cultivo de espécies nativas",
+   "discovered_at": "2026-12-16T19:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22e81cc665ec000859c558",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40bf8fdf-d869-476d-84f2-1acf12b099f5.jpeg",
+   "key": "guid:6b22e81cc665ec000859c558",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T19:37:35+00:00",
+   "status": "pending",
+   "title": "Amazonas articula com Ministério da Pesca ampliação da produção de peixes em cativeiro",
+   "updated_at": "2026-12-16T19:50:15+00:00",
+   "url": "https://marioadolfo.com/amazonas-articula-com-ministerio-da-pesca-ampliacao-da-producao-de-peixes-em-cativeiro/",
+   "url_hash": "8d456c5e8efde8c8bf48f52f"
+  },
+  "guid:6b22e8bfc665ec000859c56e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O prazo para a atualização semestral do acompanhamento de saúde do programa federal termina no dia 31",
+   "discovered_at": "2026-12-16T19:50:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22e8bfc665ec000859c56e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/73510198-801a-4d57-818b-b1a3ac1ffd77.jpg",
+   "key": "guid:6b22e8bfc665ec000859c56e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T19:40:06+00:00",
+   "status": "pending",
+   "title": "Metade dos beneficiários do Bolsa Família em Manaus têm acompanhamento de saúde pendente",
+   "updated_at": "2026-12-16T19:50:15+00:00",
+   "url": "https://marioadolfo.com/metade-dos-beneficiarios-do-bolsa-familia-em-manaus-tem-acompanhamento-de-saude-pendente/",
+   "url_hash": "2a17d0b4d258becc88184986"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T19:40:15+00:00",
+  "last_run_at": "2026-12-16T19:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T19:40:16+00:00"
+  "saved_at": "2026-12-16T19:50:15+00:00"
  },
  "schema": 1
 }
