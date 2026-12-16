@@ -46993,14 +46993,35 @@
    "updated_at": "2026-12-16T13:00:25+00:00",
    "url": "https://marioadolfo.com/dito-feito-veja-quem-e-o-clone-do-lula-mas-isso-na-teoria-da-conspiracao-dos-bolsonaristas/",
    "url_hash": "4b614514bd225d429755c4b5"
+  },
+  "guid:6b228b0ec665ec000859c31f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O prazo é de 12 meses para que todas as modalidades de educação possam se adaptar às mudanças que envolvem, inclusive, responsabilidades dos pais, alunos e professores",
+   "discovered_at": "2026-12-16T13:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b228b0ec665ec000859c31f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb771986-e140-4739-9cc0-e24253b1e638.jpeg",
+   "key": "guid:6b228b0ec665ec000859c31f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-16T13:00:38+00:00",
+   "status": "pending",
+   "title": "Escolas e faculdades terão que se adequar às novas regras do CNE sobre o uso responsável de IA",
+   "updated_at": "2026-12-16T13:10:19+00:00",
+   "url": "https://marioadolfo.com/escolas-e-faculdades-terao-que-se-adequar-as-novas-regras-do-cne-sobre-o-uso-responsavel-de-ia/",
+   "url_hash": "81a9ab3de433231c1b5573c2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-16T13:00:24+00:00",
+  "last_run_at": "2026-12-16T13:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-16T13:00:26+00:00"
+  "saved_at": "2026-12-16T13:10:20+00:00"
  },
  "schema": 1
 }
