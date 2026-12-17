@@ -47090,12 +47090,12 @@
    "guid": "6b230230c665ec000859c642",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/46347a36-9a49-4051-a1ad-bff850854ad1.jpeg",
    "key": "guid:6b230230c665ec000859c642",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T21:31:48+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "MPAM abre inquérito para investigar incêndio em Instituto de Criminalística",
-   "updated_at": "2026-12-16T21:40:17+00:00",
+   "updated_at": "2026-12-17T21:40:35+00:00",
    "url": "https://marioadolfo.com/mpam-abre-inquerito-para-investigar-incendio-em-instituto-de-criminalistica/",
    "url_hash": "cf3369cac73fb6bbe57e2629"
   },
@@ -47817,9 +47817,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T21:30:21+00:00",
+  "last_run_at": "2026-12-17T21:40:35+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T21:30:22+00:00"
+  "saved_at": "2026-12-17T21:40:36+00:00"
  },
  "schema": 1
 }
