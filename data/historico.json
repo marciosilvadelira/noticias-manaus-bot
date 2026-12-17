@@ -47539,14 +47539,35 @@
    "updated_at": "2026-12-17T19:00:28+00:00",
    "url": "https://marioadolfo.com/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro/",
    "url_hash": "0caa7dbc55e53eee82258dbe"
+  },
+  "guid:6b243256c665ec000859c88e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Lançado em Brasília, documento prevê 244 ações entre 2027 e 2030 e contempla a diversidade das mulheres brasileiras",
+   "discovered_at": "2026-12-17T19:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243256c665ec000859c88e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cee860fc-9076-4828-acb7-69f03b1b030e.JPG",
+   "key": "guid:6b243256c665ec000859c88e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:06:48+00:00",
+   "status": "pending",
+   "title": "Defensoria do AM participa de lançamento do Plano Nacional de Políticas para as Mulheres",
+   "updated_at": "2026-12-17T19:10:19+00:00",
+   "url": "https://marioadolfo.com/defensoria-do-am-participa-de-lancamento-do-plano-nacional-de-politicas-para-as-mulheres/",
+   "url_hash": "6e86743833b03e4e5e1b5717"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:00:28+00:00",
+  "last_run_at": "2026-12-17T19:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:00:29+00:00"
+  "saved_at": "2026-12-17T19:10:20+00:00"
  },
  "schema": 1
 }
