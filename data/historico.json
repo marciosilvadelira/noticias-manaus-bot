@@ -47119,14 +47119,35 @@
    "updated_at": "2026-12-17T11:10:24+00:00",
    "url": "https://marioadolfo.com/marioadolfo-com-quem-era-gorila-albino-fisiculturista-morre-avc/",
    "url_hash": "4897eee3e54348e7578e8876"
+  },
+  "guid:6b23cfd3c665ec000859c68e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Corregedoria identificou R$ 1,9 milhão em retroativos da PAE e R$ 707,5 mil acima do limite remuneratório e deu prazo de 30 dias para o tribunal comprovar as providências",
+   "discovered_at": "2026-12-17T12:10:15+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23cfd3c665ec000859c68e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4cb1d4a5-3939-4347-97fe-fb063b7c5a48.png",
+   "key": "guid:6b23cfd3c665ec000859c68e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T12:08:13+00:00",
+   "status": "pending",
+   "title": "CNJ manda TJAM cobrar devolução de pagamentos acima do teto",
+   "updated_at": "2026-12-17T12:10:15+00:00",
+   "url": "https://marioadolfo.com/cnj-manda-tjam-cobrar-devolucao-de-pagamentos-acima-do-teto/",
+   "url_hash": "6242b0fd470a6ca4feec8f6a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T12:00:21+00:00",
+  "last_run_at": "2026-12-17T12:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T12:00:23+00:00"
+  "saved_at": "2026-12-17T12:10:15+00:00"
  },
  "schema": 1
 }
