@@ -47287,14 +47287,56 @@
    "updated_at": "2026-12-17T15:10:17+00:00",
    "url": "https://marioadolfo.com/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa/",
    "url_hash": "c303b202b228a7bd3a58b168"
+  },
+  "guid:6b23facec665ec000859c76b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Projeto agora segue para sanção do presidente Lula para entrar em vigor em todo o Brasil",
+   "discovered_at": "2026-12-17T15:20:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23facec665ec000859c76b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d805e5bf-3248-43d3-90c4-8152e5394c5d.jpg",
+   "key": "guid:6b23facec665ec000859c76b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T15:09:32+00:00",
+   "status": "pending",
+   "title": "Senado aprova nova lei para regulamentar engenharia, agronomia e Sistema Confea/Crea",
+   "updated_at": "2026-12-17T15:20:25+00:00",
+   "url": "https://marioadolfo.com/senado-aprova-nova-lei-para-regulamentar-engenharia-agronomia-e-sistema-confea-crea/",
+   "url_hash": "9581ca4f0fb66199a2de4358"
+  },
+  "guid:6b23fbd4c665ec000859c783": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Veículo seguia de Itacoatiara para Manaus quando as rodas traseiras teriam travado, segundo o motorista.",
+   "discovered_at": "2026-12-17T15:20:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23fbd4c665ec000859c783",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51018281-239e-4d7e-ade4-052b6e9dddcf.jpg",
+   "key": "guid:6b23fbd4c665ec000859c783",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T15:15:47+00:00",
+   "status": "pending",
+   "title": "Capotamento de ambulância deixa seis feridos na AM-010",
+   "updated_at": "2026-12-17T15:20:25+00:00",
+   "url": "https://marioadolfo.com/capotamento-de-ambulancia-deixa-seis-feridos-na-am-010/",
+   "url_hash": "f98dd14356c9d0a5facb1a30"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T15:10:16+00:00",
+  "last_run_at": "2026-12-17T15:20:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T15:10:17+00:00"
+  "saved_at": "2026-12-17T15:20:25+00:00"
  },
  "schema": 1
 }
