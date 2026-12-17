@@ -47770,14 +47770,35 @@
    "updated_at": "2026-12-17T20:00:24+00:00",
    "url": "https://marioadolfo.com/semsa-amplia-acesso-a-servicos-de-pessoas-com-diabetes-e-hipertensao/",
    "url_hash": "d147fbe2b04ffd88a1d8d1e8"
+  },
+  "guid:6b2448cfc665ec000859c9ad": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O anúncio foi feito pelo ministro da Saúde, Alexandre Padilha, em mensagem direcionada ao governador eleito Omar Aziz",
+   "discovered_at": "2026-12-17T20:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2448cfc665ec000859c9ad",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/baa70e48-ecc1-4659-8879-69aea93fed9d.jpeg",
+   "key": "guid:6b2448cfc665ec000859c9ad",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T20:43:56+00:00",
+   "status": "pending",
+   "title": "Amazonas receberá 40 novos veículos para reforçar atendimento do SUS",
+   "updated_at": "2026-12-17T20:50:16+00:00",
+   "url": "https://marioadolfo.com/amazonas-recebera-40-novos-veiculos-para-reforcar-atendimento-do-sus/",
+   "url_hash": "1a3621bf446138c4dda0061e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T20:40:14+00:00",
+  "last_run_at": "2026-12-17T20:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T20:40:15+00:00"
+  "saved_at": "2026-12-17T20:50:17+00:00"
  },
  "schema": 1
 }
