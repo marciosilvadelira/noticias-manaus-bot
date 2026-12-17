@@ -47182,14 +47182,56 @@
    "updated_at": "2026-12-17T14:30:31+00:00",
    "url": "https://marioadolfo.com/pf-faz-buscas-em-manaus-para-investigar-incendios-florestais-no-amazonas/",
    "url_hash": "a40d4272ffccd04d1a360826"
+  },
+  "guid:6b23f4f1c665ec000859c6ed": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Índice é o maior registrado pela empresa nas pesquisas da Action e corresponde a mais de três vezes o resultado da segunda colocada na categoria Postos de Gasolina",
+   "discovered_at": "2026-12-17T14:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23f4f1c665ec000859c6ed",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a281c76-779e-4064-85fe-cd867b584b4f.jpeg",
+   "key": "guid:6b23f4f1c665ec000859c6ed",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T14:45:26+00:00",
+   "status": "pending",
+   "title": "Atem conquista pela sexta vez o Top of Mind Manaus e alcança 49,5% de lembrança de marca",
+   "updated_at": "2026-12-17T14:50:17+00:00",
+   "url": "https://marioadolfo.com/atem-conquista-pela-sexta-vez-o-top-of-mind-manaus-e-alcanca-49-5-de-lembranca-de-marca/",
+   "url_hash": "43ca8e4ba205e5b79ab972ae"
+  },
+  "guid:6b23f59ec665ec000859c704": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Customização especial ficará em exibição por 15 dias em pontos estratégicos da capital, unindo o simbolismo da tradicional embalagem da varejista à mídia OOH.",
+   "discovered_at": "2026-12-17T14:50:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23f59ec665ec000859c704",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/91bcd426-b294-429f-b2f9-29fd1228c9e6.png",
+   "key": "guid:6b23f59ec665ec000859c704",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T14:47:37+00:00",
+   "status": "pending",
+   "title": "Bemol e Urbmídia transformam painéis de LED em caixas de presente gigantes em Manaus",
+   "updated_at": "2026-12-17T14:50:17+00:00",
+   "url": "https://marioadolfo.com/bemol-e-urbmidia-transformam-paineis-de-led-em-caixas-de-presente-gigantes-em-manaus/",
+   "url_hash": "ea1d265de96d8916a2495793"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T14:40:23+00:00",
+  "last_run_at": "2026-12-17T14:50:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T14:40:24+00:00"
+  "saved_at": "2026-12-17T14:50:18+00:00"
  },
  "schema": 1
 }
