@@ -47392,14 +47392,35 @@
    "updated_at": "2026-12-17T16:10:18+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-divulga-resultado-preliminar-do-edital-de-apoio-a-blocos-e-bandas-do-carnaval-2027/",
    "url_hash": "bb5f9313003aa67c50e02758"
+  },
+  "guid:6b240cb7c665ec000859c7db": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Arma não foi encontrada, mas testemunhas relataram ter visto uma espingarda de fabricação caseira.",
+   "discovered_at": "2026-12-17T16:30:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b240cb7c665ec000859c7db",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4d384b43-3f0d-41b9-92d7-002c08fad595.jpg",
+   "key": "guid:6b240cb7c665ec000859c7db",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T16:26:18+00:00",
+   "status": "pending",
+   "title": "Filho é preso suspeito de atirar contra o pai em Nova Olinda do Norte",
+   "updated_at": "2026-12-17T16:30:21+00:00",
+   "url": "https://marioadolfo.com/filho-e-preso-suspeito-de-atirar-contra-o-pai-em-nova-olinda-do-norte/",
+   "url_hash": "753e796ca01f0ca774c68af2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T16:20:23+00:00",
+  "last_run_at": "2026-12-17T16:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T16:20:24+00:00"
+  "saved_at": "2026-12-17T16:30:22+00:00"
  },
  "schema": 1
 }
