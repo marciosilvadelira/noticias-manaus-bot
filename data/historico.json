@@ -47434,14 +47434,35 @@
    "updated_at": "2026-12-17T17:10:20+00:00",
    "url": "https://marioadolfo.com/lula-anuncia-que-padilha-permanecera-a-frente-do-ministerio-da-saude/",
    "url_hash": "2fecad5e99a03f39cc5a7433"
+  },
+  "guid:6b241957c665ec000859c80a": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Confraternização de fim de ano dos bolsonaristas começou com oração, mas terminou com empurrões, acusações e Bia Kicis precisando de atendimento médico.",
+   "discovered_at": "2026-12-17T17:30:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b241957c665ec000859c80a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c6af184e-41dd-4607-87e2-3ae9c5d94373.jpg",
+   "key": "guid:6b241957c665ec000859c80a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T17:24:02+00:00",
+   "status": "pending",
+   "title": "Festa do PL termina em baixaria, taça de vinho arremessada e deputada no hospital",
+   "updated_at": "2026-12-17T17:30:19+00:00",
+   "url": "https://marioadolfo.com/festa-do-pl-termina-em-baixaria-taca-de-vinho-arremessada-e-deputada-no-hospital/",
+   "url_hash": "c97373095a29e4f6b3ca39b5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T17:20:15+00:00",
+  "last_run_at": "2026-12-17T17:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T17:20:16+00:00"
+  "saved_at": "2026-12-17T17:30:19+00:00"
  },
  "schema": 1
 }
