@@ -47161,14 +47161,35 @@
    "updated_at": "2026-12-17T12:20:23+00:00",
    "url": "https://marioadolfo.com/bndes-e-governo-federal-planejam-muro-verde-contra-desmate-na-br-319/",
    "url_hash": "e2aa028ba4a1ff503802e4ec"
+  },
+  "guid:6b23ef80c665ec000859c6d6": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Queimadas atingiram cerca de 4,39 mil hectares de vegetação nativa em setembro; seis mandados foram cumpridos nesta quinta-feira.",
+   "discovered_at": "2026-12-17T14:30:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23ef80c665ec000859c6d6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aaa046e0-50a1-4bd8-b1b1-18296ee8e7b4.jpeg",
+   "key": "guid:6b23ef80c665ec000859c6d6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T14:20:54+00:00",
+   "status": "pending",
+   "title": "PF faz buscas em Manaus para investigar incêndios florestais no Amazonas",
+   "updated_at": "2026-12-17T14:30:31+00:00",
+   "url": "https://marioadolfo.com/pf-faz-buscas-em-manaus-para-investigar-incendios-florestais-no-amazonas/",
+   "url_hash": "a40d4272ffccd04d1a360826"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T14:20:43+00:00",
+  "last_run_at": "2026-12-17T14:30:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T14:20:44+00:00"
+  "saved_at": "2026-12-17T14:30:32+00:00"
  },
  "schema": 1
 }
