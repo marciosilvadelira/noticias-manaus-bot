@@ -46775,12 +46775,12 @@
    "guid": "6b22d303c665ec000859c4c9",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3f5c2c98-ac08-455f-a72a-ef00aedda16d.jpeg",
    "key": "guid:6b22d303c665ec000859c4c9",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T18:07:09+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Defensoria do AM reforça debate sobre enfrentamento ao capacitismo no ambiente de trabalho",
-   "updated_at": "2026-12-16T18:20:17+00:00",
+   "updated_at": "2026-12-17T18:10:16+00:00",
    "url": "https://marioadolfo.com/defensoria-do-am-reforca-debate-sobre-enfrentamento-ao-capacitismo-no-ambiente-de-trabalho/",
    "url_hash": "2e6b44110ed0ff41f8744a72"
   },
@@ -47456,6 +47456,27 @@
    "url": "https://marioadolfo.com/festa-do-pl-termina-em-baixaria-taca-de-vinho-arremessada-e-deputada-no-hospital/",
    "url_hash": "c97373095a29e4f6b3ca39b5"
   },
+  "guid:6b24224ec665ec000859c823": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A mão de obra do PIM (efetiva, temporária e terceirizada) alcançou 137.670 trabalhadores em outubro de 2026",
+   "discovered_at": "2026-12-17T18:10:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b24224ec665ec000859c823",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/58262af8-ddee-48b3-b6a2-62971e906484.jpeg",
+   "key": "guid:6b24224ec665ec000859c823",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T17:59:58+00:00",
+   "status": "pending",
+   "title": "PIM alcança novo recorde de empregos e registra R$ 211,14 bilhões em faturamento até outubro",
+   "updated_at": "2026-12-17T18:10:16+00:00",
+   "url": "https://marioadolfo.com/pim-alcanca-novo-recorde-de-empregos-e-registra-r-211-14-bilhoes-em-faturamento-ate-outubro/",
+   "url_hash": "ec0e9d57ba600dd71b26bd72"
+  },
   "guid:6b242282c665ec000859c828": {
    "attempts": [],
    "category": "Amazonas",
@@ -47481,9 +47502,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T18:00:22+00:00",
+  "last_run_at": "2026-12-17T18:10:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T18:00:23+00:00"
+  "saved_at": "2026-12-17T18:10:16+00:00"
  },
  "schema": 1
 }
