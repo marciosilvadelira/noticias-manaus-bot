@@ -47371,14 +47371,35 @@
    "updated_at": "2026-12-17T16:00:31+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-estuprar-jovem-com-deficiencia-visual-em-manaus/",
    "url_hash": "05b3e9fe880eca2a00f8fa8a"
+  },
+  "guid:6b240850c665ec000859c7c5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A comissão técnica analisou 124 propostas inscritas. Desse total, 88 foram habilitadas, 26 apresentaram irregularidades e dez foram desclassificadas",
+   "discovered_at": "2026-12-17T16:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b240850c665ec000859c7c5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3f54cbd6-b30e-409a-8a32-b1c5e4a0be22.jpeg",
+   "key": "guid:6b240850c665ec000859c7c5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T16:07:00+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus divulga resultado preliminar do edital de apoio a blocos e bandas do Carnaval 2027",
+   "updated_at": "2026-12-17T16:10:18+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-divulga-resultado-preliminar-do-edital-de-apoio-a-blocos-e-bandas-do-carnaval-2027/",
+   "url_hash": "bb5f9313003aa67c50e02758"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T16:00:30+00:00",
+  "last_run_at": "2026-12-17T16:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T16:00:32+00:00"
+  "saved_at": "2026-12-17T16:10:18+00:00"
  },
  "schema": 1
 }
