@@ -47413,14 +47413,35 @@
    "updated_at": "2026-12-17T16:30:21+00:00",
    "url": "https://marioadolfo.com/filho-e-preso-suspeito-de-atirar-contra-o-pai-em-nova-olinda-do-norte/",
    "url_hash": "753e796ca01f0ca774c68af2"
+  },
+  "guid:6b24151bc665ec000859c7f0": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente disse que futura equipe de governo já está “99%” definida",
+   "discovered_at": "2026-12-17T17:10:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b24151bc665ec000859c7f0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e6d90801-5a5f-469f-8fb7-762e0944b099.webp",
+   "key": "guid:6b24151bc665ec000859c7f0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T17:02:05+00:00",
+   "status": "pending",
+   "title": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+   "updated_at": "2026-12-17T17:10:20+00:00",
+   "url": "https://marioadolfo.com/lula-anuncia-que-padilha-permanecera-a-frente-do-ministerio-da-saude/",
+   "url_hash": "2fecad5e99a03f39cc5a7433"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T17:00:27+00:00",
+  "last_run_at": "2026-12-17T17:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T17:00:28+00:00"
+  "saved_at": "2026-12-17T17:10:21+00:00"
  },
  "schema": 1
 }
