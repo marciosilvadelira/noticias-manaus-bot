@@ -47048,12 +47048,12 @@
    "guid": "6b22eefec665ec000859c5fb",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/627ef1dd-73d6-4ae3-a5f7-11997d37079b.jpg",
    "key": "guid:6b22eefec665ec000859c5fb",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T21:00:00+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Qualidade do ar coloca Manaus e outros 18 municípios do AM em alerta",
-   "updated_at": "2026-12-16T21:10:15+00:00",
+   "updated_at": "2026-12-17T21:00:45+00:00",
    "url": "https://marioadolfo.com/qualidade-do-ar-coloca-manaus-e-outros-18-municipios-do-am-em-alerta/",
    "url_hash": "3ccd0a69540e4811d697f94d"
   },
@@ -47791,14 +47791,35 @@
    "updated_at": "2026-12-17T20:50:16+00:00",
    "url": "https://marioadolfo.com/amazonas-recebera-40-novos-veiculos-para-reforcar-atendimento-do-sus/",
    "url_hash": "1a3621bf446138c4dda0061e"
+  },
+  "guid:6b244b49c665ec000859c9c7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ação tem o objetivo de fiscalizar as condições sanitárias dos alimentos mais vendidos para as festas de fim de ano",
+   "discovered_at": "2026-12-17T21:00:45+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b244b49c665ec000859c9c7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/233a9ad5-203a-4b97-aefa-d6132b0193a3.jpeg",
+   "key": "guid:6b244b49c665ec000859c9c7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T20:54:24+00:00",
+   "status": "pending",
+   "title": "Natal: Visa Manaus inicia fiscalização em seis supermercados",
+   "updated_at": "2026-12-17T21:00:45+00:00",
+   "url": "https://marioadolfo.com/natal-visa-manaus-inicia-fiscalizacao-em-seis-supermercados/",
+   "url_hash": "d3d6fbcd16e2a70ed040669b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T20:50:16+00:00",
+  "last_run_at": "2026-12-17T21:00:45+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T20:50:17+00:00"
+  "saved_at": "2026-12-17T21:00:45+00:00"
  },
  "schema": 1
 }
