@@ -47623,14 +47623,56 @@
    "updated_at": "2026-12-17T19:20:17+00:00",
    "url": "https://marioadolfo.com/concerto-de-natal-tera-o-tenor-miqueias-william-orquestra-passione-e-coro-sinfonico-comunitario/",
    "url_hash": "98cc1115c13ae58069e4bde5"
+  },
+  "guid:6b243635c665ec000859c8ee": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O crime foi filmado pelo próprio suspeito, que confessou o ato",
+   "discovered_at": "2026-12-17T19:30:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243635c665ec000859c8ee",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/000cd080-1425-42f7-84c8-6bb023f82974.jpeg",
+   "key": "guid:6b243635c665ec000859c8ee",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:23:45+00:00",
+   "status": "pending",
+   "title": "Jovem de 20 anos é preso por zoofilia contra cadela em Manaus",
+   "updated_at": "2026-12-17T19:30:27+00:00",
+   "url": "https://marioadolfo.com/jovem-de-20-anos-e-preso-por-zoofilia-contra-cadela-em-manaus/",
+   "url_hash": "537f614b26a0e7a239b54098"
+  },
+  "guid:6b243701c665ec000859c907": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Todos os casos tiveram exposição provável ao vírus fora do estado, segundo a Fundação de Vigilância em Saúde",
+   "discovered_at": "2026-12-17T19:30:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243701c665ec000859c907",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/062f1c42-9c09-4a65-97fd-146586f8eb92.jpg",
+   "key": "guid:6b243701c665ec000859c907",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:28:42+00:00",
+   "status": "pending",
+   "title": "Manaus registra três casos confirmados de mpox até novembro",
+   "updated_at": "2026-12-17T19:30:27+00:00",
+   "url": "https://marioadolfo.com/manaus-registra-tres-casos-confirmados-de-mpox-ate-novembro/",
+   "url_hash": "05384d76699525bf1fbcc8da"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:20:15+00:00",
+  "last_run_at": "2026-12-17T19:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:20:18+00:00"
+  "saved_at": "2026-12-17T19:30:28+00:00"
  },
  "schema": 1
 }
