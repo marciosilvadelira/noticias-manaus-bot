@@ -47497,14 +47497,56 @@
    "updated_at": "2026-12-17T18:00:22+00:00",
    "url": "https://marioadolfo.com/aleam-aprova-orcamento-de-r-37-2-bilhoes-para-2027/",
    "url_hash": "66a04f453be2569deae91339"
+  },
+  "guid:6b242ea5c665ec000859c861": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Iniciativa do Ministério da Saúde já beneficiou mais de 8,8 mil pessoas no estado, alcançando moradores de mais de 91,9% dos municípios amazonenses",
+   "discovered_at": "2026-12-17T19:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b242ea5c665ec000859c861",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e4aac279-05ec-4895-8803-ac1ca14b9401.jpg",
+   "key": "guid:6b242ea5c665ec000859c861",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T18:52:15+00:00",
+   "status": "pending",
+   "title": "Carretas do Agora Tem Especialistas realizam mais de 24,8 mil procedimentos no AM",
+   "updated_at": "2026-12-17T19:00:28+00:00",
+   "url": "https://marioadolfo.com/carretas-do-agora-tem-especialistas-realizam-mais-de-24-8-mil-procedimentos-no-am/",
+   "url_hash": "8d322904c6b01112bfdab4dc"
+  },
+  "guid:6b242f83c665ec000859c875": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Defesa de Bolsonaro entrou com pedido de recálculo",
+   "discovered_at": "2026-12-17T19:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b242f83c665ec000859c875",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5cc1621c-3809-4c66-ab94-e8689b7c898c.jpg",
+   "key": "guid:6b242f83c665ec000859c875",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T18:54:40+00:00",
+   "status": "pending",
+   "title": "Moraes inicia revisão de penas de condenados pelo 8 de janeiro",
+   "updated_at": "2026-12-17T19:00:28+00:00",
+   "url": "https://marioadolfo.com/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro/",
+   "url_hash": "0caa7dbc55e53eee82258dbe"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T18:50:18+00:00",
+  "last_run_at": "2026-12-17T19:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T18:50:19+00:00"
+  "saved_at": "2026-12-17T19:00:29+00:00"
  },
  "schema": 1
 }
