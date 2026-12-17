@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad390cd52c09500099dd237": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:12:07+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511165061034385",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Alerta foi emitido na manhã deste sábado (17) enquanto a capital enfrenta piora da qualidade do ar",
-   "discovered_at": "2026-10-17T15:20:14+00:00",
-   "fb_post_id": "107393769293726_1511165061034385",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad390cd52c09500099dd237",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/59c69e6a-28ee-4dc6-819d-214f04524ba4.png",
-   "key": "guid:6ad390cd52c09500099dd237",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511165061034385"
-   },
-   "source_published_at": "2026-10-17T15:18:13+00:00",
-   "status": "published",
-   "title": "Defesa Civil alerta risco severo devido à fumaça e recomenda uso de máscara",
-   "updated_at": "2026-10-18T04:12:07+00:00",
-   "url": "https://marioadolfo.com/defesa-civil-alerta-risco-severo-devido-a-fumaca-e-recomenda-uso-de-mascara/",
-   "url_hash": "3f8453f1603a665124ff9bf4"
-  },
-  "guid:6ad39a0752c09500099dd271": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:20:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511170147700543",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Será o primeiro debate presidencial com presença de ambos",
-   "discovered_at": "2026-10-17T16:00:19+00:00",
-   "fb_post_id": "107393769293726_1511170147700543",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad39a0752c09500099dd271",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6ac826e0-9394-4e6a-81a3-689de5879ed3.jpg",
-   "key": "guid:6ad39a0752c09500099dd271",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511170147700543"
-   },
-   "source_published_at": "2026-10-17T15:54:49+00:00",
-   "status": "published",
-   "title": "Debate da Band entre Lula e Flávio terá confronto livre de 30 minutos",
-   "updated_at": "2026-10-18T04:20:20+00:00",
-   "url": "https://marioadolfo.com/debate-da-band-entre-lula-e-flavio-tera-confronto-livre-de-30-minutos/",
-   "url_hash": "5db2d7f6e6fa6cfd9ca035b1"
-  },
-  "guid:6ad39aec52c09500099dd287": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:20:44+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511170417700516",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Victor Simões da Silva estava na aeronave com José Ricardo Santana, que também morreu no acidente",
-   "discovered_at": "2026-10-17T16:00:19+00:00",
-   "fb_post_id": "107393769293726_1511170417700516",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad39aec52c09500099dd287",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3b863e2-7521-44d8-b29e-fc84b86882a9.png",
-   "key": "guid:6ad39aec52c09500099dd287",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511170417700516"
-   },
-   "source_published_at": "2026-10-17T15:59:34+00:00",
-   "status": "published",
-   "title": "Vídeo mostra queda de avião que matou empresário amazonense em SP",
-   "updated_at": "2026-10-18T04:20:44+00:00",
-   "url": "https://marioadolfo.com/video-6/",
-   "url_hash": "3eb5a922ac0636791af0dd0c"
-  },
-  "guid:6ad39c4752c09500099dd2a3": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:21:10+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511170854367139",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Vítima foi localizada desacordada e com múltiplos ferimentos pelo corpo na madrugada deste sábado (17)",
-   "discovered_at": "2026-10-17T16:10:14+00:00",
-   "fb_post_id": "107393769293726_1511170854367139",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad39c4752c09500099dd2a3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6b5cd17b-4271-4bf1-a1e7-12ffc9725be9.jpeg",
-   "key": "guid:6ad39c4752c09500099dd2a3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511170854367139"
-   },
-   "source_published_at": "2026-10-17T16:06:52+00:00",
-   "status": "published",
-   "title": "Homem é encontrado com língua cortada e perfuração no pescoço em Maués",
-   "updated_at": "2026-10-18T04:21:10+00:00",
-   "url": "https://marioadolfo.com/homem-e-encontrado-com-lingua-cortada-e-perfuracao-no-pescoco-em-maues/",
-   "url_hash": "7bd3e38b49002069b6c686cb"
-  },
-  "guid:6ad39d6852c09500099dd2bf": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:21:36+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511171184367106",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "O voto é facultativo para eleitores com mais de 70 anos, assim como para os analfabetos e para os jovens com mais de 16 e menos de 18 anos",
-   "discovered_at": "2026-10-17T16:10:14+00:00",
-   "fb_post_id": "107393769293726_1511171184367106",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad39d6852c09500099dd2bf",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5c91bcef-9695-4300-97b6-224500ff7777.jpg",
-   "key": "guid:6ad39d6852c09500099dd2bf",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511171184367106"
-   },
-   "source_published_at": "2026-10-17T16:09:51+00:00",
-   "status": "published",
-   "title": "Abstenção entre eleitores com mais de 70 anos foi de 49,1% no 1º turno",
-   "updated_at": "2026-10-18T04:21:36+00:00",
-   "url": "https://marioadolfo.com/abstencao-entre-eleitores-com-mais-de-70-anos-foi-de-49-1-no-1o-turno/",
-   "url_hash": "5df1ec4ac800a69893644878"
-  },
   "guid:6ad3aba052c09500099dd2da": {
    "attempts": [
     {
@@ -46774,11 +46619,19 @@
    "url_hash": "a37ca44dd89d10b5ca913675"
   },
   "guid:6b22a760c665ec000859c3ba": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:20:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576521597832064",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Ação cumpre nove mandados de prisão e busca e apreensão em Manicoré e Apuí. Servidores foram agredidos e ameaçados durante fiscalização ambiental.",
    "discovered_at": "2026-12-16T15:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576521597832064",
    "formats": [
     "link"
    ],
@@ -46786,20 +46639,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0aba0b71-d778-44a4-9447-cdde760a3eb2.jpg",
    "key": "guid:6b22a760c665ec000859c3ba",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576521597832064"
+   },
    "source_published_at": "2026-12-16T15:02:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PF faz operação contra suspeitos de ataque a fiscais do Ibama no Amazonas",
-   "updated_at": "2026-12-16T15:10:19+00:00",
+   "updated_at": "2026-12-17T04:20:20+00:00",
    "url": "https://marioadolfo.com/pf-faz-operacao-contra-suspeitos-de-ataque-a-fiscais-do-ibama-no-amazonas/",
    "url_hash": "62bb8828e57d2f97d2b81e82"
   },
   "guid:6b22aab6c665ec000859c3ce": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:20:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576521914498699",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeitos tentaram arrombar a entrada do estabelecimento no bairro Colônia Terra Nova, mas fugiram em duas motocicletas",
    "discovered_at": "2026-12-16T15:40:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576521914498699",
    "formats": [
     "link"
    ],
@@ -46807,20 +46670,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/faa1a939-8716-4741-97d3-be69e93d293e.webp",
    "key": "guid:6b22aab6c665ec000859c3ce",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576521914498699"
+   },
    "source_published_at": "2026-12-16T15:27:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Trio tenta assaltar lotérica e foge após funcionários trancarem porta em Manaus",
-   "updated_at": "2026-12-16T15:40:15+00:00",
+   "updated_at": "2026-12-17T04:20:45+00:00",
    "url": "https://marioadolfo.com/trio-tenta-assaltar-loterica-e-foge-apos-funcionarios-trancarem-porta-em-manaus/",
    "url_hash": "efe41ce37d35e3e270051981"
   },
   "guid:6b22ae0bc665ec000859c3e1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:21:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576522747831949",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Órgão esclarece quando a loja é obrigada a trocar produtos, quais são os prazos para desistência e como garantir a segunda via da nota fiscal",
    "discovered_at": "2026-12-16T15:50:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576522747831949",
    "formats": [
     "link"
    ],
@@ -46828,20 +46701,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d0880205-cfee-4d8c-8132-f361941920fe.jpeg",
    "key": "guid:6b22ae0bc665ec000859c3e1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576522747831949"
+   },
    "source_published_at": "2026-12-16T15:46:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Procon-AM orienta sobre troca de produtos, defeitos e segunda via de nota fiscal",
-   "updated_at": "2026-12-16T15:50:24+00:00",
+   "updated_at": "2026-12-17T04:21:56+00:00",
    "url": "https://marioadolfo.com/procon-am-orienta-sobre-troca-de-produtos-defeitos-e-segunda-via-de-nota-fiscal/",
    "url_hash": "97e2e72a579f3c5a0ddee58c"
   },
   "guid:6b22afd1c665ec000859c3f1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:21:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576522111165346",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Deslocamento estratégico de Forças de Segurança e órgãos ambientais mira ilícitos na região e prevê atuação contínua até 2027",
    "discovered_at": "2026-12-16T15:50:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576522111165346",
    "formats": [
     "link"
    ],
@@ -46849,20 +46732,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a25aac0-5108-4b52-9a95-d68fe9a2b09f.jpeg",
    "key": "guid:6b22afd1c665ec000859c3f1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576522111165346"
+   },
    "source_published_at": "2026-12-16T15:39:35+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Operação Tamoiotatá reforça combate a incêndios e crimes ambientais em Parintins",
-   "updated_at": "2026-12-16T15:50:24+00:00",
+   "updated_at": "2026-12-17T04:21:08+00:00",
    "url": "https://marioadolfo.com/operacao-tamoiotata-reforca-combate-a-incendios-e-crimes-ambientais-em-parintins/",
    "url_hash": "aace15e0f7f424d3c22338f9"
   },
   "guid:6b22b0f2c665ec000859c40d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:21:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576522514498639",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Decisão vale até que TSE julgue recurso contra registro de candidatura",
    "discovered_at": "2026-12-16T15:50:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576522514498639",
    "formats": [
     "link"
    ],
@@ -46870,11 +46763,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/636bf17e-a8a4-418b-a838-782f012bc5ce.jpeg",
    "key": "guid:6b22b0f2c665ec000859c40d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576522514498639"
+   },
    "source_published_at": "2026-12-16T15:45:09+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dino suspende diplomação de Deltan Dallagnol como senador pelo PR",
-   "updated_at": "2026-12-16T15:50:24+00:00",
+   "updated_at": "2026-12-17T04:21:32+00:00",
    "url": "https://marioadolfo.com/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr/",
    "url_hash": "b23ff1c662f53ffc45dcfea6"
   },
@@ -47323,9 +47218,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T04:10:15+00:00",
+  "last_run_at": "2026-12-17T04:20:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T04:11:53+00:00"
+  "saved_at": "2026-12-17T04:21:56+00:00"
  },
  "schema": 1
 }
