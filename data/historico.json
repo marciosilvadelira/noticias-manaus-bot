@@ -46754,12 +46754,12 @@
    "guid": "6b22cf1ec665ec000859c4b4",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/095fe548-bed9-4688-aeaf-6b97a27c9735.jpeg",
    "key": "guid:6b22cf1ec665ec000859c4b4",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T17:52:10+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TCE-AM conclui etapa inédita de auditoria financeira realizada na Afeam",
-   "updated_at": "2026-12-16T18:00:27+00:00",
+   "updated_at": "2026-12-17T18:00:22+00:00",
    "url": "https://marioadolfo.com/tce-am-conclui-etapa-inedita-de-auditoria-financeira-realizada-na-afeam/",
    "url_hash": "d3fb9d88c18a2ee5e07e28ed"
   },
@@ -47455,14 +47455,35 @@
    "updated_at": "2026-12-17T17:30:19+00:00",
    "url": "https://marioadolfo.com/festa-do-pl-termina-em-baixaria-taca-de-vinho-arremessada-e-deputada-no-hospital/",
    "url_hash": "c97373095a29e4f6b3ca39b5"
+  },
+  "guid:6b242282c665ec000859c828": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "PLOA recebeu 685 emendas parlamentares, sendo 620 impositivas e 65 convencionais",
+   "discovered_at": "2026-12-17T18:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b242282c665ec000859c828",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0ed2b383-735e-4f56-8e2b-556f715dce43.jpg",
+   "key": "guid:6b242282c665ec000859c828",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T17:59:10+00:00",
+   "status": "pending",
+   "title": "Aleam aprova orçamento de R$ 37,2 bilhões para 2027",
+   "updated_at": "2026-12-17T18:00:22+00:00",
+   "url": "https://marioadolfo.com/aleam-aprova-orcamento-de-r-37-2-bilhoes-para-2027/",
+   "url_hash": "66a04f453be2569deae91339"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T17:50:21+00:00",
+  "last_run_at": "2026-12-17T18:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T17:50:22+00:00"
+  "saved_at": "2026-12-17T18:00:23+00:00"
  },
  "schema": 1
 }
