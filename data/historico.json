@@ -46931,6 +46931,27 @@
    "url": "https://marioadolfo.com/metade-dos-beneficiarios-do-bolsa-familia-em-manaus-tem-acompanhamento-de-saude-pendente/",
    "url_hash": "2a17d0b4d258becc88184986"
   },
+  "guid:6b22e937c665ec000859c583": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Segundo o órgão, a falta de transparência nas condições comerciais, a cobrança de multa por perda de ticket e o descumprimento da oferta ferem os direitos do consumidor",
+   "discovered_at": "2026-12-17T11:10:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b22e937c665ec000859c583",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/63e073ff-d461-4270-b45e-4e696d118020.jpeg",
+   "key": "guid:6b22e937c665ec000859c583",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T11:00:00+00:00",
+   "status": "pending",
+   "title": "Procon-AM esclarece regras sobre promoções, pagamentos e preços em hospedagens",
+   "updated_at": "2026-12-17T11:10:24+00:00",
+   "url": "https://marioadolfo.com/procon-am-esclarece-regras-sobre-promocoes-pagamentos-e-precos-em-hospedagens/",
+   "url_hash": "4dbc7dbd1ab266985ecd617f"
+  },
   "guid:6b22e9f2c665ec000859c599": {
    "attempts": [],
    "category": "Amazonas",
@@ -47077,14 +47098,35 @@
    "updated_at": "2026-12-16T21:40:17+00:00",
    "url": "https://marioadolfo.com/mpam-abre-inquerito-para-investigar-incendio-em-instituto-de-criminalistica/",
    "url_hash": "cf3369cac73fb6bbe57e2629"
+  },
+  "guid:6b23bed6c665ec000859c665": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Tricampeão do Arnold Classic e medalhista do Mr. Olympia, Josué Fabiano Monteiro sofreu um acidente na infância e se tornou um dos principais nomes do fisiculturismo brasileiro.",
+   "discovered_at": "2026-12-17T11:10:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23bed6c665ec000859c665",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7746f45-8682-41d8-95c1-3a95e6aa5a45.webp",
+   "key": "guid:6b23bed6c665ec000859c665",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T11:00:24+00:00",
+   "status": "pending",
+   "title": "Quem era Gorila Albino, fisiculturista brasileiro que morreu aos 28 anos após sofrer AVC?",
+   "updated_at": "2026-12-17T11:10:24+00:00",
+   "url": "https://marioadolfo.com/marioadolfo-com-quem-era-gorila-albino-fisiculturista-morre-avc/",
+   "url_hash": "4897eee3e54348e7578e8876"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T11:00:31+00:00",
+  "last_run_at": "2026-12-17T11:10:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T11:00:32+00:00"
+  "saved_at": "2026-12-17T11:10:24+00:00"
  },
  "schema": 1
 }
