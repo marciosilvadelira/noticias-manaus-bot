@@ -47006,12 +47006,12 @@
    "guid": "6b22ec9fc665ec000859c5c9",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fdf7ec03-2f0d-4a67-8cd6-9ddd1ea55189.jpg",
    "key": "guid:6b22ec9fc665ec000859c5c9",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T19:58:46+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "IEL abre 58 vagas para estágio e Jovem Aprendiz no Amazonas",
-   "updated_at": "2026-12-16T20:10:16+00:00",
+   "updated_at": "2026-12-17T20:00:24+00:00",
    "url": "https://marioadolfo.com/iel-abre-58-vagas-para-estagio-e-jovem-aprendiz-no-amazonas/",
    "url_hash": "3695db5d8b1db325b7eb56f2"
   },
@@ -47728,14 +47728,56 @@
    "updated_at": "2026-12-17T19:48:03+00:00",
    "url": "https://marioadolfo.com/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-a-partir-de-sexta/",
    "url_hash": "4abfaaff83842eb5d65abd03"
+  },
+  "guid:6b243be5c665ec000859c96f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Medida fortalece a competitividade do Polo de Duas Rodas da Zona Franca de Manaus, que registra a maior produção de motocicletas dos últimos 15 anos para o período de janeiro a novembro",
+   "discovered_at": "2026-12-17T20:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243be5c665ec000859c96f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e8143727-3627-4cc2-af63-cb5594fbba2a.jpg",
+   "key": "guid:6b243be5c665ec000859c96f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:48:17+00:00",
+   "status": "pending",
+   "title": "Governo do Amazonas concede benefícios fiscais às fabricantes de motos até 2029",
+   "updated_at": "2026-12-17T20:00:24+00:00",
+   "url": "https://marioadolfo.com/governo-do-amazonas-concede-beneficios-fiscais-as-fabricantes-de-motos-ate-2029/",
+   "url_hash": "8842e202d73b3c03fe5e7d34"
+  },
+  "guid:6b243cd5c665ec000859c992": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Entre as medidas está a implementação da transição terapêutica da insulina humana NPH para a insulina análoga glargina",
+   "discovered_at": "2026-12-17T20:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243cd5c665ec000859c992",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e2784006-f5ef-4efd-9c3d-91de039ed955.jpg",
+   "key": "guid:6b243cd5c665ec000859c992",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:51:00+00:00",
+   "status": "pending",
+   "title": "Semsa amplia acesso a serviços de  pessoas com diabetes e hipertensão",
+   "updated_at": "2026-12-17T20:00:24+00:00",
+   "url": "https://marioadolfo.com/semsa-amplia-acesso-a-servicos-de-pessoas-com-diabetes-e-hipertensao/",
+   "url_hash": "d147fbe2b04ffd88a1d8d1e8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:50:15+00:00",
+  "last_run_at": "2026-12-17T20:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:50:16+00:00"
+  "saved_at": "2026-12-17T20:00:24+00:00"
  },
  "schema": 1
 }
