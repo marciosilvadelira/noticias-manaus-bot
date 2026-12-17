@@ -47707,14 +47707,35 @@
    "updated_at": "2026-12-17T19:40:20+00:00",
    "url": "https://marioadolfo.com/mulher-e-presa-com-40-kg-de-drogas-em-embarcacao-no-am/",
    "url_hash": "eb2ba37baea3de22bc35cddd"
+  },
+  "guid:6b243b30c665ec000859c957": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Lote com 13 mil segue para estados com mais casos",
+   "discovered_at": "2026-12-17T19:48:03+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243b30c665ec000859c957",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a3aa45f2-caa0-4f79-8772-d5941f786ab2.jpeg",
+   "key": "guid:6b243b30c665ec000859c957",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:43:37+00:00",
+   "status": "pending",
+   "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
+   "updated_at": "2026-12-17T19:48:03+00:00",
+   "url": "https://marioadolfo.com/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-a-partir-de-sexta/",
+   "url_hash": "4abfaaff83842eb5d65abd03"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:40:20+00:00",
+  "last_run_at": "2026-12-17T19:48:02+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:40:21+00:00"
+  "saved_at": "2026-12-17T19:48:03+00:00"
  },
  "schema": 1
 }
