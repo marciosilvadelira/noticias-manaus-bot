@@ -31,130 +31,6 @@
    "url": "https://marioadolfo.com/pf-pede-prorrogacao-de-inquerito-sobre-financiamento-do-dark-horse/",
    "url_hash": "8f332f96b0c91ecbf85ce2de"
   },
-  "guid:6ad2dcd752c09500099dd136": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:00:53+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511158181035073",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Facebook não pode reduzir distribuição, excluir ou restringir buscas",
-   "discovered_at": "2026-10-17T11:40:14+00:00",
-   "fb_post_id": "107393769293726_1511158181035073",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2dcd752c09500099dd136",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a07bcdaa-ac86-4724-b944-548e33258677.jpg",
-   "key": "guid:6ad2dcd752c09500099dd136",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511158181035073"
-   },
-   "source_published_at": "2026-10-17T11:30:41+00:00",
-   "status": "published",
-   "title": "TSE decide manter ordem para Meta garantir isonomia a candidatos",
-   "updated_at": "2026-10-18T04:00:53+00:00",
-   "url": "https://marioadolfo.com/tse-decide-manter-ordem-para-meta-garantir-isonomia-a-candidatos/",
-   "url_hash": "19d68952d04aa59ad52b78f4"
-  },
-  "guid:6ad2dd4652c09500099dd14e": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:00:28+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511157937701764",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "A descoberta foi feita por três topógrafos que trabalhavam na demarcação da região",
-   "discovered_at": "2026-10-17T11:10:15+00:00",
-   "fb_post_id": "107393769293726_1511157937701764",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2dd4652c09500099dd14e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9d26258c-d348-4184-8e88-2b5a80b14277.jpeg",
-   "key": "guid:6ad2dd4652c09500099dd14e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511157937701764"
-   },
-   "source_published_at": "2026-10-17T11:00:59+00:00",
-   "status": "published",
-   "title": "Vídeo: ossada humana é achada em área de mata na Ponta Negra",
-   "updated_at": "2026-10-18T04:00:28+00:00",
-   "url": "https://marioadolfo.com/video-ossada-humana-e-achada-na-ponta-negra/",
-   "url_hash": "60ceb3379342fc93da93749b"
-  },
-  "guid:6ad2de0f52c09500099dd16b": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:01:42+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511158624368362",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Em Manaus, as atividades serão na sede da Fiocruz, na Rua Teresina, bairro Adrianópolis, de 8h30 às 12h",
-   "discovered_at": "2026-10-17T11:50:15+00:00",
-   "fb_post_id": "107393769293726_1511158624368362",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2de0f52c09500099dd16b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/60f7e729-cb24-436c-8af3-579b606f6ca2.jpg",
-   "key": "guid:6ad2de0f52c09500099dd16b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511158624368362"
-   },
-   "source_published_at": "2026-10-17T11:45:49+00:00",
-   "status": "published",
-   "title": "Fiocruz oferece vacinas para crianças e adultos neste sábado",
-   "updated_at": "2026-10-18T04:01:42+00:00",
-   "url": "https://marioadolfo.com/fiocruz-oferece-vacinas-para-criancas-e-adultos-neste-sabado/",
-   "url_hash": "d9d623608561823fc13b7f53"
-  },
-  "guid:6ad2dee352c09500099dd18a": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:01:18+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511158404368384",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Incêndio começou em 6 de outubro e atingiu mais de 15 mil m², com impacto na qualidade do ar e risco à saúde pública",
-   "discovered_at": "2026-10-17T11:40:14+00:00",
-   "fb_post_id": "107393769293726_1511158404368384",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2dee352c09500099dd18a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/77616333-d515-4488-a90a-efd9aff300f6.jpeg",
-   "key": "guid:6ad2dee352c09500099dd18a",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511158404368384"
-   },
-   "source_published_at": "2026-10-17T11:30:55+00:00",
-   "status": "published",
-   "title": "Justiça suspende atividades em área atingida por incêndio no Distrito Industrial 2",
-   "updated_at": "2026-10-18T04:01:18+00:00",
-   "url": "https://marioadolfo.com/justica-suspende-atividades-em-area-atingida-por-incendio-no-distrito-industrial-2/",
-   "url_hash": "706ad4e6f8b78fdc78a9db35"
-  },
   "guid:6ad372d752c09500099dd1c3": {
    "attempts": [
     {
@@ -46743,11 +46619,19 @@
    "url_hash": "7deeb59c39594fcddc88fa84"
   },
   "guid:6b221223c665ec000859c2a9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:00:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576507651166792",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Presidente defendeu respeito ao Brasil e criticou tarifas dos EUA",
    "discovered_at": "2026-12-16T11:30:29+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576507651166792",
    "formats": [
     "link"
    ],
@@ -46755,20 +46639,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/caffaf2a-8488-4f18-8147-ba1570bb53f4.webp",
    "key": "guid:6b221223c665ec000859c2a9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576507651166792"
+   },
    "source_published_at": "2026-12-16T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
-   "updated_at": "2026-12-16T11:30:29+00:00",
+   "updated_at": "2026-12-17T04:00:32+00:00",
    "url": "https://marioadolfo.com/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros/",
    "url_hash": "490945ebc34afd7091722654"
   },
   "guid:6b227eefc665ec000859c2c5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:00:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576507987833425",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Jornada cai para 42 horas semanais, com dois dias de folga",
    "discovered_at": "2026-12-16T12:20:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576507987833425",
    "formats": [
     "link"
    ],
@@ -46776,20 +46670,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bc9f222c-62e2-4d9e-aae2-afa25e5b497c.webp",
    "key": "guid:6b227eefc665ec000859c2c5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576507987833425"
+   },
    "source_published_at": "2026-12-16T12:12:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Escala 5x2: veja o que muda a partir desta quarta-feira",
-   "updated_at": "2026-12-16T12:20:25+00:00",
+   "updated_at": "2026-12-17T04:00:56+00:00",
    "url": "https://marioadolfo.com/escala-5x2-veja-o-que-muda-a-partir-desta-quarta-feira/",
    "url_hash": "67356c8db1ff244238962015"
   },
   "guid:6b2287edc665ec000859c2e9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:01:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576508301166727",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "Bilynskyj publicou em 7 de dezembro um vídeo nas redes sociais em que desafiou Lula a fazer um teste de DNA com o próprio filho, Fábio Luís Lula da Lula da Silva, conhecido como Lulinha",
    "discovered_at": "2026-12-16T13:00:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576508301166727",
    "formats": [
     "link"
    ],
@@ -46797,20 +46701,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ea583dec-3a34-45df-a9d9-a62276f67057.jpeg",
    "key": "guid:6b2287edc665ec000859c2e9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576508301166727"
+   },
    "source_published_at": "2026-12-16T12:55:05+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: VEJA QUEM E O “CLONE” DO LULA – Mas isso na teoria da conspiração dos bolsonaristas",
-   "updated_at": "2026-12-16T13:00:25+00:00",
+   "updated_at": "2026-12-17T04:01:19+00:00",
    "url": "https://marioadolfo.com/dito-feito-veja-quem-e-o-clone-do-lula-mas-isso-na-teoria-da-conspiracao-dos-bolsonaristas/",
    "url_hash": "4b614514bd225d429755c4b5"
   },
   "guid:6b228b0ec665ec000859c31f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:01:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576508664500024",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O prazo é de 12 meses para que todas as modalidades de educação possam se adaptar às mudanças que envolvem, inclusive, responsabilidades dos pais, alunos e professores",
    "discovered_at": "2026-12-16T13:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576508664500024",
    "formats": [
     "link"
    ],
@@ -46818,20 +46732,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb771986-e140-4739-9cc0-e24253b1e638.jpeg",
    "key": "guid:6b228b0ec665ec000859c31f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576508664500024"
+   },
    "source_published_at": "2026-12-16T13:00:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Escolas e faculdades terão que se adequar às novas regras do CNE sobre o uso responsável de IA",
-   "updated_at": "2026-12-16T13:10:19+00:00",
+   "updated_at": "2026-12-17T04:01:42+00:00",
    "url": "https://marioadolfo.com/escolas-e-faculdades-terao-que-se-adequar-as-novas-regras-do-cne-sobre-o-uso-responsavel-de-ia/",
    "url_hash": "81a9ab3de433231c1b5573c2"
   },
   "guid:6b2294abc665ec000859c33a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:02:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576508957833328",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "A Lei integra a segunda fase do ajuste fiscal do governo, que reúne medidas para aumentar a arrecadação e reduzir despesas.",
    "discovered_at": "2026-12-16T13:50:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576508957833328",
    "formats": [
     "link"
    ],
@@ -46839,11 +46763,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f60e72b8-51dd-4bc6-bae6-882a74a0d8a0.jpg",
    "key": "guid:6b2294abc665ec000859c33a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576508957833328"
+   },
    "source_published_at": "2026-12-16T13:42:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Alckmin sanciona lei que institui imposto para big techs",
-   "updated_at": "2026-12-16T13:50:24+00:00",
+   "updated_at": "2026-12-17T04:02:06+00:00",
    "url": "https://marioadolfo.com/alckmin-sanciona-lei-que-institui-imposto-para-big-techs/",
    "url_hash": "81d44868b606684dd4544e54"
   },
@@ -47502,9 +47428,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T03:50:21+00:00",
+  "last_run_at": "2026-12-17T04:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T03:50:22+00:00"
+  "saved_at": "2026-12-17T04:02:06+00:00"
  },
  "schema": 1
 }
