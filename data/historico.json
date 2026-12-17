@@ -46796,12 +46796,12 @@
    "guid": "6b22d376c665ec000859c4de",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9e2009e8-968c-43ff-bd15-2c2a24b4dc28.jpg",
    "key": "guid:6b22d376c665ec000859c4de",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T18:11:38+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Ministro critica resistência empresarial à redução da jornada de trabalho",
-   "updated_at": "2026-12-16T18:20:17+00:00",
+   "updated_at": "2026-12-17T18:20:15+00:00",
    "url": "https://marioadolfo.com/ministro-critica-resistencia-empresarial-a-reducao-da-jornada-de-trabalho/",
    "url_hash": "2bede2deb58ec66787f36868"
   },
@@ -47502,9 +47502,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T18:10:15+00:00",
+  "last_run_at": "2026-12-17T18:20:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T18:10:16+00:00"
+  "saved_at": "2026-12-17T18:20:16+00:00"
  },
  "schema": 1
 }
