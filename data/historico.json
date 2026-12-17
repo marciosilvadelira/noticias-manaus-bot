@@ -47140,14 +47140,35 @@
    "updated_at": "2026-12-17T12:10:15+00:00",
    "url": "https://marioadolfo.com/cnj-manda-tjam-cobrar-devolucao-de-pagamentos-acima-do-teto/",
    "url_hash": "6242b0fd470a6ca4feec8f6a"
+  },
+  "guid:6b23d1ebc665ec000859c6ae": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Acordo prevê até R$ 15 milhões para estruturar projetos de conservação e atividades econômicas sustentáveis em 2,4 milhões de hectares",
+   "discovered_at": "2026-12-17T12:20:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23d1ebc665ec000859c6ae",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0f202616-4ee4-43a0-af3d-84d3ed8d9f90.jpg",
+   "key": "guid:6b23d1ebc665ec000859c6ae",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T12:16:43+00:00",
+   "status": "pending",
+   "title": "BNDES e governo federal planejam ‘muro verde’ contra desmate na BR-319",
+   "updated_at": "2026-12-17T12:20:23+00:00",
+   "url": "https://marioadolfo.com/bndes-e-governo-federal-planejam-muro-verde-contra-desmate-na-br-319/",
+   "url_hash": "e2aa028ba4a1ff503802e4ec"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T12:10:14+00:00",
+  "last_run_at": "2026-12-17T12:20:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T12:10:15+00:00"
+  "saved_at": "2026-12-17T12:20:23+00:00"
  },
  "schema": 1
 }
