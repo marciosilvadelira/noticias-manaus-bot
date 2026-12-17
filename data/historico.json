@@ -47560,14 +47560,77 @@
    "updated_at": "2026-12-17T19:10:19+00:00",
    "url": "https://marioadolfo.com/defensoria-do-am-participa-de-lancamento-do-plano-nacional-de-politicas-para-as-mulheres/",
    "url_hash": "6e86743833b03e4e5e1b5717"
+  },
+  "guid:6b243329c665ec000859c8a6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O programa já entregou 30 casas reformadas este ano, beneficiando famílias nos bairros Cidade de Deus, Santa Etelvina, Novo Aleixo e Jorge Teixeira",
+   "discovered_at": "2026-12-17T19:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243329c665ec000859c8a6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1d7dea78-61fc-4fca-9816-5d73ca270271.jpg",
+   "key": "guid:6b243329c665ec000859c8a6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:10:39+00:00",
+   "status": "pending",
+   "title": "Prefeitura entrega casas reformadas pelo programa ‘Casa Manauara’",
+   "updated_at": "2026-12-17T19:20:17+00:00",
+   "url": "https://marioadolfo.com/prefeitura-entrega-casas-reformadas-pelo-programa-casa-manauara/",
+   "url_hash": "48a224f6fbd9b616f74b4b51"
+  },
+  "guid:6b24343bc665ec000859c8c0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Na última reunião deste ano, o Conselho aprovou 58 novos projetos que, juntos, representam R$ 2,98 bilhões em investimentos",
+   "discovered_at": "2026-12-17T19:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b24343bc665ec000859c8c0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9c0df1a1-6a60-4f24-b8fc-3fbeec95f133.jpeg",
+   "key": "guid:6b24343bc665ec000859c8c0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:14:40+00:00",
+   "status": "pending",
+   "title": "Codam registra recorde histórico de projetos aprovados em 2026",
+   "updated_at": "2026-12-17T19:20:17+00:00",
+   "url": "https://marioadolfo.com/codam-registra-recorde-historico-de-projetos-aprovados-em-2026/",
+   "url_hash": "05096d3953d8681504e6390c"
+  },
+  "guid:6b2434fec665ec000859c8d6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O repertório, especialmente preparado para o período, contará com canções típicas das festas natalinas",
+   "discovered_at": "2026-12-17T19:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2434fec665ec000859c8d6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/644315f6-a8c9-43df-b8cf-45579197f859.jpeg",
+   "key": "guid:6b2434fec665ec000859c8d6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:17:36+00:00",
+   "status": "pending",
+   "title": "Concerto de Natal terá o tenor Miquéias William, Orquestra Passione e Coro Sinfônico Comunitário",
+   "updated_at": "2026-12-17T19:20:17+00:00",
+   "url": "https://marioadolfo.com/concerto-de-natal-tera-o-tenor-miqueias-william-orquestra-passione-e-coro-sinfonico-comunitario/",
+   "url_hash": "98cc1115c13ae58069e4bde5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:10:18+00:00",
+  "last_run_at": "2026-12-17T19:20:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:10:20+00:00"
+  "saved_at": "2026-12-17T19:20:18+00:00"
  },
  "schema": 1
 }
