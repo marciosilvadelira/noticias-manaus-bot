@@ -46880,12 +46880,12 @@
    "guid": "6b22e7abc665ec000859c541",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ad2ea0a8-fae9-4eae-9a6d-eb03c371d248.jpeg",
    "key": "guid:6b22e7abc665ec000859c541",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T19:35:22+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TRE-AM analisa fraude à cota de gênero e destaca importância das provas em cada caso",
-   "updated_at": "2026-12-16T19:40:15+00:00",
+   "updated_at": "2026-12-17T19:40:20+00:00",
    "url": "https://marioadolfo.com/tre-am-analisa-fraude-a-cota-de-genero-e-destaca-importancia-das-provas-em-cada-caso/",
    "url_hash": "e5b7c8dea34730d098585787"
   },
@@ -46901,12 +46901,12 @@
    "guid": "6b22e81cc665ec000859c558",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40bf8fdf-d869-476d-84f2-1acf12b099f5.jpeg",
    "key": "guid:6b22e81cc665ec000859c558",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T19:37:35+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Amazonas articula com Ministério da Pesca ampliação da produção de peixes em cativeiro",
-   "updated_at": "2026-12-16T19:50:15+00:00",
+   "updated_at": "2026-12-17T19:40:20+00:00",
    "url": "https://marioadolfo.com/amazonas-articula-com-ministerio-da-pesca-ampliacao-da-producao-de-peixes-em-cativeiro/",
    "url_hash": "8d456c5e8efde8c8bf48f52f"
   },
@@ -46922,12 +46922,12 @@
    "guid": "6b22e8bfc665ec000859c56e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/73510198-801a-4d57-818b-b1a3ac1ffd77.jpg",
    "key": "guid:6b22e8bfc665ec000859c56e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T19:40:06+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Metade dos beneficiários do Bolsa Família em Manaus têm acompanhamento de saúde pendente",
-   "updated_at": "2026-12-16T19:50:15+00:00",
+   "updated_at": "2026-12-17T19:40:20+00:00",
    "url": "https://marioadolfo.com/metade-dos-beneficiarios-do-bolsa-familia-em-manaus-tem-acompanhamento-de-saude-pendente/",
    "url_hash": "2a17d0b4d258becc88184986"
   },
@@ -47665,14 +47665,56 @@
    "updated_at": "2026-12-17T19:30:27+00:00",
    "url": "https://marioadolfo.com/manaus-registra-tres-casos-confirmados-de-mpox-ate-novembro/",
    "url_hash": "05384d76699525bf1fbcc8da"
+  },
+  "guid:6b243838c665ec000859c925": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Segundo processo, crime foi premeditado pelo autor, que prestava serviços à vítima.",
+   "discovered_at": "2026-12-17T19:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b243838c665ec000859c925",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/720077e3-05bf-40e4-a992-9b57a957a71f.jpg",
+   "key": "guid:6b243838c665ec000859c925",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:32:00+00:00",
+   "status": "pending",
+   "title": "Justiça condena réu à pena de 41 anos por matar idoso em Manacapuru",
+   "updated_at": "2026-12-17T19:40:20+00:00",
+   "url": "https://marioadolfo.com/justica-condena-reu-a-pena-de-41-anos-por-matar-idoso-em-manacapuru/",
+   "url_hash": "e4f72b80bf5ce0876c1e1cef"
+  },
+  "guid:6b2438c0c665ec000859c93e": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Os entorpecentes estavam escondidos em embalagens de polpas de abacaxi e em uma lixeira do barco",
+   "discovered_at": "2026-12-17T19:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2438c0c665ec000859c93e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/888b8f0b-4e30-4519-8889-c99663bc51f0.jpg",
+   "key": "guid:6b2438c0c665ec000859c93e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T19:36:01+00:00",
+   "status": "pending",
+   "title": "Mulher é presa com 40 kg de drogas em embarcação no AM",
+   "updated_at": "2026-12-17T19:40:20+00:00",
+   "url": "https://marioadolfo.com/mulher-e-presa-com-40-kg-de-drogas-em-embarcacao-no-am/",
+   "url_hash": "eb2ba37baea3de22bc35cddd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:30:25+00:00",
+  "last_run_at": "2026-12-17T19:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:30:28+00:00"
+  "saved_at": "2026-12-17T19:40:21+00:00"
  },
  "schema": 1
 }
