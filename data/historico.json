@@ -47329,14 +47329,56 @@
    "updated_at": "2026-12-17T15:20:25+00:00",
    "url": "https://marioadolfo.com/capotamento-de-ambulancia-deixa-seis-feridos-na-am-010/",
    "url_hash": "f98dd14356c9d0a5facb1a30"
+  },
+  "guid:6b23fdacc665ec000859c799": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Cuidados na compra, no armazenamento e no manuseio dos artefatos são fundamentais para prevenir queimaduras, incêndios e outros acidentes durante as celebrações",
+   "discovered_at": "2026-12-17T16:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23fdacc665ec000859c799",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/18b05e66-d8c1-479b-a841-eb17646575cb.jpg",
+   "key": "guid:6b23fdacc665ec000859c799",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T15:55:58+00:00",
+   "status": "pending",
+   "title": "Corpo de Bombeiros do Amazonas orienta sobre uso seguro de fogos de artifício",
+   "updated_at": "2026-12-17T16:00:31+00:00",
+   "url": "https://marioadolfo.com/corpo-de-bombeiros-do-amazonas-orienta-sobre-uso-seguro-de-fogos-de-artificio/",
+   "url_hash": "307a6bd42da0a121f90f50b0"
+  },
+  "guid:6b240652c665ec000859c7b0": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Crime teria ocorrido durante um deslocamento para emissão da carteira de identidade, no dia 10 de dezembro.",
+   "discovered_at": "2026-12-17T16:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b240652c665ec000859c7b0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7875cfb-3e0c-46fa-8e25-f150bc4bed9a.jpg",
+   "key": "guid:6b240652c665ec000859c7b0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T15:58:28+00:00",
+   "status": "pending",
+   "title": "Homem é preso suspeito de estuprar jovem com deficiência visual em Manaus",
+   "updated_at": "2026-12-17T16:00:31+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-estuprar-jovem-com-deficiencia-visual-em-manaus/",
+   "url_hash": "05b3e9fe880eca2a00f8fa8a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T15:50:15+00:00",
+  "last_run_at": "2026-12-17T16:00:30+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T15:50:16+00:00"
+  "saved_at": "2026-12-17T16:00:32+00:00"
  },
  "schema": 1
 }
