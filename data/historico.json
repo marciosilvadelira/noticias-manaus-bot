@@ -46985,12 +46985,12 @@
    "guid": "6b22eabdc665ec000859c5b0",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ae9721dc-5fa8-4b53-acbd-41897ee1eaf5.png",
    "key": "guid:6b22eabdc665ec000859c5b0",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T19:48:39+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Operação prende quatro homens por crimes contra crianças e mulheres em Manacapuru",
-   "updated_at": "2026-12-16T20:00:24+00:00",
+   "updated_at": "2026-12-17T19:50:15+00:00",
    "url": "https://marioadolfo.com/operacao-prende-quatro-homens-por-crimes-contra-criancas-e-mulheres-em-manacapuru/",
    "url_hash": "e2c5e4c0d1fd99221920769e"
   },
@@ -47733,9 +47733,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T19:48:02+00:00",
+  "last_run_at": "2026-12-17T19:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T19:48:03+00:00"
+  "saved_at": "2026-12-17T19:50:16+00:00"
  },
  "schema": 1
 }
