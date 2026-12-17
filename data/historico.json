@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad2d9e952c09500099dd109": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:02:08+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511158927701665",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Polícia Federal investiga pagamentos de Daniel Vorcaro para o filme",
-   "discovered_at": "2026-10-17T12:10:15+00:00",
-   "fb_post_id": "107393769293726_1511158927701665",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad2d9e952c09500099dd109",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/547acb1f-5509-4cfc-a48f-585b3f75a7ff.jpg",
-   "key": "guid:6ad2d9e952c09500099dd109",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511158927701665"
-   },
-   "source_published_at": "2026-10-17T12:00:23+00:00",
-   "status": "published",
-   "title": "PF pede prorrogação de inquérito sobre financiamento do Dark Horse",
-   "updated_at": "2026-10-18T04:02:08+00:00",
-   "url": "https://marioadolfo.com/pf-pede-prorrogacao-de-inquerito-sobre-financiamento-do-dark-horse/",
-   "url_hash": "8f332f96b0c91ecbf85ce2de"
-  },
-  "guid:6ad372d752c09500099dd1c3": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:10:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511164001034491",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Na manhã deste sábado, o índice de qualidade do ar chegou a 441, nível classificado como perigoso para a saúde",
-   "discovered_at": "2026-10-17T13:16:11+00:00",
-   "fb_post_id": "107393769293726_1511164001034491",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad372d752c09500099dd1c3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/805a2589-d27b-4a76-b020-5a6172ab5906.webp",
-   "key": "guid:6ad372d752c09500099dd1c3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511164001034491"
-   },
-   "source_published_at": "2026-10-17T13:10:45+00:00",
-   "status": "published",
-   "title": "Pelo segundo dia consecutivo, Manaus é a capital com maior poluição do ar no país",
-   "updated_at": "2026-10-18T04:10:23+00:00",
-   "url": "https://marioadolfo.com/pelo-segundo-dia-consecutivo-manaus-e-a-capital-com-maior-poluicao-do-ar-no-pais/",
-   "url_hash": "b6afc09179a36169cd884c70"
-  },
-  "guid:6ad3741552c09500099dd1e8": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:10:49+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511164317701126",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Encontro reuniu apoiadores em Manaus e teve como destaques propostas de assistência às famílias, proteção às mulheres e ampliação da rede de saúde",
-   "discovered_at": "2026-10-17T14:40:14+00:00",
-   "fb_post_id": "107393769293726_1511164317701126",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad3741552c09500099dd1e8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0a569ecb-4a09-4af8-878f-d9a7e5154f77.jpeg",
-   "key": "guid:6ad3741552c09500099dd1e8",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511164317701126"
-   },
-   "source_published_at": "2026-10-17T14:30:30+00:00",
-   "status": "published",
-   "title": "Omar firma compromisso de apoiar mães atípicas e ampliar políticas de proteção às mulheres",
-   "updated_at": "2026-10-18T04:10:49+00:00",
-   "url": "https://marioadolfo.com/omar-firma-compromisso-de-apoiar-maes-atipicas-e-ampliar-politicas-de-protecao-as-mulheres/",
-   "url_hash": "309052db023aa7c2b035a369"
-  },
-  "guid:6ad38dff52c09500099dd1ff": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:11:40+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511164794367745",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "João Paulo Capobianco relata ataques criminosos à floresta, ameaças a brigadistas e suspeita de ligação com a disputa eleitoral.",
-   "discovered_at": "2026-10-17T15:20:14+00:00",
-   "fb_post_id": "107393769293726_1511164794367745",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad38dff52c09500099dd1ff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/03171874-8af6-4fe8-add5-dd9a87008337.jpg",
-   "key": "guid:6ad38dff52c09500099dd1ff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511164794367745"
-   },
-   "source_published_at": "2026-10-17T15:14:57+00:00",
-   "status": "published",
-   "title": "Ministro denuncia uso de coquetéis molotov para provocar incêndios na Amazônia",
-   "updated_at": "2026-10-18T04:11:40+00:00",
-   "url": "https://marioadolfo.com/ministro-relata-uso-de-molotov-na-floresta/",
-   "url_hash": "57933751863d0a3d76ed693e"
-  },
-  "guid:6ad38e2d52c09500099dd207": {
-   "attempts": [
-    {
-     "at": "2026-10-18T04:11:14+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1511164521034439",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O município está entre os mais afetados pelas queimadas e registra níveis críticos de poluição",
-   "discovered_at": "2026-10-17T15:20:14+00:00",
-   "fb_post_id": "107393769293726_1511164521034439",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad38e2d52c09500099dd207",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/351b0997-90cf-4477-9611-892a9593a4f0.png",
-   "key": "guid:6ad38e2d52c09500099dd207",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1511164521034439"
-   },
-   "source_published_at": "2026-10-17T15:13:53+00:00",
-   "status": "published",
-   "title": "Vídeo: moradora pede socorro diante da fumaça das queimadas em Autazes",
-   "updated_at": "2026-10-18T04:11:14+00:00",
-   "url": "https://marioadolfo.com/video-moradora-pede-socorro-diante-da-fumaca-das-queimadas-em-autazes/",
-   "url_hash": "427366379e3287ea151f2ec3"
-  },
   "guid:6ad390cd52c09500099dd237": {
    "attempts": [
     {
@@ -46774,11 +46619,19 @@
    "url_hash": "81d44868b606684dd4544e54"
   },
   "guid:6b2295e8c665ec000859c350": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:10:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576514277832796",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Durante cerimônia do jubileu de prata da universidade, foram inauguradas a Galeria de Ex-reitores e o Memorial da UEA",
    "discovered_at": "2026-12-16T13:50:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576514277832796",
    "formats": [
     "link"
    ],
@@ -46786,20 +46639,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/18ef47ff-8b65-474c-b183-edb4065c5755.jpeg",
    "key": "guid:6b2295e8c665ec000859c350",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576514277832796"
+   },
    "source_published_at": "2026-12-16T13:46:45+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "UEA celebra 25 anos de atuação com formação de profissionais da graduação ao doutorado",
-   "updated_at": "2026-12-16T13:50:24+00:00",
+   "updated_at": "2026-12-17T04:10:19+00:00",
    "url": "https://marioadolfo.com/uea-celebra-25-anos-de-atuacao-com-formacao-de-profissionais-da-graduacao-ao-doutorado/",
    "url_hash": "358ca446119baad3b0c6e5bd"
   },
   "guid:6b229a1ec665ec000859c364": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:10:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576514497832774",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Recursos contemplam os setores comercial, de serviços, rural e industrial, com 57,76% das aplicações destinadas ao interior do estado",
    "discovered_at": "2026-12-16T14:20:15+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576514497832774",
    "formats": [
     "link"
    ],
@@ -46807,20 +46670,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d6e5276-10a1-4849-8efa-653806334a27.jpeg",
    "key": "guid:6b229a1ec665ec000859c364",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576514497832774"
+   },
    "source_published_at": "2026-12-16T14:11:16+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Afeam aplica mais de R$ 263 milhões em crédito em 2026",
-   "updated_at": "2026-12-16T14:20:15+00:00",
+   "updated_at": "2026-12-17T04:10:42+00:00",
    "url": "https://marioadolfo.com/afeam-aplica-mais-de-r-263-milhoes-em-credito-em-2026/",
    "url_hash": "1653440ad974f9355ac84712"
   },
   "guid:6b229fa9c665ec000859c378": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:11:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576514757832748",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Vítima foi atraída para uma residência no bairro São José Operário, onde teria sido agredida por um grupo de homens; corpo foi localizado cinco dias depois, em uma área de mata.",
    "discovered_at": "2026-12-16T14:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576514757832748",
    "formats": [
     "link"
    ],
@@ -46828,20 +46701,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/edfdb59b-b228-4fac-bf9d-60c11bc9ca49.jpg",
    "key": "guid:6b229fa9c665ec000859c378",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576514757832748"
+   },
    "source_published_at": "2026-12-16T14:30:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mulher é presa suspeita de envolvimento em morte de homem encontrado em geladeira em Manaus",
-   "updated_at": "2026-12-16T14:40:20+00:00",
+   "updated_at": "2026-12-17T04:11:06+00:00",
    "url": "https://marioadolfo.com/mulher-e-presa-suspeita-de-envolvimento-em-morte-de-homem-encontrado-em-geladeira-em-manaus/",
    "url_hash": "21edfc2af9279d8f5c139bef"
   },
   "guid:6b22a0c3c665ec000859c391": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:11:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576515041166053",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Mulher embarcaria em um voo com destino a Brasília quando foi abordada pela Polícia Federal durante fiscalização.",
    "discovered_at": "2026-12-16T14:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576515041166053",
    "formats": [
     "link"
    ],
@@ -46849,20 +46732,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/225bcdea-a4b9-47c7-8fef-3c99631f6686.jpg",
    "key": "guid:6b22a0c3c665ec000859c391",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576515041166053"
+   },
    "source_published_at": "2026-12-16T14:34:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Passageira é presa com drogas presas ao corpo no aeroporto de Manaus",
-   "updated_at": "2026-12-16T14:40:20+00:00",
+   "updated_at": "2026-12-17T04:11:30+00:00",
    "url": "https://marioadolfo.com/passageira-e-presa-com-drogas-presas-ao-corpo-no-aeroporto-de-manaus/",
    "url_hash": "6a55abbdc67a75c176738e69"
   },
   "guid:6b22a32fc665ec000859c3a5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-17T04:11:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1576515291166028",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Ministro sugeriu sessão virtual para discutir o tema",
    "discovered_at": "2026-12-16T14:50:44+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1576515291166028",
    "formats": [
     "link"
    ],
@@ -46870,11 +46763,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9829561d-6cba-4aa0-b25f-d609623ffb21.jpg",
    "key": "guid:6b22a32fc665ec000859c3a5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1576515291166028"
+   },
    "source_published_at": "2026-12-16T14:44:01+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Toffoli nega liminar para adiar implementação de reforma tributária",
-   "updated_at": "2026-12-16T14:50:44+00:00",
+   "updated_at": "2026-12-17T04:11:53+00:00",
    "url": "https://marioadolfo.com/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
    "url_hash": "a37ca44dd89d10b5ca913675"
   },
@@ -47428,9 +47323,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T04:00:26+00:00",
+  "last_run_at": "2026-12-17T04:10:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T04:02:06+00:00"
+  "saved_at": "2026-12-17T04:11:53+00:00"
  },
  "schema": 1
 }
