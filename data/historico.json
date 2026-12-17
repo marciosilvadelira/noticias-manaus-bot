@@ -47027,12 +47027,12 @@
    "guid": "6b22ee58c665ec000859c5e8",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/37d11d34-1388-4ba4-9f54-2f0f1562ea27.jpeg",
    "key": "guid:6b22ee58c665ec000859c5e8",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-16T20:03:32+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Ceia segura: cuidados com alimentos previnem intoxicações no Natal e Ano Novo",
-   "updated_at": "2026-12-16T20:10:16+00:00",
+   "updated_at": "2026-12-17T20:10:19+00:00",
    "url": "https://marioadolfo.com/ceia-segura-cuidados-com-alimentos-previnem-intoxicacoes-no-natal-e-ano-novo/",
    "url_hash": "c24ae27b4b698cce11a267b9"
   },
@@ -47775,9 +47775,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T20:00:23+00:00",
+  "last_run_at": "2026-12-17T20:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T20:00:24+00:00"
+  "saved_at": "2026-12-17T20:10:20+00:00"
  },
  "schema": 1
 }
