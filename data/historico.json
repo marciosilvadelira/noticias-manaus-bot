@@ -47224,14 +47224,56 @@
    "updated_at": "2026-12-17T14:50:17+00:00",
    "url": "https://marioadolfo.com/bemol-e-urbmidia-transformam-paineis-de-led-em-caixas-de-presente-gigantes-em-manaus/",
    "url_hash": "ea1d265de96d8916a2495793"
+  },
+  "guid:6b23f71bc665ec000859c72d": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Determinação foi dada pelo presidente do tribunal, Edson Fachin",
+   "discovered_at": "2026-12-17T15:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23f71bc665ec000859c72d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0cc0e4cd-0519-4311-ac67-7db2f4ba35e6.jpg",
+   "key": "guid:6b23f71bc665ec000859c72d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T14:54:34+00:00",
+   "status": "pending",
+   "title": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
+   "updated_at": "2026-12-17T15:00:25+00:00",
+   "url": "https://marioadolfo.com/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf/",
+   "url_hash": "5f4c6e1c5b518b73767e9c5e"
+  },
+  "guid:6b23f7bcc665ec000859c743": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "As regras vinculam os dois partidos por, no mínimo, quatro anos",
+   "discovered_at": "2026-12-17T15:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23f7bcc665ec000859c743",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce6b8d8d-0764-48d1-94ca-5ecff9de19e7.jpg",
+   "key": "guid:6b23f7bcc665ec000859c743",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T14:57:03+00:00",
+   "status": "pending",
+   "title": "TSE aprova registro de federação partidária formada por PSB e PDT",
+   "updated_at": "2026-12-17T15:00:25+00:00",
+   "url": "https://marioadolfo.com/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt/",
+   "url_hash": "351a88e5c8be53dcd6bbb3f1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T14:50:17+00:00",
+  "last_run_at": "2026-12-17T15:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T14:50:18+00:00"
+  "saved_at": "2026-12-17T15:00:25+00:00"
  },
  "schema": 1
 }
