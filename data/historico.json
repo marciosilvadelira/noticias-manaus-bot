@@ -47266,14 +47266,35 @@
    "updated_at": "2026-12-17T15:00:25+00:00",
    "url": "https://marioadolfo.com/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt/",
    "url_hash": "351a88e5c8be53dcd6bbb3f1"
+  },
+  "guid:6b23f84ec665ec000859c758": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "O anúncio oficial foi feito pelo Palácio do Planalto nesta quinta-feira (17), por meio de nota à imprensa.",
+   "discovered_at": "2026-12-17T15:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b23f84ec665ec000859c758",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c0a37793-3c8d-48c4-b4b3-aa98c21a4ab4.jpg",
+   "key": "guid:6b23f84ec665ec000859c758",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-17T15:03:32+00:00",
+   "status": "pending",
+   "title": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+   "updated_at": "2026-12-17T15:10:17+00:00",
+   "url": "https://marioadolfo.com/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa/",
+   "url_hash": "c303b202b228a7bd3a58b168"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-17T15:00:25+00:00",
+  "last_run_at": "2026-12-17T15:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-17T15:00:25+00:00"
+  "saved_at": "2026-12-17T15:10:17+00:00"
  },
  "schema": 1
 }
