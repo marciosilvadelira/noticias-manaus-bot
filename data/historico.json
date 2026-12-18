@@ -47547,14 +47547,35 @@
    "updated_at": "2026-12-17T21:00:45+00:00",
    "url": "https://marioadolfo.com/natal-visa-manaus-inicia-fiscalizacao-em-seis-supermercados/",
    "url_hash": "d3d6fbcd16e2a70ed040669b"
+  },
+  "guid:6b247048c665ec000859c9e0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Do total de infectados, quase 89% não tinham sido vacinados contra a doença",
+   "discovered_at": "2026-12-18T11:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b247048c665ec000859c9e0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26358c5f-beb9-4368-a611-f1ec2f806d6d.webp",
+   "key": "guid:6b247048c665ec000859c9e0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T11:30:00+00:00",
+   "status": "pending",
+   "title": "Amazonas registra 45 casos de sarampo na tríplice fronteira",
+   "updated_at": "2026-12-18T11:40:21+00:00",
+   "url": "https://marioadolfo.com/amazonas-registra-45-casos-de-sarampo-na-triplice-fronteira/",
+   "url_hash": "de44656b81c60ea375d872fd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T11:30:27+00:00",
+  "last_run_at": "2026-12-18T11:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T11:30:29+00:00"
+  "saved_at": "2026-12-18T11:40:22+00:00"
  },
  "schema": 1
 }
