@@ -47854,14 +47854,77 @@
    "updated_at": "2026-12-18T17:50:20+00:00",
    "url": "https://marioadolfo.com/justica-afasta-presidente-do-sindicato-dos-rodoviarios-de-manaus/",
    "url_hash": "9c85ce268bcae89be04f2907"
+  },
+  "guid:6b257046c665ec000859cc3f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Procedimento marca o início de uma nova fase de testes da segunda usina do Complexo Termelétrico Azulão",
+   "discovered_at": "2026-12-18T18:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b257046c665ec000859cc3f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/35336108-7c64-4222-9aa4-91af3af4b9fb.jpeg",
+   "key": "guid:6b257046c665ec000859cc3f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T17:53:59+00:00",
+   "status": "pending",
+   "title": "Eneva realiza primeiro acendimento da turbina da UTE Azulão II",
+   "updated_at": "2026-12-18T18:00:27+00:00",
+   "url": "https://marioadolfo.com/eneva-realiza-primeiro-acendimento-da-turbina-da-ute-azulao-ii/",
+   "url_hash": "70b4b880fa89261cbfcf9be3"
+  },
+  "guid:6b257356c665ec000859cc57": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os militares irão substituir os agentes que foram enviados no início de dezembro",
+   "discovered_at": "2026-12-18T18:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b257356c665ec000859cc57",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/091a0e07-2a04-4b7e-afbb-68d89ffc5610.jpg",
+   "key": "guid:6b257356c665ec000859cc57",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T17:56:14+00:00",
+   "status": "pending",
+   "title": "Amazonas envia mais bombeiros militares para reforçar combate aos incêndios no Pará",
+   "updated_at": "2026-12-18T18:00:27+00:00",
+   "url": "https://marioadolfo.com/amazonas-envia-mais-bombeiros-militares-para-reforcar-combate-aos-incendios-no-para/",
+   "url_hash": "5fc76a3d894c842f17b9a543"
+  },
+  "guid:6b2573c1c665ec000859cc6b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Cantata de Natal reuniu servidores, colaboradores e convidados no auditório da Corte",
+   "discovered_at": "2026-12-18T18:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2573c1c665ec000859cc6b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6163c5af-b9a7-4fc3-9523-218a9350b79a.jpeg",
+   "key": "guid:6b2573c1c665ec000859cc6b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T17:57:42+00:00",
+   "status": "pending",
+   "title": "Escola de Contas do TCE-AM realiza encerramento do ano letivo",
+   "updated_at": "2026-12-18T18:00:27+00:00",
+   "url": "https://marioadolfo.com/escola-de-contas-do-tce-am-realizado-encerramento-do-ano-letivo/",
+   "url_hash": "44a5d1e92e4b91a93ff9298c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T17:50:20+00:00",
+  "last_run_at": "2026-12-18T18:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T17:50:20+00:00"
+  "saved_at": "2026-12-18T18:00:28+00:00"
  },
  "schema": 1
 }
