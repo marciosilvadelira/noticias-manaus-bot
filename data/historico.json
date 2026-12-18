@@ -47666,6 +47666,27 @@
    "url": "https://marioadolfo.com/amazonas-realiza-mais-de-367-mil-cirurgias-eletivas-em-2026/",
    "url_hash": "8f964f42227cdf2551e50015"
   },
+  "guid:6b255926c665ec000859cb5d": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Durante as buscas nos imóveis, os policiais encontraram porções de entorpecentes e uma máquina de cartão escondidas no interior de uma air fryer.",
+   "discovered_at": "2026-12-18T16:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b255926c665ec000859cb5d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d5bef6ee-da6f-4e24-b992-e39615ca9ce0.jpeg",
+   "key": "guid:6b255926c665ec000859cb5d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T16:16:20+00:00",
+   "status": "pending",
+   "title": "Seis homens são presos por tráfico de drogas em Humaitá",
+   "updated_at": "2026-12-18T16:20:19+00:00",
+   "url": "https://marioadolfo.com/seis-homens-sao-presos-por-trafico-de-drogas-em-humaita/",
+   "url_hash": "603cb8f094bc6d2e6c8c1165"
+  },
   "guid:6b255962c665ec000859cb75": {
    "attempts": [],
    "category": "Polícia",
@@ -47686,14 +47707,35 @@
    "updated_at": "2026-12-18T16:10:33+00:00",
    "url": "https://marioadolfo.com/policia-apreende-6-6-kg-de-drogas-escondidos-em-saco-de-bananas-no-am/",
    "url_hash": "309338dfb3caf8c1243913ea"
+  },
+  "guid:6b255c39c665ec000859cb96": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Inspirada na histórica enchente de 1953, montagem gratuita aborda abandono, pertencimento e resistência das populações amazônicas, no dia 27 de dezembro",
+   "discovered_at": "2026-12-18T16:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b255c39c665ec000859cb96",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9ccb0c93-4fde-41b6-bdaa-646996952ea3.jpeg",
+   "key": "guid:6b255c39c665ec000859cb96",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T16:16:56+00:00",
+   "status": "pending",
+   "title": "Espetáculo 'CASA D’ÁGUA' leva ao Teatro Amazonas histórias e memórias dos povos ribeirinhos",
+   "updated_at": "2026-12-18T16:20:19+00:00",
+   "url": "https://marioadolfo.com/espetaculo-casa-dagua-leva-ao-teatro-amazonas-historias-e-memorias-dos-povos-ribeirinhos/",
+   "url_hash": "c95109e14f29b990d021ea9f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T16:10:33+00:00",
+  "last_run_at": "2026-12-18T16:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T16:10:34+00:00"
+  "saved_at": "2026-12-18T16:20:19+00:00"
  },
  "schema": 1
 }
