@@ -1,98 +1,5 @@
 {
  "items": {
-  "guid:6ad61d6f52c09500099dd5ad": {
-   "attempts": [
-    {
-     "at": "2026-10-19T13:50:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512559850894906",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "No interior do estado, escolas dos municípios de Autazes e Nova Olinda do Norte também suspenderão suas atividades.",
-   "discovered_at": "2026-10-19T13:50:16+00:00",
-   "fb_post_id": "107393769293726_1512559850894906",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad61d6f52c09500099dd5ad",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1bc7df21-a158-4fbb-a880-ba750262e24c.jpg",
-   "key": "guid:6ad61d6f52c09500099dd5ad",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512559850894906"
-   },
-   "source_published_at": "2026-10-19T13:40:35+00:00",
-   "status": "published",
-   "title": "Aulas são suspensas em escolas estaduais e municipais por causa da fumaça",
-   "updated_at": "2026-10-19T13:50:24+00:00",
-   "url": "https://marioadolfo.com/aulas-sao-suspensas-em-escolas-estaduais-e-municipais-por-causa-da-fumaca/",
-   "url_hash": "fe393d9c1e6a0ad30683d525"
-  },
-  "guid:6ad61de652c09500099dd5c5": {
-   "attempts": [
-    {
-     "at": "2026-10-19T13:50:50+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512560260894865",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Calendário foi unificado a partir do dia 21 como medida preventiva diante dos efeitos previstos do super El Niño e será mantido em novembro e dezembro",
-   "discovered_at": "2026-10-19T13:50:16+00:00",
-   "fb_post_id": "107393769293726_1512560260894865",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad61de652c09500099dd5c5",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/79a02d08-bb38-4b59-b246-38fbad598837.jpg",
-   "key": "guid:6ad61de652c09500099dd5c5",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512560260894865"
-   },
-   "source_published_at": "2026-10-19T13:42:57+00:00",
-   "status": "published",
-   "title": "Pagamentos de outubro do Bolsa Família começam nesta segunda-feira (19)",
-   "updated_at": "2026-10-19T13:50:50+00:00",
-   "url": "https://marioadolfo.com/pagamentos-de-outubro-do-bolsa-familia-comecam-nesta-segunda-feira-19/",
-   "url_hash": "857f3755bd19cf926a05abdb"
-  },
-  "guid:6ad61f4a52c09500099dd5da": {
-   "attempts": [
-    {
-     "at": "2026-10-19T13:51:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512560524228172",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "As medidas visam à integração de salas de situação e ao envio de equipamentos de proteção individual, bombas portáteis e suprimentos às bases operacionais no Amazonas.",
-   "discovered_at": "2026-10-19T13:50:16+00:00",
-   "fb_post_id": "107393769293726_1512560524228172",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad61f4a52c09500099dd5da",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/121be6fd-7759-441d-8cd9-ae7d54ef04f6.jpeg",
-   "key": "guid:6ad61f4a52c09500099dd5da",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512560524228172"
-   },
-   "source_published_at": "2026-10-19T13:50:05+00:00",
-   "status": "published",
-   "title": "Suframa sedia reunião de alinhamento para combate a incêndios florestais no Amazonas",
-   "updated_at": "2026-10-19T13:51:15+00:00",
-   "url": "https://marioadolfo.com/suframa-sedia-reuniao-de-alinhamento-para-combate-a-incendios-florestais-no-amazonas/",
-   "url_hash": "f98f88501ac973b8a4712078"
-  },
   "guid:6ad623eb52c09500099dd5f0": {
    "attempts": [
     {
@@ -47590,14 +47497,35 @@
    "updated_at": "2026-12-18T13:30:28+00:00",
    "url": "https://marioadolfo.com/balanca-comercial-do-amazonas-registra-recorde-historico-em-2026/",
    "url_hash": "36b6068126fd3fa846a4b8b4"
+  },
+  "guid:6b253b4ac665ec000859ca77": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A unidade móvel estará na segunda-feira (21/12) no SPA e Policlínica Danilo Corrêa, e na terça-feira (22/12) no Complexo Hospitalar Zona Sul – 28 de Agosto",
+   "discovered_at": "2026-12-18T14:00:29+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b253b4ac665ec000859ca77",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a1325627-3219-4458-aa4b-85e40b7ac331.jpeg",
+   "key": "guid:6b253b4ac665ec000859ca77",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T13:57:36+00:00",
+   "status": "pending",
+   "title": "Hemoam faz coleta externa aberta ao público para reforçar estoques no Natal",
+   "updated_at": "2026-12-18T14:00:29+00:00",
+   "url": "https://marioadolfo.com/hemoam-faz-coleta-externa-aberta-ao-publico-para-reforcar-estoques-no-natal/",
+   "url_hash": "8eebe57bc15c99ee0c92bba1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T13:50:17+00:00",
+  "last_run_at": "2026-12-18T14:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T13:50:19+00:00"
+  "saved_at": "2026-12-18T14:00:30+00:00"
  },
  "schema": 1
 }
