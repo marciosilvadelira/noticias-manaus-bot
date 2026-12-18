@@ -47569,14 +47569,35 @@
    "updated_at": "2026-12-18T13:00:28+00:00",
    "url": "https://marioadolfo.com/pix-entre-pessoas-fisicas-vai-pagar-imposto-em-2027-entenda-o-que-muda/",
    "url_hash": "7b85d1f0bb579b8da69b5f2a"
+  },
+  "guid:6b253462c665ec000859ca62": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com os números de novembro, exportações alcançaram maior volume acumulado para um ano desde o início da série histórica, em 2010",
+   "discovered_at": "2026-12-18T13:30:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b253462c665ec000859ca62",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67f13bce-fe87-4f39-92a0-63a14eb79d32.jpeg",
+   "key": "guid:6b253462c665ec000859ca62",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T13:26:52+00:00",
+   "status": "pending",
+   "title": "Balança Comercial do Amazonas registra recorde histórico em 2026",
+   "updated_at": "2026-12-18T13:30:28+00:00",
+   "url": "https://marioadolfo.com/balanca-comercial-do-amazonas-registra-recorde-historico-em-2026/",
+   "url_hash": "36b6068126fd3fa846a4b8b4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T13:20:20+00:00",
+  "last_run_at": "2026-12-18T13:30:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T13:20:21+00:00"
+  "saved_at": "2026-12-18T13:30:28+00:00"
  },
  "schema": 1
 }
