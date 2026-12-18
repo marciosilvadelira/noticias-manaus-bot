@@ -47665,14 +47665,35 @@
    "updated_at": "2026-12-18T15:50:20+00:00",
    "url": "https://marioadolfo.com/amazonas-realiza-mais-de-367-mil-cirurgias-eletivas-em-2026/",
    "url_hash": "8f964f42227cdf2551e50015"
+  },
+  "guid:6b255962c665ec000859cb75": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Entorpecentes foram encontrados durante fiscalização na Base Arpão 2, nas proximidades de Coari; foi a terceira apreensão em menos de 24 horas.",
+   "discovered_at": "2026-12-18T16:10:33+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b255962c665ec000859cb75",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/92a29ee3-4282-4aa5-913b-332f4364e031.jpg",
+   "key": "guid:6b255962c665ec000859cb75",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T16:05:26+00:00",
+   "status": "pending",
+   "title": "Polícia apreende 6,6 kg de drogas escondidos em saco de bananas no AM",
+   "updated_at": "2026-12-18T16:10:33+00:00",
+   "url": "https://marioadolfo.com/policia-apreende-6-6-kg-de-drogas-escondidos-em-saco-de-bananas-no-am/",
+   "url_hash": "309338dfb3caf8c1243913ea"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T16:00:29+00:00",
+  "last_run_at": "2026-12-18T16:10:33+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T16:00:30+00:00"
+  "saved_at": "2026-12-18T16:10:34+00:00"
  },
  "schema": 1
 }
