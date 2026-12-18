@@ -47539,14 +47539,35 @@
    "updated_at": "2026-12-18T14:20:16+00:00",
    "url": "https://marioadolfo.com/diretor-financeiro-do-garantido-processa-joao-paulo-e-pede-r-15-mil-por-danos-morais/",
    "url_hash": "ec3f35fec805d4e75b5bb5e6"
+  },
+  "guid:6b2543b4c665ec000859cac2": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Segunda parcela será depositada com retenções de INSS e Imposto de Renda; atraso pode gerar multa ao empregador.",
+   "discovered_at": "2026-12-18T14:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2543b4c665ec000859cac2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/019b6143-83d1-4c67-b74e-5bdc08e0ed5d.jpg",
+   "key": "guid:6b2543b4c665ec000859cac2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T14:34:09+00:00",
+   "status": "pending",
+   "title": "Pagamento do 13º salário termina nesta sexta; veja descontos e regras",
+   "updated_at": "2026-12-18T14:40:20+00:00",
+   "url": "https://marioadolfo.com/pagamento-do-13o-salario-termina-nesta-sexta-veja-descontos-e-regras/",
+   "url_hash": "e54c75b734ba3f8b8c379959"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T14:30:40+00:00",
+  "last_run_at": "2026-12-18T14:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T14:30:41+00:00"
+  "saved_at": "2026-12-18T14:40:21+00:00"
  },
  "schema": 1
 }
