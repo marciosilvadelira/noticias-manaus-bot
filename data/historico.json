@@ -47518,14 +47518,35 @@
    "updated_at": "2026-12-18T14:00:29+00:00",
    "url": "https://marioadolfo.com/hemoam-faz-coleta-externa-aberta-ao-publico-para-reforcar-estoques-no-natal/",
    "url_hash": "8eebe57bc15c99ee0c92bba1"
+  },
+  "guid:6b253ef6c665ec000859ca9f": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Crise dos contratos dos itens oficiais chega à Justiça. Alder Oliveira pede retratação pública do Amo do Boi e a retirada de trecho de vídeo em que o artista fala em sabotagem interna",
+   "discovered_at": "2026-12-18T14:20:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b253ef6c665ec000859ca9f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/44b5711e-0d61-447c-83f9-b004005de970.jpeg",
+   "key": "guid:6b253ef6c665ec000859ca9f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T14:16:00+00:00",
+   "status": "pending",
+   "title": "Diretor financeiro do Garantido processa João Paulo e pede R$ 15 mil por danos morais",
+   "updated_at": "2026-12-18T14:20:16+00:00",
+   "url": "https://marioadolfo.com/diretor-financeiro-do-garantido-processa-joao-paulo-e-pede-r-15-mil-por-danos-morais/",
+   "url_hash": "ec3f35fec805d4e75b5bb5e6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T14:10:19+00:00",
+  "last_run_at": "2026-12-18T14:20:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T14:10:20+00:00"
+  "saved_at": "2026-12-18T14:20:17+00:00"
  },
  "schema": 1
 }
