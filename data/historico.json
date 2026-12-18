@@ -47363,12 +47363,12 @@
    "guid": "6b2448cfc665ec000859c9ad",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/baa70e48-ecc1-4659-8879-69aea93fed9d.jpeg",
    "key": "guid:6b2448cfc665ec000859c9ad",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T20:43:56+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Amazonas receberá 40 novos veículos para reforçar atendimento do SUS",
-   "updated_at": "2026-12-17T20:50:16+00:00",
+   "updated_at": "2026-12-18T20:50:19+00:00",
    "url": "https://marioadolfo.com/amazonas-recebera-40-novos-veiculos-para-reforcar-atendimento-do-sus/",
    "url_hash": "1a3621bf446138c4dda0061e"
   },
@@ -48085,14 +48085,35 @@
    "updated_at": "2026-12-18T20:20:22+00:00",
    "url": "https://marioadolfo.com/mototaxista-e-preso-por-importunacao-e-estupro-de-passageira-em-manaus/",
    "url_hash": "f21ddff8d8227ec87018419e"
+  },
+  "guid:6b25993cc665ec000859cd66": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Declaração do governador eleito foi antes da cerimônia de diplomação nesta sexta-feira (18)",
+   "discovered_at": "2026-12-18T20:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25993cc665ec000859cd66",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8af2b88f-cb25-476b-8b57-11d86de1228f.jpeg",
+   "key": "guid:6b25993cc665ec000859cd66",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T20:44:27+00:00",
+   "status": "pending",
+   "title": "Omar Aziz diz que pretende usar experiência política para mudar o Amazonas",
+   "updated_at": "2026-12-18T20:50:19+00:00",
+   "url": "https://marioadolfo.com/omar-aziz-diz-que-pretende-usar-experiencia-politica-para-mudar-o-amazonas/",
+   "url_hash": "890bcfcdbdc34ffa492d3663"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T20:40:21+00:00",
+  "last_run_at": "2026-12-18T20:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T20:40:22+00:00"
+  "saved_at": "2026-12-18T20:50:20+00:00"
  },
  "schema": 1
 }
