@@ -47537,14 +47537,35 @@
    "updated_at": "2026-12-18T11:40:21+00:00",
    "url": "https://marioadolfo.com/amazonas-registra-45-casos-de-sarampo-na-triplice-fronteira/",
    "url_hash": "de44656b81c60ea375d872fd"
+  },
+  "guid:6b252539c665ec000859c9f8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Relatório apresentado por Eduardo Braga prevê R$ 1,5 bilhão para a bancada federal do Estado.",
+   "discovered_at": "2026-12-18T12:30:36+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b252539c665ec000859c9f8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65706f0f-741c-4a6f-8cb6-41a52119f5e1.jpg",
+   "key": "guid:6b252539c665ec000859c9f8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T12:23:50+00:00",
+   "status": "pending",
+   "title": "Amazonas terá maior volume de emendas parlamentares em 2027",
+   "updated_at": "2026-12-18T12:30:36+00:00",
+   "url": "https://marioadolfo.com/amazonas-tera-maior-volume-de-emendas-parlamentares-em-2027/",
+   "url_hash": "cd5029c19e314fdb826e9284"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T12:20:19+00:00",
+  "last_run_at": "2026-12-18T12:30:36+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T12:20:20+00:00"
+  "saved_at": "2026-12-18T12:30:37+00:00"
  },
  "schema": 1
 }
