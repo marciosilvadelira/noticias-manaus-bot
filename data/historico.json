@@ -47558,14 +47558,35 @@
    "updated_at": "2026-12-18T12:30:36+00:00",
    "url": "https://marioadolfo.com/amazonas-tera-maior-volume-de-emendas-parlamentares-em-2027/",
    "url_hash": "cd5029c19e314fdb826e9284"
+  },
+  "guid:6b25275cc665ec000859ca12": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "Amazonas lidera os valores entre todos os Estados do País, com R$ 1,5 bilhão em emendas de bancada",
+   "discovered_at": "2026-12-18T12:40:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25275cc665ec000859ca12",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62646a05-b32e-4d6f-a604-3ce55219963d.jpeg",
+   "key": "guid:6b25275cc665ec000859ca12",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T12:39:05+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: BRAGA APRESENTA ORÇAMENTO DE R$ 7,502 TRILHÕES PARA 2027",
+   "updated_at": "2026-12-18T12:40:23+00:00",
+   "url": "https://marioadolfo.com/dito-feito-braga-apresenta-orcamento-de-r-7-502-trilhoes-para-2027/",
+   "url_hash": "9e6483ccf0d6c23ba99fc554"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T12:30:36+00:00",
+  "last_run_at": "2026-12-18T12:40:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T12:30:37+00:00"
+  "saved_at": "2026-12-18T12:40:24+00:00"
  },
  "schema": 1
 }
