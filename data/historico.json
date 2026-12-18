@@ -47833,14 +47833,35 @@
    "updated_at": "2026-12-18T17:20:20+00:00",
    "url": "https://marioadolfo.com/salario-minimo-deve-chegar-a-r-1-743-em-2027/",
    "url_hash": "3e4ae80fa98eafc7a93f83eb"
+  },
+  "guid:6b256f1ec665ec000859cc23": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Decisão aponta conflito de interesses pela participação de Givancir de Oliveira em empresa de transporte e determina nova eleição em até 120 dias",
+   "discovered_at": "2026-12-18T17:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b256f1ec665ec000859cc23",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/74cff47e-3723-4646-be5d-d123e0a01455.jpg",
+   "key": "guid:6b256f1ec665ec000859cc23",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T17:40:47+00:00",
+   "status": "pending",
+   "title": "Justiça afasta presidente do Sindicato dos Rodoviários de Manaus",
+   "updated_at": "2026-12-18T17:50:20+00:00",
+   "url": "https://marioadolfo.com/justica-afasta-presidente-do-sindicato-dos-rodoviarios-de-manaus/",
+   "url_hash": "9c85ce268bcae89be04f2907"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T17:40:34+00:00",
+  "last_run_at": "2026-12-18T17:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T17:40:36+00:00"
+  "saved_at": "2026-12-18T17:50:20+00:00"
  },
  "schema": 1
 }
