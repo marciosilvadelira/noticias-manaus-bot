@@ -47770,14 +47770,35 @@
    "updated_at": "2026-12-18T16:50:22+00:00",
    "url": "https://marioadolfo.com/mp-denuncia-tres-pessoas-por-violencia-contra-crianca-acorrentada-em-manaus/",
    "url_hash": "617ce411d17ec710df64fb42"
+  },
+  "guid:6b2564e4c665ec000859cbf6": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Novo cálculo leva em conta alterações feitas pela Lei da Dosimetria",
+   "discovered_at": "2026-12-18T17:00:32+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2564e4c665ec000859cbf6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b796ed1-4d9f-4ed2-8b98-5b6c5273097b.jpg",
+   "key": "guid:6b2564e4c665ec000859cbf6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T16:53:54+00:00",
+   "status": "pending",
+   "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
+   "updated_at": "2026-12-18T17:00:32+00:00",
+   "url": "https://marioadolfo.com/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-8-1/",
+   "url_hash": "c4113038938a94e099720522"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T16:50:21+00:00",
+  "last_run_at": "2026-12-18T17:00:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T16:50:22+00:00"
+  "saved_at": "2026-12-18T17:00:32+00:00"
  },
  "schema": 1
 }
