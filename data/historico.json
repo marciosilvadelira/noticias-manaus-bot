@@ -47300,12 +47300,12 @@
    "guid": "6b243b30c665ec000859c957",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a3aa45f2-caa0-4f79-8772-d5941f786ab2.jpeg",
    "key": "guid:6b243b30c665ec000859c957",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:43:37+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
-   "updated_at": "2026-12-17T19:48:03+00:00",
+   "updated_at": "2026-12-18T19:50:35+00:00",
    "url": "https://marioadolfo.com/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-a-partir-de-sexta/",
    "url_hash": "4abfaaff83842eb5d65abd03"
   },
@@ -47321,12 +47321,12 @@
    "guid": "6b243be5c665ec000859c96f",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e8143727-3627-4cc2-af63-cb5594fbba2a.jpg",
    "key": "guid:6b243be5c665ec000859c96f",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:48:17+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Governo do Amazonas concede benefícios fiscais às fabricantes de motos até 2029",
-   "updated_at": "2026-12-17T20:00:24+00:00",
+   "updated_at": "2026-12-18T19:50:35+00:00",
    "url": "https://marioadolfo.com/governo-do-amazonas-concede-beneficios-fiscais-as-fabricantes-de-motos-ate-2029/",
    "url_hash": "8842e202d73b3c03fe5e7d34"
   },
@@ -48048,9 +48048,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T19:40:35+00:00",
+  "last_run_at": "2026-12-18T19:50:35+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T19:40:36+00:00"
+  "saved_at": "2026-12-18T19:50:36+00:00"
  },
  "schema": 1
 }
