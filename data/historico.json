@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6ad60de052c09500099dd596": {
-   "attempts": [
-    {
-     "at": "2026-10-19T12:50:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512506990900192",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Estado tem 40 municípios em emergência e mantém operações de combate a incêndios e fiscalização ambiental.",
-   "discovered_at": "2026-10-19T12:50:15+00:00",
-   "fb_post_id": "107393769293726_1512506990900192",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad60de052c09500099dd596",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/25c70ada-bb7f-4c38-87d7-75325df3f7c1.jpg",
-   "key": "guid:6ad60de052c09500099dd596",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512506990900192"
-   },
-   "source_published_at": "2026-10-19T12:41:35+00:00",
-   "status": "published",
-   "title": "Estiagem atinge mais de 101 mil famílias no Amazonas",
-   "updated_at": "2026-10-19T12:50:20+00:00",
-   "url": "https://marioadolfo.com/estiagem-atinge-mais-de-101-mil-familias-no-amazonas/",
-   "url_hash": "17d9d281392f8142e7f7efac"
-  },
   "guid:6ad61d6f52c09500099dd5ad": {
    "attempts": [
     {
@@ -47584,9 +47553,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T12:40:22+00:00",
+  "last_run_at": "2026-12-18T12:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T12:40:24+00:00"
+  "saved_at": "2026-12-18T12:50:21+00:00"
  },
  "schema": 1
 }
