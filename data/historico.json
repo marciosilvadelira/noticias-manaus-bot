@@ -47153,12 +47153,12 @@
    "guid": "6b243329c665ec000859c8a6",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1d7dea78-61fc-4fca-9816-5d73ca270271.jpg",
    "key": "guid:6b243329c665ec000859c8a6",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:10:39+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Prefeitura entrega casas reformadas pelo programa ‘Casa Manauara’",
-   "updated_at": "2026-12-17T19:20:17+00:00",
+   "updated_at": "2026-12-18T19:20:21+00:00",
    "url": "https://marioadolfo.com/prefeitura-entrega-casas-reformadas-pelo-programa-casa-manauara/",
    "url_hash": "48a224f6fbd9b616f74b4b51"
   },
@@ -47174,12 +47174,12 @@
    "guid": "6b24343bc665ec000859c8c0",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9c0df1a1-6a60-4f24-b8fc-3fbeec95f133.jpeg",
    "key": "guid:6b24343bc665ec000859c8c0",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:14:40+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Codam registra recorde histórico de projetos aprovados em 2026",
-   "updated_at": "2026-12-17T19:20:17+00:00",
+   "updated_at": "2026-12-18T19:20:21+00:00",
    "url": "https://marioadolfo.com/codam-registra-recorde-historico-de-projetos-aprovados-em-2026/",
    "url_hash": "05096d3953d8681504e6390c"
   },
@@ -47195,12 +47195,12 @@
    "guid": "6b2434fec665ec000859c8d6",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/644315f6-a8c9-43df-b8cf-45579197f859.jpeg",
    "key": "guid:6b2434fec665ec000859c8d6",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:17:36+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Concerto de Natal terá o tenor Miquéias William, Orquestra Passione e Coro Sinfônico Comunitário",
-   "updated_at": "2026-12-17T19:20:17+00:00",
+   "updated_at": "2026-12-18T19:20:21+00:00",
    "url": "https://marioadolfo.com/concerto-de-natal-tera-o-tenor-miqueias-william-orquestra-passione-e-coro-sinfonico-comunitario/",
    "url_hash": "98cc1115c13ae58069e4bde5"
   },
@@ -48048,9 +48048,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T19:10:22+00:00",
+  "last_run_at": "2026-12-18T19:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T19:10:22+00:00"
+  "saved_at": "2026-12-18T19:20:22+00:00"
  },
  "schema": 1
 }
