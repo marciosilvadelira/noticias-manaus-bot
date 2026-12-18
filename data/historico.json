@@ -47237,12 +47237,12 @@
    "guid": "6b243701c665ec000859c907",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/062f1c42-9c09-4a65-97fd-146586f8eb92.jpg",
    "key": "guid:6b243701c665ec000859c907",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:28:42+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Manaus registra três casos confirmados de mpox até novembro",
-   "updated_at": "2026-12-17T19:30:27+00:00",
+   "updated_at": "2026-12-18T19:30:24+00:00",
    "url": "https://marioadolfo.com/manaus-registra-tres-casos-confirmados-de-mpox-ate-novembro/",
    "url_hash": "05384d76699525bf1fbcc8da"
   },
@@ -48048,9 +48048,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T19:27:50+00:00",
+  "last_run_at": "2026-12-18T19:30:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T19:27:51+00:00"
+  "saved_at": "2026-12-18T19:30:24+00:00"
  },
  "schema": 1
 }
