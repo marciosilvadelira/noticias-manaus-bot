@@ -47644,14 +47644,35 @@
    "updated_at": "2026-12-18T15:40:37+00:00",
    "url": "https://marioadolfo.com/arrecadacao-federal-bate-recorde-de-r-253-9-bilhoes-em-novembro/",
    "url_hash": "6ca909c2a14c320826b5d441"
+  },
+  "guid:6b255455c665ec000859cb3a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ampliação da oferta assistencial, funcionamento dos centros cirúrgicos aos fins de semana e feriados e credenciamento de serviços especializados contribuíram para ampliar a produção cirúrgica e reduzir a espera por atendimentos na rede estadual",
+   "discovered_at": "2026-12-18T15:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b255455c665ec000859cb3a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5f0366d9-d856-4df8-9633-4448a9f9acad.jpeg",
+   "key": "guid:6b255455c665ec000859cb3a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T15:43:18+00:00",
+   "status": "pending",
+   "title": "Amazonas realiza mais de 367 mil cirurgias eletivas em 2026",
+   "updated_at": "2026-12-18T15:50:20+00:00",
+   "url": "https://marioadolfo.com/amazonas-realiza-mais-de-367-mil-cirurgias-eletivas-em-2026/",
+   "url_hash": "8f964f42227cdf2551e50015"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T15:40:37+00:00",
+  "last_run_at": "2026-12-18T15:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T15:40:38+00:00"
+  "saved_at": "2026-12-18T15:50:21+00:00"
  },
  "schema": 1
 }
