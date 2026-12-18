@@ -47090,12 +47090,12 @@
    "guid": "6b242ea5c665ec000859c861",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e4aac279-05ec-4895-8803-ac1ca14b9401.jpg",
    "key": "guid:6b242ea5c665ec000859c861",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T18:52:15+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Carretas do Agora Tem Especialistas realizam mais de 24,8 mil procedimentos no AM",
-   "updated_at": "2026-12-17T19:00:28+00:00",
+   "updated_at": "2026-12-18T19:00:31+00:00",
    "url": "https://marioadolfo.com/carretas-do-agora-tem-especialistas-realizam-mais-de-24-8-mil-procedimentos-no-am/",
    "url_hash": "8d322904c6b01112bfdab4dc"
   },
@@ -47111,12 +47111,12 @@
    "guid": "6b242f83c665ec000859c875",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5cc1621c-3809-4c66-ab94-e8689b7c898c.jpg",
    "key": "guid:6b242f83c665ec000859c875",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T18:54:40+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Moraes inicia revisão de penas de condenados pelo 8 de janeiro",
-   "updated_at": "2026-12-17T19:00:28+00:00",
+   "updated_at": "2026-12-18T19:00:31+00:00",
    "url": "https://marioadolfo.com/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro/",
    "url_hash": "0caa7dbc55e53eee82258dbe"
   },
@@ -47959,14 +47959,77 @@
    "updated_at": "2026-12-18T18:20:21+00:00",
    "url": "https://marioadolfo.com/sargento-salazar-e-diplomado-em-cerimonia-separada-de-alessandra-campelo/",
    "url_hash": "6530d560b69415e45014c4a9"
+  },
+  "guid:6b257a43c665ec000859ccb5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Por quatro dias, o presidente da Câmara Municipal de Manaus (CMM), vereador David Reis, assumiu como prefeito em exercício",
+   "discovered_at": "2026-12-18T19:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b257a43c665ec000859ccb5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/501e8a4d-1365-46d2-877c-c7e6ca6bb17c.jpeg",
+   "key": "guid:6b257a43c665ec000859ccb5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T18:50:08+00:00",
+   "status": "pending",
+   "title": "Renato Junior  reassume a Prefeitura de Manaus",
+   "updated_at": "2026-12-18T19:00:31+00:00",
+   "url": "https://marioadolfo.com/renato-junior-reassume-a-prefeitura-de-manaus/",
+   "url_hash": "e5780b69cdbe98d9248795b5"
+  },
+  "guid:6b25807bc665ec000859ccd2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Tecnologia de quinta geração já está presente em 21,0% das cidades amazonenses e beneficia 2.760.517 pessoas",
+   "discovered_at": "2026-12-18T19:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25807bc665ec000859ccd2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/08c6d913-2721-46a2-abea-df1d3fb8e89b.jpg",
+   "key": "guid:6b25807bc665ec000859ccd2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T18:52:47+00:00",
+   "status": "pending",
+   "title": "Tecnologia 5G chega a 13 municípios no Amazonas",
+   "updated_at": "2026-12-18T19:00:31+00:00",
+   "url": "https://marioadolfo.com/tecnologia-5g-chega-a-13-municipios-no-amazonas/",
+   "url_hash": "1c04bb4eeef259e2ad84b8cc"
+  },
+  "guid:6b258244c665ec000859cd00": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Um dos investigados, de 18 anos, é primo da vítima de 14 anos",
+   "discovered_at": "2026-12-18T19:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b258244c665ec000859cd00",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2af46b0-a44f-4156-98ce-68417120e438.jpeg",
+   "key": "guid:6b258244c665ec000859cd00",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T18:59:24+00:00",
+   "status": "pending",
+   "title": "Dois jovens são presos por estupro de adolescente em Iranduba",
+   "updated_at": "2026-12-18T19:00:31+00:00",
+   "url": "https://marioadolfo.com/dois-jovens-sao-presos-por-estupro-de-adolescente-em-iranduba/",
+   "url_hash": "c631294f6fdcd91305a91b2e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T18:50:20+00:00",
+  "last_run_at": "2026-12-18T19:00:30+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T18:50:23+00:00"
+  "saved_at": "2026-12-18T19:00:32+00:00"
  },
  "schema": 1
 }
