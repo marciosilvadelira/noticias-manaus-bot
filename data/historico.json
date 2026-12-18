@@ -47666,6 +47666,27 @@
    "url": "https://marioadolfo.com/amazonas-realiza-mais-de-367-mil-cirurgias-eletivas-em-2026/",
    "url_hash": "8f964f42227cdf2551e50015"
   },
+  "guid:6b255801c665ec000859cb4f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Pesquisa do IBGE aponta que 273 mil mulheres de 15 a 49 anos sofreram violência psicológica, física ou sexual, das quais 105 mil foram vítimas de maridos ou companheiros, atuais ou ex.",
+   "discovered_at": "2026-12-18T17:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b255801c665ec000859cb4f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/83596cc0-13c6-485b-9430-af89569a97d5.jpg",
+   "key": "guid:6b255801c665ec000859cb4f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T17:00:00+00:00",
+   "status": "pending",
+   "title": "Amazonas tem o segundo maior percentual de mulheres vítimas de violência do país",
+   "updated_at": "2026-12-18T17:10:22+00:00",
+   "url": "https://marioadolfo.com/amazonas-tem-o-segundo-maior-percentual-de-mulheres-vitimas-de-violencia-do-pais/",
+   "url_hash": "118dcfe0575ea3e9587357ad"
+  },
   "guid:6b255926c665ec000859cb5d": {
    "attempts": [],
    "category": "Polícia",
@@ -47796,9 +47817,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T17:00:31+00:00",
+  "last_run_at": "2026-12-18T17:10:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T17:00:32+00:00"
+  "saved_at": "2026-12-18T17:10:22+00:00"
  },
  "schema": 1
 }
