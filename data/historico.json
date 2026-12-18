@@ -47602,14 +47602,35 @@
    "updated_at": "2026-12-18T15:20:22+00:00",
    "url": "https://marioadolfo.com/video-trio-armado-rende-funcionarias-e-clientes-durante-assalto-a-salao-de-beleza-em-manaus/",
    "url_hash": "99c23b1b0f1932b086ed18a9"
+  },
+  "guid:6b254e5ec665ec000859cb0b": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeitos são investigados por integrar esquema que usava documentos falsos e “laranjas” para retirar veículos de grandes locadoras",
+   "discovered_at": "2026-12-18T15:30:39+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b254e5ec665ec000859cb0b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f7c95d10-dedb-4665-8530-468c8ab9614e.jpeg",
+   "key": "guid:6b254e5ec665ec000859cb0b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T15:20:07+00:00",
+   "status": "pending",
+   "title": "Dupla é presa ao negociar carro de locadora com destino a Roraima em Manaus",
+   "updated_at": "2026-12-18T15:30:39+00:00",
+   "url": "https://marioadolfo.com/dupla-e-presa-ao-negociar-carro-de-locadora-com-destino-a-roraima-em-manaus/",
+   "url_hash": "df650bc71ff459654eeb7a89"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T15:20:21+00:00",
+  "last_run_at": "2026-12-18T15:30:39+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T15:20:23+00:00"
+  "saved_at": "2026-12-18T15:30:40+00:00"
  },
  "schema": 1
 }
