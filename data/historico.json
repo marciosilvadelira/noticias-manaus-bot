@@ -1,191 +1,5 @@
 {
  "items": {
-  "guid:6ad4c3fa52c09500099dd47f": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:12:04+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512144104269814",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O anúncio foi pelo senador Eduardo Braga. Estão previstos os ministros José Múcio, Waldez Góes, João Paulo Capobianco e Wellington César",
-   "discovered_at": "2026-10-18T13:27:49+00:00",
-   "fb_post_id": "107393769293726_1512144104269814",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4c3fa52c09500099dd47f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9260152f-b67f-43c9-ba98-217bb9f32bec.jpeg",
-   "key": "guid:6ad4c3fa52c09500099dd47f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512144104269814"
-   },
-   "source_published_at": "2026-10-18T13:20:23+00:00",
-   "status": "published",
-   "title": "Comitiva de ministros desembarca em Manaus para ampliar ações de combate às queimadas",
-   "updated_at": "2026-10-19T04:12:04+00:00",
-   "url": "https://marioadolfo.com/comitiva-de-ministros-desembarca-em-manaus-para-ampliar-acoes-de-combate-as-queimadas/",
-   "url_hash": "7f0da40319882d03d01a4876"
-  },
-  "guid:6ad4ee4052c09500099dd4e6": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:20:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512149987602559",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Cada turno é considerado uma eleição independente",
-   "discovered_at": "2026-10-18T16:10:15+00:00",
-   "fb_post_id": "107393769293726_1512149987602559",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4ee4052c09500099dd4e6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/72a53e8f-27cf-4494-af75-cbf463f9edce.jpeg",
-   "key": "guid:6ad4ee4052c09500099dd4e6",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512149987602559"
-   },
-   "source_published_at": "2026-10-18T16:06:34+00:00",
-   "status": "published",
-   "title": "Eleições: quem não votou no primeiro turno pode participar do segundo",
-   "updated_at": "2026-10-19T04:20:24+00:00",
-   "url": "https://marioadolfo.com/eleicoes-quem-nao-votou-no-primeiro-turno-pode-participar-do-segundo/",
-   "url_hash": "b3b7dfb751b1fa3edfdd7bfb"
-  },
-  "guid:6ad4eee152c09500099dd4fb": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:20:49+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512150214269203",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Outras 17 cidades estão em alerta e cinco em atenção; mais de 101 mil famílias foram atingidas no estado",
-   "discovered_at": "2026-10-18T16:20:16+00:00",
-   "fb_post_id": "107393769293726_1512150214269203",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4eee152c09500099dd4fb",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9432bf54-a94c-48a4-9af3-328c193b4429.jpeg",
-   "key": "guid:6ad4eee152c09500099dd4fb",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512150214269203"
-   },
-   "source_published_at": "2026-10-18T16:10:51+00:00",
-   "status": "published",
-   "title": "Estiagem coloca 40 cidades em situação de emergência no Amazonas",
-   "updated_at": "2026-10-19T04:20:49+00:00",
-   "url": "https://marioadolfo.com/estiagem-coloca-40-cidades-em-situacao-de-emergencia-no-amazonas/",
-   "url_hash": "c3ebfef27dcf852adbd47514"
-  },
-  "guid:6ad4f07c52c09500099dd513": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:21:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512150457602512",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "A vítima vestia apenas uma bermuda preta quando foi localizada na manhã deste domingo (18)",
-   "discovered_at": "2026-10-18T16:20:16+00:00",
-   "fb_post_id": "107393769293726_1512150457602512",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4f07c52c09500099dd513",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/755cf98a-1e17-42cd-88c9-8536a5501266.png",
-   "key": "guid:6ad4f07c52c09500099dd513",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512150457602512"
-   },
-   "source_published_at": "2026-10-18T16:18:27+00:00",
-   "status": "published",
-   "title": "Homem é encontrado morto com hematomas na praia da Ponta Negra",
-   "updated_at": "2026-10-19T04:21:15+00:00",
-   "url": "https://marioadolfo.com/homem-e-encontrado-morto-com-hematomas-na-praia-da-ponta-negra/",
-   "url_hash": "d520a28ba7ed3350aca6fc83"
-  },
-  "guid:6ad518ae52c09500099dd52b": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:21:45+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512150757602482",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Comitiva do governo federal, formada por quatro ministros, desembarcou em Manaus para ampliar as ações para conter os incêndios florestais",
-   "discovered_at": "2026-10-18T19:20:15+00:00",
-   "fb_post_id": "107393769293726_1512150757602482",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad518ae52c09500099dd52b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b6b1e4b5-74a3-4314-930c-5f6940c73180.jpeg",
-   "key": "guid:6ad518ae52c09500099dd52b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512150757602482"
-   },
-   "source_published_at": "2026-10-18T19:16:06+00:00",
-   "status": "published",
-   "title": "Ministro anuncia reforço das Forças Armadas e mais aviões para combate às queimadas no Amazonas",
-   "updated_at": "2026-10-19T04:21:45+00:00",
-   "url": "https://marioadolfo.com/ministro-anuncia-reforco-das-forcas-armadas-e-mais-avioes-para-combate-as-queimadas-no-amazonas/",
-   "url_hash": "72e726a2310084209dbff41f"
-  },
-  "guid:6ad5203052c09500099dd55b": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:22:11+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512151290935762",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "A informação foi divulgada pelo governador do Amazonas, Roberto Cidade, durante coletiva de imprensa",
-   "discovered_at": "2026-10-18T19:50:16+00:00",
-   "fb_post_id": "107393769293726_1512151290935762",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad5203052c09500099dd55b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b930e28b-af52-49b8-bb13-adeae9fdc4a4.jpeg",
-   "key": "guid:6ad5203052c09500099dd55b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512151290935762"
-   },
-   "source_published_at": "2026-10-18T19:42:11+00:00",
-   "status": "published",
-   "title": "Onze pessoas são presas suspeitas de envolvimento em queimadas em Autazes",
-   "updated_at": "2026-10-19T04:22:11+00:00",
-   "url": "https://marioadolfo.com/onze-pessoas-sao-presas-suspeitas-de-envolvimento-em-queimadas-em-autazes/",
-   "url_hash": "3d81a34a68bb9fb07e6e8eef"
-  },
   "guid:6ad6082e52c09500099dd57a": {
    "attempts": [
     {
@@ -47110,11 +46924,19 @@
    "url_hash": "c303b202b228a7bd3a58b168"
   },
   "guid:6b23facec665ec000859c76b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:20:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577634214387469",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Projeto agora segue para sanção do presidente Lula para entrar em vigor em todo o Brasil",
    "discovered_at": "2026-12-17T15:20:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577634214387469",
    "formats": [
     "link"
    ],
@@ -47122,20 +46944,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d805e5bf-3248-43d3-90c4-8152e5394c5d.jpg",
    "key": "guid:6b23facec665ec000859c76b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577634214387469"
+   },
    "source_published_at": "2026-12-17T15:09:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Senado aprova nova lei para regulamentar engenharia, agronomia e Sistema Confea/Crea",
-   "updated_at": "2026-12-17T15:20:25+00:00",
+   "updated_at": "2026-12-18T04:20:36+00:00",
    "url": "https://marioadolfo.com/senado-aprova-nova-lei-para-regulamentar-engenharia-agronomia-e-sistema-confea-crea/",
    "url_hash": "9581ca4f0fb66199a2de4358"
   },
   "guid:6b23fbd4c665ec000859c783": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:21:00+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577634537720770",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Veículo seguia de Itacoatiara para Manaus quando as rodas traseiras teriam travado, segundo o motorista.",
    "discovered_at": "2026-12-17T15:20:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577634537720770",
    "formats": [
     "link"
    ],
@@ -47143,20 +46975,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51018281-239e-4d7e-ade4-052b6e9dddcf.jpg",
    "key": "guid:6b23fbd4c665ec000859c783",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577634537720770"
+   },
    "source_published_at": "2026-12-17T15:15:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Capotamento de ambulância deixa seis feridos na AM-010",
-   "updated_at": "2026-12-17T15:20:25+00:00",
+   "updated_at": "2026-12-18T04:21:00+00:00",
    "url": "https://marioadolfo.com/capotamento-de-ambulancia-deixa-seis-feridos-na-am-010/",
    "url_hash": "f98dd14356c9d0a5facb1a30"
   },
   "guid:6b23fdacc665ec000859c799": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:21:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577634761054081",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Cuidados na compra, no armazenamento e no manuseio dos artefatos são fundamentais para prevenir queimaduras, incêndios e outros acidentes durante as celebrações",
    "discovered_at": "2026-12-17T16:00:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577634761054081",
    "formats": [
     "link"
    ],
@@ -47164,20 +47006,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/18b05e66-d8c1-479b-a841-eb17646575cb.jpg",
    "key": "guid:6b23fdacc665ec000859c799",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577634761054081"
+   },
    "source_published_at": "2026-12-17T15:55:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Corpo de Bombeiros do Amazonas orienta sobre uso seguro de fogos de artifício",
-   "updated_at": "2026-12-17T16:00:31+00:00",
+   "updated_at": "2026-12-18T04:21:24+00:00",
    "url": "https://marioadolfo.com/corpo-de-bombeiros-do-amazonas-orienta-sobre-uso-seguro-de-fogos-de-artificio/",
    "url_hash": "307a6bd42da0a121f90f50b0"
   },
   "guid:6b240652c665ec000859c7b0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:21:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577635161054041",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Crime teria ocorrido durante um deslocamento para emissão da carteira de identidade, no dia 10 de dezembro.",
    "discovered_at": "2026-12-17T16:00:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577635161054041",
    "formats": [
     "link"
    ],
@@ -47185,20 +47037,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7875cfb-3e0c-46fa-8e25-f150bc4bed9a.jpg",
    "key": "guid:6b240652c665ec000859c7b0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577635161054041"
+   },
    "source_published_at": "2026-12-17T15:58:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso suspeito de estuprar jovem com deficiência visual em Manaus",
-   "updated_at": "2026-12-17T16:00:31+00:00",
+   "updated_at": "2026-12-18T04:21:48+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-estuprar-jovem-com-deficiencia-visual-em-manaus/",
    "url_hash": "05b3e9fe880eca2a00f8fa8a"
   },
   "guid:6b240850c665ec000859c7c5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:22:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577635464387344",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A comissão técnica analisou 124 propostas inscritas. Desse total, 88 foram habilitadas, 26 apresentaram irregularidades e dez foram desclassificadas",
    "discovered_at": "2026-12-17T16:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577635464387344",
    "formats": [
     "link"
    ],
@@ -47206,11 +47068,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3f54cbd6-b30e-409a-8a32-b1c5e4a0be22.jpeg",
    "key": "guid:6b240850c665ec000859c7c5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577635464387344"
+   },
    "source_published_at": "2026-12-17T16:07:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus divulga resultado preliminar do edital de apoio a blocos e bandas do Carnaval 2027",
-   "updated_at": "2026-12-17T16:10:18+00:00",
+   "updated_at": "2026-12-18T04:22:14+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-divulga-resultado-preliminar-do-edital-de-apoio-a-blocos-e-bandas-do-carnaval-2027/",
    "url_hash": "bb5f9313003aa67c50e02758"
   },
@@ -47638,9 +47502,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T04:10:19+00:00",
+  "last_run_at": "2026-12-18T04:20:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T04:11:59+00:00"
+  "saved_at": "2026-12-18T04:22:14+00:00"
  },
  "schema": 1
 }
