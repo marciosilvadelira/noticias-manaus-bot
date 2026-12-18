@@ -1,98 +1,5 @@
 {
  "items": {
-  "guid:6ad4208552c09500099dd3a3": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:10:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512142967603261",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "José Múcio afirmou que irá enviar um avião para o deslocamento de tropas e de 70 caixas usadas no despejo de água para o combate ao fogo",
-   "discovered_at": "2026-10-18T12:00:23+00:00",
-   "fb_post_id": "107393769293726_1512142967603261",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4208552c09500099dd3a3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9ad4b7a0-62f8-4c76-a08b-8b89e81a8edd.jpg",
-   "key": "guid:6ad4208552c09500099dd3a3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512142967603261"
-   },
-   "source_published_at": "2026-10-18T12:00:23+00:00",
-   "status": "published",
-   "title": "Ministro da Defesa confirma envio de aeronave e equipamentos para combater queimadas",
-   "updated_at": "2026-10-19T04:10:21+00:00",
-   "url": "https://marioadolfo.com/ministro-da-defesa-confirma-envio-de-aeronave-e-equipamentos-para-combater-queimadas/",
-   "url_hash": "5368c45e995255827dd3a66d"
-  },
-  "guid:6ad4256052c09500099dd41a": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:10:46+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512143247603233",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Suspeito do homicídio foi capturado por populares e encaminhado à custódia policial após intervenção da Guarda Municipal.",
-   "discovered_at": "2026-10-18T12:10:15+00:00",
-   "fb_post_id": "107393769293726_1512143247603233",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4256052c09500099dd41a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b5e071d5-80e2-4d72-88b9-da4a8fc4d177.jpg",
-   "key": "guid:6ad4256052c09500099dd41a",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512143247603233"
-   },
-   "source_published_at": "2026-10-18T12:00:25+00:00",
-   "status": "published",
-   "title": "Homem é morto após suspeita de furto de macaxeira na Manaus Moderna",
-   "updated_at": "2026-10-19T04:10:46+00:00",
-   "url": "https://marioadolfo.com/homem-e-morto-apos-suspeita-de-furto-de-macaxeira-na-manaus-moderna/",
-   "url_hash": "0cd6d404e902111cc4e20f24"
-  },
-  "guid:6ad4c0e452c09500099dd45b": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:11:14+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512143490936542",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Chuva que atingiu a capital na manhã de domingo ajudou a melhorar qualidade do ar",
-   "discovered_at": "2026-10-18T13:00:19+00:00",
-   "fb_post_id": "107393769293726_1512143490936542",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4c0e452c09500099dd45b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/777242e2-0232-4225-8fdc-04ba5341e4da.webp",
-   "key": "guid:6ad4c0e452c09500099dd45b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512143490936542"
-   },
-   "source_published_at": "2026-10-18T12:54:24+00:00",
-   "status": "published",
-   "title": "Defesa Civil emite alerta para chuva intensa e alagamento em Manaus",
-   "updated_at": "2026-10-19T04:11:14+00:00",
-   "url": "https://marioadolfo.com/defesa-civil-emite-alerta-para-chuva-intensa-e-alagamento-em-manaus/",
-   "url_hash": "d2fe7d48990b24b4fddbebe6"
-  },
   "guid:6ad4c3fa52c09500099dd47f": {
    "attempts": [
     {
@@ -123,37 +30,6 @@
    "updated_at": "2026-10-19T04:12:04+00:00",
    "url": "https://marioadolfo.com/comitiva-de-ministros-desembarca-em-manaus-para-ampliar-acoes-de-combate-as-queimadas/",
    "url_hash": "7f0da40319882d03d01a4876"
-  },
-  "guid:6ad4c47052c09500099dd486": {
-   "attempts": [
-    {
-     "at": "2026-10-19T04:11:38+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1512143847603173",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Dito & Feito",
-   "description": "A Globo  manteve Lula nas “cordas” com perguntas incômodas na  entrevista de quarta-feira (15), mas ofereceu almoço ao Flávio Bolsonaro, antes da entrevista de quinta-feira (16)",
-   "discovered_at": "2026-10-18T13:20:15+00:00",
-   "fb_post_id": "107393769293726_1512143847603173",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad4c47052c09500099dd486",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/82b88afe-aea2-4844-8812-966d9707d725.jpeg",
-   "key": "guid:6ad4c47052c09500099dd486",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1512143847603173"
-   },
-   "source_published_at": "2026-10-18T13:14:07+00:00",
-   "status": "published",
-   "title": "Dito & Feito: ADIVINHE QUEM VEIO PARA ALMOLÇAR?",
-   "updated_at": "2026-10-19T04:11:38+00:00",
-   "url": "https://marioadolfo.com/dito-feito-advinhe-quem-veio-para-almocar/",
-   "url_hash": "5f8b29ac92d404a38cf37ac1"
   },
   "guid:6ad4ee4052c09500099dd4e6": {
    "attempts": [
@@ -47079,11 +46955,19 @@
    "url_hash": "a40d4272ffccd04d1a360826"
   },
   "guid:6b23f4f1c665ec000859c6ed": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577627421054815",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Índice é o maior registrado pela empresa nas pesquisas da Action e corresponde a mais de três vezes o resultado da segunda colocada na categoria Postos de Gasolina",
    "discovered_at": "2026-12-17T14:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577627421054815",
    "formats": [
     "link"
    ],
@@ -47091,20 +46975,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a281c76-779e-4064-85fe-cd867b584b4f.jpeg",
    "key": "guid:6b23f4f1c665ec000859c6ed",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577627421054815"
+   },
    "source_published_at": "2026-12-17T14:45:26+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Atem conquista pela sexta vez o Top of Mind Manaus e alcança 49,5% de lembrança de marca",
-   "updated_at": "2026-12-17T14:50:17+00:00",
+   "updated_at": "2026-12-18T04:10:24+00:00",
    "url": "https://marioadolfo.com/atem-conquista-pela-sexta-vez-o-top-of-mind-manaus-e-alcanca-49-5-de-lembranca-de-marca/",
    "url_hash": "43ca8e4ba205e5b79ab972ae"
   },
   "guid:6b23f59ec665ec000859c704": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577627717721452",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Customização especial ficará em exibição por 15 dias em pontos estratégicos da capital, unindo o simbolismo da tradicional embalagem da varejista à mídia OOH.",
    "discovered_at": "2026-12-17T14:50:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577627717721452",
    "formats": [
     "link"
    ],
@@ -47112,20 +47006,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/91bcd426-b294-429f-b2f9-29fd1228c9e6.png",
    "key": "guid:6b23f59ec665ec000859c704",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577627717721452"
+   },
    "source_published_at": "2026-12-17T14:47:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Bemol e Urbmídia transformam painéis de LED em caixas de presente gigantes em Manaus",
-   "updated_at": "2026-12-17T14:50:17+00:00",
+   "updated_at": "2026-12-18T04:10:48+00:00",
    "url": "https://marioadolfo.com/bemol-e-urbmidia-transformam-paineis-de-led-em-caixas-de-presente-gigantes-em-manaus/",
    "url_hash": "ea1d265de96d8916a2495793"
   },
   "guid:6b23f71bc665ec000859c72d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:11:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577628037721420",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Determinação foi dada pelo presidente do tribunal, Edson Fachin",
    "discovered_at": "2026-12-17T15:00:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577628037721420",
    "formats": [
     "link"
    ],
@@ -47133,20 +47037,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0cc0e4cd-0519-4311-ac67-7db2f4ba35e6.jpg",
    "key": "guid:6b23f71bc665ec000859c72d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577628037721420"
+   },
    "source_published_at": "2026-12-17T14:54:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
-   "updated_at": "2026-12-17T15:00:25+00:00",
+   "updated_at": "2026-12-18T04:11:12+00:00",
    "url": "https://marioadolfo.com/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf/",
    "url_hash": "5f4c6e1c5b518b73767e9c5e"
   },
   "guid:6b23f7bcc665ec000859c743": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:11:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577628287721395",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "As regras vinculam os dois partidos por, no mínimo, quatro anos",
    "discovered_at": "2026-12-17T15:00:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577628287721395",
    "formats": [
     "link"
    ],
@@ -47154,20 +47068,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce6b8d8d-0764-48d1-94ca-5ecff9de19e7.jpg",
    "key": "guid:6b23f7bcc665ec000859c743",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577628287721395"
+   },
    "source_published_at": "2026-12-17T14:57:03+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TSE aprova registro de federação partidária formada por PSB e PDT",
-   "updated_at": "2026-12-17T15:00:25+00:00",
+   "updated_at": "2026-12-18T04:11:36+00:00",
    "url": "https://marioadolfo.com/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt/",
    "url_hash": "351a88e5c8be53dcd6bbb3f1"
   },
   "guid:6b23f84ec665ec000859c758": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-18T04:11:59+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1577628581054699",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "O anúncio oficial foi feito pelo Palácio do Planalto nesta quinta-feira (17), por meio de nota à imprensa.",
    "discovered_at": "2026-12-17T15:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1577628581054699",
    "formats": [
     "link"
    ],
@@ -47175,11 +47099,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c0a37793-3c8d-48c4-b4b3-aa98c21a4ab4.jpg",
    "key": "guid:6b23f84ec665ec000859c758",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1577628581054699"
+   },
    "source_published_at": "2026-12-17T15:03:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
-   "updated_at": "2026-12-17T15:10:17+00:00",
+   "updated_at": "2026-12-18T04:11:59+00:00",
    "url": "https://marioadolfo.com/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa/",
    "url_hash": "c303b202b228a7bd3a58b168"
   },
@@ -47712,9 +47638,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T04:00:25+00:00",
+  "last_run_at": "2026-12-18T04:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T04:02:21+00:00"
+  "saved_at": "2026-12-18T04:11:59+00:00"
  },
  "schema": 1
 }
