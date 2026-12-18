@@ -47581,14 +47581,35 @@
    "updated_at": "2026-12-18T14:50:36+00:00",
    "url": "https://marioadolfo.com/video-dois-homens-sao-procurados-por-roubo-a-onibus-da-linha-359-em-manaus/",
    "url_hash": "3c22ab87dd78c3970bb2c3ed"
+  },
+  "guid:6b254bd1c665ec000859caf5": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O crime ocorreu na tarde de quinta-feira (17), e as imagens foram divulgadas nesta sexta (18)",
+   "discovered_at": "2026-12-18T15:20:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b254bd1c665ec000859caf5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b318de5e-b471-4409-974d-7bd1303542f3.webp",
+   "key": "guid:6b254bd1c665ec000859caf5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T15:08:05+00:00",
+   "status": "pending",
+   "title": "Vídeo: trio armado rende funcionárias e clientes durante assalto a salão de beleza em Manaus",
+   "updated_at": "2026-12-18T15:20:22+00:00",
+   "url": "https://marioadolfo.com/video-trio-armado-rende-funcionarias-e-clientes-durante-assalto-a-salao-de-beleza-em-manaus/",
+   "url_hash": "99c23b1b0f1932b086ed18a9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T15:10:18+00:00",
+  "last_run_at": "2026-12-18T15:20:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T15:10:19+00:00"
+  "saved_at": "2026-12-18T15:20:23+00:00"
  },
  "schema": 1
 }
