@@ -47342,12 +47342,12 @@
    "guid": "6b243cd5c665ec000859c992",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e2784006-f5ef-4efd-9c3d-91de039ed955.jpg",
    "key": "guid:6b243cd5c665ec000859c992",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:51:00+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Semsa amplia acesso a serviços de  pessoas com diabetes e hipertensão",
-   "updated_at": "2026-12-17T20:00:24+00:00",
+   "updated_at": "2026-12-18T20:00:27+00:00",
    "url": "https://marioadolfo.com/semsa-amplia-acesso-a-servicos-de-pessoas-com-diabetes-e-hipertensao/",
    "url_hash": "d147fbe2b04ffd88a1d8d1e8"
   },
@@ -48048,9 +48048,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T19:50:35+00:00",
+  "last_run_at": "2026-12-18T20:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T19:50:36+00:00"
+  "saved_at": "2026-12-18T20:00:28+00:00"
  },
  "schema": 1
 }
