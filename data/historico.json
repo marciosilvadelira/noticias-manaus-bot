@@ -47560,14 +47560,35 @@
    "updated_at": "2026-12-18T14:40:20+00:00",
    "url": "https://marioadolfo.com/pagamento-do-13o-salario-termina-nesta-sexta-veja-descontos-e-regras/",
    "url_hash": "e54c75b734ba3f8b8c379959"
+  },
+  "guid:6b25466cc665ec000859cad9": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Denúncias podem ser feitas pelos números (92) 98827-8814 ou 3667-7543, do Nurrc; 197 e (92) 3667-7575, da PC-AM",
+   "discovered_at": "2026-12-18T14:50:36+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25466cc665ec000859cad9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5609b52-4bc3-432b-bc53-01f68401e6a1.jpg",
+   "key": "guid:6b25466cc665ec000859cad9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T14:46:27+00:00",
+   "status": "pending",
+   "title": "Vídeo: dois homens são procurados por roubo a ônibus da linha 359 em Manaus",
+   "updated_at": "2026-12-18T14:50:36+00:00",
+   "url": "https://marioadolfo.com/video-dois-homens-sao-procurados-por-roubo-a-onibus-da-linha-359-em-manaus/",
+   "url_hash": "3c22ab87dd78c3970bb2c3ed"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T14:40:20+00:00",
+  "last_run_at": "2026-12-18T14:50:36+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T14:40:21+00:00"
+  "saved_at": "2026-12-18T14:50:37+00:00"
  },
  "schema": 1
 }
