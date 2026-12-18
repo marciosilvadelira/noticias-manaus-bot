@@ -47132,12 +47132,12 @@
    "guid": "6b243256c665ec000859c88e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cee860fc-9076-4828-acb7-69f03b1b030e.JPG",
    "key": "guid:6b243256c665ec000859c88e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-17T19:06:48+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Defensoria do AM participa de lançamento do Plano Nacional de Políticas para as Mulheres",
-   "updated_at": "2026-12-17T19:10:19+00:00",
+   "updated_at": "2026-12-18T19:10:22+00:00",
    "url": "https://marioadolfo.com/defensoria-do-am-participa-de-lancamento-do-plano-nacional-de-politicas-para-as-mulheres/",
    "url_hash": "6e86743833b03e4e5e1b5717"
   },
@@ -48022,14 +48022,35 @@
    "updated_at": "2026-12-18T19:00:31+00:00",
    "url": "https://marioadolfo.com/dois-jovens-sao-presos-por-estupro-de-adolescente-em-iranduba/",
    "url_hash": "c631294f6fdcd91305a91b2e"
+  },
+  "guid:6b2582e7c665ec000859cd17": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programação reúne eventos no sábado e domingo, com opções de esporte, lazer e qualidade de vida para toda a população",
+   "discovered_at": "2026-12-18T19:10:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2582e7c665ec000859cd17",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5adb117d-d0a1-4e4d-afc9-aaccc629337a.jpeg",
+   "key": "guid:6b2582e7c665ec000859cd17",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T19:01:57+00:00",
+   "status": "pending",
+   "title": "Vila Olímpica terá corrida, automobilismo e atividades gratuitas neste fim de semana",
+   "updated_at": "2026-12-18T19:10:22+00:00",
+   "url": "https://marioadolfo.com/vila-olimpica-tera-corrida-automobilismo-e-atividades-gratuitas-neste-fim-de-semana/",
+   "url_hash": "580ce0004bed4befb7c962dd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T19:00:30+00:00",
+  "last_run_at": "2026-12-18T19:10:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T19:00:32+00:00"
+  "saved_at": "2026-12-18T19:10:22+00:00"
  },
  "schema": 1
 }
