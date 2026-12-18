@@ -47548,14 +47548,35 @@
    "updated_at": "2026-12-18T12:40:23+00:00",
    "url": "https://marioadolfo.com/dito-feito-braga-apresenta-orcamento-de-r-7-502-trilhoes-para-2027/",
    "url_hash": "9e6483ccf0d6c23ba99fc554"
+  },
+  "guid:6b252b44c665ec000859ca4c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Receita Federal esclarece dúvidas sobre a reforma tributária e desmente informações que circulam nas redes sociais sobre a taxação das transferências bancárias.",
+   "discovered_at": "2026-12-18T13:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b252b44c665ec000859ca4c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/255a1cc0-64ab-4ad7-9267-e14b6398f0fb.webp",
+   "key": "guid:6b252b44c665ec000859ca4c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T12:49:22+00:00",
+   "status": "pending",
+   "title": "Pix entre pessoas físicas vai pagar imposto em 2027? Entenda o que muda",
+   "updated_at": "2026-12-18T13:00:28+00:00",
+   "url": "https://marioadolfo.com/pix-entre-pessoas-fisicas-vai-pagar-imposto-em-2027-entenda-o-que-muda/",
+   "url_hash": "7b85d1f0bb579b8da69b5f2a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T12:50:20+00:00",
+  "last_run_at": "2026-12-18T13:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T12:50:21+00:00"
+  "saved_at": "2026-12-18T13:00:29+00:00"
  },
  "schema": 1
 }
