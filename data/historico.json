@@ -47728,14 +47728,56 @@
    "updated_at": "2026-12-18T16:20:19+00:00",
    "url": "https://marioadolfo.com/espetaculo-casa-dagua-leva-ao-teatro-amazonas-historias-e-memorias-dos-povos-ribeirinhos/",
    "url_hash": "c95109e14f29b990d021ea9f"
+  },
+  "guid:6b25608dc665ec000859cbac": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Agenda de fim de ano reúne apresentações no Teatro Amazonas e atrações natalinas gratuitas no Teatro da Instalação",
+   "discovered_at": "2026-12-18T16:50:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25608dc665ec000859cbac",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2bfe7ef-4beb-4f27-a054-657437c3d121.jpeg",
+   "key": "guid:6b25608dc665ec000859cbac",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T16:46:46+00:00",
+   "status": "pending",
+   "title": "Centro de Manaus recebe  programação de espetáculos neste fim de semana",
+   "updated_at": "2026-12-18T16:50:22+00:00",
+   "url": "https://marioadolfo.com/centro-de-manaus-recebe-programacao-de-espetaculos-neste-fim-de-semana/",
+   "url_hash": "5903889ec1639ab7db123b95"
+  },
+  "guid:6b2562abc665ec000859cbb1": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Pai e madrasta respondem por seis crimes e estão presos; mãe foi denunciada por abandono de incapaz.",
+   "discovered_at": "2026-12-18T16:50:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2562abc665ec000859cbb1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e053264b-3d95-4193-808e-6b4d8ca91957.png",
+   "key": "guid:6b2562abc665ec000859cbb1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T16:48:56+00:00",
+   "status": "pending",
+   "title": "MP denuncia três pessoas por violência contra criança acorrentada em Manaus",
+   "updated_at": "2026-12-18T16:50:22+00:00",
+   "url": "https://marioadolfo.com/mp-denuncia-tres-pessoas-por-violencia-contra-crianca-acorrentada-em-manaus/",
+   "url_hash": "617ce411d17ec710df64fb42"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T16:40:36+00:00",
+  "last_run_at": "2026-12-18T16:50:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T16:40:36+00:00"
+  "saved_at": "2026-12-18T16:50:22+00:00"
  },
  "schema": 1
 }
