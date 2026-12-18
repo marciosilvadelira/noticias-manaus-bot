@@ -47623,14 +47623,35 @@
    "updated_at": "2026-12-18T15:30:39+00:00",
    "url": "https://marioadolfo.com/dupla-e-presa-ao-negociar-carro-de-locadora-com-destino-a-roraima-em-manaus/",
    "url_hash": "df650bc71ff459654eeb7a89"
+  },
+  "guid:6b255147c665ec000859cb26": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Resultado representa crescimento real de 6,84% em relação a 2025",
+   "discovered_at": "2026-12-18T15:40:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b255147c665ec000859cb26",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d5b4d6ee-c11e-4816-812d-22b6efe7d6f2.jpg",
+   "key": "guid:6b255147c665ec000859cb26",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T15:31:08+00:00",
+   "status": "pending",
+   "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+   "updated_at": "2026-12-18T15:40:37+00:00",
+   "url": "https://marioadolfo.com/arrecadacao-federal-bate-recorde-de-r-253-9-bilhoes-em-novembro/",
+   "url_hash": "6ca909c2a14c320826b5d441"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T15:30:39+00:00",
+  "last_run_at": "2026-12-18T15:40:37+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T15:30:40+00:00"
+  "saved_at": "2026-12-18T15:40:38+00:00"
  },
  "schema": 1
 }
