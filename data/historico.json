@@ -48043,14 +48043,56 @@
    "updated_at": "2026-12-18T19:10:22+00:00",
    "url": "https://marioadolfo.com/vila-olimpica-tera-corrida-automobilismo-e-atividades-gratuitas-neste-fim-de-semana/",
    "url_hash": "580ce0004bed4befb7c962dd"
+  },
+  "guid:6b259310c665ec000859cd2e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com uma trajetória marcada pelo reconhecimento nacional, companhia amazonense prepara o espetáculo “Búfalo”, que encerra a Trilogia dos Encantados",
+   "discovered_at": "2026-12-18T20:20:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b259310c665ec000859cd2e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/13baff9f-fdad-41d5-9482-eccd7f3a44f4.jpeg",
+   "key": "guid:6b259310c665ec000859cd2e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T20:11:48+00:00",
+   "status": "pending",
+   "title": "Grupo Jurubebas celebra 10 anos de teatro amazônico e anuncia estreia para 2027",
+   "updated_at": "2026-12-18T20:20:22+00:00",
+   "url": "https://marioadolfo.com/grupo-jurubebas-celebra-10-anos-de-teatro-amazonico-e-anuncia-estreia-para-2027/",
+   "url_hash": "cdd213915909e6b856681048"
+  },
+  "guid:6b2593b7c665ec000859cd46": {
+   "attempts": [],
+   "category": "prisão",
+   "description": "A vítima conseguiu fugir após o investigado tentar violentá-la sexualmente em uma região de mata",
+   "discovered_at": "2026-12-18T20:20:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2593b7c665ec000859cd46",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/34a97a9e-ef5c-4724-bdc0-775b421df5ce.jpeg",
+   "key": "guid:6b2593b7c665ec000859cd46",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-18T20:18:00+00:00",
+   "status": "pending",
+   "title": "Mototaxista é preso por importunação e estupro de passageira em Manaus",
+   "updated_at": "2026-12-18T20:20:22+00:00",
+   "url": "https://marioadolfo.com/mototaxista-e-preso-por-importunacao-e-estupro-de-passageira-em-manaus/",
+   "url_hash": "f21ddff8d8227ec87018419e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-18T20:10:35+00:00",
+  "last_run_at": "2026-12-18T20:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-18T20:10:36+00:00"
+  "saved_at": "2026-12-18T20:20:23+00:00"
  },
  "schema": 1
 }
