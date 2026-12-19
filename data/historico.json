@@ -47959,14 +47959,35 @@
    "updated_at": "2026-12-19T18:20:18+00:00",
    "url": "https://marioadolfo.com/am-registra-producao-de-85-mil-toneladas-de-pescado-e-alcanca-quarta-posicao-no-pais/",
    "url_hash": "d478f804245ebb276e6a0af8"
+  },
+  "guid:6b26cbdbc665ec000859cec0": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Moraes despachou mais 40 revisões de pena neste sábado",
+   "discovered_at": "2026-12-19T18:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b26cbdbc665ec000859cec0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/15a5b620-bfca-4b5b-8034-83914553850b.webp",
+   "key": "guid:6b26cbdbc665ec000859cec0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T18:26:43+00:00",
+   "status": "pending",
+   "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
+   "updated_at": "2026-12-19T18:40:21+00:00",
+   "url": "https://marioadolfo.com/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
+   "url_hash": "0cd9cf76e21d5c75afe18a97"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T18:30:22+00:00",
+  "last_run_at": "2026-12-19T18:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T18:30:23+00:00"
+  "saved_at": "2026-12-19T18:40:22+00:00"
  },
  "schema": 1
 }
