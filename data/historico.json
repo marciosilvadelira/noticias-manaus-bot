@@ -48169,14 +48169,35 @@
    "updated_at": "2026-12-19T00:20:39+00:00",
    "url": "https://marioadolfo.com/diplomado-eduardo-braga-reforca-garantia-de-recursos-para-2027/",
    "url_hash": "670a185d04a6f715dd8612dd"
+  },
+  "guid:6b25d450c665ec000859cdff": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A solenidade foi marcada por chamado à responsabilidade dos eleitos e pelo reconhecimento ao protagonismo feminino no TRE-AM",
+   "discovered_at": "2026-12-19T01:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25d450c665ec000859cdff",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/016d32e2-d024-4050-9ac9-50417fc1ed7c.jpeg",
+   "key": "guid:6b25d450c665ec000859cdff",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T00:50:05+00:00",
+   "status": "pending",
+   "title": "TRE-AM realiza solenidade de diplomação dos eleitos em 2026",
+   "updated_at": "2026-12-19T01:00:28+00:00",
+   "url": "https://marioadolfo.com/tre-am-realiza-solenidade-de-diplomacao-dos-eleitos-em-2026/",
+   "url_hash": "a16c6fb0afefe894788f29e1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T00:50:36+00:00",
+  "last_run_at": "2026-12-19T01:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T00:50:37+00:00"
+  "saved_at": "2026-12-19T01:00:29+00:00"
  },
  "schema": 1
 }
