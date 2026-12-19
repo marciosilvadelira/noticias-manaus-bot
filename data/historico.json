@@ -47938,14 +47938,35 @@
    "updated_at": "2026-12-19T15:00:27+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-tentar-estuprar-enfermeira-durante-visita-domiciliar-em-manacapuru/",
    "url_hash": "a7594c7467439a3a98e9bb60"
+  },
+  "guid:6b26c960c665ec000859cea0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Estado avançou quatro posições no ranking nacional, enquanto ações do Governo ampliaram o incentivo à pesca, à aquicultura e à produção de espécies nativas",
+   "discovered_at": "2026-12-19T18:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b26c960c665ec000859cea0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8868908f-d944-418f-bf34-5a2ad7d850de.jpg",
+   "key": "guid:6b26c960c665ec000859cea0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T18:16:32+00:00",
+   "status": "pending",
+   "title": "AM registra produção de 85 mil toneladas de pescado e alcança quarta posição no país",
+   "updated_at": "2026-12-19T18:20:18+00:00",
+   "url": "https://marioadolfo.com/am-registra-producao-de-85-mil-toneladas-de-pescado-e-alcanca-quarta-posicao-no-pais/",
+   "url_hash": "d478f804245ebb276e6a0af8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T18:10:19+00:00",
+  "last_run_at": "2026-12-19T18:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T18:10:19+00:00"
+  "saved_at": "2026-12-19T18:20:18+00:00"
  },
  "schema": 1
 }
