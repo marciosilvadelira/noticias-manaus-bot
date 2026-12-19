@@ -48148,14 +48148,35 @@
    "updated_at": "2026-12-18T23:30:26+00:00",
    "url": "https://marioadolfo.com/omar-aziz-e-diplomado-governador-e-reafirma-compromisso-de-reconstruir-o-amazonas/",
    "url_hash": "ca883a3dd2c1aa1fa09cf37d"
+  },
+  "guid:6b25cc90c665ec000859cdcd": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Senador reeleito agradece a confiança de 1,24 milhão de amazonenses e defende a união política para enfrentar os desafios do Estado",
+   "discovered_at": "2026-12-19T00:20:39+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25cc90c665ec000859cdcd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e1051820-0222-4d89-b18f-f5ea8e7a7f58.jpeg",
+   "key": "guid:6b25cc90c665ec000859cdcd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T00:17:04+00:00",
+   "status": "pending",
+   "title": "Diplomado, Eduardo Braga reforça garantia de recursos para 2027",
+   "updated_at": "2026-12-19T00:20:39+00:00",
+   "url": "https://marioadolfo.com/diplomado-eduardo-braga-reforca-garantia-de-recursos-para-2027/",
+   "url_hash": "670a185d04a6f715dd8612dd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T00:10:20+00:00",
+  "last_run_at": "2026-12-19T00:20:39+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T00:10:21+00:00"
+  "saved_at": "2026-12-19T00:20:40+00:00"
  },
  "schema": 1
 }
