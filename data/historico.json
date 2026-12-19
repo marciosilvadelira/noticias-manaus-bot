@@ -47657,12 +47657,12 @@
    "guid": "6b2582e7c665ec000859cd17",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5adb117d-d0a1-4e4d-afc9-aaccc629337a.jpeg",
    "key": "guid:6b2582e7c665ec000859cd17",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T19:01:57+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Vila Olímpica terá corrida, automobilismo e atividades gratuitas neste fim de semana",
-   "updated_at": "2026-12-18T19:10:22+00:00",
+   "updated_at": "2026-12-19T19:10:18+00:00",
    "url": "https://marioadolfo.com/vila-olimpica-tera-corrida-automobilismo-e-atividades-gratuitas-neste-fim-de-semana/",
    "url_hash": "580ce0004bed4befb7c962dd"
   },
@@ -48006,9 +48006,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T19:00:23+00:00",
+  "last_run_at": "2026-12-19T19:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T19:00:25+00:00"
+  "saved_at": "2026-12-19T19:10:19+00:00"
  },
  "schema": 1
 }
