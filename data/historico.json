@@ -47792,6 +47792,27 @@
    "url": "https://marioadolfo.com/diplomado-eduardo-braga-reforca-garantia-de-recursos-para-2027/",
    "url_hash": "670a185d04a6f715dd8612dd"
   },
+  "guid:6b25cdb7c665ec000859cde4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programação inclui os espetáculos musicais “Wicked – Um Pouco de Magia para Salvar o Mundo” e “O Som da Magia”, além de show pirotécnico.",
+   "discovered_at": "2026-12-19T12:10:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b25cdb7c665ec000859cde4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d086a6d3-d929-4176-b62c-b0c65651f5c2.jpeg",
+   "key": "guid:6b25cdb7c665ec000859cde4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T12:05:00+00:00",
+   "status": "pending",
+   "title": "Ponta Negra recebe programação especial de Natal neste sábado (19)",
+   "updated_at": "2026-12-19T12:10:21+00:00",
+   "url": "https://marioadolfo.com/ponta-negra-recebe-programacao-especial-de-natal-neste-sabado-19/",
+   "url_hash": "5a3f563fe5a292182980a16a"
+  },
   "guid:6b25d450c665ec000859cdff": {
    "attempts": [],
    "category": "Amazonas",
@@ -47817,9 +47838,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T12:00:26+00:00",
+  "last_run_at": "2026-12-19T12:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T12:00:27+00:00"
+  "saved_at": "2026-12-19T12:10:21+00:00"
  },
  "schema": 1
 }
