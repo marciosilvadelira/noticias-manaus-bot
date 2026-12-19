@@ -47833,14 +47833,35 @@
    "updated_at": "2026-12-19T01:00:28+00:00",
    "url": "https://marioadolfo.com/tre-am-realiza-solenidade-de-diplomacao-dos-eleitos-em-2026/",
    "url_hash": "a16c6fb0afefe894788f29e1"
+  },
+  "guid:6b26756cc665ec000859ce19": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Oportunidades estão distribuídas entre Manaus e cinco municípios do interior; inscrições começam em 4 de janeiro de 2027 e salários podem chegar a R$ 8,3 mil",
+   "discovered_at": "2026-12-19T12:30:38+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b26756cc665ec000859ce19",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/27fcab97-d3c2-4e36-aa6c-7df50b48c3ea.jpg",
+   "key": "guid:6b26756cc665ec000859ce19",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T12:24:38+00:00",
+   "status": "pending",
+   "title": "Ufam abre seleção com 78 vagas para professores substitutos",
+   "updated_at": "2026-12-19T12:30:38+00:00",
+   "url": "https://marioadolfo.com/ufam-abre-selecao-com-78-vagas-para-professores-substitutos/",
+   "url_hash": "9c3bac2dbc9232fad17f6840"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T12:20:18+00:00",
+  "last_run_at": "2026-12-19T12:30:38+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T12:20:19+00:00"
+  "saved_at": "2026-12-19T12:30:38+00:00"
  },
  "schema": 1
 }
