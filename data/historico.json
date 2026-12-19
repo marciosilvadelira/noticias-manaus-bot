@@ -47426,12 +47426,12 @@
    "guid": "6b25691ec665ec000859cc0c",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fc812e95-8621-40c8-ac50-083d8aaf9b04.jpeg",
    "key": "guid:6b25691ec665ec000859cc0c",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T17:12:44+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-   "updated_at": "2026-12-18T17:20:20+00:00",
+   "updated_at": "2026-12-19T17:20:22+00:00",
    "url": "https://marioadolfo.com/salario-minimo-deve-chegar-a-r-1-743-em-2027/",
    "url_hash": "3e4ae80fa98eafc7a93f83eb"
   },
@@ -47943,9 +47943,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T17:10:20+00:00",
+  "last_run_at": "2026-12-19T17:20:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T17:10:22+00:00"
+  "saved_at": "2026-12-19T17:20:22+00:00"
  },
  "schema": 1
 }
