@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad6380552c09500099dd64d": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:02:18+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513128174171407",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Espetáculo abre circulação nacional em Manaus e leva ao palco uma reflexão sobre a crise ambiental e a devastação do Cerrado",
-   "discovered_at": "2026-10-19T15:40:17+00:00",
-   "fb_post_id": "107393769293726_1513128174171407",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6380552c09500099dd64d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6054f082-dc22-445c-a8f0-894bdac38ef5.JPG",
-   "key": "guid:6ad6380552c09500099dd64d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513128174171407"
-   },
-   "source_published_at": "2026-10-19T15:33:11+00:00",
-   "status": "published",
-   "title": "Quasar Cia de Dança apresenta ‘Menos da Metade’ no Teatro Amazonas",
-   "updated_at": "2026-10-20T04:02:18+00:00",
-   "url": "https://marioadolfo.com/quasar-cia-de-danca-apresenta-menos-da-metade-nesta-terca-feira-no-teatro-amazonas/",
-   "url_hash": "61cfdf709e1160f13d983ccd"
-  },
-  "guid:6ad63ec252c09500099dd663": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:10:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513132887504269",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Após depoimento, foi liberado, e arma está sendo periciada",
-   "discovered_at": "2026-10-19T16:10:18+00:00",
-   "fb_post_id": "107393769293726_1513132887504269",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad63ec252c09500099dd663",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eb583f6d-0a13-4c99-849a-b4a078537b7d.webp",
-   "key": "guid:6ad63ec252c09500099dd663",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513132887504269"
-   },
-   "source_published_at": "2026-10-19T16:03:02+00:00",
-   "status": "published",
-   "title": "Deputado estadual Marcelo Aguiar é detido após disparo em bar",
-   "updated_at": "2026-10-20T04:10:23+00:00",
-   "url": "https://marioadolfo.com/deputado-estadual-marcelo-aguiar-e-detido-apos-disparo-em-bar/",
-   "url_hash": "12cb95372950174af99812f5"
-  },
-  "guid:6ad64b6d52c09500099dd679": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:10:51+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513133167504241",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Decisão é do ministro Ricardo Villas Bôas Cueva",
-   "discovered_at": "2026-10-19T17:00:22+00:00",
-   "fb_post_id": "107393769293726_1513133167504241",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad64b6d52c09500099dd679",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26c5d612-8fd3-43dd-88a7-b11e508aee49.webp",
-   "key": "guid:6ad64b6d52c09500099dd679",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513133167504241"
-   },
-   "source_published_at": "2026-10-19T16:56:21+00:00",
-   "status": "published",
-   "title": "TSE proíbe novas postagens de Nikolas e Marçal vetados pela justiça",
-   "updated_at": "2026-10-20T04:10:51+00:00",
-   "url": "https://marioadolfo.com/tse-proibe-novas-postagens-de-nikolas-e-marcal-vetados-pela-justica/",
-   "url_hash": "fb59da4a535efabf3a5cfb57"
-  },
-  "guid:6ad64d2352c09500099dd68e": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:11:19+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513133434170881",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "As doações podem ser entregues até o dia 23 de outubro de 2026",
-   "discovered_at": "2026-10-19T17:10:19+00:00",
-   "fb_post_id": "107393769293726_1513133434170881",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad64d2352c09500099dd68e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/685021e3-bb5d-40b7-9615-ab69eca6a57e.jpeg",
-   "key": "guid:6ad64d2352c09500099dd68e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513133434170881"
-   },
-   "source_published_at": "2026-10-19T17:04:07+00:00",
-   "status": "published",
-   "title": "Campanha arrecada água e máscaras para comunidades afetadas por queimadas no AM",
-   "updated_at": "2026-10-20T04:11:19+00:00",
-   "url": "https://marioadolfo.com/campanha-arrecada-agua-e-mascaras-para-comunidades-afetadas-por-queimadas-no-am/",
-   "url_hash": "ae8cf6064d425496303f4193"
-  },
-  "guid:6ad64efc52c09500099dd6b1": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:11:44+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513133837504174",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Para se candidatar, basta acessar ciee.online: https://portal.ciee.org.br/",
-   "discovered_at": "2026-10-19T17:20:20+00:00",
-   "fb_post_id": "107393769293726_1513133837504174",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad64efc52c09500099dd6b1",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c562e509-f21a-4aa3-89e3-63f609ff7d58.jpeg",
-   "key": "guid:6ad64efc52c09500099dd6b1",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513133837504174"
-   },
-   "source_published_at": "2026-10-19T17:11:51+00:00",
-   "status": "published",
-   "title": "Em busca de estágio? CIEE oferece 98 vagas para estudantes, no Amazonas",
-   "updated_at": "2026-10-20T04:11:44+00:00",
-   "url": "https://marioadolfo.com/em-busca-de-estagio-ciee-oferece-98-vagas-para-estudantes-no-amazonas/",
-   "url_hash": "c0e1978260497896ce34e514"
-  },
   "guid:6ad650b452c09500099dd6c7": {
    "attempts": [
     {
@@ -47425,11 +47270,19 @@
    "url_hash": "36b6068126fd3fa846a4b8b4"
   },
   "guid:6b253b4ac665ec000859ca77": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:10:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578703140947243",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A unidade móvel estará na segunda-feira (21/12) no SPA e Policlínica Danilo Corrêa, e na terça-feira (22/12) no Complexo Hospitalar Zona Sul – 28 de Agosto",
    "discovered_at": "2026-12-18T14:00:29+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578703140947243",
    "formats": [
     "link"
    ],
@@ -47437,20 +47290,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a1325627-3219-4458-aa4b-85e40b7ac331.jpeg",
    "key": "guid:6b253b4ac665ec000859ca77",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578703140947243"
+   },
    "source_published_at": "2026-12-18T13:57:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Hemoam faz coleta externa aberta ao público para reforçar estoques no Natal",
-   "updated_at": "2026-12-18T14:00:29+00:00",
+   "updated_at": "2026-12-19T04:10:25+00:00",
    "url": "https://marioadolfo.com/hemoam-faz-coleta-externa-aberta-ao-publico-para-reforcar-estoques-no-natal/",
    "url_hash": "8eebe57bc15c99ee0c92bba1"
   },
   "guid:6b253ef6c665ec000859ca9f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578703380947219",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Crise dos contratos dos itens oficiais chega à Justiça. Alder Oliveira pede retratação pública do Amo do Boi e a retirada de trecho de vídeo em que o artista fala em sabotagem interna",
    "discovered_at": "2026-12-18T14:20:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578703380947219",
    "formats": [
     "link"
    ],
@@ -47458,20 +47321,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/44b5711e-0d61-447c-83f9-b004005de970.jpeg",
    "key": "guid:6b253ef6c665ec000859ca9f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578703380947219"
+   },
    "source_published_at": "2026-12-18T14:16:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Diretor financeiro do Garantido processa João Paulo e pede R$ 15 mil por danos morais",
-   "updated_at": "2026-12-18T14:20:16+00:00",
+   "updated_at": "2026-12-19T04:10:48+00:00",
    "url": "https://marioadolfo.com/diretor-financeiro-do-garantido-processa-joao-paulo-e-pede-r-15-mil-por-danos-morais/",
    "url_hash": "ec3f35fec805d4e75b5bb5e6"
   },
   "guid:6b2543b4c665ec000859cac2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:11:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578703690947188",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Segunda parcela será depositada com retenções de INSS e Imposto de Renda; atraso pode gerar multa ao empregador.",
    "discovered_at": "2026-12-18T14:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578703690947188",
    "formats": [
     "link"
    ],
@@ -47479,20 +47352,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/019b6143-83d1-4c67-b74e-5bdc08e0ed5d.jpg",
    "key": "guid:6b2543b4c665ec000859cac2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578703690947188"
+   },
    "source_published_at": "2026-12-18T14:34:09+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Pagamento do 13º salário termina nesta sexta; veja descontos e regras",
-   "updated_at": "2026-12-18T14:40:20+00:00",
+   "updated_at": "2026-12-19T04:11:12+00:00",
    "url": "https://marioadolfo.com/pagamento-do-13o-salario-termina-nesta-sexta-veja-descontos-e-regras/",
    "url_hash": "e54c75b734ba3f8b8c379959"
   },
   "guid:6b25466cc665ec000859cad9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:11:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578703937613830",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Denúncias podem ser feitas pelos números (92) 98827-8814 ou 3667-7543, do Nurrc; 197 e (92) 3667-7575, da PC-AM",
    "discovered_at": "2026-12-18T14:50:36+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578703937613830",
    "formats": [
     "link"
    ],
@@ -47500,20 +47383,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5609b52-4bc3-432b-bc53-01f68401e6a1.jpg",
    "key": "guid:6b25466cc665ec000859cad9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578703937613830"
+   },
    "source_published_at": "2026-12-18T14:46:27+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: dois homens são procurados por roubo a ônibus da linha 359 em Manaus",
-   "updated_at": "2026-12-18T14:50:36+00:00",
+   "updated_at": "2026-12-19T04:11:36+00:00",
    "url": "https://marioadolfo.com/video-dois-homens-sao-procurados-por-roubo-a-onibus-da-linha-359-em-manaus/",
    "url_hash": "3c22ab87dd78c3970bb2c3ed"
   },
   "guid:6b254bd1c665ec000859caf5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:12:00+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578704240947133",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O crime ocorreu na tarde de quinta-feira (17), e as imagens foram divulgadas nesta sexta (18)",
    "discovered_at": "2026-12-18T15:20:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578704240947133",
    "formats": [
     "link"
    ],
@@ -47521,11 +47414,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b318de5e-b471-4409-974d-7bd1303542f3.webp",
    "key": "guid:6b254bd1c665ec000859caf5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578704240947133"
+   },
    "source_published_at": "2026-12-18T15:08:05+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: trio armado rende funcionárias e clientes durante assalto a salão de beleza em Manaus",
-   "updated_at": "2026-12-18T15:20:22+00:00",
+   "updated_at": "2026-12-19T04:12:00+00:00",
    "url": "https://marioadolfo.com/video-trio-armado-rende-funcionarias-e-clientes-durante-assalto-a-salao-de-beleza-em-manaus/",
    "url_hash": "99c23b1b0f1932b086ed18a9"
   },
@@ -48121,9 +48016,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T04:00:25+00:00",
+  "last_run_at": "2026-12-19T04:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T04:02:08+00:00"
+  "saved_at": "2026-12-19T04:12:00+00:00"
  },
  "schema": 1
 }
