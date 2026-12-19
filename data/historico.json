@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6ad623eb52c09500099dd5f0": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:00:27+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513127010838190",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A medida foi anunciada pelo prefeito Thomé Neto em meio ao avanço dos incêndios florestais, que levaram à decretação de situação de emergência por 90 dias.",
-   "discovered_at": "2026-10-19T14:21:00+00:00",
-   "fb_post_id": "107393769293726_1513127010838190",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad623eb52c09500099dd5f0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6f1cfd44-9100-4e53-98b9-235a4f79cf7d.jpg",
-   "key": "guid:6ad623eb52c09500099dd5f0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513127010838190"
-   },
-   "source_published_at": "2026-10-19T14:11:38+00:00",
-   "status": "published",
-   "title": "Autazes oferece recompensa de R$ 1 mil por denúncias de queimadas",
-   "updated_at": "2026-10-20T04:00:27+00:00",
-   "url": "https://marioadolfo.com/autazes-oferece-recompensa-de-r-1-mil-por-denuncias-de-queimadas/",
-   "url_hash": "3b68a1ae32a7cb5ae627a142"
-  },
-  "guid:6ad62cb152c09500099dd60d": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:00:56+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513127297504828",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Processos referentes às gestões de 2024 e 2025 são de responsabilidade do ex-prefeito David Almeida.",
-   "discovered_at": "2026-10-19T15:00:21+00:00",
-   "fb_post_id": "107393769293726_1513127297504828",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad62cb152c09500099dd60d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fa4db53c-dc37-4cad-8e43-150b93bd92d3.jpg",
-   "key": "guid:6ad62cb152c09500099dd60d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513127297504828"
-   },
-   "source_published_at": "2026-10-19T14:56:26+00:00",
-   "status": "published",
-   "title": "TCE-AM julga contas da Prefeitura de Manaus e aprecia 134 processos nesta terça",
-   "updated_at": "2026-10-20T04:00:56+00:00",
-   "url": "https://marioadolfo.com/tce-am-julga-contas-da-prefeitura-de-manaus-e-aprecia-134-processos-nesta-terca/",
-   "url_hash": "cc18ba03d054ff453a60bb67"
-  },
-  "guid:6ad6318e52c09500099dd622": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:01:26+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513127567504801",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Após uma semana de mobilização, caminhões-pipa da concessionária já forneceram mais de 210 mil litros de água para abastecer aeronaves.",
-   "discovered_at": "2026-10-19T15:10:24+00:00",
-   "fb_post_id": "107393769293726_1513127567504801",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6318e52c09500099dd622",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7424ee14-89fc-4a7a-b680-50692fd2a55e.JPG",
-   "key": "guid:6ad6318e52c09500099dd622",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513127567504801"
-   },
-   "source_published_at": "2026-10-19T15:05:50+00:00",
-   "status": "published",
-   "title": "Águas de Manaus amplia apoio logístico às operações de combate aos incêndios no estado",
-   "updated_at": "2026-10-20T04:01:26+00:00",
-   "url": "https://marioadolfo.com/aguas-de-manaus-amplia-apoio-logistico-as-operacoes-de-combate-aos-incendios-no-estado/",
-   "url_hash": "22fd188c7cace9b9d4341fba"
-  },
-  "guid:6ad6345852c09500099dd637": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:01:51+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513127897504768",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Um vídeo que circula nas redes sociais mostra profissionais de saúde prestando os primeiros socorros à vítima no local.",
-   "discovered_at": "2026-10-19T15:30:20+00:00",
-   "fb_post_id": "107393769293726_1513127897504768",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6345852c09500099dd637",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5f9b0ccd-b235-4ce4-8a22-58bc5112389b.webp",
-   "key": "guid:6ad6345852c09500099dd637",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513127897504768"
-   },
-   "source_published_at": "2026-10-19T15:22:51+00:00",
-   "status": "published",
-   "title": "Homem é resgatado com perfuração no pescoço e corte na língua em Maués",
-   "updated_at": "2026-10-20T04:01:51+00:00",
-   "url": "https://marioadolfo.com/homem-e-resgatado-com-perfuracao-no-pescoco-e-corte-na-lingua-em-maues/",
-   "url_hash": "ba9233a260882aff8883ddc8"
-  },
   "guid:6ad6380552c09500099dd64d": {
    "attempts": [
     {
@@ -47394,11 +47270,19 @@
    "url_hash": "d3d6fbcd16e2a70ed040669b"
   },
   "guid:6b247048c665ec000859c9e0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578696637614560",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Do total de infectados, quase 89% não tinham sido vacinados contra a doença",
    "discovered_at": "2026-12-18T11:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578696637614560",
    "formats": [
     "link"
    ],
@@ -47406,20 +47290,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26358c5f-beb9-4368-a611-f1ec2f806d6d.webp",
    "key": "guid:6b247048c665ec000859c9e0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578696637614560"
+   },
    "source_published_at": "2026-12-18T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas registra 45 casos de sarampo na tríplice fronteira",
-   "updated_at": "2026-12-18T11:40:21+00:00",
+   "updated_at": "2026-12-19T04:00:31+00:00",
    "url": "https://marioadolfo.com/amazonas-registra-45-casos-de-sarampo-na-triplice-fronteira/",
    "url_hash": "de44656b81c60ea375d872fd"
   },
   "guid:6b252539c665ec000859c9f8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:00:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578696917614532",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Relatório apresentado por Eduardo Braga prevê R$ 1,5 bilhão para a bancada federal do Estado.",
    "discovered_at": "2026-12-18T12:30:36+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578696917614532",
    "formats": [
     "link"
    ],
@@ -47427,20 +47321,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65706f0f-741c-4a6f-8cb6-41a52119f5e1.jpg",
    "key": "guid:6b252539c665ec000859c9f8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578696917614532"
+   },
    "source_published_at": "2026-12-18T12:23:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas terá maior volume de emendas parlamentares em 2027",
-   "updated_at": "2026-12-18T12:30:36+00:00",
+   "updated_at": "2026-12-19T04:00:55+00:00",
    "url": "https://marioadolfo.com/amazonas-tera-maior-volume-de-emendas-parlamentares-em-2027/",
    "url_hash": "cd5029c19e314fdb826e9284"
   },
   "guid:6b25275cc665ec000859ca12": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:01:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578697177614506",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Dito & Feito",
    "description": "Amazonas lidera os valores entre todos os Estados do País, com R$ 1,5 bilhão em emendas de bancada",
    "discovered_at": "2026-12-18T12:40:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578697177614506",
    "formats": [
     "link"
    ],
@@ -47448,20 +47352,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62646a05-b32e-4d6f-a604-3ce55219963d.jpeg",
    "key": "guid:6b25275cc665ec000859ca12",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578697177614506"
+   },
    "source_published_at": "2026-12-18T12:39:05+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dito & Feito: BRAGA APRESENTA ORÇAMENTO DE R$ 7,502 TRILHÕES PARA 2027",
-   "updated_at": "2026-12-18T12:40:23+00:00",
+   "updated_at": "2026-12-19T04:01:18+00:00",
    "url": "https://marioadolfo.com/dito-feito-braga-apresenta-orcamento-de-r-7-502-trilhoes-para-2027/",
    "url_hash": "9e6483ccf0d6c23ba99fc554"
   },
   "guid:6b252b44c665ec000859ca4c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:01:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578697374281153",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Receita Federal esclarece dúvidas sobre a reforma tributária e desmente informações que circulam nas redes sociais sobre a taxação das transferências bancárias.",
    "discovered_at": "2026-12-18T13:00:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578697374281153",
    "formats": [
     "link"
    ],
@@ -47469,20 +47383,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/255a1cc0-64ab-4ad7-9267-e14b6398f0fb.webp",
    "key": "guid:6b252b44c665ec000859ca4c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578697374281153"
+   },
    "source_published_at": "2026-12-18T12:49:22+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Pix entre pessoas físicas vai pagar imposto em 2027? Entenda o que muda",
-   "updated_at": "2026-12-18T13:00:28+00:00",
+   "updated_at": "2026-12-19T04:01:42+00:00",
    "url": "https://marioadolfo.com/pix-entre-pessoas-fisicas-vai-pagar-imposto-em-2027-entenda-o-que-muda/",
    "url_hash": "7b85d1f0bb579b8da69b5f2a"
   },
   "guid:6b253462c665ec000859ca62": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:02:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578697664281124",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com os números de novembro, exportações alcançaram maior volume acumulado para um ano desde o início da série histórica, em 2010",
    "discovered_at": "2026-12-18T13:30:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578697664281124",
    "formats": [
     "link"
    ],
@@ -47490,11 +47414,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67f13bce-fe87-4f39-92a0-63a14eb79d32.jpeg",
    "key": "guid:6b253462c665ec000859ca62",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578697664281124"
+   },
    "source_published_at": "2026-12-18T13:26:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Balança Comercial do Amazonas registra recorde histórico em 2026",
-   "updated_at": "2026-12-18T13:30:28+00:00",
+   "updated_at": "2026-12-19T04:02:08+00:00",
    "url": "https://marioadolfo.com/balanca-comercial-do-amazonas-registra-recorde-historico-em-2026/",
    "url_hash": "36b6068126fd3fa846a4b8b4"
   },
@@ -48195,9 +48121,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T03:50:26+00:00",
+  "last_run_at": "2026-12-19T04:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T03:50:27+00:00"
+  "saved_at": "2026-12-19T04:02:08+00:00"
  },
  "schema": 1
 }
