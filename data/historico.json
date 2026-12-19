@@ -46959,6 +46959,27 @@
    "url": "https://marioadolfo.com/hemoam-faz-coleta-externa-aberta-ao-publico-para-reforcar-estoques-no-natal/",
    "url_hash": "8eebe57bc15c99ee0c92bba1"
   },
+  "guid:6b253d48c665ec000859ca8b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Por meio do Núcleo de Defesa do Consumidor, instituição alerta para regras de troca, compras pela internet, produtos com defeito e atrasos na entrega durante o período natalino",
+   "discovered_at": "2026-12-19T12:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b253d48c665ec000859ca8b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6778f07a-b12d-416c-8585-89a567f3fcbe.jpeg",
+   "key": "guid:6b253d48c665ec000859ca8b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T12:00:00+00:00",
+   "status": "pending",
+   "title": "Defensoria do Amazonas orienta consumidores sobre direitos e cuidados nas compras de Natal",
+   "updated_at": "2026-12-19T12:00:27+00:00",
+   "url": "https://marioadolfo.com/defensoria-do-amazonas-orienta-consumidores-sobre-direitos-e-cuidados-nas-compras-de-natal/",
+   "url_hash": "40950799ff460c9993fb4ec4"
+  },
   "guid:6b253ef6c665ec000859ca9f": {
    "attempts": [
     {
@@ -47582,6 +47603,27 @@
    "url": "https://marioadolfo.com/tecnologia-5g-chega-a-13-municipios-no-amazonas/",
    "url_hash": "1c04bb4eeef259e2ad84b8cc"
   },
+  "guid:6b258120c665ec000859cce7": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "A data da prova está prevista para o dia 21 de março de 2027 em dois turnos: 8h às 12h e e de 15h às 19h",
+   "discovered_at": "2026-12-19T12:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b258120c665ec000859cce7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a93d7496-dba1-4320-b56d-c39ec691986b.jpg",
+   "key": "guid:6b258120c665ec000859cce7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T12:00:00+00:00",
+   "status": "pending",
+   "title": "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil",
+   "updated_at": "2026-12-19T12:00:27+00:00",
+   "url": "https://marioadolfo.com/receita-federal-tera-concurso-com-146-vagas-e-salario-de-r-22-mil/",
+   "url_hash": "5c6069eb6499069d772e85c5"
+  },
   "guid:6b258244c665ec000859cd00": {
    "attempts": [],
    "category": "Polícia",
@@ -47775,9 +47817,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T11:50:35+00:00",
+  "last_run_at": "2026-12-19T12:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T11:50:36+00:00"
+  "saved_at": "2026-12-19T12:00:27+00:00"
  },
  "schema": 1
 }
