@@ -47552,12 +47552,12 @@
    "guid": "6b2576cbc665ec000859cc9e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8f810209-76c0-49de-8615-2d7d5b31c682.jpeg",
    "key": "guid:6b2576cbc665ec000859cc9e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T17:00:00+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Sargento Salazar é diplomado em cerimônia separada de Alessandra Campelo",
-   "updated_at": "2026-12-18T18:20:21+00:00",
+   "updated_at": "2026-12-19T17:00:42+00:00",
    "url": "https://marioadolfo.com/sargento-salazar-e-diplomado-em-cerimonia-separada-de-alessandra-campelo/",
    "url_hash": "6530d560b69415e45014c4a9"
   },
@@ -47943,9 +47943,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T16:50:20+00:00",
+  "last_run_at": "2026-12-19T17:00:41+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T16:50:21+00:00"
+  "saved_at": "2026-12-19T17:00:43+00:00"
  },
  "schema": 1
 }
