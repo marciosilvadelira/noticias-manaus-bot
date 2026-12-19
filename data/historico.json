@@ -47447,12 +47447,12 @@
    "guid": "6b256f1ec665ec000859cc23",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/74cff47e-3723-4646-be5d-d123e0a01455.jpg",
    "key": "guid:6b256f1ec665ec000859cc23",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T17:40:47+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Justiça afasta presidente do Sindicato dos Rodoviários de Manaus",
-   "updated_at": "2026-12-18T17:50:20+00:00",
+   "updated_at": "2026-12-19T17:50:19+00:00",
    "url": "https://marioadolfo.com/justica-afasta-presidente-do-sindicato-dos-rodoviarios-de-manaus/",
    "url_hash": "9c85ce268bcae89be04f2907"
   },
@@ -47943,9 +47943,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T17:40:19+00:00",
+  "last_run_at": "2026-12-19T17:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T17:40:20+00:00"
+  "saved_at": "2026-12-19T17:50:20+00:00"
  },
  "schema": 1
 }
