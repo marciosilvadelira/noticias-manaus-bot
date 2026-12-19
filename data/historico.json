@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad650b452c09500099dd6c7": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:12:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513134194170805",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "O crime aconteceu em 27 de setembro deste ano e a prisão ocorreu na última sexta-feira (16)",
-   "discovered_at": "2026-10-19T17:20:20+00:00",
-   "fb_post_id": "107393769293726_1513134194170805",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad650b452c09500099dd6c7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7c3c30a3-3d73-415d-9679-1719d2dfc527.jpeg",
-   "key": "guid:6ad650b452c09500099dd6c7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513134194170805"
-   },
-   "source_published_at": "2026-10-19T17:19:34+00:00",
-   "status": "published",
-   "title": "Homem é preso suspeito de assassinar mulher trans a tiros em Manaus",
-   "updated_at": "2026-10-20T04:12:12+00:00",
-   "url": "https://marioadolfo.com/homem-e-preso-suspeito-de-assassinar-mulher-trans-a-tiros-em-manaus/",
-   "url_hash": "3879fb876186f4366e8ebe8a"
-  },
-  "guid:6ad6524552c09500099dd6e5": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:20:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513138864170338",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A iniciativa foi selecionada para a próxima etapa de avaliação, que ocorrerá durante a 5ª Feira da Qualidade, de 9 a 12 de novembro, no Centro de Convenções do Amazonas Vasco Vasques",
-   "discovered_at": "2026-10-19T17:30:17+00:00",
-   "fb_post_id": "107393769293726_1513138864170338",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6524552c09500099dd6e5",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7870ad63-19cc-4139-ab40-2a9f458bc9a2.jpeg",
-   "key": "guid:6ad6524552c09500099dd6e5",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513138864170338"
-   },
-   "source_published_at": "2026-10-19T17:27:17+00:00",
-   "status": "published",
-   "title": "Programa Blitz TCE chega à final de competição que avalia práticas de gestão",
-   "updated_at": "2026-10-20T04:20:23+00:00",
-   "url": "https://marioadolfo.com/programa-blitz-tce-chega-a-final-de-competicao-que-avalia-praticas-de-gestao/",
-   "url_hash": "116ed327e0bc73ada7b176aa"
-  },
-  "guid:6ad6553652c09500099dd6ff": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:20:48+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513139167503641",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O concurso público foi anunciado em junho deste ano pelo governador Roberto Cidade (União Brasil)",
-   "discovered_at": "2026-10-19T17:50:15+00:00",
-   "fb_post_id": "107393769293726_1513139167503641",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6553652c09500099dd6ff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aa12654e-57a1-40b4-8235-b104d8072f3b.jpeg",
-   "key": "guid:6ad6553652c09500099dd6ff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513139167503641"
-   },
-   "source_published_at": "2026-10-19T17:40:28+00:00",
-   "status": "published",
-   "title": "Seduc contrata Cesgranrio por R$ 4,1 milhões para concurso com 7,8 mil vagas",
-   "updated_at": "2026-10-20T04:20:48+00:00",
-   "url": "https://marioadolfo.com/seduc-contrata-cesgranrio-por-r-4-1-milhoes-para-concurso-com-7-8-mil-vagas/",
-   "url_hash": "e7b1e779ba58ed65d4ba37ab"
-  },
-  "guid:6ad6564752c09500099dd718": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:21:13+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513139474170277",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Ação acontece de 3 a 5 de novembro, com serviços jurídicos, orientações sobre benefícios do INSS e atendimento médico para atualização de laudos",
-   "discovered_at": "2026-10-19T17:50:15+00:00",
-   "fb_post_id": "107393769293726_1513139474170277",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6564752c09500099dd718",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ac2016f8-7501-4b16-9cc7-fb26fc864329.jpeg",
-   "key": "guid:6ad6564752c09500099dd718",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513139474170277"
-   },
-   "source_published_at": "2026-10-19T17:43:27+00:00",
-   "status": "published",
-   "title": "Defensoria do Amazonas realiza sétima edição do Mutirão Previdenciário de 2026 em Anamã",
-   "updated_at": "2026-10-20T04:21:13+00:00",
-   "url": "https://marioadolfo.com/defensoria-do-amazonas-realiza-setima-edicao-do-mutirao-previdenciario-de-2026-em-anama/",
-   "url_hash": "9542cbe88ca89e7d90ceed9e"
-  },
-  "guid:6ad6615e52c09500099dd731": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:21:40+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513140054170219",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Parlamentar foi encaminhado à Unidade de Terapia Intensiva",
-   "discovered_at": "2026-10-19T18:40:16+00:00",
-   "fb_post_id": "107393769293726_1513140054170219",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6615e52c09500099dd731",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cd359711-d75d-47e0-a1f2-370012e7f5fd.jpg",
-   "key": "guid:6ad6615e52c09500099dd731",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513140054170219"
-   },
-   "source_published_at": "2026-10-19T18:30:43+00:00",
-   "status": "published",
-   "title": "Deputado André Janones é internado com arritmia em São Paulo",
-   "updated_at": "2026-10-20T04:21:40+00:00",
-   "url": "https://marioadolfo.com/deputado-andre-janones-e-internado-com-arritmia-em-sao-paulo/",
-   "url_hash": "7bcf148e65fe17eec149a3e6"
-  },
   "guid:6ad662a052c09500099dd748": {
    "attempts": [
     {
@@ -47425,11 +47270,19 @@
    "url_hash": "99c23b1b0f1932b086ed18a9"
   },
   "guid:6b254e5ec665ec000859cb0b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:20:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578709754279915",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeitos são investigados por integrar esquema que usava documentos falsos e “laranjas” para retirar veículos de grandes locadoras",
    "discovered_at": "2026-12-18T15:30:39+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578709754279915",
    "formats": [
     "link"
    ],
@@ -47437,20 +47290,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f7c95d10-dedb-4665-8530-468c8ab9614e.jpeg",
    "key": "guid:6b254e5ec665ec000859cb0b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578709754279915"
+   },
    "source_published_at": "2026-12-18T15:20:07+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dupla é presa ao negociar carro de locadora com destino a Roraima em Manaus",
-   "updated_at": "2026-12-18T15:30:39+00:00",
+   "updated_at": "2026-12-19T04:20:24+00:00",
    "url": "https://marioadolfo.com/dupla-e-presa-ao-negociar-carro-de-locadora-com-destino-a-roraima-em-manaus/",
    "url_hash": "df650bc71ff459654eeb7a89"
   },
   "guid:6b255147c665ec000859cb26": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:20:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578709950946562",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Resultado representa crescimento real de 6,84% em relação a 2025",
    "discovered_at": "2026-12-18T15:40:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578709950946562",
    "formats": [
     "link"
    ],
@@ -47458,20 +47321,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d5b4d6ee-c11e-4816-812d-22b6efe7d6f2.jpg",
    "key": "guid:6b255147c665ec000859cb26",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578709950946562"
+   },
    "source_published_at": "2026-12-18T15:31:08+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-   "updated_at": "2026-12-18T15:40:37+00:00",
+   "updated_at": "2026-12-19T04:20:48+00:00",
    "url": "https://marioadolfo.com/arrecadacao-federal-bate-recorde-de-r-253-9-bilhoes-em-novembro/",
    "url_hash": "6ca909c2a14c320826b5d441"
   },
   "guid:6b255455c665ec000859cb3a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:21:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578710184279872",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ampliação da oferta assistencial, funcionamento dos centros cirúrgicos aos fins de semana e feriados e credenciamento de serviços especializados contribuíram para ampliar a produção cirúrgica e reduzir a espera por atendimentos na rede estadual",
    "discovered_at": "2026-12-18T15:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578710184279872",
    "formats": [
     "link"
    ],
@@ -47479,11 +47352,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5f0366d9-d856-4df8-9633-4448a9f9acad.jpeg",
    "key": "guid:6b255455c665ec000859cb3a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578710184279872"
+   },
    "source_published_at": "2026-12-18T15:43:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas realiza mais de 367 mil cirurgias eletivas em 2026",
-   "updated_at": "2026-12-18T15:50:20+00:00",
+   "updated_at": "2026-12-19T04:21:13+00:00",
    "url": "https://marioadolfo.com/amazonas-realiza-mais-de-367-mil-cirurgias-eletivas-em-2026/",
    "url_hash": "8f964f42227cdf2551e50015"
   },
@@ -47509,11 +47384,19 @@
    "url_hash": "118dcfe0575ea3e9587357ad"
   },
   "guid:6b255926c665ec000859cb5d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:22:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578710780946479",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Durante as buscas nos imóveis, os policiais encontraram porções de entorpecentes e uma máquina de cartão escondidas no interior de uma air fryer.",
    "discovered_at": "2026-12-18T16:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578710780946479",
    "formats": [
     "link"
    ],
@@ -47521,20 +47404,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d5bef6ee-da6f-4e24-b992-e39615ca9ce0.jpeg",
    "key": "guid:6b255926c665ec000859cb5d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578710780946479"
+   },
    "source_published_at": "2026-12-18T16:16:20+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Seis homens são presos por tráfico de drogas em Humaitá",
-   "updated_at": "2026-12-18T16:20:19+00:00",
+   "updated_at": "2026-12-19T04:22:01+00:00",
    "url": "https://marioadolfo.com/seis-homens-sao-presos-por-trafico-de-drogas-em-humaita/",
    "url_hash": "603cb8f094bc6d2e6c8c1165"
   },
   "guid:6b255962c665ec000859cb75": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:21:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578710467613177",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Entorpecentes foram encontrados durante fiscalização na Base Arpão 2, nas proximidades de Coari; foi a terceira apreensão em menos de 24 horas.",
    "discovered_at": "2026-12-18T16:10:33+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578710467613177",
    "formats": [
     "link"
    ],
@@ -47542,11 +47435,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/92a29ee3-4282-4aa5-913b-332f4364e031.jpg",
    "key": "guid:6b255962c665ec000859cb75",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578710467613177"
+   },
    "source_published_at": "2026-12-18T16:05:26+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Polícia apreende 6,6 kg de drogas escondidos em saco de bananas no AM",
-   "updated_at": "2026-12-18T16:10:33+00:00",
+   "updated_at": "2026-12-19T04:21:37+00:00",
    "url": "https://marioadolfo.com/policia-apreende-6-6-kg-de-drogas-escondidos-em-saco-de-bananas-no-am/",
    "url_hash": "309338dfb3caf8c1243913ea"
   },
@@ -48016,9 +47911,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T04:10:19+00:00",
+  "last_run_at": "2026-12-19T04:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T04:12:00+00:00"
+  "saved_at": "2026-12-19T04:22:01+00:00"
  },
  "schema": 1
 }
