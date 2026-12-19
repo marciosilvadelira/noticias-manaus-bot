@@ -47875,14 +47875,35 @@
    "updated_at": "2026-12-19T14:40:22+00:00",
    "url": "https://marioadolfo.com/aeroportos-do-pais-devem-receber-8-5-milhoes-de-passageiros-ate-5-1/",
    "url_hash": "e287244b524f52fa2e962576"
+  },
+  "guid:6b2696cfc665ec000859ce50": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Vítima de 53 anos teria tentado fazer um retorno na avenida Constelação de Gêmeos quando atingiu a lateral do coletivo da linha 540.",
+   "discovered_at": "2026-12-19T14:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2696cfc665ec000859ce50",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8d873efb-88d6-47a3-8ea5-707612470bcb.jpeg",
+   "key": "guid:6b2696cfc665ec000859ce50",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T14:45:18+00:00",
+   "status": "pending",
+   "title": "Motociclista morre após colidir com ônibus no bairro Aleixo",
+   "updated_at": "2026-12-19T14:50:19+00:00",
+   "url": "https://marioadolfo.com/motociclista-morre-apos-colidir-com-onibus-no-bairro-aleixo/",
+   "url_hash": "4dae4d25f8e3da8d79a9f685"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T14:40:22+00:00",
+  "last_run_at": "2026-12-19T14:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T14:40:23+00:00"
+  "saved_at": "2026-12-19T14:50:20+00:00"
  },
  "schema": 1
 }
