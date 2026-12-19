@@ -47594,12 +47594,12 @@
    "guid": "6b25807bc665ec000859ccd2",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/08c6d913-2721-46a2-abea-df1d3fb8e89b.jpg",
    "key": "guid:6b25807bc665ec000859ccd2",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T18:52:47+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Tecnologia 5G chega a 13 municípios no Amazonas",
-   "updated_at": "2026-12-18T19:00:31+00:00",
+   "updated_at": "2026-12-19T19:00:24+00:00",
    "url": "https://marioadolfo.com/tecnologia-5g-chega-a-13-municipios-no-amazonas/",
    "url_hash": "1c04bb4eeef259e2ad84b8cc"
   },
@@ -47636,12 +47636,12 @@
    "guid": "6b258244c665ec000859cd00",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2af46b0-a44f-4156-98ce-68417120e438.jpeg",
    "key": "guid:6b258244c665ec000859cd00",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T18:59:24+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Dois jovens são presos por estupro de adolescente em Iranduba",
-   "updated_at": "2026-12-18T19:00:31+00:00",
+   "updated_at": "2026-12-19T19:00:24+00:00",
    "url": "https://marioadolfo.com/dois-jovens-sao-presos-por-estupro-de-adolescente-em-iranduba/",
    "url_hash": "c631294f6fdcd91305a91b2e"
   },
@@ -48006,9 +48006,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T18:50:19+00:00",
+  "last_run_at": "2026-12-19T19:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T18:50:19+00:00"
+  "saved_at": "2026-12-19T19:00:25+00:00"
  },
  "schema": 1
 }
