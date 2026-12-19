@@ -47657,12 +47657,12 @@
    "guid": "6b25beecc665ec000859cdad",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/31422096-50a1-4818-aed5-c525ee26f08b.jpeg",
    "key": "guid:6b25beecc665ec000859cdad",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T23:19:04+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Omar Aziz é diplomado governador e reafirma compromisso de reconstruir o Amazonas",
-   "updated_at": "2026-12-18T23:30:26+00:00",
+   "updated_at": "2026-12-19T23:20:19+00:00",
    "url": "https://marioadolfo.com/omar-aziz-e-diplomado-governador-e-reafirma-compromisso-de-reconstruir-o-amazonas/",
    "url_hash": "ca883a3dd2c1aa1fa09cf37d"
   },
@@ -47901,9 +47901,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T23:17:17+00:00",
+  "last_run_at": "2026-12-19T23:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T23:17:18+00:00"
+  "saved_at": "2026-12-19T23:20:20+00:00"
  },
  "schema": 1
 }
