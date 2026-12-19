@@ -47854,14 +47854,35 @@
    "updated_at": "2026-12-19T12:30:38+00:00",
    "url": "https://marioadolfo.com/ufam-abre-selecao-com-78-vagas-para-professores-substitutos/",
    "url_hash": "9c3bac2dbc9232fad17f6840"
+  },
+  "guid:6b2695dec665ec000859ce3c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+   "discovered_at": "2026-12-19T14:40:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2695dec665ec000859ce3c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4c5948a-f211-4954-ae4e-1307036203cc.webp",
+   "key": "guid:6b2695dec665ec000859ce3c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T14:35:28+00:00",
+   "status": "pending",
+   "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+   "updated_at": "2026-12-19T14:40:22+00:00",
+   "url": "https://marioadolfo.com/aeroportos-do-pais-devem-receber-8-5-milhoes-de-passageiros-ate-5-1/",
+   "url_hash": "e287244b524f52fa2e962576"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T14:30:23+00:00",
+  "last_run_at": "2026-12-19T14:40:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T14:30:25+00:00"
+  "saved_at": "2026-12-19T14:40:23+00:00"
  },
  "schema": 1
 }
