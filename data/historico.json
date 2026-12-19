@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad662a052c09500099dd748": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:22:05+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513140307503527",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Márcio Braz, que comandava a fundação desde abril, passa a ocupar a vice-presidência.",
-   "discovered_at": "2026-10-19T18:40:16+00:00",
-   "fb_post_id": "107393769293726_1513140307503527",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad662a052c09500099dd748",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eaf86b92-0c24-4d0e-ab7b-65ad9eca5b19.jpeg",
-   "key": "guid:6ad662a052c09500099dd748",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513140307503527"
-   },
-   "source_published_at": "2026-10-19T18:35:08+00:00",
-   "status": "published",
-   "title": "Renato Junior nomeia Jender Lobato na presidência da ManausCult",
-   "updated_at": "2026-10-20T04:22:05+00:00",
-   "url": "https://marioadolfo.com/renato-junior-nomeia-jender-lobato-na-presidencia-da-manauscult/",
-   "url_hash": "d17476887d849d66cc68567b"
-  },
-  "guid:6ad6630352c09500099dd75d": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:30:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513145430836348",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "As inscrições são gratuitas e podem ser realizadas até 28 de outubro",
-   "discovered_at": "2026-10-19T18:40:16+00:00",
-   "fb_post_id": "107393769293726_1513145430836348",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6630352c09500099dd75d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a700672c-fc5a-4346-ac12-3153e26662b0.jpeg",
-   "key": "guid:6ad6630352c09500099dd75d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513145430836348"
-   },
-   "source_published_at": "2026-10-19T18:38:04+00:00",
-   "status": "published",
-   "title": "TCE-AM e TCU discutem custos de obras públicas na Amazônia",
-   "updated_at": "2026-10-20T04:30:23+00:00",
-   "url": "https://marioadolfo.com/distancias-e-logistica-tce-am-e-tcu-discutem-custos-de-obras-publicas-na-amazonia/",
-   "url_hash": "98c13bfb3b16c67753360116"
-  },
-  "guid:6ad6663752c09500099dd773": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:30:49+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513145757502982",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Objetivo é facilitar o acesso dos consumidores aos serviços da empresa. Os atendimentos acontecem das 8h30 às 16h",
-   "discovered_at": "2026-10-19T19:00:31+00:00",
-   "fb_post_id": "107393769293726_1513145757502982",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad6663752c09500099dd773",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e88ae2d4-8115-4b3c-817e-a4e92744d39f.jpeg",
-   "key": "guid:6ad6663752c09500099dd773",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513145757502982"
-   },
-   "source_published_at": "2026-10-19T18:51:24+00:00",
-   "status": "published",
-   "title": "Concessionária de energia leva atendimento móvel a dez bairros de Manaus",
-   "updated_at": "2026-10-20T04:30:49+00:00",
-   "url": "https://marioadolfo.com/conces/",
-   "url_hash": "5e6aacabd71003a57fd6b0e4"
-  },
-  "guid:6ad666d452c09500099dd78d": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:31:17+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513146080836283",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Medida visa apurar possível preterição de candidatos aprovados no concurso regido pelo Edital nº 003/2024 e eventual prática de atos de improbidade administrativa na gestão de pessoal do município",
-   "discovered_at": "2026-10-19T19:00:31+00:00",
-   "fb_post_id": "107393769293726_1513146080836283",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad666d452c09500099dd78d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e8af47b1-64b8-47a3-b136-98f0c1bf02b3.jpeg",
-   "key": "guid:6ad666d452c09500099dd78d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513146080836283"
-   },
-   "source_published_at": "2026-10-19T18:54:56+00:00",
-   "status": "published",
-   "title": "MPAM apura possível omissão na convocação de aprovados em concurso de Tabatinga",
-   "updated_at": "2026-10-20T04:31:17+00:00",
-   "url": "https://marioadolfo.com/mpam-apura-possivel-omissao-na-convocacao-de-aprovados-em-concurso-de-tabatinga/",
-   "url_hash": "7634f9b07bb607cbea6f1d07"
-  },
-  "guid:6ad66b7852c09500099dd7a7": {
-   "attempts": [
-    {
-     "at": "2026-10-20T04:31:43+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1513146324169592",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Decisão de segunda instância confirmou indenização por violência física e verbal contra empregada e manteve o reconhecimento do vínculo de trabalho sem registro na carteira",
-   "discovered_at": "2026-10-19T19:20:17+00:00",
-   "fb_post_id": "107393769293726_1513146324169592",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad66b7852c09500099dd7a7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/71dba0f0-3b34-4d57-b399-cb404aa0bb70.jpeg",
-   "key": "guid:6ad66b7852c09500099dd7a7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1513146324169592"
-   },
-   "source_published_at": "2026-10-19T19:13:56+00:00",
-   "status": "published",
-   "title": "Trabalhadora agredida ao cobrar verbas rescisórias receberá R$ 30 mil, decide TRT-11",
-   "updated_at": "2026-10-20T04:31:43+00:00",
-   "url": "https://marioadolfo.com/trabalhadora-agredida-ao-cobrar-verbas-rescisorias-recebera-r-30-mil-decide-trt-11/",
-   "url_hash": "d7266f48cd3bbde84c515eaf"
-  },
   "guid:6ad67c2b52c09500099dd7bb": {
    "attempts": [],
    "category": "Amazonas",
@@ -47363,11 +47208,19 @@
    "url_hash": "8f964f42227cdf2551e50015"
   },
   "guid:6b255801c665ec000859cb4f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:32:05+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578718237612400",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Pesquisa do IBGE aponta que 273 mil mulheres de 15 a 49 anos sofreram violência psicológica, física ou sexual, das quais 105 mil foram vítimas de maridos ou companheiros, atuais ou ex.",
    "discovered_at": "2026-12-18T17:10:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578718237612400",
    "formats": [
     "link"
    ],
@@ -47375,11 +47228,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/83596cc0-13c6-485b-9430-af89569a97d5.jpg",
    "key": "guid:6b255801c665ec000859cb4f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578718237612400"
+   },
    "source_published_at": "2026-12-18T17:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas tem o segundo maior percentual de mulheres vítimas de violência do país",
-   "updated_at": "2026-12-18T17:10:22+00:00",
+   "updated_at": "2026-12-19T04:32:05+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-o-segundo-maior-percentual-de-mulheres-vitimas-de-violencia-do-pais/",
    "url_hash": "118dcfe0575ea3e9587357ad"
   },
@@ -47446,11 +47301,19 @@
    "url_hash": "309338dfb3caf8c1243913ea"
   },
   "guid:6b255c39c665ec000859cb96": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:30:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578717204279170",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Inspirada na histórica enchente de 1953, montagem gratuita aborda abandono, pertencimento e resistência das populações amazônicas, no dia 27 de dezembro",
    "discovered_at": "2026-12-18T16:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578717204279170",
    "formats": [
     "link"
    ],
@@ -47458,20 +47321,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9ccb0c93-4fde-41b6-bdaa-646996952ea3.jpeg",
    "key": "guid:6b255c39c665ec000859cb96",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578717204279170"
+   },
    "source_published_at": "2026-12-18T16:16:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Espetáculo 'CASA D’ÁGUA' leva ao Teatro Amazonas histórias e memórias dos povos ribeirinhos",
-   "updated_at": "2026-12-18T16:20:19+00:00",
+   "updated_at": "2026-12-19T04:30:28+00:00",
    "url": "https://marioadolfo.com/espetaculo-casa-dagua-leva-ao-teatro-amazonas-historias-e-memorias-dos-povos-ribeirinhos/",
    "url_hash": "c95109e14f29b990d021ea9f"
   },
   "guid:6b25608dc665ec000859cbac": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:30:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578717484279142",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Agenda de fim de ano reúne apresentações no Teatro Amazonas e atrações natalinas gratuitas no Teatro da Instalação",
    "discovered_at": "2026-12-18T16:50:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578717484279142",
    "formats": [
     "link"
    ],
@@ -47479,20 +47352,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2bfe7ef-4beb-4f27-a054-657437c3d121.jpeg",
    "key": "guid:6b25608dc665ec000859cbac",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578717484279142"
+   },
    "source_published_at": "2026-12-18T16:46:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Centro de Manaus recebe  programação de espetáculos neste fim de semana",
-   "updated_at": "2026-12-18T16:50:22+00:00",
+   "updated_at": "2026-12-19T04:30:52+00:00",
    "url": "https://marioadolfo.com/centro-de-manaus-recebe-programacao-de-espetaculos-neste-fim-de-semana/",
    "url_hash": "5903889ec1639ab7db123b95"
   },
   "guid:6b2562abc665ec000859cbb1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:31:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578717744279116",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Pai e madrasta respondem por seis crimes e estão presos; mãe foi denunciada por abandono de incapaz.",
    "discovered_at": "2026-12-18T16:50:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578717744279116",
    "formats": [
     "link"
    ],
@@ -47500,20 +47383,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e053264b-3d95-4193-808e-6b4d8ca91957.png",
    "key": "guid:6b2562abc665ec000859cbb1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578717744279116"
+   },
    "source_published_at": "2026-12-18T16:48:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MP denuncia três pessoas por violência contra criança acorrentada em Manaus",
-   "updated_at": "2026-12-18T16:50:22+00:00",
+   "updated_at": "2026-12-19T04:31:17+00:00",
    "url": "https://marioadolfo.com/mp-denuncia-tres-pessoas-por-violencia-contra-crianca-acorrentada-em-manaus/",
    "url_hash": "617ce411d17ec710df64fb42"
   },
   "guid:6b2564e4c665ec000859cbf6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-19T04:31:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1578717994279091",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Novo cálculo leva em conta alterações feitas pela Lei da Dosimetria",
    "discovered_at": "2026-12-18T17:00:32+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1578717994279091",
    "formats": [
     "link"
    ],
@@ -47521,11 +47414,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b796ed1-4d9f-4ed2-8b98-5b6c5273097b.jpg",
    "key": "guid:6b2564e4c665ec000859cbf6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1578717994279091"
+   },
    "source_published_at": "2026-12-18T16:53:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
-   "updated_at": "2026-12-18T17:00:32+00:00",
+   "updated_at": "2026-12-19T04:31:41+00:00",
    "url": "https://marioadolfo.com/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-8-1/",
    "url_hash": "c4113038938a94e099720522"
   },
@@ -47911,9 +47806,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T04:20:20+00:00",
+  "last_run_at": "2026-12-19T04:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T04:22:01+00:00"
+  "saved_at": "2026-12-19T04:32:05+00:00"
  },
  "schema": 1
 }
