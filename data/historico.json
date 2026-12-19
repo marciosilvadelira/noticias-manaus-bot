@@ -47573,12 +47573,12 @@
    "guid": "6b257a43c665ec000859ccb5",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/501e8a4d-1365-46d2-877c-c7e6ca6bb17c.jpeg",
    "key": "guid:6b257a43c665ec000859ccb5",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-18T18:50:08+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Renato Junior  reassume a Prefeitura de Manaus",
-   "updated_at": "2026-12-18T19:00:31+00:00",
+   "updated_at": "2026-12-19T18:50:19+00:00",
    "url": "https://marioadolfo.com/renato-junior-reassume-a-prefeitura-de-manaus/",
    "url_hash": "e5780b69cdbe98d9248795b5"
   },
@@ -47980,14 +47980,35 @@
    "updated_at": "2026-12-19T18:40:21+00:00",
    "url": "https://marioadolfo.com/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
    "url_hash": "0cd9cf76e21d5c75afe18a97"
+  },
+  "guid:6b26ccaec665ec000859ced6": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A vítima conseguiu fugir após o investigado tentar violentá-la sexualmente em uma região de mata",
+   "discovered_at": "2026-12-19T18:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b26ccaec665ec000859ced6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1f7b3e1a-2b72-4e48-ba79-95d4aa9f4ee4.jpg",
+   "key": "guid:6b26ccaec665ec000859ced6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T18:32:33+00:00",
+   "status": "pending",
+   "title": "Mototaxista é preso por importunação e tentativa de estupro contra passageira em Manaus",
+   "updated_at": "2026-12-19T18:50:19+00:00",
+   "url": "https://marioadolfo.com/mototaxista-e-preso-por-importunacao-e-tentativa-de-estupro-contra-passageira-em-manaus/",
+   "url_hash": "e79afde6d967a23ebc0efcfc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T18:40:21+00:00",
+  "last_run_at": "2026-12-19T18:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T18:40:22+00:00"
+  "saved_at": "2026-12-19T18:50:19+00:00"
  },
  "schema": 1
 }
