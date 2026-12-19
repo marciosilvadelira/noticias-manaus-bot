@@ -47896,14 +47896,56 @@
    "updated_at": "2026-12-19T14:50:19+00:00",
    "url": "https://marioadolfo.com/motociclista-morre-apos-colidir-com-onibus-no-bairro-aleixo/",
    "url_hash": "4dae4d25f8e3da8d79a9f685"
+  },
+  "guid:6b2698fec665ec000859ce67": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Acidente ocorreu na quarta-feira (16), em São Paulo de Olivença; Marinha identificou irregularidades na embarcação, que não tinha equipamentos de segurança",
+   "discovered_at": "2026-12-19T15:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2698fec665ec000859ce67",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22fce0cc-516a-45e7-bae4-dc6e65a51ce7.webp",
+   "key": "guid:6b2698fec665ec000859ce67",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T14:49:17+00:00",
+   "status": "pending",
+   "title": "Corpo de menina de 3 anos é encontrado após naufrágio no Rio Solimões; três seguem desaparecidos",
+   "updated_at": "2026-12-19T15:00:27+00:00",
+   "url": "https://marioadolfo.com/corpo-de-menina-de-3-anos-e-encontrado-apos-naufragio-no-rio-solimoes-tres-seguem-desaparecidos/",
+   "url_hash": "bf2fcdb0913f2c124fff0121"
+  },
+  "guid:6b269a20c665ec000859ce84": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Vítima realizava atendimento domiciliar à mãe do suspeito quando foi agarrada à força dentro da residência",
+   "discovered_at": "2026-12-19T15:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b269a20c665ec000859ce84",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/27ce2b54-fffc-44e4-820d-b3ba2d5e7acd.jpg",
+   "key": "guid:6b269a20c665ec000859ce84",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-19T14:56:06+00:00",
+   "status": "pending",
+   "title": "Homem é preso por tentar estuprar enfermeira durante visita domiciliar em Manacapuru",
+   "updated_at": "2026-12-19T15:00:27+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-tentar-estuprar-enfermeira-durante-visita-domiciliar-em-manacapuru/",
+   "url_hash": "a7594c7467439a3a98e9bb60"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-19T14:50:19+00:00",
+  "last_run_at": "2026-12-19T15:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-19T14:50:20+00:00"
+  "saved_at": "2026-12-19T15:00:28+00:00"
  },
  "schema": 1
 }
