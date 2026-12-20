@@ -1,47 +1,5 @@
 {
  "items": {
-  "guid:6ad7cf3f52c09500099ddb74": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "O Ministério da Saúde monitora a disponibilidade de insumos nos municípios afetados pela fumaça",
-   "discovered_at": "2026-10-20T20:40:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7cf3f52c09500099ddb74",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5dcb264a-90b3-4477-add1-41b88ddf2a8d.jpeg",
-   "key": "guid:6ad7cf3f52c09500099ddb74",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-20T20:31:20+00:00",
-   "status": "skipped",
-   "title": "Base da Força Nacional do SUS começa a operar em Manaus",
-   "updated_at": "2026-10-21T20:40:15+00:00",
-   "url": "https://marioadolfo.com/base-da-forca-nacional-do-sus-comeca-a-operar-em-manaus/",
-   "url_hash": "ff3839ec9f17ab03ceec21b2"
-  },
-  "guid:6ad7cfc752c09500099ddb8a": {
-   "attempts": [],
-   "category": "Polícia",
-   "description": "Helicóptero Bell 412 começa a operar nesta terça-feira (20/10)",
-   "discovered_at": "2026-10-20T20:40:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7cfc752c09500099ddb8a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e3e3a61f-7d69-450a-83d0-ef67ad3b719e.png",
-   "key": "guid:6ad7cfc752c09500099ddb8a",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-20T20:33:35+00:00",
-   "status": "skipped",
-   "title": "Helicópteros reforçam investigação de incêndios no interior do Amazonas",
-   "updated_at": "2026-10-21T20:40:15+00:00",
-   "url": "https://marioadolfo.com/helicopteros-reforcam-investigacao-de-incendios-no-interior-do-amazonas/",
-   "url_hash": "ed9e88828c1ddf1678d2ddd2"
-  },
   "guid:6ad8a71c52c09500099ddb9f": {
    "attempts": [
     {
@@ -47565,9 +47523,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T20:30:21+00:00",
+  "last_run_at": "2026-12-20T20:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T20:30:22+00:00"
+  "saved_at": "2026-12-20T20:40:21+00:00"
  },
  "schema": 1
 }
