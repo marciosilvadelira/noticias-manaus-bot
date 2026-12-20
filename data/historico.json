@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad756c652c09500099dd87c": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:00:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514087340742157",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Até o momento, foram aprovados R$ 21,1 milhões em nove planos de trabalho",
-   "discovered_at": "2026-10-20T12:06:09+00:00",
-   "fb_post_id": "107393769293726_1514087340742157",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad756c652c09500099dd87c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e5020fb2-443d-48e8-9fa6-f55275277cc7.jpg",
-   "key": "guid:6ad756c652c09500099dd87c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514087340742157"
-   },
-   "source_published_at": "2026-10-20T12:02:52+00:00",
-   "status": "published",
-   "title": "Governo Federal autoriza mais R$ 3,5 milhões para combater estiagem e queimadas no AM",
-   "updated_at": "2026-10-21T04:00:24+00:00",
-   "url": "https://marioadolfo.com/governo-federal-autoriza-mais-r-3-5-milhoes-para-combater-estiagem-e-queimadas-no-am/",
-   "url_hash": "1430950be119f80311645842"
-  },
-  "guid:6ad7634b52c09500099dd8a0": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:00:51+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514087587408799",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Dito & Feito",
-   "description": "Postura do candidato Flávio Bolsonaro não deu certo e candidato da extrema-direita trava diante das perguntas incômodas de Lula, sobre sua trajetória e suas relações, que ficaram sem resposta",
-   "discovered_at": "2026-10-20T13:00:21+00:00",
-   "fb_post_id": "107393769293726_1514087587408799",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7634b52c09500099dd8a0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5feaf53d-3cae-4962-83a5-0c82f8718f67.jpeg",
-   "key": "guid:6ad7634b52c09500099dd8a0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514087587408799"
-   },
-   "source_published_at": "2026-10-20T12:57:10+00:00",
-   "status": "published",
-   "title": "Dito & Feito: MOLEQUE DEBOCHADO",
-   "updated_at": "2026-10-21T04:00:51+00:00",
-   "url": "https://marioadolfo.com/dito-feito-moleque-debochado/",
-   "url_hash": "3c8f0cc9fd7bfb8fa79d6334"
-  },
-  "guid:6ad76cf852c09500099dd8ce": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:01:16+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514087790742112",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Compras foram realizadas em 2020, e a investigação apura a origem do dinheiro e possíveis práticas de lavagem",
-   "discovered_at": "2026-10-20T13:50:18+00:00",
-   "fb_post_id": "107393769293726_1514087790742112",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad76cf852c09500099dd8ce",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f0c8c39b-67fd-44c5-b180-7f63d9c9f5b6.jpeg",
-   "key": "guid:6ad76cf852c09500099dd8ce",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514087790742112"
-   },
-   "source_published_at": "2026-10-20T13:41:16+00:00",
-   "status": "published",
-   "title": "PF investiga R$ 574 mil gastos em móveis para residência usada por Wilson Lima",
-   "updated_at": "2026-10-21T04:01:16+00:00",
-   "url": "https://marioadolfo.com/pf-investiga-r-574-mil-gastos-em-moveis-para-residencia-usada-por-wilson-lima/",
-   "url_hash": "7c71ae7cc4ee854859eb24e4"
-  },
-  "guid:6ad7727d52c09500099dd8f3": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:01:41+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514088034075421",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Medida evita que eleitores deixem de votar",
-   "discovered_at": "2026-10-20T14:00:21+00:00",
-   "fb_post_id": "107393769293726_1514088034075421",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7727d52c09500099dd8f3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/da747882-8999-4415-8a00-685a9f7bb936.jpg",
-   "key": "guid:6ad7727d52c09500099dd8f3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514088034075421"
-   },
-   "source_published_at": "2026-10-20T13:59:29+00:00",
-   "status": "published",
-   "title": "Eleições 2026: nenhum eleitor pode ser preso a partir desta terça",
-   "updated_at": "2026-10-21T04:01:41+00:00",
-   "url": "https://marioadolfo.com/eleicoes-2026-nenhum-eleitor-pode-ser-preso-a-partir-desta-terca/",
-   "url_hash": "cf61c9488b903e4d32a86458"
-  },
-  "guid:6ad7789b52c09500099dd909": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:02:06+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514088270742064",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A travessia é estratégica para o transporte de passageiros, veículos e mercadorias, além de permitir o acesso à BR-319, que liga o Amazonas a Rondônia.",
-   "discovered_at": "2026-10-20T14:30:20+00:00",
-   "fb_post_id": "107393769293726_1514088270742064",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7789b52c09500099dd909",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4a12898c-39fa-4890-a078-f9e221f5bf2b.jpg",
-   "key": "guid:6ad7789b52c09500099dd909",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514088270742064"
-   },
-   "source_published_at": "2026-10-20T14:26:58+00:00",
-   "status": "published",
-   "title": "DNIT confirma emergência na travessia entre Manaus e Careiro da Várzea",
-   "updated_at": "2026-10-21T04:02:06+00:00",
-   "url": "https://marioadolfo.com/dnit-confirma-emergencia-na-travessia-entre-manaus-e-careiro-da-varzea/",
-   "url_hash": "914db003ef77d61e2b4c120b"
-  },
   "guid:6ad77a5552c09500099dd91e": {
    "attempts": [
     {
@@ -46855,11 +46700,19 @@
    "url_hash": "8eebe57bc15c99ee0c92bba1"
   },
   "guid:6b253d48c665ec000859ca8b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:00:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579770917507132",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Por meio do Núcleo de Defesa do Consumidor, instituição alerta para regras de troca, compras pela internet, produtos com defeito e atrasos na entrega durante o período natalino",
    "discovered_at": "2026-12-19T12:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579770917507132",
    "formats": [
     "link"
    ],
@@ -46867,11 +46720,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6778f07a-b12d-416c-8585-89a567f3fcbe.jpeg",
    "key": "guid:6b253d48c665ec000859ca8b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579770917507132"
+   },
    "source_published_at": "2026-12-19T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria do Amazonas orienta consumidores sobre direitos e cuidados nas compras de Natal",
-   "updated_at": "2026-12-19T12:00:27+00:00",
+   "updated_at": "2026-12-20T04:00:45+00:00",
    "url": "https://marioadolfo.com/defensoria-do-amazonas-orienta-consumidores-sobre-direitos-e-cuidados-nas-compras-de-natal/",
    "url_hash": "40950799ff460c9993fb4ec4"
   },
@@ -47499,11 +47354,19 @@
    "url_hash": "1c04bb4eeef259e2ad84b8cc"
   },
   "guid:6b258120c665ec000859cce7": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:01:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579771230840434",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "A data da prova está prevista para o dia 21 de março de 2027 em dois turnos: 8h às 12h e e de 15h às 19h",
    "discovered_at": "2026-12-19T12:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579771230840434",
    "formats": [
     "link"
    ],
@@ -47511,11 +47374,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a93d7496-dba1-4320-b56d-c39ec691986b.jpg",
    "key": "guid:6b258120c665ec000859cce7",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579771230840434"
+   },
    "source_published_at": "2026-12-19T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil",
-   "updated_at": "2026-12-19T12:00:27+00:00",
+   "updated_at": "2026-12-20T04:01:09+00:00",
    "url": "https://marioadolfo.com/receita-federal-tera-concurso-com-146-vagas-e-salario-de-r-22-mil/",
    "url_hash": "5c6069eb6499069d772e85c5"
   },
@@ -47688,11 +47553,19 @@
    "url_hash": "670a185d04a6f715dd8612dd"
   },
   "guid:6b25cdb7c665ec000859cde4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:01:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579771484173742",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Programação inclui os espetáculos musicais “Wicked – Um Pouco de Magia para Salvar o Mundo” e “O Som da Magia”, além de show pirotécnico.",
    "discovered_at": "2026-12-19T12:10:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579771484173742",
    "formats": [
     "link"
    ],
@@ -47700,11 +47573,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d086a6d3-d929-4176-b62c-b0c65651f5c2.jpeg",
    "key": "guid:6b25cdb7c665ec000859cde4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579771484173742"
+   },
    "source_published_at": "2026-12-19T12:05:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ponta Negra recebe programação especial de Natal neste sábado (19)",
-   "updated_at": "2026-12-19T12:10:21+00:00",
+   "updated_at": "2026-12-20T04:01:33+00:00",
    "url": "https://marioadolfo.com/ponta-negra-recebe-programacao-especial-de-natal-neste-sabado-19/",
    "url_hash": "5a3f563fe5a292182980a16a"
   },
@@ -47730,11 +47605,19 @@
    "url_hash": "a16c6fb0afefe894788f29e1"
   },
   "guid:6b26756cc665ec000859ce19": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:01:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579771994173691",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Oportunidades estão distribuídas entre Manaus e cinco municípios do interior; inscrições começam em 4 de janeiro de 2027 e salários podem chegar a R$ 8,3 mil",
    "discovered_at": "2026-12-19T12:30:38+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579771994173691",
    "formats": [
     "link"
    ],
@@ -47742,20 +47625,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/27fcab97-d3c2-4e36-aa6c-7df50b48c3ea.jpg",
    "key": "guid:6b26756cc665ec000859ce19",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579771994173691"
+   },
    "source_published_at": "2026-12-19T12:24:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ufam abre seleção com 78 vagas para professores substitutos",
-   "updated_at": "2026-12-19T12:30:38+00:00",
+   "updated_at": "2026-12-20T04:01:56+00:00",
    "url": "https://marioadolfo.com/ufam-abre-selecao-com-78-vagas-para-professores-substitutos/",
    "url_hash": "9c3bac2dbc9232fad17f6840"
   },
   "guid:6b2695dec665ec000859ce3c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:02:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579772214173669",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
    "discovered_at": "2026-12-19T14:40:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579772214173669",
    "formats": [
     "link"
    ],
@@ -47763,11 +47656,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f4c5948a-f211-4954-ae4e-1307036203cc.webp",
    "key": "guid:6b2695dec665ec000859ce3c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579772214173669"
+   },
    "source_published_at": "2026-12-19T14:35:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-   "updated_at": "2026-12-19T14:40:22+00:00",
+   "updated_at": "2026-12-20T04:02:20+00:00",
    "url": "https://marioadolfo.com/aeroportos-do-pais-devem-receber-8-5-milhoes-de-passageiros-ate-5-1/",
    "url_hash": "e287244b524f52fa2e962576"
   },
@@ -47901,9 +47796,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T03:50:20+00:00",
+  "last_run_at": "2026-12-20T04:00:40+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T03:50:21+00:00"
+  "saved_at": "2026-12-20T04:02:20+00:00"
  },
  "schema": 1
 }
