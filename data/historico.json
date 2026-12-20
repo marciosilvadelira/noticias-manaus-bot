@@ -47386,14 +47386,45 @@
    "updated_at": "2026-12-20T04:20:36+00:00",
    "url": "https://marioadolfo.com/mototaxista-e-preso-por-importunacao-e-tentativa-de-estupro-contra-passageira-em-manaus/",
    "url_hash": "e79afde6d967a23ebc0efcfc"
+  },
+  "guid:6b27bb1fc665ec000859ceef": {
+   "attempts": [
+    {
+     "at": "2026-12-20T11:30:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580093244141566",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Acordo pedido por empresários ainda precisará ser acolhido pelo STF",
+   "discovered_at": "2026-12-20T11:30:23+00:00",
+   "fb_post_id": "107393769293726_1580093244141566",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27bb1fc665ec000859ceef",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/40ef0a21-f092-42f9-aa5e-da67cda00b17.jpg",
+   "key": "guid:6b27bb1fc665ec000859ceef",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580093244141566"
+   },
+   "source_published_at": "2026-12-20T11:28:06+00:00",
+   "status": "published",
+   "title": "Governo aceita aumentar período de testes da reforma tributária",
+   "updated_at": "2026-12-20T11:30:29+00:00",
+   "url": "https://marioadolfo.com/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria/",
+   "url_hash": "90cb0d6deeff19eeb4d70401"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T11:20:17+00:00",
+  "last_run_at": "2026-12-20T11:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T11:20:18+00:00"
+  "saved_at": "2026-12-20T11:30:29+00:00"
  },
  "schema": 1
 }
