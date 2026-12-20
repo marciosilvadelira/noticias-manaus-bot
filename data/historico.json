@@ -47665,14 +47665,35 @@
    "updated_at": "2026-12-20T15:50:50+00:00",
    "url": "https://marioadolfo.com/homem-e-encontrado-amarrado-em-casa-abandonada-na-compensa/",
    "url_hash": "84aedf67174ea2f160337227"
+  },
+  "guid:6b281650c665ec000859d028": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Esther Dweck, Luiz Marinho e Margareth Menezes permanecerão nos cargos",
+   "discovered_at": "2026-12-20T18:00:39+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b281650c665ec000859d028",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/33a760cf-1526-47e1-a1bd-7569f09c612f.webp",
+   "key": "guid:6b281650c665ec000859d028",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-20T17:55:59+00:00",
+   "status": "pending",
+   "title": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+   "updated_at": "2026-12-20T18:00:39+00:00",
+   "url": "https://marioadolfo.com/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros/",
+   "url_hash": "737960f1fba89644b93568c5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T17:57:38+00:00",
+  "last_run_at": "2026-12-20T18:00:38+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T17:57:39+00:00"
+  "saved_at": "2026-12-20T18:00:39+00:00"
  },
  "schema": 1
 }
