@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad7ce9152c09500099ddb5c": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Decisão reconhece urgência da crise ambiental e permite a divulgação de alertas nos canais oficiais até 25 de outubro, observando a impessoalidade",
-   "discovered_at": "2026-10-20T20:30:19+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7ce9152c09500099ddb5c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f41ef01b-501e-43fa-a1b7-86096ec08938.jpeg",
-   "key": "guid:6ad7ce9152c09500099ddb5c",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-20T20:28:40+00:00",
-   "status": "skipped",
-   "title": "TRE-AM autoriza propaganda institucional sobre estiagem e queimadas no Amazonas",
-   "updated_at": "2026-10-21T20:30:21+00:00",
-   "url": "https://marioadolfo.com/tre-am-autoriza-propaganda-institucional-sobre-estiagem-e-queimadas-no-amazonas/",
-   "url_hash": "f90e280bae2543e39a41d7e5"
-  },
   "guid:6ad7cf3f52c09500099ddb74": {
    "attempts": [],
    "category": "Amazonas",
@@ -47586,9 +47565,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T20:20:18+00:00",
+  "last_run_at": "2026-12-20T20:30:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T20:20:19+00:00"
+  "saved_at": "2026-12-20T20:30:22+00:00"
  },
  "schema": 1
 }
