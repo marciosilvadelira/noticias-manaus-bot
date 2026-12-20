@@ -47603,14 +47603,76 @@
    "updated_at": "2026-12-20T14:10:24+00:00",
    "url": "https://marioadolfo.com/buscas-por-indigena-yanomami-desaparecido-no-amazonas-sao-encerradas/",
    "url_hash": "a5d92808d10ba808e4a88d08"
+  },
+  "guid:6b27f53dc665ec000859cffa": {
+   "attempts": [
+    {
+     "at": "2026-12-20T15:50:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580313667452857",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "A iniciativa integra o projeto “Um Sonho Mágico de Natal” e reuniu famílias para acompanhar os espetáculos musicais “Wicked – Um Pouco de Magia para Salvar o Mundo” e “O Som da Magia”",
+   "discovered_at": "2026-12-20T15:50:20+00:00",
+   "fb_post_id": "107393769293726_1580313667452857",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27f53dc665ec000859cffa",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7648c46b-4fc8-4dc9-a31c-ddff335fc9e3.jpg",
+   "key": "guid:6b27f53dc665ec000859cffa",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580313667452857"
+   },
+   "source_published_at": "2026-12-20T15:35:53+00:00",
+   "status": "published",
+   "title": "Prefeitura realiza programação especial de Natal com espetáculos musicais na Ponta Negra",
+   "updated_at": "2026-12-20T15:50:26+00:00",
+   "url": "https://marioadolfo.com/prefeitura-realiza-programacao-especial-de-natal-com-espetaculos-musicais-na-ponta-negra/",
+   "url_hash": "edfe6d0acd758837e61b6122"
+  },
+  "guid:6b27f759c665ec000859d00f": {
+   "attempts": [
+    {
+     "at": "2026-12-20T15:50:50+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580313984119492",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "O resgate ocorreu por volta das 19h20 de sábado (19), após policiais receberem uma denúncia de possível sequestro e cárcere privado",
+   "discovered_at": "2026-12-20T15:50:20+00:00",
+   "fb_post_id": "107393769293726_1580313984119492",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27f759c665ec000859d00f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5d7e1e44-4e27-4ed8-b800-bd9b85b9a234.png",
+   "key": "guid:6b27f759c665ec000859d00f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580313984119492"
+   },
+   "source_published_at": "2026-12-20T15:45:15+00:00",
+   "status": "published",
+   "title": "Homem é encontrado amarrado em casa abandonada na Compensa",
+   "updated_at": "2026-12-20T15:50:50+00:00",
+   "url": "https://marioadolfo.com/homem-e-encontrado-amarrado-em-casa-abandonada-na-compensa/",
+   "url_hash": "84aedf67174ea2f160337227"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T15:40:19+00:00",
+  "last_run_at": "2026-12-20T15:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T15:40:19+00:00"
+  "saved_at": "2026-12-20T15:50:50+00:00"
  },
  "schema": 1
 }
