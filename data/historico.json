@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad7ae8352c09500099ddab7": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Jornalista assume a pasta após Josi Gomes deixar o cargo a pedido, por motivos particulares",
-   "discovered_at": "2026-10-20T18:20:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7ae8352c09500099ddab7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0a84e7b7-d947-45da-ab1c-1d1a18547289.jpeg",
-   "key": "guid:6ad7ae8352c09500099ddab7",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-20T18:20:11+00:00",
-   "status": "skipped",
-   "title": "Mônica Santaella assume comando da Secretaria de Comunicação",
-   "updated_at": "2026-10-21T18:20:16+00:00",
-   "url": "https://marioadolfo.com/monica-santaella-assume-comando-da-secretaria-de-comunicacao/",
-   "url_hash": "9ef1fd8d7b8ab5598e7c1040"
-  },
   "guid:6ad7b0c152c09500099ddae0": {
    "attempts": [],
    "category": "Amazonas",
@@ -47686,14 +47665,35 @@
    "updated_at": "2026-12-20T18:10:21+00:00",
    "url": "https://marioadolfo.com/maioria-dos-consumidores-deixa-compras-de-natal-para-a-ultima-semana/",
    "url_hash": "fa1468625bfcd3f46d08db26"
+  },
+  "guid:6b28188fc665ec000859d053": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Estudos da Infra S.A. apontam aumento do desmatamento e perda de espécies com as obras; proposta prevê concessão de 866 quilômetros da rodovia, sem cobrança de pedágio.",
+   "discovered_at": "2026-12-20T18:20:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b28188fc665ec000859d053",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ba54a47b-cc1a-47d0-ad0a-8930c69d4869.jpg",
+   "key": "guid:6b28188fc665ec000859d053",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-20T18:07:30+00:00",
+   "status": "pending",
+   "title": "Pavimentação da BR-319 deve levar oito anos, prevê governo federal",
+   "updated_at": "2026-12-20T18:20:17+00:00",
+   "url": "https://marioadolfo.com/pavimentacao-da-br-319-deve-levar-oito-anos-preve-governo-federal/",
+   "url_hash": "033497cc58bfe41c742a87aa"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T18:10:20+00:00",
+  "last_run_at": "2026-12-20T18:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T18:10:21+00:00"
+  "saved_at": "2026-12-20T18:20:18+00:00"
  },
  "schema": 1
 }
