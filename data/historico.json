@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad7bc0152c09500099ddaf8": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Projeto financiado pela Finep avança na articulação entre Prefeitura e Suframa para atrair startups e estimular novos negócios.",
-   "discovered_at": "2026-10-20T19:10:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7bc0152c09500099ddaf8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/56228936-fc9a-4e13-ba1f-8627a6387c9b.jpeg",
-   "key": "guid:6ad7bc0152c09500099ddaf8",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-20T19:10:06+00:00",
-   "status": "skipped",
-   "title": "Prefeitura e Suframa discutem difusão do Distrito de Inovação do Largo de São Vicente",
-   "updated_at": "2026-10-21T19:10:14+00:00",
-   "url": "https://marioadolfo.com/prefeitura-e-suframa-discutem-difusao-do-distrito-de-inovacao-do-largo-de-sao-vicente/",
-   "url_hash": "892be9ef2965575c3a20c057"
-  },
   "guid:6ad7c12a52c09500099ddb0e": {
    "attempts": [],
    "category": "Amazonas",
@@ -47670,9 +47649,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T19:00:26+00:00",
+  "last_run_at": "2026-12-20T19:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T19:00:28+00:00"
+  "saved_at": "2026-12-20T19:10:18+00:00"
  },
  "schema": 1
 }
