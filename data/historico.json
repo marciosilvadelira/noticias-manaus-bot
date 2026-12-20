@@ -47448,14 +47448,45 @@
    "updated_at": "2026-12-20T11:40:21+00:00",
    "url": "https://marioadolfo.com/amazonas-tem-28-vagas-abertas-no-programa-mais-medicos/",
    "url_hash": "ff497b5a1bb5f3de035db57f"
+  },
+  "guid:6b27c054c665ec000859cf25": {
+   "attempts": [
+    {
+     "at": "2026-12-20T12:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580115600805997",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "",
+   "description": "Chamas alcançaram árvores nas proximidades de residências e de um casarão; Corpo de Bombeiros foi acionado",
+   "discovered_at": "2026-12-20T12:00:25+00:00",
+   "fb_post_id": "107393769293726_1580115600805997",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27c054c665ec000859cf25",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6c20f24f-b506-4f61-abec-7c1365bedf5d.jpg",
+   "key": "guid:6b27c054c665ec000859cf25",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580115600805997"
+   },
+   "source_published_at": "2026-12-20T11:52:05+00:00",
+   "status": "published",
+   "title": "Vídeo: incêndio atinge área de mata próximo à feira no bairro São Jorge, em Manaus",
+   "updated_at": "2026-12-20T12:00:29+00:00",
+   "url": "https://marioadolfo.com/video-incendio-atinge-area-de-mata-proximo-a-feira-no-bairro-sao-jorge-em-manaus/",
+   "url_hash": "7d937028f2d81a912c9c95a8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T11:50:19+00:00",
+  "last_run_at": "2026-12-20T12:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T11:50:20+00:00"
+  "saved_at": "2026-12-20T12:00:29+00:00"
  },
  "schema": 1
 }
