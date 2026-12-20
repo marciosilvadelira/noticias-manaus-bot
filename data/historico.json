@@ -47518,14 +47518,35 @@
    "updated_at": "2026-12-20T18:20:17+00:00",
    "url": "https://marioadolfo.com/pavimentacao-da-br-319-deve-levar-oito-anos-preve-governo-federal/",
    "url_hash": "033497cc58bfe41c742a87aa"
+  },
+  "guid:6b285a64c665ec000859d06e": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Inscrições começam nesta segunda-feira (21), com oportunidades para candidatos de níveis fundamental, médio, técnico e superior. Taxas variam de R$ 70 a R$ 130.",
+   "discovered_at": "2026-12-20T23:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b285a64c665ec000859d06e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64673b53-8dbd-472f-aa50-8cc73e5122af.jpg",
+   "key": "guid:6b285a64c665ec000859d06e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-20T23:01:46+00:00",
+   "status": "pending",
+   "title": "Concurso de Parintins: como se inscrever para as 301 vagas da prefeitura",
+   "updated_at": "2026-12-20T23:10:19+00:00",
+   "url": "https://marioadolfo.com/concurso-de-parintins-como-se-inscrever-para-as-301-vagas-da-prefeitura/",
+   "url_hash": "19d65af628edd52383e5510b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T23:00:28+00:00",
+  "last_run_at": "2026-12-20T23:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T23:00:29+00:00"
+  "saved_at": "2026-12-20T23:10:20+00:00"
  },
  "schema": 1
 }
