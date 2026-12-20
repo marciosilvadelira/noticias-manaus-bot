@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6ad79c2652c09500099dd9a0": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:20:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514099244074300",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Ampliação faz parte de estratégia para otimizar o uso das doses",
-   "discovered_at": "2026-10-20T16:54:43+00:00",
-   "fb_post_id": "107393769293726_1514099244074300",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad79c2652c09500099dd9a0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7185ee9d-c5d0-4c27-8254-cfcbbb0e85fa.webp",
-   "key": "guid:6ad79c2652c09500099dd9a0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514099244074300"
-   },
-   "source_published_at": "2026-10-20T16:54:00+00:00",
-   "status": "published",
-   "title": "Pessoas de até 59 anos de idade poderão se vacinar contra a meningite",
-   "updated_at": "2026-10-21T04:20:21+00:00",
-   "url": "https://marioadolfo.com/pessoas-de-ate-59-anos-de-idade-poderao-se-vacinar-contra-a-meningite/",
-   "url_hash": "63469cb8a716d913110bfdd8"
-  },
   "guid:6ad79ce752c09500099dd9b6": {
    "attempts": [
     {
@@ -47667,11 +47636,19 @@
    "url_hash": "0cd9cf76e21d5c75afe18a97"
   },
   "guid:6b26ccaec665ec000859ced6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:20:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579787004172190",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A vítima conseguiu fugir após o investigado tentar violentá-la sexualmente em uma região de mata",
    "discovered_at": "2026-12-19T18:50:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579787004172190",
    "formats": [
     "link"
    ],
@@ -47679,11 +47656,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1f7b3e1a-2b72-4e48-ba79-95d4aa9f4ee4.jpg",
    "key": "guid:6b26ccaec665ec000859ced6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579787004172190"
+   },
    "source_published_at": "2026-12-19T18:32:33+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mototaxista é preso por importunação e tentativa de estupro contra passageira em Manaus",
-   "updated_at": "2026-12-19T18:50:19+00:00",
+   "updated_at": "2026-12-20T04:20:36+00:00",
    "url": "https://marioadolfo.com/mototaxista-e-preso-por-importunacao-e-tentativa-de-estupro-contra-passageira-em-manaus/",
    "url_hash": "e79afde6d967a23ebc0efcfc"
   }
@@ -47691,9 +47670,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T04:10:19+00:00",
+  "last_run_at": "2026-12-20T04:20:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T04:12:06+00:00"
+  "saved_at": "2026-12-20T04:20:36+00:00"
  },
  "schema": 1
 }
