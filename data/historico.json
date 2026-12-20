@@ -47479,14 +47479,45 @@
    "updated_at": "2026-12-20T12:00:29+00:00",
    "url": "https://marioadolfo.com/video-incendio-atinge-area-de-mata-proximo-a-feira-no-bairro-sao-jorge-em-manaus/",
    "url_hash": "7d937028f2d81a912c9c95a8"
+  },
+  "guid:6b27d429c665ec000859cf44": {
+   "attempts": [
+    {
+     "at": "2026-12-20T13:40:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580196770797880",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Dito & Feito",
+   "description": "Já diplomado, Omar Aziz avisa que só anunciará secretariado depois do Natal. Mas admite que vai enxugar a máquina",
+   "discovered_at": "2026-12-20T13:40:18+00:00",
+   "fb_post_id": "107393769293726_1580196770797880",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27d429c665ec000859cf44",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7b2ac8c2-9419-4914-b9d2-9aaac3c6a68b.jpeg",
+   "key": "guid:6b27d429c665ec000859cf44",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580196770797880"
+   },
+   "source_published_at": "2026-12-20T13:33:31+00:00",
+   "status": "published",
+   "title": "Dito & Feito: SECRETARIADO SÓ NA CHEGADA DO PAPAI NOEL",
+   "updated_at": "2026-12-20T13:40:23+00:00",
+   "url": "https://marioadolfo.com/dito-feito-secretariado-so-na-chegada-do-papai-noel/",
+   "url_hash": "7fdb38cda383a08850b62bf3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T13:30:25+00:00",
+  "last_run_at": "2026-12-20T13:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T13:30:26+00:00"
+  "saved_at": "2026-12-20T13:40:23+00:00"
  },
  "schema": 1
 }
