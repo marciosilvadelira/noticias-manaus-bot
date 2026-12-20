@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad7adb052c09500099dda9a": {
-   "attempts": [],
-   "category": "Polícia",
-   "description": "Vídeo gravado por um motorista foi divulgado para ajudar na identificação dos suspeitos",
-   "discovered_at": "2026-10-20T18:10:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7adb052c09500099dda9a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4a73c372-ffe7-403d-9da8-fe405e4ef6e7.jpeg",
-   "key": "guid:6ad7adb052c09500099dda9a",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-20T18:09:32+00:00",
-   "status": "skipped",
-   "title": "Polícia procura por homens suspeitos de atear fogo na Avenida das Torres",
-   "updated_at": "2026-10-21T18:10:18+00:00",
-   "url": "https://marioadolfo.com/policia-procura-por-homens-suspeitos-de-atear-fogo-na-avenida-das-torres/",
-   "url_hash": "e88b6c2c9794fb267a5583fa"
-  },
   "guid:6ad7ae8352c09500099ddab7": {
    "attempts": [],
    "category": "Amazonas",
@@ -47686,14 +47665,35 @@
    "updated_at": "2026-12-20T18:00:39+00:00",
    "url": "https://marioadolfo.com/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros/",
    "url_hash": "737960f1fba89644b93568c5"
+  },
+  "guid:6b2816e7c665ec000859d03e": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Pesquisa mostra que 76,7% das pessoas não fecharam lista de compras",
+   "discovered_at": "2026-12-20T18:10:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2816e7c665ec000859d03e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/94e8bb97-b792-4cf4-9f80-61298738e987.webp",
+   "key": "guid:6b2816e7c665ec000859d03e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-20T17:58:06+00:00",
+   "status": "pending",
+   "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
+   "updated_at": "2026-12-20T18:10:21+00:00",
+   "url": "https://marioadolfo.com/maioria-dos-consumidores-deixa-compras-de-natal-para-a-ultima-semana/",
+   "url_hash": "fa1468625bfcd3f46d08db26"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T18:00:38+00:00",
+  "last_run_at": "2026-12-20T18:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T18:00:39+00:00"
+  "saved_at": "2026-12-20T18:10:21+00:00"
  },
  "schema": 1
 }
