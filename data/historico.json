@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ad77a5552c09500099dd91e": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:10:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514092650741626",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Os abusos aconteciam na casa da família e começaram quando a vítima ainda era uma criança",
-   "discovered_at": "2026-10-20T14:40:17+00:00",
-   "fb_post_id": "107393769293726_1514092650741626",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad77a5552c09500099dd91e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f7d17441-4eb1-4b85-b40a-4d54ee50c2a7.jpg",
-   "key": "guid:6ad77a5552c09500099dd91e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514092650741626"
-   },
-   "source_published_at": "2026-10-20T14:30:26+00:00",
-   "status": "published",
-   "title": "Pai é preso suspeito de estuprar e engravidar a própria filha no AM",
-   "updated_at": "2026-10-21T04:10:20+00:00",
-   "url": "https://marioadolfo.com/pai-e-preso-suspeito-de-estuprar-e-engravidar-a-propria-filha-no-am/",
-   "url_hash": "0b0e258a9ade5d9e76eead55"
-  },
-  "guid:6ad77bc552c09500099dd937": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:10:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514092897408268",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Novo secretário foi nomeado pelo prefeito Renato Júnior nesta terça-feira (20)",
-   "discovered_at": "2026-10-20T14:40:17+00:00",
-   "fb_post_id": "107393769293726_1514092897408268",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad77bc552c09500099dd937",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b51272f1-1d45-4945-a5c3-d867d91d872d.jpg",
-   "key": "guid:6ad77bc552c09500099dd937",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514092897408268"
-   },
-   "source_published_at": "2026-10-20T14:37:28+00:00",
-   "status": "published",
-   "title": "Sargento Loiola assume comando da Secretaria Municipal de Segurança",
-   "updated_at": "2026-10-21T04:10:47+00:00",
-   "url": "https://marioadolfo.com/sargento-loiola-assume-comando-da-secretaria-municipal-de-seguranca/",
-   "url_hash": "9a0564da3d72a7ae20c83e89"
-  },
-  "guid:6ad786be52c09500099dd955": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:11:11+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514093327408225",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Operações somam mais de 390 horas de voo e 337 incêndios extintos; mobilização conta com 13 aeronaves e 462 brigadistas do Ibama e do ICMBio",
-   "discovered_at": "2026-10-20T15:30:18+00:00",
-   "fb_post_id": "107393769293726_1514093327408225",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad786be52c09500099dd955",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e1f57a8b-3605-45a3-9418-ece8e656672f.png",
-   "key": "guid:6ad786be52c09500099dd955",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514093327408225"
-   },
-   "source_published_at": "2026-10-20T15:26:16+00:00",
-   "status": "published",
-   "title": "Aeronaves federais lançam mais de 1 milhão de litros de água no combate aos incêndios no AM",
-   "updated_at": "2026-10-21T04:11:11+00:00",
-   "url": "https://marioadolfo.com/aeronaves-federais-lancam-mais-de-1-milhao-de-litros-de-agua-no-combate-aos-incendios-no-am/",
-   "url_hash": "0328f856938825a21d3eb023"
-  },
-  "guid:6ad7883152c09500099dd96a": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:11:37+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514093540741537",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Kodo Isaias Kanamari, de 22 anos, e Tucuwi Carlinhos dos Santos Kanamari, de 25, estão foragidos",
-   "discovered_at": "2026-10-20T15:40:18+00:00",
-   "fb_post_id": "107393769293726_1514093540741537",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad7883152c09500099dd96a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/82ec26b5-410e-4ed3-87f8-3a0084c45d77.jpg",
-   "key": "guid:6ad7883152c09500099dd96a",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514093540741537"
-   },
-   "source_published_at": "2026-10-20T15:31:37+00:00",
-   "status": "published",
-   "title": "Suspeito de gravar estupro coletivo de adolescente indígena é preso no AM",
-   "updated_at": "2026-10-21T04:11:37+00:00",
-   "url": "https://marioadolfo.com/suspeito-de-gravar-estupro-coletivo-de-adolescente-indigena-e-preso-no-am/",
-   "url_hash": "a925287bd591fce6befad83b"
-  },
-  "guid:6ad79b7c52c09500099dd98b": {
-   "attempts": [
-    {
-     "at": "2026-10-21T04:12:02+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1514093844074840",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "TREs alertam para verificar em sites oficiais ou no e-Título",
-   "discovered_at": "2026-10-20T16:54:43+00:00",
-   "fb_post_id": "107393769293726_1514093844074840",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad79b7c52c09500099dd98b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f70069f8-6e38-4c0c-9047-12db7713b5ed.webp",
-   "key": "guid:6ad79b7c52c09500099dd98b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1514093844074840"
-   },
-   "source_published_at": "2026-10-20T16:50:21+00:00",
-   "status": "published",
-   "title": "Local de votação ainda pode mudar; consulte de novo antes de ir à urna",
-   "updated_at": "2026-10-21T04:12:02+00:00",
-   "url": "https://marioadolfo.com/local-de-votacao-ainda-pode-mudar-consulte-de-novo-antes-de-ir-a-urna/",
-   "url_hash": "c107e24be3a12fe020a4ef4e"
-  },
   "guid:6ad79c2652c09500099dd9a0": {
    "attempts": [
     {
@@ -47667,11 +47512,19 @@
    "url_hash": "e287244b524f52fa2e962576"
   },
   "guid:6b2696cfc665ec000859ce50": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:10:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579779270839630",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Vítima de 53 anos teria tentado fazer um retorno na avenida Constelação de Gêmeos quando atingiu a lateral do coletivo da linha 540.",
    "discovered_at": "2026-12-19T14:50:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579779270839630",
    "formats": [
     "link"
    ],
@@ -47679,20 +47532,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8d873efb-88d6-47a3-8ea5-707612470bcb.jpeg",
    "key": "guid:6b2696cfc665ec000859ce50",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579779270839630"
+   },
    "source_published_at": "2026-12-19T14:45:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Motociclista morre após colidir com ônibus no bairro Aleixo",
-   "updated_at": "2026-12-19T14:50:19+00:00",
+   "updated_at": "2026-12-20T04:10:25+00:00",
    "url": "https://marioadolfo.com/motociclista-morre-apos-colidir-com-onibus-no-bairro-aleixo/",
    "url_hash": "4dae4d25f8e3da8d79a9f685"
   },
   "guid:6b2698fec665ec000859ce67": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:10:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579779577506266",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Acidente ocorreu na quarta-feira (16), em São Paulo de Olivença; Marinha identificou irregularidades na embarcação, que não tinha equipamentos de segurança",
    "discovered_at": "2026-12-19T15:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579779577506266",
    "formats": [
     "link"
    ],
@@ -47700,20 +47563,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22fce0cc-516a-45e7-bae4-dc6e65a51ce7.webp",
    "key": "guid:6b2698fec665ec000859ce67",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579779577506266"
+   },
    "source_published_at": "2026-12-19T14:49:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Corpo de menina de 3 anos é encontrado após naufrágio no Rio Solimões; três seguem desaparecidos",
-   "updated_at": "2026-12-19T15:00:27+00:00",
+   "updated_at": "2026-12-20T04:10:54+00:00",
    "url": "https://marioadolfo.com/corpo-de-menina-de-3-anos-e-encontrado-apos-naufragio-no-rio-solimoes-tres-seguem-desaparecidos/",
    "url_hash": "bf2fcdb0913f2c124fff0121"
   },
   "guid:6b269a20c665ec000859ce84": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:11:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579779810839576",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Vítima realizava atendimento domiciliar à mãe do suspeito quando foi agarrada à força dentro da residência",
    "discovered_at": "2026-12-19T15:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579779810839576",
    "formats": [
     "link"
    ],
@@ -47721,20 +47594,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/27ce2b54-fffc-44e4-820d-b3ba2d5e7acd.jpg",
    "key": "guid:6b269a20c665ec000859ce84",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579779810839576"
+   },
    "source_published_at": "2026-12-19T14:56:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por tentar estuprar enfermeira durante visita domiciliar em Manacapuru",
-   "updated_at": "2026-12-19T15:00:27+00:00",
+   "updated_at": "2026-12-20T04:11:17+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-tentar-estuprar-enfermeira-durante-visita-domiciliar-em-manacapuru/",
    "url_hash": "a7594c7467439a3a98e9bb60"
   },
   "guid:6b26c960c665ec000859cea0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:11:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579780220839535",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Estado avançou quatro posições no ranking nacional, enquanto ações do Governo ampliaram o incentivo à pesca, à aquicultura e à produção de espécies nativas",
    "discovered_at": "2026-12-19T18:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579780220839535",
    "formats": [
     "link"
    ],
@@ -47742,20 +47625,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8868908f-d944-418f-bf34-5a2ad7d850de.jpg",
    "key": "guid:6b26c960c665ec000859cea0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579780220839535"
+   },
    "source_published_at": "2026-12-19T18:16:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "AM registra produção de 85 mil toneladas de pescado e alcança quarta posição no país",
-   "updated_at": "2026-12-19T18:20:18+00:00",
+   "updated_at": "2026-12-20T04:11:42+00:00",
    "url": "https://marioadolfo.com/am-registra-producao-de-85-mil-toneladas-de-pescado-e-alcanca-quarta-posicao-no-pais/",
    "url_hash": "d478f804245ebb276e6a0af8"
   },
   "guid:6b26cbdbc665ec000859cec0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-20T04:12:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1579780897506134",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Moraes despachou mais 40 revisões de pena neste sábado",
    "discovered_at": "2026-12-19T18:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1579780897506134",
    "formats": [
     "link"
    ],
@@ -47763,11 +47656,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/15a5b620-bfca-4b5b-8034-83914553850b.webp",
    "key": "guid:6b26cbdbc665ec000859cec0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1579780897506134"
+   },
    "source_published_at": "2026-12-19T18:26:43+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-   "updated_at": "2026-12-19T18:40:21+00:00",
+   "updated_at": "2026-12-20T04:12:06+00:00",
    "url": "https://marioadolfo.com/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
    "url_hash": "0cd9cf76e21d5c75afe18a97"
   },
@@ -47796,9 +47691,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T04:00:40+00:00",
+  "last_run_at": "2026-12-20T04:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T04:02:20+00:00"
+  "saved_at": "2026-12-20T04:12:06+00:00"
  },
  "schema": 1
 }
