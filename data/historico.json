@@ -47720,12 +47720,12 @@
    "guid": "6b25d450c665ec000859cdff",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/016d32e2-d024-4050-9ac9-50417fc1ed7c.jpeg",
    "key": "guid:6b25d450c665ec000859cdff",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-19T00:50:05+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "TRE-AM realiza solenidade de diplomação dos eleitos em 2026",
-   "updated_at": "2026-12-19T01:00:28+00:00",
+   "updated_at": "2026-12-20T00:50:19+00:00",
    "url": "https://marioadolfo.com/tre-am-realiza-solenidade-de-diplomacao-dos-eleitos-em-2026/",
    "url_hash": "a16c6fb0afefe894788f29e1"
   },
@@ -47901,9 +47901,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T00:40:16+00:00",
+  "last_run_at": "2026-12-20T00:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T00:40:18+00:00"
+  "saved_at": "2026-12-20T00:50:19+00:00"
  },
  "schema": 1
 }
