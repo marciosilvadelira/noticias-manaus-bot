@@ -47678,12 +47678,12 @@
    "guid": "6b25cc90c665ec000859cdcd",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e1051820-0222-4d89-b18f-f5ea8e7a7f58.jpeg",
    "key": "guid:6b25cc90c665ec000859cdcd",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-19T00:17:04+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Diplomado, Eduardo Braga reforça garantia de recursos para 2027",
-   "updated_at": "2026-12-19T00:20:39+00:00",
+   "updated_at": "2026-12-20T00:20:31+00:00",
    "url": "https://marioadolfo.com/diplomado-eduardo-braga-reforca-garantia-de-recursos-para-2027/",
    "url_hash": "670a185d04a6f715dd8612dd"
   },
@@ -47901,9 +47901,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T00:10:21+00:00",
+  "last_run_at": "2026-12-20T00:20:30+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T00:10:22+00:00"
+  "saved_at": "2026-12-20T00:20:31+00:00"
  },
  "schema": 1
 }
