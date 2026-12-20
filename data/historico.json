@@ -47417,14 +47417,45 @@
    "updated_at": "2026-12-20T11:30:29+00:00",
    "url": "https://marioadolfo.com/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria/",
    "url_hash": "90cb0d6deeff19eeb4d70401"
+  },
+  "guid:6b27bcf7c665ec000859cf05": {
+   "attempts": [
+    {
+     "at": "2026-12-20T11:40:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580100654140825",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Oportunidades estão distribuídas entre 16 municípios e equipes de saúde indígena.",
+   "discovered_at": "2026-12-20T11:40:17+00:00",
+   "fb_post_id": "107393769293726_1580100654140825",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27bcf7c665ec000859cf05",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f8a12a50-10a4-46ac-8d8d-d646c486e6d8.webp",
+   "key": "guid:6b27bcf7c665ec000859cf05",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580100654140825"
+   },
+   "source_published_at": "2026-12-20T11:35:25+00:00",
+   "status": "published",
+   "title": "Amazonas tem 28 vagas abertas no programa Mais Médicos",
+   "updated_at": "2026-12-20T11:40:21+00:00",
+   "url": "https://marioadolfo.com/amazonas-tem-28-vagas-abertas-no-programa-mais-medicos/",
+   "url_hash": "ff497b5a1bb5f3de035db57f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T11:30:22+00:00",
+  "last_run_at": "2026-12-20T11:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T11:30:29+00:00"
+  "saved_at": "2026-12-20T11:40:21+00:00"
  },
  "schema": 1
 }
