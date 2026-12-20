@@ -47510,14 +47510,45 @@
    "updated_at": "2026-12-20T13:40:23+00:00",
    "url": "https://marioadolfo.com/dito-feito-secretariado-so-na-chegada-do-papai-noel/",
    "url_hash": "7fdb38cda383a08850b62bf3"
+  },
+  "guid:6b27d993c665ec000859cf9d": {
+   "attempts": [
+    {
+     "at": "2026-12-20T13:44:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580200337464190",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Wellington França integrará a Vienna Royal Symphony Orchestra em uma série de mais de 30 concertos, que percorrerá 24 cidades chinesas ao longo de, aproximadamente, 35 dias",
+   "discovered_at": "2026-12-20T13:44:42+00:00",
+   "fb_post_id": "107393769293726_1580200337464190",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27d993c665ec000859cf9d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6a75e06a-c547-4b0c-80cb-fde4acb1b939.jpeg",
+   "key": "guid:6b27d993c665ec000859cf9d",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580200337464190"
+   },
+   "source_published_at": "2026-12-20T13:38:12+00:00",
+   "status": "published",
+   "title": "Tubista da UEA é convidado para turnê internacional com orquestra austríaca pela China",
+   "updated_at": "2026-12-20T13:44:48+00:00",
+   "url": "https://marioadolfo.com/tubista-da-uea-e-convidado-para-turne-internacional-com-orquestra-austriaca-pela-china/",
+   "url_hash": "219d51db21203db59e21cff8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T13:40:17+00:00",
+  "last_run_at": "2026-12-20T13:44:42+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T13:40:23+00:00"
+  "saved_at": "2026-12-20T13:44:48+00:00"
  },
  "schema": 1
 }
