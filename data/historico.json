@@ -47572,14 +47572,45 @@
    "updated_at": "2026-12-20T13:50:40+00:00",
    "url": "https://marioadolfo.com/policia-apreende-drogas-dinheiro-e-mais-de-mil-cigarros-de-maconha-em-parintins/",
    "url_hash": "73274fe6f2051dae6cf7786e"
+  },
+  "guid:6b27de1bc665ec000859cfdf": {
+   "attempts": [
+    {
+     "at": "2026-12-20T14:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580222030795354",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Milton Heawei Amaroko Yanomami sumiu após sair para caçar na região do rio Marauiá; operação percorreu cerca de 15 quilômetros de mata.",
+   "discovered_at": "2026-12-20T14:10:19+00:00",
+   "fb_post_id": "107393769293726_1580222030795354",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b27de1bc665ec000859cfdf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/682e70ec-9630-495e-9a8f-08c258c28178.jpg",
+   "key": "guid:6b27de1bc665ec000859cfdf",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1580222030795354"
+   },
+   "source_published_at": "2026-12-20T13:56:49+00:00",
+   "status": "published",
+   "title": "Buscas por indígena Yanomami desaparecido no Amazonas são encerradas",
+   "updated_at": "2026-12-20T14:10:24+00:00",
+   "url": "https://marioadolfo.com/buscas-por-indigena-yanomami-desaparecido-no-amazonas-sao-encerradas/",
+   "url_hash": "a5d92808d10ba808e4a88d08"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-20T14:00:46+00:00",
+  "last_run_at": "2026-12-20T14:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-20T14:00:47+00:00"
+  "saved_at": "2026-12-20T14:10:24+00:00"
  },
  "schema": 1
 }
