@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad8fbf752c09500099dddd0": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Fumaça dos incêndios florestais afetam a saúde da população",
-   "discovered_at": "2026-10-21T18:00:21+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8fbf752c09500099dddd0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/710b88ea-25f3-4400-bd30-406a24e94d6d.webp",
-   "key": "guid:6ad8fbf752c09500099dddd0",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T17:53:49+00:00",
-   "status": "skipped",
-   "title": "Força Nacional do SUS apoia atendimentos no Amazonas após incêndios",
-   "updated_at": "2026-10-22T18:00:23+00:00",
-   "url": "https://marioadolfo.com/forca-nacional-do-sus-apoia-atendimentos-no-amazonas-apos-incendios/",
-   "url_hash": "0f95b1762ea1393a8110e19a"
-  },
   "guid:6ad901a052c09500099dddfb": {
    "attempts": [],
    "category": "Amazonas",
@@ -47455,14 +47434,56 @@
    "updated_at": "2026-12-21T17:50:23+00:00",
    "url": "https://marioadolfo.com/unidades-moveis-da-ambar-atendem-quatro-bairros-de-manaus-nesta-semana/",
    "url_hash": "a00974188cbdcfeca0e61c53"
+  },
+  "guid:6b29667dc665ec000859d25c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Medida foi adotada durante reunião de lideres na manhã de hoje",
+   "discovered_at": "2026-12-21T18:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29667dc665ec000859d25c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/89762f88-4c03-404c-bc50-33ccec7595b8.webp",
+   "key": "guid:6b29667dc665ec000859d25c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T17:49:56+00:00",
+   "status": "pending",
+   "title": "Regulamentação da Inteligência Artificial fica para fevereiro",
+   "updated_at": "2026-12-21T18:00:28+00:00",
+   "url": "https://marioadolfo.com/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro/",
+   "url_hash": "a28bec9ec20f6cf62bc7cc31"
+  },
+  "guid:6b2967acc665ec000859d273": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O suspeito atacou a vítima pelas costas com um terçado após um desentendimento durante uma confraternização",
+   "discovered_at": "2026-12-21T18:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2967acc665ec000859d273",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b900512-81cd-43b7-868d-e4293001afe5.png",
+   "key": "guid:6b2967acc665ec000859d273",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T17:57:39+00:00",
+   "status": "pending",
+   "title": "Suspeito é preso por tentar matar homem durante confraternização em Alvarães",
+   "updated_at": "2026-12-21T18:00:28+00:00",
+   "url": "https://marioadolfo.com/suspeito-e-preso-por-tentar-matar-homem-durante-confraternizacao-em-alvaraes/",
+   "url_hash": "22d3690d0715297d3796e07e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T17:50:22+00:00",
+  "last_run_at": "2026-12-21T18:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T17:50:54+00:00"
+  "saved_at": "2026-12-21T18:00:28+00:00"
  },
  "schema": 1
 }
