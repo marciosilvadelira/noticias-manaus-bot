@@ -47371,14 +47371,35 @@
    "updated_at": "2026-12-21T20:20:23+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-por-atrair-e-estuprar-adolescente-de-14-anos-em-manaus/",
    "url_hash": "1a5b56e3e2ff67f4a459f71a"
+  },
+  "guid:6b299060c665ec000859d348": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com quase dez mil metros quadrados de área, a unidade possui capacidade produtiva superior a 2,9 milhões de peças por ano",
+   "discovered_at": "2026-12-21T21:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b299060c665ec000859d348",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/38fb47b0-5f82-4e23-abaa-01de49f8f9d6.jpeg",
+   "key": "guid:6b299060c665ec000859d348",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T20:48:54+00:00",
+   "status": "pending",
+   "title": "Suframa visita fábrica da Vivara e conhece expansão da produção em Manaus",
+   "updated_at": "2026-12-21T21:00:24+00:00",
+   "url": "https://marioadolfo.com/suframa-visita-fabrica-da-vivara-e-conhece-expansao-da-producao-em-manaus/",
+   "url_hash": "f212db06f5584f86de0c2cbc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T20:50:20+00:00",
+  "last_run_at": "2026-12-21T21:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T20:50:21+00:00"
+  "saved_at": "2026-12-21T21:00:25+00:00"
  },
  "schema": 1
 }
