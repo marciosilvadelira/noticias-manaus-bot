@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad901a052c09500099dddfb": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Foram 1.078 ações em Manaus e 1.222 no interior.",
-   "discovered_at": "2026-10-21T18:20:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad901a052c09500099dddfb",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e9a8b5fc-2da9-4c65-9b66-ceaa9545cfec.jpeg",
-   "key": "guid:6ad901a052c09500099dddfb",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T18:18:00+00:00",
-   "status": "skipped",
-   "title": "Âmbar Energia realiza 2,3 mil ações na rede elétrica do Amazonas em uma semana",
-   "updated_at": "2026-10-22T18:20:17+00:00",
-   "url": "https://marioadolfo.com/ambar-energia-realiza-2-3-mil-acoes-na-rede-eletrica-do-amazonas-em-uma-semana/",
-   "url_hash": "f78548e79d06d9b7152d952e"
-  },
   "guid:6ad901fe52c09500099dde0f": {
    "attempts": [],
    "category": "Amazonas",
@@ -47476,14 +47455,35 @@
    "updated_at": "2026-12-21T18:00:28+00:00",
    "url": "https://marioadolfo.com/suspeito-e-preso-por-tentar-matar-homem-durante-confraternizacao-em-alvaraes/",
    "url_hash": "22d3690d0715297d3796e07e"
+  },
+  "guid:6b296b7dc665ec000859d28d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Medida busca acelerar a resposta da Justiça em casos de violência doméstica, especialmente quando há descumprimento de medidas protetivas",
+   "discovered_at": "2026-12-21T18:20:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b296b7dc665ec000859d28d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2108e46d-9603-4294-a28a-7ec48134f61a.jpeg",
+   "key": "guid:6b296b7dc665ec000859d28d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T18:14:59+00:00",
+   "status": "pending",
+   "title": "TJAM autoriza plantão a decretar prisão preventiva de agressores de mulheres em Manaus",
+   "updated_at": "2026-12-21T18:20:21+00:00",
+   "url": "https://marioadolfo.com/tjam-autoriza-plantao-a-decretar-prisao-preventiva-de-agressores-de-mulheres-em-manaus/",
+   "url_hash": "6f926ed159f3affbde436b94"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T18:10:18+00:00",
+  "last_run_at": "2026-12-21T18:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T18:10:19+00:00"
+  "saved_at": "2026-12-21T18:20:21+00:00"
  },
  "schema": 1
 }
