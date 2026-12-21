@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad90e1352c09500099dde8c": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Força-tarefa reúne cerca de 1.500 servidores, mais de 100 viaturas e equipes dos governos estadual e federal para combater queimadas em 36 municípios",
-   "discovered_at": "2026-10-21T19:20:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad90e1352c09500099dde8c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cae379ef-4a5f-448c-b566-58b09a6fc6a0.jpeg",
-   "key": "guid:6ad90e1352c09500099dde8c",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T19:12:55+00:00",
-   "status": "skipped",
-   "title": "Amazonas reduz focos de calor e amplia operação contra incêndios florestais",
-   "updated_at": "2026-10-22T19:20:16+00:00",
-   "url": "https://marioadolfo.com/amazonas-reduz-focos-de-calor-e-amplia-operacao-contra-incendios-florestais/",
-   "url_hash": "928c5f6da1267c0006b6dfe4"
-  },
   "guid:6ad91a9d52c09500099ddea5": {
    "attempts": [],
    "category": "Brasil",
@@ -47397,9 +47376,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T19:10:19+00:00",
+  "last_run_at": "2026-12-21T19:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T19:10:20+00:00"
+  "saved_at": "2026-12-21T19:20:20+00:00"
  },
  "schema": 1
 }
