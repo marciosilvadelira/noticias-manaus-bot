@@ -47083,14 +47083,45 @@
    "updated_at": "2026-12-21T12:51:12+00:00",
    "url": "https://marioadolfo.com/carro-de-prefeita-de-aracaju-e-alvo-de-tiros/",
    "url_hash": "ad9d82bfbb0a94e6ef5bc05c"
+  },
+  "guid:6b292242c665ec000859d122": {
+   "attempts": [
+    {
+     "at": "2026-12-21T13:10:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581266844024206",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "O acidente, registrado por fãs na plateia, provocou queimaduras no braço da cantora",
+   "discovered_at": "2026-12-21T13:10:21+00:00",
+   "fb_post_id": "107393769293726_1581266844024206",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b292242c665ec000859d122",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b49987c9-9315-4dcf-8faf-913f0e483a5c.jpg",
+   "key": "guid:6b292242c665ec000859d122",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581266844024206"
+   },
+   "source_published_at": "2026-12-21T13:01:04+00:00",
+   "status": "published",
+   "title": "Manu Bahtidão é atingida por fogos durante show no AM",
+   "updated_at": "2026-12-21T13:10:25+00:00",
+   "url": "https://marioadolfo.com/manu-bahtidao-e-atingida-por-fogos-durante-show-no-am/",
+   "url_hash": "e2e778b87a16e7b7f72e815b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T13:00:36+00:00",
+  "last_run_at": "2026-12-21T13:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T13:00:36+00:00"
+  "saved_at": "2026-12-21T13:10:25+00:00"
  },
  "schema": 1
 }
