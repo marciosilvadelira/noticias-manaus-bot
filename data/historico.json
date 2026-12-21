@@ -47413,14 +47413,35 @@
    "updated_at": "2026-12-21T19:40:18+00:00",
    "url": "https://marioadolfo.com/pc-am-indicia-25-pessoas-por-desvio-de-r-1-4-milhao-em-formulas-nutricionais/",
    "url_hash": "90e5a4023098c1d10dc8bab4"
+  },
+  "guid:6b298751c665ec000859d32b": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Vítima conheceu o investigado por meio de uma rede social e foi atraída até a residência dele",
+   "discovered_at": "2026-12-21T20:20:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b298751c665ec000859d32b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/698817ab-5b4d-4cdb-b477-76f7e4be5ae7.jpeg",
+   "key": "guid:6b298751c665ec000859d32b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T20:11:11+00:00",
+   "status": "pending",
+   "title": "Jovem é preso por atrair e estuprar adolescente de 14 anos em Manaus",
+   "updated_at": "2026-12-21T20:20:23+00:00",
+   "url": "https://marioadolfo.com/jovem-e-preso-por-atrair-e-estuprar-adolescente-de-14-anos-em-manaus/",
+   "url_hash": "1a5b56e3e2ff67f4a459f71a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T20:10:18+00:00",
+  "last_run_at": "2026-12-21T20:20:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T20:10:19+00:00"
+  "saved_at": "2026-12-21T20:20:23+00:00"
  },
  "schema": 1
 }
