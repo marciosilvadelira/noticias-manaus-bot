@@ -1,67 +1,5 @@
 {
  "items": {
-  "guid:6ad8cb0c52c09500099ddbff": {
-   "attempts": [
-    {
-     "at": "2026-10-22T04:01:44+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1515068870644004",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Senador recordou investimentos de suas gestões, incluindo a criação da Universidade da Terceira Idade, e manifestou apoio ao programa Tempo de Cuidar, apresentado por Omar Aziz",
-   "discovered_at": "2026-10-21T14:30:18+00:00",
-   "fb_post_id": "107393769293726_1515068870644004",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8cb0c52c09500099ddbff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dcfc0910-f356-4088-91f3-456191a15164.jpeg",
-   "key": "guid:6ad8cb0c52c09500099ddbff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1515068870644004"
-   },
-   "source_published_at": "2026-10-21T14:25:08+00:00",
-   "status": "published",
-   "title": "Braga reforça parceria com Omar para ampliar atendimento a idosos no AM",
-   "updated_at": "2026-10-22T04:01:44+00:00",
-   "url": "https://marioadolfo.com/braga-reforca-parceria-com-omar-para-ampliar-atendimento-a-idosos-no-am/",
-   "url_hash": "542386f75b647899f0289fbc"
-  },
-  "guid:6ad8ccc752c09500099ddc14": {
-   "attempts": [
-    {
-     "at": "2026-10-22T04:02:10+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1515069120643979",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Mais de 400 seções eleitorais foram deslocadas em todo o país; segundo turno ocorre no próximo domingo (25)",
-   "discovered_at": "2026-10-21T14:40:15+00:00",
-   "fb_post_id": "107393769293726_1515069120643979",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8ccc752c09500099ddc14",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22e163fd-7313-4178-b135-bda7f58543d4.webp",
-   "key": "guid:6ad8ccc752c09500099ddc14",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1515069120643979"
-   },
-   "source_published_at": "2026-10-21T14:32:49+00:00",
-   "status": "published",
-   "title": "MP Eleitoral recomenda ao TSE ampla divulgação sobre as mudanças nos locais de votação",
-   "updated_at": "2026-10-22T04:02:10+00:00",
-   "url": "https://marioadolfo.com/mp-eleitoral-recomenda-ao-tse-ampla-divulgacao-sobre-as-mudancas-nos-locais-de-votacao/",
-   "url_hash": "a929dcc892a8af2c5a0bd487"
-  },
   "guid:6ad8cf8252c09500099ddc2e": {
    "attempts": [
     {
@@ -47491,9 +47429,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T04:00:23+00:00",
+  "last_run_at": "2026-12-21T04:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T04:01:42+00:00"
+  "saved_at": "2026-12-21T04:10:19+00:00"
  },
  "schema": 1
 }
