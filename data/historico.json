@@ -1,47 +1,5 @@
 {
  "items": {
-  "guid:6ad901fe52c09500099dde0f": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Nos dias 15 e 16 de novembro, instituição leva capacitações, orientação empresarial e marcas da bioeconomia amazônica a um dos mais importantes encontros do setor na capital.",
-   "discovered_at": "2026-10-21T18:30:19+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad901fe52c09500099dde0f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/57115336-f227-4a4d-9b16-0f8bdbb5d50d.jpeg",
-   "key": "guid:6ad901fe52c09500099dde0f",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T18:21:03+00:00",
-   "status": "skipped",
-   "title": "Sebrae AM conecta beleza, inovação e novos mercados na Manaus Expo Beleza 2026",
-   "updated_at": "2026-10-22T18:30:19+00:00",
-   "url": "https://marioadolfo.com/sebrae-am-conecta-beleza-inovacao-e-novos-mercados-na-manaus-expo-beleza-2026/",
-   "url_hash": "39f4575d451f69f6967c6068"
-  },
-  "guid:6ad9040352c09500099dde28": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Fumaça mantém aulas presenciais suspensas na rede municipal",
-   "discovered_at": "2026-10-21T18:30:19+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad9040352c09500099dde28",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64a24d5f-beac-4abc-8d9f-f8831953c702.jpg",
-   "key": "guid:6ad9040352c09500099dde28",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T18:30:16+00:00",
-   "status": "skipped",
-   "title": "Qualidade do ar melhora em Manaus, mas aulas seguem suspensas",
-   "updated_at": "2026-10-22T18:30:19+00:00",
-   "url": "https://marioadolfo.com/qualidade-do-ar-melhora-em-manaus-mas-aulas-seguem-suspensas/",
-   "url_hash": "574c605b336ef9b9df727a4a"
-  },
   "guid:6ad906c652c09500099dde42": {
    "attempts": [],
    "category": "Polícia",
@@ -47476,14 +47434,35 @@
    "updated_at": "2026-12-21T18:20:21+00:00",
    "url": "https://marioadolfo.com/tjam-autoriza-plantao-a-decretar-prisao-preventiva-de-agressores-de-mulheres-em-manaus/",
    "url_hash": "6f926ed159f3affbde436b94"
+  },
+  "guid:6b296d46c665ec000859d2af": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Prolongamento de testes pode custar até R$ 11,3 bi à União em 2027",
+   "discovered_at": "2026-12-21T18:30:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b296d46c665ec000859d2af",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6526c00b-49b3-410d-ad8f-55f5a12bdc0f.webp",
+   "key": "guid:6b296d46c665ec000859d2af",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T18:19:25+00:00",
+   "status": "pending",
+   "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "updated_at": "2026-12-21T18:30:25+00:00",
+   "url": "https://marioadolfo.com/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses/",
+   "url_hash": "985f127363a1d4f08c7d8c98"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T18:20:20+00:00",
+  "last_run_at": "2026-12-21T18:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T18:20:21+00:00"
+  "saved_at": "2026-12-21T18:30:25+00:00"
  },
  "schema": 1
 }
