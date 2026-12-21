@@ -46990,14 +46990,107 @@
    "updated_at": "2026-12-21T11:30:30+00:00",
    "url": "https://marioadolfo.com/rua-gastronomica-de-manaus-entra-em-fase-final-de-obras-e-comeca-a-receber-publico/",
    "url_hash": "c383c95a61891cf3518bfda6"
+  },
+  "guid:6b291e69c665ec000859d0d7": {
+   "attempts": [
+    {
+     "at": "2026-12-21T12:50:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581245920692965",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Campanha oferece descontos de até 95% sobre débitos e opções de parcelamento",
+   "discovered_at": "2026-12-21T12:50:20+00:00",
+   "fb_post_id": "107393769293726_1581245920692965",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b291e69c665ec000859d0d7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14a0dad1-63d8-4f9e-b356-c166ec65d348.jpeg",
+   "key": "guid:6b291e69c665ec000859d0d7",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581245920692965"
+   },
+   "source_published_at": "2026-12-21T12:44:02+00:00",
+   "status": "published",
+   "title": "Clientes têm até 30 de dezembro para negociar dívidas com a Águas de Manaus",
+   "updated_at": "2026-12-21T12:50:25+00:00",
+   "url": "https://marioadolfo.com/clientes-tem-ate-30-de-dezembro-para-negociar-dividas-com-a-aguas-de-manaus/",
+   "url_hash": "911648ae9cb4b18c5b5bfb20"
+  },
+  "guid:6b291f49c665ec000859d0ef": {
+   "attempts": [
+    {
+     "at": "2026-12-21T12:50:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581246580692899",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Credenciamento inclui retirada de vesícula, correção de hérnias, vasectomia e laqueadura, com recursos do governo federal.",
+   "discovered_at": "2026-12-21T12:50:20+00:00",
+   "fb_post_id": "107393769293726_1581246580692899",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b291f49c665ec000859d0ef",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dc88e792-5063-4734-b318-162cef024036.jpeg",
+   "key": "guid:6b291f49c665ec000859d0ef",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581246580692899"
+   },
+   "source_published_at": "2026-12-21T12:46:29+00:00",
+   "status": "published",
+   "title": "Manaus prevê mais de 12 mil cirurgias pelo SUS em hospitais particulares",
+   "updated_at": "2026-12-21T12:50:48+00:00",
+   "url": "https://marioadolfo.com/manaus-preve-mais-de-12-mil-cirurgias-pelo-sus-em-hospitais-particulares/",
+   "url_hash": "9eabb5d10c3c0a737ddbe06c"
+  },
+  "guid:6b29200bc665ec000859d10e": {
+   "attempts": [
+    {
+     "at": "2026-12-21T12:51:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581246957359528",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Incidente ocorreu na noite desse domingo (20)",
+   "discovered_at": "2026-12-21T12:50:20+00:00",
+   "fb_post_id": "107393769293726_1581246957359528",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29200bc665ec000859d10e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14afa74b-f627-445d-86ed-6b9cc47092ba.webp",
+   "key": "guid:6b29200bc665ec000859d10e",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581246957359528"
+   },
+   "source_published_at": "2026-12-21T12:49:16+00:00",
+   "status": "published",
+   "title": "Carro de prefeita de Aracaju é alvo de tiros",
+   "updated_at": "2026-12-21T12:51:12+00:00",
+   "url": "https://marioadolfo.com/carro-de-prefeita-de-aracaju-e-alvo-de-tiros/",
+   "url_hash": "ad9d82bfbb0a94e6ef5bc05c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T12:40:23+00:00",
+  "last_run_at": "2026-12-21T12:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T12:40:24+00:00"
+  "saved_at": "2026-12-21T12:51:12+00:00"
  },
  "schema": 1
 }
