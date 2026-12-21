@@ -1,98 +1,5 @@
 {
  "items": {
-  "guid:6ad8a71c52c09500099ddb9f": {
-   "attempts": [
-    {
-     "at": "2026-10-22T04:00:28+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1515068147310743",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Operações em Autazes e Careiro da Várzea resultaram em 14 multas e no embargo de 12 áreas, que somam cerca de 252 hectares",
-   "discovered_at": "2026-10-21T12:00:21+00:00",
-   "fb_post_id": "107393769293726_1515068147310743",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8a71c52c09500099ddb9f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6538f780-9c73-42ab-94ab-2f37791df4b3.jpg",
-   "key": "guid:6ad8a71c52c09500099ddb9f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1515068147310743"
-   },
-   "source_published_at": "2026-10-21T11:54:49+00:00",
-   "status": "published",
-   "title": "Ibama aplica R$ 2 milhões em multas durante fiscalização contra incêndios no Amazonas",
-   "updated_at": "2026-10-22T04:00:28+00:00",
-   "url": "https://marioadolfo.com/ibama-aplica-r-2-milhoes-em-multas-durante-fiscalizacao-contra-incendios-no-amazonas/",
-   "url_hash": "3575c05c8ffaab3d115321af"
-  },
-  "guid:6ad8a8ee52c09500099ddbc0": {
-   "attempts": [
-    {
-     "at": "2026-10-22T04:00:52+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1515068343977390",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Em áreas de difícil acesso, o deslocamento até as urnas depende de transporte fluvial e pode envolver custos elevados",
-   "discovered_at": "2026-10-21T12:10:16+00:00",
-   "fb_post_id": "107393769293726_1515068343977390",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8a8ee52c09500099ddbc0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/68bb2904-2bf6-49dd-9a41-6b6cac4af521.jpg",
-   "key": "guid:6ad8a8ee52c09500099ddbc0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1515068343977390"
-   },
-   "source_published_at": "2026-10-21T12:02:24+00:00",
-   "status": "published",
-   "title": "Defensoria cobra transporte para indígenas e ribeirinhos votarem no AM",
-   "updated_at": "2026-10-22T04:00:52+00:00",
-   "url": "https://marioadolfo.com/defensoria-cobra-transporte-para-indigenas-e-ribeirinhos-votarem-no-am/",
-   "url_hash": "ccef67f73299c601b062f93e"
-  },
-  "guid:6ad8ca2952c09500099ddbe9": {
-   "attempts": [
-    {
-     "at": "2026-10-22T04:01:17+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1515068593977365",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Medida busca dificultar o uso de gasolina, etanol e diesel para provocar incêndios florestais durante a emergência das queimadas.",
-   "discovered_at": "2026-10-21T14:30:18+00:00",
-   "fb_post_id": "107393769293726_1515068593977365",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8ca2952c09500099ddbe9",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a5ecf078-8c8a-462b-a717-5601602b6456.jpg",
-   "key": "guid:6ad8ca2952c09500099ddbe9",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1515068593977365"
-   },
-   "source_published_at": "2026-10-21T14:23:34+00:00",
-   "status": "published",
-   "title": "MPF recomenda suspender venda de combustíveis em galões no AM",
-   "updated_at": "2026-10-22T04:01:17+00:00",
-   "url": "https://marioadolfo.com/mpf-recomenda-suspender-venda-de-combustiveis-em-galoes-no-am/",
-   "url_hash": "884b5cf823e976f0395d6ef0"
-  },
   "guid:6ad8cb0c52c09500099ddbff": {
    "attempts": [
     {
@@ -47457,11 +47364,19 @@
    "url_hash": "84aedf67174ea2f160337227"
   },
   "guid:6b281650c665ec000859d028": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-21T04:00:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580807097403514",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Esther Dweck, Luiz Marinho e Margareth Menezes permanecerão nos cargos",
    "discovered_at": "2026-12-20T18:00:39+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1580807097403514",
    "formats": [
     "link"
    ],
@@ -47469,20 +47384,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/33a760cf-1526-47e1-a1bd-7569f09c612f.webp",
    "key": "guid:6b281650c665ec000859d028",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1580807097403514"
+   },
    "source_published_at": "2026-12-20T17:55:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
-   "updated_at": "2026-12-20T18:00:39+00:00",
+   "updated_at": "2026-12-21T04:00:30+00:00",
    "url": "https://marioadolfo.com/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros/",
    "url_hash": "737960f1fba89644b93568c5"
   },
   "guid:6b2816e7c665ec000859d03e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-21T04:00:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580807387403485",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Pesquisa mostra que 76,7% das pessoas não fecharam lista de compras",
    "discovered_at": "2026-12-20T18:10:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1580807387403485",
    "formats": [
     "link"
    ],
@@ -47490,20 +47415,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/94e8bb97-b792-4cf4-9f80-61298738e987.webp",
    "key": "guid:6b2816e7c665ec000859d03e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1580807387403485"
+   },
    "source_published_at": "2026-12-20T17:58:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
-   "updated_at": "2026-12-20T18:10:21+00:00",
+   "updated_at": "2026-12-21T04:00:55+00:00",
    "url": "https://marioadolfo.com/maioria-dos-consumidores-deixa-compras-de-natal-para-a-ultima-semana/",
    "url_hash": "fa1468625bfcd3f46d08db26"
   },
   "guid:6b28188fc665ec000859d053": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-21T04:01:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580807670736790",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Estudos da Infra S.A. apontam aumento do desmatamento e perda de espécies com as obras; proposta prevê concessão de 866 quilômetros da rodovia, sem cobrança de pedágio.",
    "discovered_at": "2026-12-20T18:20:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1580807670736790",
    "formats": [
     "link"
    ],
@@ -47511,20 +47446,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ba54a47b-cc1a-47d0-ad0a-8930c69d4869.jpg",
    "key": "guid:6b28188fc665ec000859d053",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1580807670736790"
+   },
    "source_published_at": "2026-12-20T18:07:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Pavimentação da BR-319 deve levar oito anos, prevê governo federal",
-   "updated_at": "2026-12-20T18:20:17+00:00",
+   "updated_at": "2026-12-21T04:01:19+00:00",
    "url": "https://marioadolfo.com/pavimentacao-da-br-319-deve-levar-oito-anos-preve-governo-federal/",
    "url_hash": "033497cc58bfe41c742a87aa"
   },
   "guid:6b285a64c665ec000859d06e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-21T04:01:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1580807917403432",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Inscrições começam nesta segunda-feira (21), com oportunidades para candidatos de níveis fundamental, médio, técnico e superior. Taxas variam de R$ 70 a R$ 130.",
    "discovered_at": "2026-12-20T23:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1580807917403432",
    "formats": [
     "link"
    ],
@@ -47532,11 +47477,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64673b53-8dbd-472f-aa50-8cc73e5122af.jpg",
    "key": "guid:6b285a64c665ec000859d06e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1580807917403432"
+   },
    "source_published_at": "2026-12-20T23:01:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Concurso de Parintins: como se inscrever para as 301 vagas da prefeitura",
-   "updated_at": "2026-12-20T23:10:19+00:00",
+   "updated_at": "2026-12-21T04:01:42+00:00",
    "url": "https://marioadolfo.com/concurso-de-parintins-como-se-inscrever-para-as-301-vagas-da-prefeitura/",
    "url_hash": "19d65af628edd52383e5510b"
   }
@@ -47544,9 +47491,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T03:50:19+00:00",
+  "last_run_at": "2026-12-21T04:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T03:50:20+00:00"
+  "saved_at": "2026-12-21T04:01:42+00:00"
  },
  "schema": 1
 }
