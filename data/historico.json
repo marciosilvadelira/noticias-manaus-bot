@@ -47331,14 +47331,45 @@
    "updated_at": "2026-12-21T16:21:15+00:00",
    "url": "https://marioadolfo.com/ciee-esta-com-60-vagas-de-estagio-abertas-no-am-na-penultima-semana-do-ano/",
    "url_hash": "3002dd6c7973da50548a16e7"
+  },
+  "guid:6b2951a9c665ec000859d1eb": {
+   "attempts": [
+    {
+     "at": "2026-12-21T16:30:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581450840672473",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Com isso, já são 134 os condenados que tiveram as penas revisadas",
+   "discovered_at": "2026-12-21T16:30:22+00:00",
+   "fb_post_id": "107393769293726_1581450840672473",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2951a9c665ec000859d1eb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fa2a5ad6-9abb-48c6-9ba4-5a449c34bf48.webp",
+   "key": "guid:6b2951a9c665ec000859d1eb",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581450840672473"
+   },
+   "source_published_at": "2026-12-21T16:20:40+00:00",
+   "status": "published",
+   "title": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+   "updated_at": "2026-12-21T16:30:27+00:00",
+   "url": "https://marioadolfo.com/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas/",
+   "url_hash": "1750ebf42977b012a5386c31"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T16:20:21+00:00",
+  "last_run_at": "2026-12-21T16:30:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T16:21:15+00:00"
+  "saved_at": "2026-12-21T16:30:27+00:00"
  },
  "schema": 1
 }
