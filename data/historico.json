@@ -46959,14 +46959,45 @@
    "updated_at": "2026-12-21T04:01:42+00:00",
    "url": "https://marioadolfo.com/concurso-de-parintins-como-se-inscrever-para-as-301-vagas-da-prefeitura/",
    "url_hash": "19d65af628edd52383e5510b"
+  },
+  "guid:6b290a05c665ec000859d0ad": {
+   "attempts": [
+    {
+     "at": "2026-12-21T11:30:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581179190699638",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Com as obras na fase final, bares e restaurantes da área estão reabrindo e recebendo público, em período de adaptação ao novo modelo de ocupação da via",
+   "discovered_at": "2026-12-21T11:30:25+00:00",
+   "fb_post_id": "107393769293726_1581179190699638",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b290a05c665ec000859d0ad",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3ad6a3ad-0d9b-4a19-accb-088a092356f5.jpg",
+   "key": "guid:6b290a05c665ec000859d0ad",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581179190699638"
+   },
+   "source_published_at": "2026-12-21T11:20:19+00:00",
+   "status": "published",
+   "title": "Rua gastronômica de Manaus entra em fase final de obras e começa a receber público",
+   "updated_at": "2026-12-21T11:30:30+00:00",
+   "url": "https://marioadolfo.com/rua-gastronomica-de-manaus-entra-em-fase-final-de-obras-e-comeca-a-receber-publico/",
+   "url_hash": "c383c95a61891cf3518bfda6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T11:20:21+00:00",
+  "last_run_at": "2026-12-21T11:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T11:20:22+00:00"
+  "saved_at": "2026-12-21T11:30:30+00:00"
  },
  "schema": 1
 }
