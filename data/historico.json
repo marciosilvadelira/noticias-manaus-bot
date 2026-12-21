@@ -47362,14 +47362,45 @@
    "updated_at": "2026-12-21T16:30:27+00:00",
    "url": "https://marioadolfo.com/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas/",
    "url_hash": "1750ebf42977b012a5386c31"
+  },
+  "guid:6b295e21c665ec000859d200": {
+   "attempts": [
+    {
+     "at": "2026-12-21T17:20:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581497567334467",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Recorde anterior havia sido registrado no início de dezembro",
+   "discovered_at": "2026-12-21T17:20:19+00:00",
+   "fb_post_id": "107393769293726_1581497567334467",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b295e21c665ec000859d200",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/83ca4c2a-3e88-4fc4-9b65-c9fe8b2e4c8c.webp",
+   "key": "guid:6b295e21c665ec000859d200",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581497567334467"
+   },
+   "source_published_at": "2026-12-21T17:14:09+00:00",
+   "status": "published",
+   "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
+   "updated_at": "2026-12-21T17:20:24+00:00",
+   "url": "https://marioadolfo.com/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia/",
+   "url_hash": "1c6cbb8573819af336e5c655"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T17:10:21+00:00",
+  "last_run_at": "2026-12-21T17:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T17:10:21+00:00"
+  "saved_at": "2026-12-21T17:20:24+00:00"
  },
  "schema": 1
 }
