@@ -47114,14 +47114,45 @@
    "updated_at": "2026-12-21T13:10:25+00:00",
    "url": "https://marioadolfo.com/manu-bahtidao-e-atingida-por-fogos-durante-show-no-am/",
    "url_hash": "e2e778b87a16e7b7f72e815b"
+  },
+  "guid:6b292799c665ec000859d13b": {
+   "attempts": [
+    {
+     "at": "2026-12-21T13:30:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581287160688841",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Parintins",
+   "description": "Com apresentações da Escola de Arte Irmão Miguel de Pascalle e presença de itens oficiais, evento reuniu a nação azulada em uma noite marcada pela confraternização, fé e celebração da cultura parintinense",
+   "discovered_at": "2026-12-21T13:30:24+00:00",
+   "fb_post_id": "107393769293726_1581287160688841",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b292799c665ec000859d13b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2578c04f-1819-4fa4-9d0c-444c6fb3f988.jpeg",
+   "key": "guid:6b292799c665ec000859d13b",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581287160688841"
+   },
+   "source_published_at": "2026-12-21T13:26:34+00:00",
+   "status": "published",
+   "title": "Boi Caprichoso inaugura Complexo Natalino no Curral Zeca Xibelão",
+   "updated_at": "2026-12-21T13:30:29+00:00",
+   "url": "https://marioadolfo.com/boi-caprichoso-inaugura-complexo-natalino-no-curral-zeca-xibelao/",
+   "url_hash": "c1524ff06c279657ce1c8c82"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T13:20:21+00:00",
+  "last_run_at": "2026-12-21T13:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T13:20:21+00:00"
+  "saved_at": "2026-12-21T13:30:29+00:00"
  },
  "schema": 1
 }
