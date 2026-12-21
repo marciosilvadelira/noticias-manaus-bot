@@ -47238,14 +47238,107 @@
    "updated_at": "2026-12-21T15:40:27+00:00",
    "url": "https://marioadolfo.com/omar-apresenta-diagnostico-das-contas-do-amazonas-e-anuncia-medidas-para-recuperar-capacidade-de-investimento/",
    "url_hash": "91a7cfc8c7a5e16735777719"
+  },
+  "guid:6b294f51c665ec000859d19f": {
+   "attempts": [
+    {
+     "at": "2026-12-21T16:20:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581442057340018",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "As indicações são para áreas estratégicas, como Saúde, Educação, Segurança Pública, Fazenda e Meio Ambiente",
+   "discovered_at": "2026-12-21T16:20:21+00:00",
+   "fb_post_id": "107393769293726_1581442057340018",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b294f51c665ec000859d19f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b49ee1ad-3ec5-4dc3-9ce6-0daeca0e7093.jpeg",
+   "key": "guid:6b294f51c665ec000859d19f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581442057340018"
+   },
+   "source_published_at": "2026-12-21T16:14:27+00:00",
+   "status": "published",
+   "title": "Omar confirma 11 nomes para o secretariado do Governo; veja a lista",
+   "updated_at": "2026-12-21T16:20:28+00:00",
+   "url": "https://marioadolfo.com/omar-confirma-11-nomes-para-o-secretariado-do-governo-veja-a-lista/",
+   "url_hash": "08d259eb06e19d650333b25b"
+  },
+  "guid:6b29507cc665ec000859d1ba": {
+   "attempts": [
+    {
+     "at": "2026-12-21T16:20:51+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581442420673315",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Balanço da corporação também contabiliza 223 pessoas presas, 80 foragidos da Justiça capturados e 76 veículos apreendidos",
+   "discovered_at": "2026-12-21T16:20:21+00:00",
+   "fb_post_id": "107393769293726_1581442420673315",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29507cc665ec000859d1ba",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ae9c6219-ce7a-4f56-95e5-01c5688ecac0.jpeg",
+   "key": "guid:6b29507cc665ec000859d1ba",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581442420673315"
+   },
+   "source_published_at": "2026-12-21T16:16:36+00:00",
+   "status": "published",
+   "title": "Força Tática apreende mais de 2,6 toneladas de drogas e 95 armas em 2026",
+   "updated_at": "2026-12-21T16:20:51+00:00",
+   "url": "https://marioadolfo.com/forca-tatica-apreende-mais-de-2-6-toneladas-de-drogas-e-95-armas-em-2026/",
+   "url_hash": "eb36bf1f855c9d8271448cf1"
+  },
+  "guid:6b295119c665ec000859d1d7": {
+   "attempts": [
+    {
+     "at": "2026-12-21T16:21:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581442697339954",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "As oportunidades são destinadas a estudantes das áreas de Administração, Contabilidade, Marketing, Eletro Eletrônica, Transportes",
+   "discovered_at": "2026-12-21T16:20:21+00:00",
+   "fb_post_id": "107393769293726_1581442697339954",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b295119c665ec000859d1d7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8b394fad-2c0a-420e-be7b-cef7faa0bfe0.jpeg",
+   "key": "guid:6b295119c665ec000859d1d7",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581442697339954"
+   },
+   "source_published_at": "2026-12-21T16:18:42+00:00",
+   "status": "published",
+   "title": "CIEE está com 60 vagas de estágio abertas no AM na penúltima semana do ano",
+   "updated_at": "2026-12-21T16:21:15+00:00",
+   "url": "https://marioadolfo.com/ciee-esta-com-60-vagas-de-estagio-abertas-no-am-na-penultima-semana-do-ano/",
+   "url_hash": "3002dd6c7973da50548a16e7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T16:10:18+00:00",
+  "last_run_at": "2026-12-21T16:20:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T16:10:18+00:00"
+  "saved_at": "2026-12-21T16:21:15+00:00"
  },
  "schema": 1
 }
