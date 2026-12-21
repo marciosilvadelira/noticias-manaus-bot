@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad927c752c09500099ddf20": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "O requerimento busca verificar a viabilidade de transporte fluvial gratuito no segundo turno das eleições de 2026",
-   "discovered_at": "2026-10-21T21:10:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad927c752c09500099ddf20",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0e23c86a-68a6-4d25-bfd1-9136ea6c9b40.jpg",
-   "key": "guid:6ad927c752c09500099ddf20",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T21:05:33+00:00",
-   "status": "skipped",
-   "title": "PT aciona TRE-AM para garantir transporte de indígenas do Vale do Javari no 2º turno",
-   "updated_at": "2026-10-22T21:10:14+00:00",
-   "url": "https://marioadolfo.com/pt-aciona-tre-am-para-garantir-transporte-de-indigenas-do-vale-do-javari-no-2o-turno/",
-   "url_hash": "a5fede518ac325e6c1eb6d97"
-  },
   "guid:6ad931cc52c09500099ddf4d": {
    "attempts": [],
    "category": "Amazonas",
@@ -47397,9 +47376,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T21:00:24+00:00",
+  "last_run_at": "2026-12-21T21:10:36+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T21:00:25+00:00"
+  "saved_at": "2026-12-21T21:10:37+00:00"
  },
  "schema": 1
 }
