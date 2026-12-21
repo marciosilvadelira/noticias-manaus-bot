@@ -47207,14 +47207,45 @@
    "updated_at": "2026-12-21T14:10:49+00:00",
    "url": "https://marioadolfo.com/ipaam-autoriza-obras-de-recuperacao-e-contencao-em-tres-trechos-da-orla-de-parintins/",
    "url_hash": "9e4cbfd00aa79c5d763492eb"
+  },
+  "guid:6b294621c665ec000859d17d": {
+   "attempts": [
+    {
+     "at": "2026-12-21T15:40:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581406394010251",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Equipe de transição aponta passivo estimado em R$ 14 bilhões; governador diplomado anuncia auditorias, redução de custeio, reforma administrativa e articulação com o governo federal",
+   "discovered_at": "2026-12-21T15:40:21+00:00",
+   "fb_post_id": "107393769293726_1581406394010251",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b294621c665ec000859d17d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bd3711f6-0d44-48f3-86cc-c8c1b60baa2f.jpeg",
+   "key": "guid:6b294621c665ec000859d17d",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581406394010251"
+   },
+   "source_published_at": "2026-12-21T15:33:38+00:00",
+   "status": "published",
+   "title": "Omar apresenta diagnóstico das contas do Amazonas e anuncia medidas para recuperar capacidade de investimento",
+   "updated_at": "2026-12-21T15:40:27+00:00",
+   "url": "https://marioadolfo.com/omar-apresenta-diagnostico-das-contas-do-amazonas-e-anuncia-medidas-para-recuperar-capacidade-de-investimento/",
+   "url_hash": "91a7cfc8c7a5e16735777719"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T15:30:23+00:00",
+  "last_run_at": "2026-12-21T15:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T15:30:23+00:00"
+  "saved_at": "2026-12-21T15:40:27+00:00"
  },
  "schema": 1
 }
