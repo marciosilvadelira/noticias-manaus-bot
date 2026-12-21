@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad931cc52c09500099ddf4d": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Propostas incluem o programa Tempo de Cuidar, ampliação da rede de saúde e recuperação de espaços de atendimento à terceira idade",
-   "discovered_at": "2026-10-21T21:50:14+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad931cc52c09500099ddf4d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9fbe7bfa-211b-4cfb-bc31-fb7d9f6740cf.jpeg",
-   "key": "guid:6ad931cc52c09500099ddf4d",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T21:43:30+00:00",
-   "status": "skipped",
-   "title": "Omar anuncia Hospital do Idoso e retomada de centros de convivência",
-   "updated_at": "2026-10-22T21:50:14+00:00",
-   "url": "https://marioadolfo.com/omar-anuncia-hospital-do-idoso-e-retomada-de-centros-de-convivencia/",
-   "url_hash": "7288dd17c59d3c46df59dec4"
-  },
   "guid:6ad9f83952c09500099ddf62": {
    "attempts": [
     {
@@ -47376,9 +47355,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T21:40:19+00:00",
+  "last_run_at": "2026-12-21T21:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T21:40:20+00:00"
+  "saved_at": "2026-12-21T21:50:20+00:00"
  },
  "schema": 1
 }
