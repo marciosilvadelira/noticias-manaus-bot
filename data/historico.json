@@ -47145,14 +47145,76 @@
    "updated_at": "2026-12-21T13:30:29+00:00",
    "url": "https://marioadolfo.com/boi-caprichoso-inaugura-complexo-natalino-no-curral-zeca-xibelao/",
    "url_hash": "c1524ff06c279657ce1c8c82"
+  },
+  "guid:6b29313ec665ec000859d14f": {
+   "attempts": [
+    {
+     "at": "2026-12-21T14:10:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581320784018812",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Campanha para a regularização de débitos vai até 26 de dezembro, com sorteios de R$ 1,5 milhão em prêmios; consumidores em dia também concorrem",
+   "discovered_at": "2026-12-21T14:10:19+00:00",
+   "fb_post_id": "107393769293726_1581320784018812",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29313ec665ec000859d14f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/26ed2e8f-7a87-418d-ae25-422c33cf19ba.jpeg",
+   "key": "guid:6b29313ec665ec000859d14f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581320784018812"
+   },
+   "source_published_at": "2026-12-21T14:04:26+00:00",
+   "status": "published",
+   "title": "Âmbar oferece desconto de até 80% sobre dívidas, parcelamento e prêmios para clientes no AM",
+   "updated_at": "2026-12-21T14:10:26+00:00",
+   "url": "https://marioadolfo.com/ambar-oferece-desconto-de-ate-80-sobre-dividas-parcelamento-e-premios-para-clientes-no-am/",
+   "url_hash": "f5b38e9700eb791458a45446"
+  },
+  "guid:6b293202c665ec000859d168": {
+   "attempts": [
+    {
+     "at": "2026-12-21T14:10:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581321410685416",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Parintins",
+   "description": "Intervenções abrangem 170,8 metros da margem do Rio Amazonas e incluem medidas de prevenção à erosão e ao assoreamento",
+   "discovered_at": "2026-12-21T14:10:19+00:00",
+   "fb_post_id": "107393769293726_1581321410685416",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b293202c665ec000859d168",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4fe4aaf8-413f-48c7-8cd7-3d1b75f0b3c6.jpeg",
+   "key": "guid:6b293202c665ec000859d168",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581321410685416"
+   },
+   "source_published_at": "2026-12-21T14:07:22+00:00",
+   "status": "published",
+   "title": "Ipaam autoriza obras de recuperação e contenção em três trechos da orla de Parintins",
+   "updated_at": "2026-12-21T14:10:49+00:00",
+   "url": "https://marioadolfo.com/ipaam-autoriza-obras-de-recuperacao-e-contencao-em-tres-trechos-da-orla-de-parintins/",
+   "url_hash": "9e4cbfd00aa79c5d763492eb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T14:00:28+00:00",
+  "last_run_at": "2026-12-21T14:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T14:00:28+00:00"
+  "saved_at": "2026-12-21T14:10:49+00:00"
  },
  "schema": 1
 }
