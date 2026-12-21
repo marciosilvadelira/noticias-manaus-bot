@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ad8faab52c09500099dddab": {
-   "attempts": [],
-   "category": "Polícia",
-   "description": "Cinco pessoas foram presas. Eles possuem registros anteriores por crimes como estelionato, porte ilegal de arma de fogo e furto qualificado",
-   "discovered_at": "2026-10-21T17:50:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ad8faab52c09500099dddab",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86678327-b8e6-4ec2-90ae-9feb2eb80906.jpeg",
-   "key": "guid:6ad8faab52c09500099dddab",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-21T17:49:38+00:00",
-   "status": "skipped",
-   "title": "Grupo é preso com armas e distintivos da PC-AM em Iranduba",
-   "updated_at": "2026-10-22T17:50:15+00:00",
-   "url": "https://marioadolfo.com/grupo-e-preso-com-armas-e-distintivos-da-pc-am-em-iranduba/",
-   "url_hash": "d88d6166eb58bcbed165c05d"
-  },
   "guid:6ad8fbf752c09500099dddd0": {
    "attempts": [],
    "category": "Amazonas",
@@ -47393,14 +47372,97 @@
    "updated_at": "2026-12-21T17:20:24+00:00",
    "url": "https://marioadolfo.com/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia/",
    "url_hash": "1c6cbb8573819af336e5c655"
+  },
+  "guid:6b2963fdc665ec000859d214": {
+   "attempts": [
+    {
+     "at": "2026-12-21T17:50:30+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581520073998883",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "O caso ocorreu em Manaus, mas investigado foi encontrado no município de Manacapuru",
+   "discovered_at": "2026-12-21T17:50:23+00:00",
+   "fb_post_id": "107393769293726_1581520073998883",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2963fdc665ec000859d214",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b8d9f5d1-b262-42f8-9455-503772a6dd5c.png",
+   "key": "guid:6b2963fdc665ec000859d214",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581520073998883"
+   },
+   "source_published_at": "2026-12-21T17:42:16+00:00",
+   "status": "published",
+   "title": "Homem é preso por descumprimento de medida protetiva contra a ex-mulher",
+   "updated_at": "2026-12-21T17:50:30+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-descumprimento-de-medida-protetiva-contra-a-ex-mulher/",
+   "url_hash": "e77df44669d3484ce25b3e26"
+  },
+  "guid:6b296538c665ec000859d22f": {
+   "attempts": [
+    {
+     "at": "2026-12-21T17:50:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1581520350665522",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Em 2026, iniciativa percorreu sete municípios, ampliou o acesso a direitos previdenciários e assistenciais e resultou no ajuizamento de 368 ações",
+   "discovered_at": "2026-12-21T17:50:23+00:00",
+   "fb_post_id": "107393769293726_1581520350665522",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b296538c665ec000859d22f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e7e438ab-6c3e-4c43-ab9c-d58a24e2d6ab.jpeg",
+   "key": "guid:6b296538c665ec000859d22f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1581520350665522"
+   },
+   "source_published_at": "2026-12-21T17:44:35+00:00",
+   "status": "published",
+   "title": "Mutirão Previdenciário da Defensoria supera 1,6 mil atendimentos no interior",
+   "updated_at": "2026-12-21T17:50:54+00:00",
+   "url": "https://marioadolfo.com/mutirao-previdenciario-da-defensoria-supera-1-6-mil-atendimentos-no-interior/",
+   "url_hash": "fe66f00d34cddc476c7c5b39"
+  },
+  "guid:6b296595c665ec000859d247": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O atendimento será realizado das 8h30 às 16h, por ordem de chegada e sem necessidade de agendamento",
+   "discovered_at": "2026-12-21T17:50:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b296595c665ec000859d247",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db552014-bf19-41b5-ad3a-0a22b4317529.jpeg",
+   "key": "guid:6b296595c665ec000859d247",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-21T17:46:21+00:00",
+   "status": "pending",
+   "title": "Unidades móveis da Âmbar atendem quatro bairros de Manaus nesta semana",
+   "updated_at": "2026-12-21T17:50:23+00:00",
+   "url": "https://marioadolfo.com/unidades-moveis-da-ambar-atendem-quatro-bairros-de-manaus-nesta-semana/",
+   "url_hash": "a00974188cbdcfeca0e61c53"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-21T17:40:20+00:00",
+  "last_run_at": "2026-12-21T17:50:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-21T17:40:20+00:00"
+  "saved_at": "2026-12-21T17:50:54+00:00"
  },
  "schema": 1
 }
