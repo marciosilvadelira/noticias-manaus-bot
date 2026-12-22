@@ -1,47 +1,5 @@
 {
  "items": {
-  "guid:6ada5a8c52c09500099de1cd": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Entre as prioridades da nova gestão estão a ampliação da oferta de serviços, a consolidação da telessaúde e o fortalecimento da atenção à saúde indígena",
-   "discovered_at": "2026-10-22T19:00:22+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada5a8c52c09500099de1cd",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fbc43842-44da-4250-ae63-02882f62eb1e.jpg",
-   "key": "guid:6ada5a8c52c09500099de1cd",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-22T18:50:17+00:00",
-   "status": "skipped",
-   "title": "Primeira mulher no cargo, Professora Tatiane Lima Aguiar assume HUGV",
-   "updated_at": "2026-10-23T19:00:22+00:00",
-   "url": "https://marioadolfo.com/primeira-mulher-no-cargo-professora-tatiane-lima-aguiar-assume-hugv/",
-   "url_hash": "12e788a8ecd56748fcf9c0f7"
-  },
-  "guid:6ada5b6f52c09500099de1e6": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Manaus Airport Cargo tem capacidade para apoiar alternativas logísticas diante das restrições à navegação",
-   "discovered_at": "2026-10-22T19:00:22+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada5b6f52c09500099de1e6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1402b356-0038-476d-b71e-fcae5ac1fee3.jpeg",
-   "key": "guid:6ada5b6f52c09500099de1e6",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-22T18:55:16+00:00",
-   "status": "skipped",
-   "title": "Aeroporto de Manaus se prepara para período de seca no Amazonas",
-   "updated_at": "2026-10-23T19:00:22+00:00",
-   "url": "https://marioadolfo.com/aeroporto-de-manaus-se-prepara-para-periodo-de-seca-no-amazonas/",
-   "url_hash": "58532eae48fc3637041a3ec0"
-  },
   "guid:6ada5d4152c09500099de1fc": {
    "attempts": [],
    "category": "Amazonas",
@@ -47371,14 +47329,56 @@
    "updated_at": "2026-12-22T18:50:37+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-em-manaus-por-estupro-e-armazenar-pornografia-infantojuvenil/",
    "url_hash": "9e9eaffe910b1c5e7d257619"
+  },
+  "guid:6b2ac58dc665ec000859d59e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Modelo de Humaitá ganhou projeção internacional após se tornar a primeira mulher nascida no Amazonas a desfilar para a Victoria’s Secret",
+   "discovered_at": "2026-12-22T19:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ac58dc665ec000859d59e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64a2dd16-f585-4272-9826-51ddcc7a1ce0.jpeg",
+   "key": "guid:6b2ac58dc665ec000859d59e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T18:55:28+00:00",
+   "status": "pending",
+   "title": "Amazonense Luiza Perote entra na lista Forbes Under 30 Brasil 2026",
+   "updated_at": "2026-12-22T19:00:24+00:00",
+   "url": "https://marioadolfo.com/amazonense-luiza-perote-entra-na-lista-forbes-under-30-brasil-2026/",
+   "url_hash": "89712ad6c245d46af22194ab"
+  },
+  "guid:6b2ac62fc665ec000859d5a3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A agenda buscou o fortalecimento da advocacia e a construção de caminhos que contribuam para o desenvolvimento do Amazonas",
+   "discovered_at": "2026-12-22T19:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ac62fc665ec000859d5a3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41972244-f5fa-4a09-9599-b01406f29708.jpeg",
+   "key": "guid:6b2ac62fc665ec000859d5a3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T18:52:33+00:00",
+   "status": "pending",
+   "title": "Beto Simonetti e representantes da OAB-AM se reúnem com Omar Aziz",
+   "updated_at": "2026-12-22T19:00:24+00:00",
+   "url": "https://marioadolfo.com/beto-simonetti-e-representantes-da-oab-am-se-reunem-com-omar-aziz/",
+   "url_hash": "127804e1637a7b589047a5e2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T18:50:37+00:00",
+  "last_run_at": "2026-12-22T19:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T18:50:38+00:00"
+  "saved_at": "2026-12-22T19:00:25+00:00"
  },
  "schema": 1
 }
