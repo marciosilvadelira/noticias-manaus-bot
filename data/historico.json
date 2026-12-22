@@ -47140,14 +47140,35 @@
    "updated_at": "2026-12-22T14:00:57+00:00",
    "url": "https://marioadolfo.com/mulher-e-presa-por-maus-tratos-contra-idoso-de-83-anos-em-manacapuru/",
    "url_hash": "bee0ea959db0f231b001583c"
+  },
+  "guid:6b2a8580c665ec000859d499": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Bombeiros finalizaram operação após quatro dias sem encontrar dois bebês e uma adolescente.",
+   "discovered_at": "2026-12-22T14:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a8580c665ec000859d499",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/37e5a7ee-76e9-4e6c-ac8d-a0338f9de00b.jpg",
+   "key": "guid:6b2a8580c665ec000859d499",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T14:15:13+00:00",
+   "status": "pending",
+   "title": "Buscas por crianças desaparecidas em naufrágio no AM são encerradas",
+   "updated_at": "2026-12-22T14:20:20+00:00",
+   "url": "https://marioadolfo.com/buscas-por-criancas-desaparecidas-em-naufragio-no-am-sao-encerradas/",
+   "url_hash": "489cc3ec34b7cdecb77a670f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T14:10:20+00:00",
+  "last_run_at": "2026-12-22T14:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T14:10:21+00:00"
+  "saved_at": "2026-12-22T14:20:21+00:00"
  },
  "schema": 1
 }
