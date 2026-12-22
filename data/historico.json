@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ada7c3852c09500099de2de": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Ônibus vão circular das 4h às 18h. Operação especial de trânsito vai auxiliar os eleitores no domingo (25)",
-   "discovered_at": "2026-10-22T21:20:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada7c3852c09500099de2de",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bed88dcf-594a-413d-b5aa-594ee531a97d.jpg",
-   "key": "guid:6ada7c3852c09500099de2de",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-22T21:19:48+00:00",
-   "status": "skipped",
-   "title": "Ônibus serão gratuitos em Manaus no segundo turno das Eleições 2026",
-   "updated_at": "2026-10-23T21:20:15+00:00",
-   "url": "https://marioadolfo.com/onibus-serao-gratuitos-em-manaus-no-segundo-turno-das-eleicoes-2026/",
-   "url_hash": "f37ee332b9083195671ff354"
-  },
   "guid:6ada833c52c09500099de308": {
    "attempts": [],
    "category": "Amazonas",
@@ -47245,14 +47224,35 @@
    "updated_at": "2026-12-22T19:20:20+00:00",
    "url": "https://marioadolfo.com/profissionais-da-educacao-municipal-de-manaus-vao-receber-abono-de-ate-r-7-5-mil/",
    "url_hash": "696ff65abc34b6121905cdd0"
+  },
+  "guid:6b2ae6c2c665ec000859d631": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Operação conta com reforço do policiamento terrestre, aéreo e fluvial, além de ações de fiscalização de trânsito em Manaus e no interior",
+   "discovered_at": "2026-12-22T21:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ae6c2c665ec000859d631",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/20253679-f2b7-4999-9076-0134cf31ca9a.jpeg",
+   "key": "guid:6b2ae6c2c665ec000859d631",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T21:10:19+00:00",
+   "status": "pending",
+   "title": "Governo do Amazonas lança Operação Final de Ano Mais Seguro 2026",
+   "updated_at": "2026-12-22T21:20:20+00:00",
+   "url": "https://marioadolfo.com/governo-do-amazonas-lanca-operacao-final-de-ano-mais-seguro-2026/",
+   "url_hash": "c2306b48dbc0810d01a35483"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T21:10:19+00:00",
+  "last_run_at": "2026-12-22T21:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T21:10:20+00:00"
+  "saved_at": "2026-12-22T21:20:21+00:00"
  },
  "schema": 1
 }
