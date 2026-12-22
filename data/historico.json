@@ -46830,14 +46830,76 @@
    "updated_at": "2026-12-22T04:11:59+00:00",
    "url": "https://marioadolfo.com/suframa-visita-fabrica-da-vivara-e-conhece-expansao-da-producao-em-manaus/",
    "url_hash": "f212db06f5584f86de0c2cbc"
+  },
+  "guid:6b29c166c665ec000859d3c3": {
+   "attempts": [
+    {
+     "at": "2026-12-22T11:10:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582367583914132",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Operação cumpriu mandados de prisão e de busca e apreensão; investigação apura suspeitas de usura, organização criminosa e lavagem de capitais",
+   "discovered_at": "2026-12-22T11:10:16+00:00",
+   "fb_post_id": "107393769293726_1582367583914132",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29c166c665ec000859d3c3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b4523db1-bab4-4f95-a749-344b1f5ce0df.jpeg",
+   "key": "guid:6b29c166c665ec000859d3c3",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582367583914132"
+   },
+   "source_published_at": "2026-12-22T11:00:00+00:00",
+   "status": "published",
+   "title": "Grupo é investigado por agiotagem e cobranças violentas em Manaus",
+   "updated_at": "2026-12-22T11:10:44+00:00",
+   "url": "https://marioadolfo.com/grupo-e-investigado-por-agiotagem-e-cobrancas-violentas-em-manaus/",
+   "url_hash": "f2d07c0dc7bfe0f1aa8860eb"
+  },
+  "guid:6b29c9aec665ec000859d3de": {
+   "attempts": [
+    {
+     "at": "2026-12-22T11:10:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582367217247502",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Nova unidade de saúde fica localizada na rua Barão de Indaiá, no conjunto Beija-Flor, bairro Flores, zona Centro-Sul",
+   "discovered_at": "2026-12-22T11:10:16+00:00",
+   "fb_post_id": "107393769293726_1582367217247502",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29c9aec665ec000859d3de",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bdfe3d11-5cb2-4e16-aea5-2d90fc545dd4.jpeg",
+   "key": "guid:6b29c9aec665ec000859d3de",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582367217247502"
+   },
+   "source_published_at": "2026-12-22T11:00:00+00:00",
+   "status": "published",
+   "title": "USF Nilton Lins oferece serviços odontológicos, farmácia e vacina para a população",
+   "updated_at": "2026-12-22T11:10:21+00:00",
+   "url": "https://marioadolfo.com/usf-nilton-lins-oferece-servicos-odontologicos-farmacia-e-vacina-para-a-populacao/",
+   "url_hash": "128d2875ee0db5ea641cb6c6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T11:00:31+00:00",
+  "last_run_at": "2026-12-22T11:10:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T11:00:31+00:00"
+  "saved_at": "2026-12-22T11:10:44+00:00"
  },
  "schema": 1
 }
