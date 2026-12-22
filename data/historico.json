@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6ada181f52c09500099de02c": {
-   "attempts": [
-    {
-     "at": "2026-10-23T04:10:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1516059000544991",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Em algumas estações monitoradas, o volume de chuvas ficou abaixo do esperado para o período e esse comportamento deve seguir nas próximas semanas",
-   "discovered_at": "2026-10-22T14:10:17+00:00",
-   "fb_post_id": "107393769293726_1516059000544991",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada181f52c09500099de02c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/98ebed91-cfb2-425a-bc6a-66e7c95d3276.jpg",
-   "key": "guid:6ada181f52c09500099de02c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1516059000544991"
-   },
-   "source_published_at": "2026-10-22T14:07:34+00:00",
-   "status": "published",
-   "title": "Níveis estão dentro da normalidade no rio Negro e em outros rios da Bacia do Amazonas",
-   "updated_at": "2026-10-23T04:10:21+00:00",
-   "url": "https://marioadolfo.com/niveis-estao-dentro-da-normalidade-no-rio-negro-e-em-outros-rios-da-bacia-do-amazonas/",
-   "url_hash": "2961a0af35906e9e15ce260b"
-  },
   "guid:6ada243952c09500099de042": {
    "attempts": [
     {
@@ -61,99 +30,6 @@
    "updated_at": "2026-10-23T04:20:23+00:00",
    "url": "https://marioadolfo.com/prospera-mei-no-amazonas-133-mil-microempreendedores-poderao-ser-beneficiados/",
    "url_hash": "b5adcd2e2c814558997d94d7"
-  },
-  "guid:6ada270f52c09500099de061": {
-   "attempts": [
-    {
-     "at": "2026-10-23T04:10:48+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1516059267211631",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Polícia apreendeu arma, munições, celulares e drogas durante a ocorrência na Zona Oeste da capital.",
-   "discovered_at": "2026-10-22T15:10:16+00:00",
-   "fb_post_id": "107393769293726_1516059267211631",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada270f52c09500099de061",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/333cb565-d243-4f45-8f70-b38a7f81b833.webp",
-   "key": "guid:6ada270f52c09500099de061",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1516059267211631"
-   },
-   "source_published_at": "2026-10-22T15:09:58+00:00",
-   "status": "published",
-   "title": "Quatro homens são presos suspeitos de furto a casa no Tarumã, em Manaus",
-   "updated_at": "2026-10-23T04:10:48+00:00",
-   "url": "https://marioadolfo.com/quatro-homens-sao-presos-suspeitos-de-furto-a-casa-no-taruma-em-manaus/",
-   "url_hash": "3bce645bcb30d9a878eb470c"
-  },
-  "guid:6ada2cf352c09500099de093": {
-   "attempts": [
-    {
-     "at": "2026-10-23T04:11:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1516059717211586",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Candidato propõe ampliar o diálogo com os povos originários, incentivar a produção indígena e utilizar sua articulação em Brasília para buscar investimentos",
-   "discovered_at": "2026-10-22T15:40:17+00:00",
-   "fb_post_id": "107393769293726_1516059717211586",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada2cf352c09500099de093",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/400a127e-1416-4313-a5ba-8ae3cc88794f.jpeg",
-   "key": "guid:6ada2cf352c09500099de093",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1516059717211586"
-   },
-   "source_published_at": "2026-10-22T15:36:01+00:00",
-   "status": "published",
-   "title": "Omar defende fortalecimento de políticas indígenas no Amazonas",
-   "updated_at": "2026-10-23T04:11:15+00:00",
-   "url": "https://marioadolfo.com/omar-defende-fortalecimento-de-politicas-indigenas-e-destaca-experiencia-para-governar-o-am/",
-   "url_hash": "5b98f1f6bd11f82d365f6653"
-  },
-  "guid:6ada2e0352c09500099de0aa": {
-   "attempts": [
-    {
-     "at": "2026-10-23T04:11:43+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1516060000544891",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Resultado operacional do terceiro trimestre reflete o avanço do Complexo Azulão, com os primeiros meses de operação comercial da UTE Azulão I e a ampliação da atuação da companhia na Região Norte",
-   "discovered_at": "2026-10-22T15:50:15+00:00",
-   "fb_post_id": "107393769293726_1516060000544891",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada2e0352c09500099de0aa",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db238b20-42e1-422f-a6ba-ea8112f53c3d.jpeg",
-   "key": "guid:6ada2e0352c09500099de0aa",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1516060000544891"
-   },
-   "source_published_at": "2026-10-22T15:43:10+00:00",
-   "status": "published",
-   "title": "Amazonas reforça papel estratégico no crescimento das operações de gás e energia da Eneva",
-   "updated_at": "2026-10-23T04:11:43+00:00",
-   "url": "https://marioadolfo.com/amazonas-reforca-papel-estrategico-no-crescimento-das-operacoes-de-gas-e-energia-da-eneva/",
-   "url_hash": "15b4f81e7af2c3a5665a3518"
   },
   "guid:6ada340052c09500099de0c0": {
    "attempts": [
@@ -47142,11 +47018,19 @@
    "url_hash": "985f127363a1d4f08c7d8c98"
   },
   "guid:6b297d66c665ec000859d2ca": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-22T04:10:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582053370612220",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Doses chegaram à FVS-RCP nesta segunda-feira e reforçam o atendimento aos públicos elegíveis pelo SUS",
    "discovered_at": "2026-12-21T19:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1582053370612220",
    "formats": [
     "link"
    ],
@@ -47154,20 +47038,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/56ed2727-d6c6-44ae-bfa8-0e6ab11996dd.jpeg",
    "key": "guid:6b297d66c665ec000859d2ca",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1582053370612220"
+   },
    "source_published_at": "2026-12-21T19:28:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas recebe novo lote de vacinas contra a Mpox para públicos prioritários",
-   "updated_at": "2026-12-21T19:40:18+00:00",
+   "updated_at": "2026-12-22T04:10:25+00:00",
    "url": "https://marioadolfo.com/amazonas-recebe-novo-lote-de-vacinas-contra-a-mpox-para-publicos-prioritarios/",
    "url_hash": "8105baf9c65cb6007830a87c"
   },
   "guid:6b297e04c665ec000859d2e5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-22T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582053767278847",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A equipe repetiu o feito de 2025 e garantiu o segundo título consecutivo do campeonato",
    "discovered_at": "2026-12-21T19:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1582053767278847",
    "formats": [
     "link"
    ],
@@ -47175,20 +47069,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a0cd048-d9fa-43df-90a5-5e63e182ee5f.jpeg",
    "key": "guid:6b297e04c665ec000859d2e5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1582053767278847"
+   },
    "source_published_at": "2026-12-21T19:30:21+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Equipe amazonense patrocinada pelo Grupo Atem é bicampeã do Road to 1000 Milhas",
-   "updated_at": "2026-12-21T19:40:18+00:00",
+   "updated_at": "2026-12-22T04:10:48+00:00",
    "url": "https://marioadolfo.com/equipe-amazonense-patrocinada-pelo-grupo-atem-e-bicampea-do-road-to-1000-milhas/",
    "url_hash": "cba992a3044bece87af5f17a"
   },
   "guid:6b297f6dc665ec000859d30d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-22T04:11:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582054077278816",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Operação foi deflagrada após denúncia da Cema, que identificou a venda irregular de produtos fornecidos gratuitamente pelo estado",
    "discovered_at": "2026-12-21T19:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1582054077278816",
    "formats": [
     "link"
    ],
@@ -47196,20 +47100,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2f42f6c0-3147-4bae-a08b-3826ee7f334e.jpeg",
    "key": "guid:6b297f6dc665ec000859d30d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1582054077278816"
+   },
    "source_published_at": "2026-12-21T19:36:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PC-AM indicia 25 pessoas por desvio de R$ 1,4 milhão em fórmulas nutricionais",
-   "updated_at": "2026-12-21T19:40:18+00:00",
+   "updated_at": "2026-12-22T04:11:12+00:00",
    "url": "https://marioadolfo.com/pc-am-indicia-25-pessoas-por-desvio-de-r-1-4-milhao-em-formulas-nutricionais/",
    "url_hash": "90e5a4023098c1d10dc8bab4"
   },
   "guid:6b298751c665ec000859d32b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-22T04:11:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582054333945457",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Vítima conheceu o investigado por meio de uma rede social e foi atraída até a residência dele",
    "discovered_at": "2026-12-21T20:20:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1582054333945457",
    "formats": [
     "link"
    ],
@@ -47217,20 +47131,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/698817ab-5b4d-4cdb-b477-76f7e4be5ae7.jpeg",
    "key": "guid:6b298751c665ec000859d32b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1582054333945457"
+   },
    "source_published_at": "2026-12-21T20:11:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Jovem é preso por atrair e estuprar adolescente de 14 anos em Manaus",
-   "updated_at": "2026-12-21T20:20:23+00:00",
+   "updated_at": "2026-12-22T04:11:35+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-por-atrair-e-estuprar-adolescente-de-14-anos-em-manaus/",
    "url_hash": "1a5b56e3e2ff67f4a459f71a"
   },
   "guid:6b299060c665ec000859d348": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-22T04:11:59+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582054633945427",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com quase dez mil metros quadrados de área, a unidade possui capacidade produtiva superior a 2,9 milhões de peças por ano",
    "discovered_at": "2026-12-21T21:00:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1582054633945427",
    "formats": [
     "link"
    ],
@@ -47238,11 +47162,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/38fb47b0-5f82-4e23-abaa-01de49f8f9d6.jpeg",
    "key": "guid:6b299060c665ec000859d348",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1582054633945427"
+   },
    "source_published_at": "2026-12-21T20:48:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suframa visita fábrica da Vivara e conhece expansão da produção em Manaus",
-   "updated_at": "2026-12-21T21:00:24+00:00",
+   "updated_at": "2026-12-22T04:11:59+00:00",
    "url": "https://marioadolfo.com/suframa-visita-fabrica-da-vivara-e-conhece-expansao-da-producao-em-manaus/",
    "url_hash": "f212db06f5584f86de0c2cbc"
   }
@@ -47250,9 +47176,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T04:00:28+00:00",
+  "last_run_at": "2026-12-22T04:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T04:02:11+00:00"
+  "saved_at": "2026-12-22T04:11:59+00:00"
  },
  "schema": 1
 }
