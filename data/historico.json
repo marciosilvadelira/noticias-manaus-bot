@@ -47078,14 +47078,76 @@
    "updated_at": "2026-12-22T13:50:26+00:00",
    "url": "https://marioadolfo.com/dito-feito-guerra-de-liminares/",
    "url_hash": "b93095dc210592c4ada1fb56"
+  },
+  "guid:6b2a7effc665ec000859d46c": {
+   "attempts": [
+    {
+     "at": "2026-12-22T14:00:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582520787232145",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Agências fecham no Natal e no Ano-Novo; Pix funcionará normalmente",
+   "discovered_at": "2026-12-22T14:00:28+00:00",
+   "fb_post_id": "107393769293726_1582520787232145",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a7effc665ec000859d46c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d8f8f5f0-02a0-455b-9df1-8a4783a4e7e1.jpg",
+   "key": "guid:6b2a7effc665ec000859d46c",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582520787232145"
+   },
+   "source_published_at": "2026-12-22T13:53:43+00:00",
+   "status": "published",
+   "title": "Bancos terão horários especiais de funcionamento no fim do ano",
+   "updated_at": "2026-12-22T14:00:34+00:00",
+   "url": "https://marioadolfo.com/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano/",
+   "url_hash": "aa05b6fb802f20b289f097fb"
+  },
+  "guid:6b2a80f5c665ec000859d480": {
+   "attempts": [
+    {
+     "at": "2026-12-22T14:00:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582521223898768",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "A vítima foi encontrada em condições precárias de higiene, enquanto o ambiente onde vivia também apresentava condições de insalubridade",
+   "discovered_at": "2026-12-22T14:00:28+00:00",
+   "fb_post_id": "107393769293726_1582521223898768",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a80f5c665ec000859d480",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/94ac4c05-b4de-41a5-9f47-059bc5264ae0.jpeg",
+   "key": "guid:6b2a80f5c665ec000859d480",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582521223898768"
+   },
+   "source_published_at": "2026-12-22T13:56:08+00:00",
+   "status": "published",
+   "title": "Mulher é presa por maus-tratos contra idoso de 83 anos em Manacapuru",
+   "updated_at": "2026-12-22T14:00:57+00:00",
+   "url": "https://marioadolfo.com/mulher-e-presa-por-maus-tratos-contra-idoso-de-83-anos-em-manacapuru/",
+   "url_hash": "bee0ea959db0f231b001583c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T13:50:19+00:00",
+  "last_run_at": "2026-12-22T14:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T13:50:26+00:00"
+  "saved_at": "2026-12-22T14:00:57+00:00"
  },
  "schema": 1
 }
