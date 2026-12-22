@@ -46892,14 +46892,45 @@
    "updated_at": "2026-12-22T11:10:21+00:00",
    "url": "https://marioadolfo.com/usf-nilton-lins-oferece-servicos-odontologicos-farmacia-e-vacina-para-a-populacao/",
    "url_hash": "128d2875ee0db5ea641cb6c6"
+  },
+  "guid:6b2a6184c665ec000859d414": {
+   "attempts": [
+    {
+     "at": "2026-12-22T11:50:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582403920577165",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Investigação apura suspeita de ocultação de recursos por meio de empresas, contas de terceiros e plataformas de apostas esportivas.",
+   "discovered_at": "2026-12-22T11:50:21+00:00",
+   "fb_post_id": "107393769293726_1582403920577165",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a6184c665ec000859d414",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d0d0c430-5d8f-4369-8db7-0830c8b7dda4.jpg",
+   "key": "guid:6b2a6184c665ec000859d414",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582403920577165"
+   },
+   "source_published_at": "2026-12-22T11:47:36+00:00",
+   "status": "published",
+   "title": "Flávio Bolsonaro é alvo de operação da PF sobre esquema de apostas",
+   "updated_at": "2026-12-22T11:50:25+00:00",
+   "url": "https://marioadolfo.com/flavio-bolsonaro-e-alvo-de-operacao-da-pf-sobre-esquema-de-apostas/",
+   "url_hash": "afcb2617748e8ca9cc5aca3d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T11:40:18+00:00",
+  "last_run_at": "2026-12-22T11:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T11:40:19+00:00"
+  "saved_at": "2026-12-22T11:50:25+00:00"
  },
  "schema": 1
 }
