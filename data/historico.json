@@ -47308,14 +47308,35 @@
    "updated_at": "2026-12-22T18:00:26+00:00",
    "url": "https://marioadolfo.com/com-3-379-casos-de-mpox-em-2026-brasil-reforca-vacinacao/",
    "url_hash": "8cd8ef8fa2c8981261a7edfc"
+  },
+  "guid:6b2abcbac665ec000859d54e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O piloto não teria conseguido acionar o trem de pouso. Com isso, a aeronave tocou a pista sem o trem e deslizou até parar",
+   "discovered_at": "2026-12-22T18:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2abcbac665ec000859d54e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1882cbd7-b432-4820-8445-da02a2da1c29.webp",
+   "key": "guid:6b2abcbac665ec000859d54e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T18:11:57+00:00",
+   "status": "pending",
+   "title": "Avião pousa no Aeroclube de Manaus sem acionar trem de pouso",
+   "updated_at": "2026-12-22T18:20:18+00:00",
+   "url": "https://marioadolfo.com/aviao-pousa-no-aeroclube-de-manaus-sem-acionar-trem-de-pouso/",
+   "url_hash": "f1c0a8e7be6a321fecb88cd3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T18:10:39+00:00",
+  "last_run_at": "2026-12-22T18:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T18:10:41+00:00"
+  "saved_at": "2026-12-22T18:20:19+00:00"
  },
  "schema": 1
 }
