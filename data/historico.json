@@ -47161,14 +47161,77 @@
    "updated_at": "2026-12-22T14:20:20+00:00",
    "url": "https://marioadolfo.com/buscas-por-criancas-desaparecidas-em-naufragio-no-am-sao-encerradas/",
    "url_hash": "489cc3ec34b7cdecb77a670f"
+  },
+  "guid:6b2a9641c665ec000859d4ae": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Instituição pediu à Justiça a realização de audiência de conciliação para discutir a realocação dos custodiados e a reforma ou construção de uma unidade prisional específica",
+   "discovered_at": "2026-12-22T15:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a9641c665ec000859d4ae",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8af08e6d-64b4-4ef6-8f4a-dbaf7f74f425.jpeg",
+   "key": "guid:6b2a9641c665ec000859d4ae",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T15:28:48+00:00",
+   "status": "pending",
+   "title": "Defensoria pede unidade exclusiva para policiais militares presos no AM",
+   "updated_at": "2026-12-22T15:40:19+00:00",
+   "url": "https://marioadolfo.com/defensoria-pede-unidade-exclusiva-para-policiais-militares-presos-no-am/",
+   "url_hash": "b97550e32f87187824192468"
+  },
+  "guid:6b2a97b2c665ec000859d4c7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Espetáculo gratuito segue até 27 de dezembro em cinco unidades da Nova Igreja Batista, com tema inspirado na Amazônia.",
+   "discovered_at": "2026-12-22T15:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a97b2c665ec000859d4c7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8fffda3b-27ef-4fa1-b0b7-818f812f0a64.jpeg",
+   "key": "guid:6b2a97b2c665ec000859d4c7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T15:36:34+00:00",
+   "status": "pending",
+   "title": "“Um Sonho de Natal na Floresta Encantada” entra na última semana de apresentações em Manaus",
+   "updated_at": "2026-12-22T15:40:19+00:00",
+   "url": "https://marioadolfo.com/um-sonho-de-natal-na-floresta-encantada-entra-na-ultima-semana-de-apresentacoes-em-manaus/",
+   "url_hash": "555dc4c4cab68f4e0e155c3e"
+  },
+  "guid:6b2a9930c665ec000859d4db": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A vítima relatou que já havia sido agredida pelo filho em outras ocasiões e que sofreu sequelas em decorrência das agressões",
+   "discovered_at": "2026-12-22T15:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2a9930c665ec000859d4db",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e834acbe-6b2f-4cfd-a65e-6b3835eb0465.jpg",
+   "key": "guid:6b2a9930c665ec000859d4db",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T15:39:04+00:00",
+   "status": "pending",
+   "title": "Homem é investigado por agredir o próprio pai em comunidade indígena de Alvarães",
+   "updated_at": "2026-12-22T15:40:19+00:00",
+   "url": "https://marioadolfo.com/homem-e-investigado-por-agredir-o-proprio-pai-em-comunidade-indigena-de-alvaraes/",
+   "url_hash": "b4a82f2f7274dfa36376ef26"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T15:30:36+00:00",
+  "last_run_at": "2026-12-22T15:40:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T15:30:37+00:00"
+  "saved_at": "2026-12-22T15:40:19+00:00"
  },
  "schema": 1
 }
