@@ -47266,14 +47266,56 @@
    "updated_at": "2026-12-22T16:40:21+00:00",
    "url": "https://marioadolfo.com/recesso-parlamentar-comeca-nesta-quarta-feira/",
    "url_hash": "519e1b8efc54736494fe5767"
+  },
+  "guid:6b2ab863c665ec000859d51e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Licenciado pelo Ipaam, criadouro estuda o veneno das espécies amazônicas para buscar tratamentos mais eficazes contra acidentes",
+   "discovered_at": "2026-12-22T18:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ab863c665ec000859d51e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/70ce0885-e5c9-4b48-9987-c54aa88613a0.jpeg",
+   "key": "guid:6b2ab863c665ec000859d51e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T17:52:48+00:00",
+   "status": "pending",
+   "title": "Amazonas incentiva criadouro de escorpiões para pesquisas científicas",
+   "updated_at": "2026-12-22T18:00:26+00:00",
+   "url": "https://marioadolfo.com/amazonas-incentiva-criadouro-de-escorpioes-para-pesquisas-cientificas/",
+   "url_hash": "3547e6fd3ca7a382acdb2839"
+  },
+  "guid:6b2ab954c665ec000859d538": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo",
+   "discovered_at": "2026-12-22T18:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ab954c665ec000859d538",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f905c636-8884-4c8e-9dc3-d9fd4bb8d54d.webp",
+   "key": "guid:6b2ab954c665ec000859d538",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T17:56:51+00:00",
+   "status": "pending",
+   "title": "Com 3.379 casos de Mpox em 2026, Brasil reforça vacinação",
+   "updated_at": "2026-12-22T18:00:26+00:00",
+   "url": "https://marioadolfo.com/com-3-379-casos-de-mpox-em-2026-brasil-reforca-vacinacao/",
+   "url_hash": "8cd8ef8fa2c8981261a7edfc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T17:50:20+00:00",
+  "last_run_at": "2026-12-22T18:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T17:50:21+00:00"
+  "saved_at": "2026-12-22T18:00:26+00:00"
  },
  "schema": 1
 }
