@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ada666952c09500099de27e": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Apresentação acontece às 20h, sob a regência de Elena Koynova, com repertório que reúne obras de Bach, Händel, Chiquinha Gonzaga e outros compositores",
-   "discovered_at": "2026-10-22T19:50:22+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada666952c09500099de27e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b10131f9-b7c9-46de-b343-921345653d4e.jpeg",
-   "key": "guid:6ada666952c09500099de27e",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-22T19:41:06+00:00",
-   "status": "skipped",
-   "title": "Mulheres comandam concerto especial de Outubro Rosa nesta sexta, no Teatro Amazonas",
-   "updated_at": "2026-10-23T19:50:19+00:00",
-   "url": "https://marioadolfo.com/mulheres-comandam-concerto-especial-de-outubro-rosa-nesta-sexta-no-teatro-amazonas/",
-   "url_hash": "996b887054287bd6f738dc56"
-  },
   "guid:6ada694d52c09500099de295": {
    "attempts": [],
    "category": "Brasil",
@@ -47334,9 +47313,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T19:40:20+00:00",
+  "last_run_at": "2026-12-22T19:50:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T19:40:21+00:00"
+  "saved_at": "2026-12-22T19:50:26+00:00"
  },
  "schema": 1
 }
