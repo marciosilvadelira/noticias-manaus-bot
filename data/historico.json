@@ -47224,14 +47224,56 @@
    "updated_at": "2026-12-22T15:40:19+00:00",
    "url": "https://marioadolfo.com/homem-e-investigado-por-agredir-o-proprio-pai-em-comunidade-indigena-de-alvaraes/",
    "url_hash": "b4a82f2f7274dfa36376ef26"
+  },
+  "guid:6b2aa5c0c665ec000859d4ef": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Balanço da Sudam mostra que incentivos fiscais beneficiaram 599 empreendimentos e geraram mais de 404 mil empregos na região",
+   "discovered_at": "2026-12-22T16:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2aa5c0c665ec000859d4ef",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6e3ead1-69c2-4ebd-bf2a-3dc0d9109431.jpg",
+   "key": "guid:6b2aa5c0c665ec000859d4ef",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T16:33:17+00:00",
+   "status": "pending",
+   "title": "Governo Federal investe R$ 101,8 bi na Amazônia Legal entre 2023 e 2026",
+   "updated_at": "2026-12-22T16:40:21+00:00",
+   "url": "https://marioadolfo.com/governo-federal-investe-r-101-8-bi-na-amazonia-legal-entre-2023-e-2026/",
+   "url_hash": "871eb17229defc4ef20ed818"
+  },
+  "guid:6b2aa6cdc665ec000859d50b": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Colegiado exercerá atribuições urgentes até 1º fevereiro de 2027",
+   "discovered_at": "2026-12-22T16:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2aa6cdc665ec000859d50b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/294cb323-69d8-4e00-bc09-2ebdf1c4a2b2.jpg",
+   "key": "guid:6b2aa6cdc665ec000859d50b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T16:37:44+00:00",
+   "status": "pending",
+   "title": "Recesso parlamentar começa nesta quarta-feira",
+   "updated_at": "2026-12-22T16:40:21+00:00",
+   "url": "https://marioadolfo.com/recesso-parlamentar-comeca-nesta-quarta-feira/",
+   "url_hash": "519e1b8efc54736494fe5767"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T16:30:23+00:00",
+  "last_run_at": "2026-12-22T16:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T16:30:24+00:00"
+  "saved_at": "2026-12-22T16:40:22+00:00"
  },
  "schema": 1
 }
