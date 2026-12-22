@@ -46986,6 +46986,37 @@
    "url": "https://marioadolfo.com/usf-nilton-lins-oferece-servicos-odontologicos-farmacia-e-vacina-para-a-populacao/",
    "url_hash": "128d2875ee0db5ea641cb6c6"
   },
+  "guid:6b29e06ac665ec000859d3f2": {
+   "attempts": [
+    {
+     "at": "2026-12-22T12:20:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582431673907723",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "A operação também incluiu serviços de limpeza, fiscalização do comércio informal e orientações sanitárias",
+   "discovered_at": "2026-12-22T12:20:19+00:00",
+   "fb_post_id": "107393769293726_1582431673907723",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29e06ac665ec000859d3f2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67513115-38d6-4068-8ee4-18fdc569f816.jpg",
+   "key": "guid:6b29e06ac665ec000859d3f2",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582431673907723"
+   },
+   "source_published_at": "2026-12-22T12:10:00+00:00",
+   "status": "published",
+   "title": "Prefeitura retira 27 moradias irregulares e aborda 28 pessoas em situação de rua na Manaus Moderna",
+   "updated_at": "2026-12-22T12:20:24+00:00",
+   "url": "https://marioadolfo.com/prefeitura-retira-27-moradias-irregulares-e-aborda-28-pessoas-em-situacao-de-rua-na-manaus-moderna/",
+   "url_hash": "d1f763da9055fea0ac4db67a"
+  },
   "guid:6b2a6184c665ec000859d414": {
    "attempts": [
     {
@@ -47021,9 +47052,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T12:10:18+00:00",
+  "last_run_at": "2026-12-22T12:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T12:11:08+00:00"
+  "saved_at": "2026-12-22T12:20:24+00:00"
  },
  "schema": 1
 }
