@@ -248,37 +248,6 @@
    "url": "https://marioadolfo.com/julgamento-de-acusado-de-matar-camila-fritz-e-adiado-em-manaus/",
    "url_hash": "a31cfdc311d1259dc2984593"
   },
-  "guid:6ada561552c09500099de187": {
-   "attempts": [
-    {
-     "at": "2026-10-23T04:12:08+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1516060393878185",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A finalidade é orientar sobre a alocação de recursos para que as obras sejam finalizadas",
-   "discovered_at": "2026-10-22T18:40:18+00:00",
-   "fb_post_id": "107393769293726_1516060393878185",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada561552c09500099de187",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1f898b96-170b-4094-9f37-1939d3aac34b.jpg",
-   "key": "guid:6ada561552c09500099de187",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1516060393878185"
-   },
-   "source_published_at": "2026-10-22T16:00:00+00:00",
-   "status": "published",
-   "title": "TCU inclui BR-319 na lista de obras rodoviárias prioritárias",
-   "updated_at": "2026-10-23T04:12:08+00:00",
-   "url": "https://marioadolfo.com/tcu-inclui-br-319-na-lista-de-obras-rodoviarias-prioritarias/",
-   "url_hash": "863401a27574bf4eddca2c08"
-  },
   "guid:6ada56b852c09500099de1a0": {
    "attempts": [
     {
@@ -47176,9 +47145,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T04:10:20+00:00",
+  "last_run_at": "2026-12-22T04:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T04:11:59+00:00"
+  "saved_at": "2026-12-22T04:20:18+00:00"
  },
  "schema": 1
 }
