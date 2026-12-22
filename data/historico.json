@@ -46831,6 +46831,99 @@
    "url": "https://marioadolfo.com/suframa-visita-fabrica-da-vivara-e-conhece-expansao-da-producao-em-manaus/",
    "url_hash": "f212db06f5584f86de0c2cbc"
   },
+  "guid:6b29b446c665ec000859d36e": {
+   "attempts": [
+    {
+     "at": "2026-12-22T12:11:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582422827241941",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Atuação no combate às chamas seguirá intensa no período de festas de fim de ano",
+   "discovered_at": "2026-12-22T12:10:19+00:00",
+   "fb_post_id": "107393769293726_1582422827241941",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29b446c665ec000859d36e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51fdecd4-a043-460a-9e77-b4c58b68b71d.jpeg",
+   "key": "guid:6b29b446c665ec000859d36e",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582422827241941"
+   },
+   "source_published_at": "2026-12-22T12:00:00+00:00",
+   "status": "published",
+   "title": "Governo Federal continua com apoio aos estados afetados por incêndios no Norte",
+   "updated_at": "2026-12-22T12:11:08+00:00",
+   "url": "https://marioadolfo.com/governo-federal-continua-com-apoio-aos-estados-afetados-por-incendios-no-norte/",
+   "url_hash": "d951f94bec765da310b128b5"
+  },
+  "guid:6b29b504c665ec000859d383": {
+   "attempts": [
+    {
+     "at": "2026-12-22T12:10:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582422477241976",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "O evento será uma noite especial de música, fé e contemplação, reunindo fiéis e famílias para celebrar o nascimento de Jesus Cristo",
+   "discovered_at": "2026-12-22T12:10:19+00:00",
+   "fb_post_id": "107393769293726_1582422477241976",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29b504c665ec000859d383",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5fb79bd3-c993-4c34-b762-e43ab9d202e7.jpeg",
+   "key": "guid:6b29b504c665ec000859d383",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582422477241976"
+   },
+   "source_published_at": "2026-12-22T12:00:00+00:00",
+   "status": "published",
+   "title": "Santuário São José Operário realiza Cantata de Natal Josefina 2026",
+   "updated_at": "2026-12-22T12:10:45+00:00",
+   "url": "https://marioadolfo.com/santuario-sao-jose-operario-realiza-cantata-de-natal-josefina-2026/",
+   "url_hash": "9c7121ac96565871e2fa458a"
+  },
+  "guid:6b29be9ac665ec000859d398": {
+   "attempts": [
+    {
+     "at": "2026-12-22T12:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1582422153908675",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Helena ocupa a segunda posição com 354 registros. E Ravi aparece na segunda opção entre os meninos, com 305 registros",
+   "discovered_at": "2026-12-22T12:10:19+00:00",
+   "fb_post_id": "107393769293726_1582422153908675",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b29be9ac665ec000859d398",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a64e3be3-551d-43e0-b579-7196fce1007e.webp",
+   "key": "guid:6b29be9ac665ec000859d398",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1582422153908675"
+   },
+   "source_published_at": "2026-12-22T12:00:00+00:00",
+   "status": "published",
+   "title": "Maria e Arthur lideram ranking de nomes de bebês no Amazonas em 2026",
+   "updated_at": "2026-12-22T12:10:23+00:00",
+   "url": "https://marioadolfo.com/maria-e-arthur-lideram-ranking-de-nomes-de-bebes-no-amazonas-em-2026/",
+   "url_hash": "fc5c7e7ea878752245459ccf"
+  },
   "guid:6b29c166c665ec000859d3c3": {
    "attempts": [
     {
@@ -46928,9 +47021,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T12:00:26+00:00",
+  "last_run_at": "2026-12-22T12:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T12:00:27+00:00"
+  "saved_at": "2026-12-22T12:11:08+00:00"
  },
  "schema": 1
 }
