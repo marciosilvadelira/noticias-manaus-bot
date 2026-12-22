@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ada5d4152c09500099de1fc": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "O ponto facultativo foi antecipado pela prefeitura para segunda-feira (26), enquanto no Estado os servidores vão folgar no dia 30",
-   "discovered_at": "2026-10-22T19:10:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ada5d4152c09500099de1fc",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6fa34caa-a842-4ae6-97ec-2ce4983b5a8e.jpg",
-   "key": "guid:6ada5d4152c09500099de1fc",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-22T19:02:23+00:00",
-   "status": "skipped",
-   "title": "Governo do AM e Prefeitura de Manaus alteram folga do Dia do Servidor Público",
-   "updated_at": "2026-10-23T19:10:16+00:00",
-   "url": "https://marioadolfo.com/governo-do-am-e-prefeitura-de-manaus-alteram-folga-do-dia-do-servidor-publico/",
-   "url_hash": "73a4b162f30d9dba9fc86c9b"
-  },
   "guid:6ada600652c09500099de212": {
    "attempts": [],
    "category": "Amazonas",
@@ -47371,14 +47350,56 @@
    "updated_at": "2026-12-22T19:00:24+00:00",
    "url": "https://marioadolfo.com/beto-simonetti-e-representantes-da-oab-am-se-reunem-com-omar-aziz/",
    "url_hash": "127804e1637a7b589047a5e2"
+  },
+  "guid:6b2ac7c9c665ec000859d5ce": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os serviços contemplam o trecho entre os quilômetros 346,2 e 433,1 da rodovia federal",
+   "discovered_at": "2026-12-22T19:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ac7c9c665ec000859d5ce",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb8c6dc8-df7b-4dcd-a6b7-ef3eba172b45.jpeg",
+   "key": "guid:6b2ac7c9c665ec000859d5ce",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T18:59:32+00:00",
+   "status": "pending",
+   "title": "BR-319: DNIT reabre licitação manutenção de 86,9 km no Amazonas",
+   "updated_at": "2026-12-22T19:10:17+00:00",
+   "url": "https://marioadolfo.com/br-319-dnit-reabre-licitacao-manutencao-de-86-9-km-no-amazonas/",
+   "url_hash": "03b611f5e40c1a30ec59ab8f"
+  },
+  "guid:6b2ac8e1c665ec000859d5f1": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Apreensões representaram um prejuízo estimado em mais de R$ 342,8 milhões ao crime organizado",
+   "discovered_at": "2026-12-22T19:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ac8e1c665ec000859d5f1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a86d6d57-a817-447b-889c-0453e95e2def.jpeg",
+   "key": "guid:6b2ac8e1c665ec000859d5f1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T19:02:54+00:00",
+   "status": "pending",
+   "title": "Polícia Civil apreende 17 toneladas de drogas no Amazonas em 2026",
+   "updated_at": "2026-12-22T19:10:17+00:00",
+   "url": "https://marioadolfo.com/policia-civil-apreende-17-toneladas-de-drogas-no-amazonas-em-2026/",
+   "url_hash": "0ee6f540f37d026fce681b2d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T19:00:24+00:00",
+  "last_run_at": "2026-12-22T19:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T19:00:25+00:00"
+  "saved_at": "2026-12-22T19:10:18+00:00"
  },
  "schema": 1
 }
