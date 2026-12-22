@@ -47329,14 +47329,56 @@
    "updated_at": "2026-12-22T18:20:18+00:00",
    "url": "https://marioadolfo.com/aviao-pousa-no-aeroclube-de-manaus-sem-acionar-trem-de-pouso/",
    "url_hash": "f1c0a8e7be6a321fecb88cd3"
+  },
+  "guid:6b2ac3bdc665ec000859d569": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Agressão ocorreu após um desentendimento entre o suspeito e a vítima por causa de uma dívida financeira",
+   "discovered_at": "2026-12-22T18:50:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ac3bdc665ec000859d569",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ec47e7f-5aa5-459d-a8c4-307f4058b48a.jpeg",
+   "key": "guid:6b2ac3bdc665ec000859d569",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T18:40:41+00:00",
+   "status": "pending",
+   "title": "Homem é preso por lesão corporal grave motivada por dívida",
+   "updated_at": "2026-12-22T18:50:37+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-lesao-corporal-grave-motivada-por-divida/",
+   "url_hash": "c89cdae16029124cecea9e8d"
+  },
+  "guid:6b2ac43bc665ec000859d580": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Em conversas com outro suspeito por meio de um aplicativo de mensagens, o autor chegou a detalhar e compartilhar registros de abusos sexuais",
+   "discovered_at": "2026-12-22T18:50:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ac43bc665ec000859d580",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce4ec830-9182-41d0-83e7-39966c462405.png",
+   "key": "guid:6b2ac43bc665ec000859d580",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-22T18:44:31+00:00",
+   "status": "pending",
+   "title": "Jovem é preso em Manaus por estupro e armazenar pornografia infantojuvenil",
+   "updated_at": "2026-12-22T18:50:37+00:00",
+   "url": "https://marioadolfo.com/jovem-e-preso-em-manaus-por-estupro-e-armazenar-pornografia-infantojuvenil/",
+   "url_hash": "9e9eaffe910b1c5e7d257619"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-22T18:40:35+00:00",
+  "last_run_at": "2026-12-22T18:50:37+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-22T18:40:36+00:00"
+  "saved_at": "2026-12-22T18:50:38+00:00"
  },
  "schema": 1
 }
