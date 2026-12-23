@@ -47098,14 +47098,77 @@
    "updated_at": "2026-12-23T15:50:20+00:00",
    "url": "https://marioadolfo.com/manaus-mantem-servicos-essenciais-durante-o-natal-veja-horarios/",
    "url_hash": "d6ce6d46d1ac49e50853c006"
+  },
+  "guid:6b2becc7c665ec000859d79a": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Ação nas estradas vai até 27 de dezembro",
+   "discovered_at": "2026-12-23T16:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2becc7c665ec000859d79a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fb9ad145-6087-4ff7-8fa4-488abe44fe00.jpeg",
+   "key": "guid:6b2becc7c665ec000859d79a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:47:57+00:00",
+   "status": "pending",
+   "title": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
+   "updated_at": "2026-12-23T16:00:31+00:00",
+   "url": "https://marioadolfo.com/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira/",
+   "url_hash": "df3d55b3e020998df0778f68"
+  },
+  "guid:6b2bed4ac665ec000859d7af": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Procedimento busca fiscalizar o planejamento da prefeitura para preenchimento de cargos efetivos; último certame municipal foi realizado em 2007",
+   "discovered_at": "2026-12-23T16:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bed4ac665ec000859d7af",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0924391c-cd2d-421c-a549-e4b42266bd13.jpeg",
+   "key": "guid:6b2bed4ac665ec000859d7af",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:51:04+00:00",
+   "status": "pending",
+   "title": "MPAM acompanha medidas para realização de concurso público em Eirunepé",
+   "updated_at": "2026-12-23T16:00:31+00:00",
+   "url": "https://marioadolfo.com/mpam-acompanha-medidas-para-realizacao-de-concurso-publico-em-eirunepe/",
+   "url_hash": "b1402e5a8ed0291fd6a5e704"
+  },
+  "guid:6b2bee9cc665ec000859d7c3": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Pereira de Souza, de 29 anos, na zona Norte de Manaus.\nO condutor havia sido preso em flagrante após a colisão, ocorrida nas proximidades da entrada do residencial Viver Melhor",
+   "discovered_at": "2026-12-23T16:00:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bee9cc665ec000859d7c3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ecf8ff6f-f91f-4e65-b955-de79deec7b51.webp",
+   "key": "guid:6b2bee9cc665ec000859d7c3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:54:59+00:00",
+   "status": "pending",
+   "title": "Motorista de amarelinho envolvido em acidente que matou motociclista é solto em Manaus",
+   "updated_at": "2026-12-23T16:00:31+00:00",
+   "url": "https://marioadolfo.com/motorista-de-amarelinho-envolvido-em-acidente-que-matou-motociclista-e-solto-em-manaus/",
+   "url_hash": "3a0543e41b57c1762d1333b2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T15:50:20+00:00",
+  "last_run_at": "2026-12-23T16:00:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T15:50:21+00:00"
+  "saved_at": "2026-12-23T16:00:32+00:00"
  },
  "schema": 1
 }
