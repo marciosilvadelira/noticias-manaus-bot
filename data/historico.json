@@ -46993,14 +46993,56 @@
    "updated_at": "2026-12-23T15:20:21+00:00",
    "url": "https://marioadolfo.com/manaus-oferece-autoteste-de-hiv-gratuito-em-34-unidades-de-saude/",
    "url_hash": "3f0e25887e214d175c0417f7"
+  },
+  "guid:6b2be802c665ec000859d732": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Polícia Civil apreendeu um Volkswagen Tera em uma loja no Monte das Oliveiras; investigação começou em agosto.",
+   "discovered_at": "2026-12-23T15:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2be802c665ec000859d732",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b61f121e-406a-42be-aba6-bfbd7d7bf871.jpeg",
+   "key": "guid:6b2be802c665ec000859d732",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:27:04+00:00",
+   "status": "pending",
+   "title": "Dois empresários são presos por revenda de carros alugados com fraude em Manaus",
+   "updated_at": "2026-12-23T15:40:19+00:00",
+   "url": "https://marioadolfo.com/dois-empresarios-sao-presos-por-revenda-de-carros-alugados-com-fraude-em-manaus/",
+   "url_hash": "e932d890d5e862fbabbc99d5"
+  },
+  "guid:6b2be8aac665ec000859d747": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Investigação em Tonantins também apura relato de outra neta, que afirmou ter sofrido abusos durante a infância",
+   "discovered_at": "2026-12-23T15:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2be8aac665ec000859d747",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/03400e21-b2a4-4c93-bb80-a81a540b60dd.jpg",
+   "key": "guid:6b2be8aac665ec000859d747",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:30:29+00:00",
+   "status": "pending",
+   "title": "Idoso de 78 anos é preso suspeito de estuprar neta de 1 ano no AM",
+   "updated_at": "2026-12-23T15:40:19+00:00",
+   "url": "https://marioadolfo.com/idoso-de-78-anos-e-preso-suspeito-de-estuprar-neta-de-1-ano-no-am/",
+   "url_hash": "c0e3f4386d9881e5bcf3d3fb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T15:30:22+00:00",
+  "last_run_at": "2026-12-23T15:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T15:30:24+00:00"
+  "saved_at": "2026-12-23T15:40:20+00:00"
  },
  "schema": 1
 }
