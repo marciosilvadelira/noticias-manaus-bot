@@ -207,27 +207,6 @@
    "url": "https://marioadolfo.com/governo-federal-libera-r-7-9-milhoes-para-acoes-emergenciais-no-amazonas/",
    "url_hash": "cbc4a1f406455c7f637e92f7"
   },
-  "guid:6adbd01b52c09500099de6d5": {
-   "attempts": [],
-   "category": "Parintins",
-   "description": "Novos integrantes vão participar de shows, apresentações especiais e fazer parte do bloco artístico e coreográfico do projeto de arena",
-   "discovered_at": "2026-10-23T21:30:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbd01b52c09500099de6d5",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/138a8bca-e86d-47e0-a5d2-57252f7bdcfe.jpg",
-   "key": "guid:6adbd01b52c09500099de6d5",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-23T21:24:13+00:00",
-   "status": "skipped",
-   "title": "Garantido Show abre inscrição para novos dançarinos em Parintins",
-   "updated_at": "2026-10-24T21:30:19+00:00",
-   "url": "https://marioadolfo.com/garantido-show-abre-inscricao-para-novos-dancarinos-em-parintins/",
-   "url_hash": "ce4607d695c89b9a8b21977e"
-  },
   "guid:6adbdb8452c09500099de6ea": {
    "attempts": [
     {
@@ -47313,9 +47292,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T21:26:54+00:00",
+  "last_run_at": "2026-12-23T21:30:39+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T21:26:56+00:00"
+  "saved_at": "2026-12-23T21:30:39+00:00"
  },
  "schema": 1
 }
