@@ -46930,14 +46930,35 @@
    "updated_at": "2026-12-23T11:50:18+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-vai-construir-tres-escolas-de-tempo-integral-com-piscina-e-laboratorio/",
    "url_hash": "b79de7861689c4b93f20b72e"
+  },
+  "guid:6b2bd23dc665ec000859d6f3": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Fiscalização identificou indícios de exploração madeireira e produção de carvão vegetal na Vila Amazônia",
+   "discovered_at": "2026-12-23T14:20:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bd23dc665ec000859d6f3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2ef5bb2f-3d2b-4e5b-bbad-5b6547ca1652.jpeg",
+   "key": "guid:6b2bd23dc665ec000859d6f3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T14:13:17+00:00",
+   "status": "pending",
+   "title": "Ipaam interdita em Parintins área atingida por queimadas equivalente a quase 2 mil campos de futebol",
+   "updated_at": "2026-12-23T14:20:18+00:00",
+   "url": "https://marioadolfo.com/ipaam-interdita-em-parintins-area-atingida-por-queimadas-equivalente-a-quase-2-mil-campos-de-futebol/",
+   "url_hash": "29362b20d67a19e1d21eb370"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T14:10:18+00:00",
+  "last_run_at": "2026-12-23T14:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T14:10:19+00:00"
+  "saved_at": "2026-12-23T14:20:18+00:00"
  },
  "schema": 1
 }
