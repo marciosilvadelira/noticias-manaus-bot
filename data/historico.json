@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6adba26352c09500099de555": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Planejada há seis meses, distribuição de urnas mobiliza equipes terrestres e fluviais para garantir a votação em Manaus e no interior, apesar dos desafios impostos pela estiagem",
-   "discovered_at": "2026-10-23T18:10:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adba26352c09500099de555",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/913094cb-4401-4980-8e37-08a5ba937155.jpeg",
-   "key": "guid:6adba26352c09500099de555",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-23T18:09:26+00:00",
-   "status": "skipped",
-   "title": "TRE-AM inicia distribuição de mais de 4 mil urnas para o segundo turno em Manaus",
-   "updated_at": "2026-10-24T18:10:16+00:00",
-   "url": "https://marioadolfo.com/tre-am-inicia-distribuicao-de-mais-de-4-mil-urnas-para-o-segundo-turno-em-manaus/",
-   "url_hash": "0df42a81ee732bc1fc208387"
-  },
   "guid:6adbaa4a52c09500099de569": {
    "attempts": [],
    "category": "Brasil",
@@ -47329,14 +47308,35 @@
    "updated_at": "2026-12-23T17:50:19+00:00",
    "url": "https://marioadolfo.com/policia-civil-realiza-operacao-para-cumprimento-de-ordens-judiciais-em-manaus/",
    "url_hash": "e998256291e2f8f134ecd70f"
+  },
+  "guid:6b2c0b20c665ec000859d8ad": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "O relatório final da investigação foi concluído em 22 de dezembro e encaminhado à 9ª Vara Federal de Curitiba e ao Ministério Público Federal (MPF).",
+   "discovered_at": "2026-12-23T18:10:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c0b20c665ec000859d8ad",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/956c220d-2ac5-4df2-b7ed-e1a0e20a572e.webp",
+   "key": "guid:6b2c0b20c665ec000859d8ad",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T17:58:13+00:00",
+   "status": "pending",
+   "title": "PF indicia ex-ministro Paulo Guedes e outras 14 pessoas por crimes contra sistema financeiro",
+   "updated_at": "2026-12-23T18:10:20+00:00",
+   "url": "https://marioadolfo.com/pf-indicia-ex-ministro-paulo-guedes-e-outras-14-pessoas-por-crimes-contra-sistema-financeiro/",
+   "url_hash": "b0d53dc23d788c0cb33550e5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T18:00:31+00:00",
+  "last_run_at": "2026-12-23T18:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T18:00:32+00:00"
+  "saved_at": "2026-12-23T18:10:21+00:00"
  },
  "schema": 1
 }
