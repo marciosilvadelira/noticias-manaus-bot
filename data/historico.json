@@ -47329,14 +47329,35 @@
    "updated_at": "2026-12-23T17:40:22+00:00",
    "url": "https://marioadolfo.com/sejusc-inaugura-minibiblioteca-no-centro-socioeducativo-de-internacao-feminina/",
    "url_hash": "b1448bafb4155343ace5722b"
+  },
+  "guid:6b2c0732c665ec000859d892": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A operação envolve o cumprimento de mandados de prisão preventiva, regressão cautelar, condenações judiciais e recapturas de foragidos da Justiça",
+   "discovered_at": "2026-12-23T17:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c0732c665ec000859d892",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9ea3fb74-0bee-4397-91cf-bf87233ac734.jpeg",
+   "key": "guid:6b2c0732c665ec000859d892",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T17:40:23+00:00",
+   "status": "pending",
+   "title": "Polícia Civil realiza operação para cumprimento de ordens judiciais em Manaus",
+   "updated_at": "2026-12-23T17:50:19+00:00",
+   "url": "https://marioadolfo.com/policia-civil-realiza-operacao-para-cumprimento-de-ordens-judiciais-em-manaus/",
+   "url_hash": "e998256291e2f8f134ecd70f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T17:40:21+00:00",
+  "last_run_at": "2026-12-23T17:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T17:40:23+00:00"
+  "saved_at": "2026-12-23T17:50:19+00:00"
  },
  "schema": 1
 }
