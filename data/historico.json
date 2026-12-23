@@ -47161,14 +47161,77 @@
    "updated_at": "2026-12-23T16:00:31+00:00",
    "url": "https://marioadolfo.com/motorista-de-amarelinho-envolvido-em-acidente-que-matou-motociclista-e-solto-em-manaus/",
    "url_hash": "3a0543e41b57c1762d1333b2"
+  },
+  "guid:6b2bf6a8c665ec000859d7d8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Município acumula dívida previdenciária de R$ 19,4 milhões e registrou 177 exonerações e rescisões de contratos no mês passado",
+   "discovered_at": "2026-12-23T16:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bf6a8c665ec000859d7d8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ba286432-d370-4b54-85c3-0724de190500.jpeg",
+   "key": "guid:6b2bf6a8c665ec000859d7d8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T16:30:37+00:00",
+   "status": "pending",
+   "title": "Show de R$ 800 mil para o réveillon de Borba é investigado pelo MPAM",
+   "updated_at": "2026-12-23T16:40:19+00:00",
+   "url": "https://marioadolfo.com/show-de-r-800-mil-para-o-reveillon-de-borba-e-investigado-pelo-mpam/",
+   "url_hash": "0a4811f9b26d38bd346beb22"
+  },
+  "guid:6b2bf7a7c665ec000859d7fd": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Operação demonstra efetividade de trabalho integrado, diz nota",
+   "discovered_at": "2026-12-23T16:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bf7a7c665ec000859d7fd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d787b3a-e4c5-4290-94c7-8c38bd9d3946.webp",
+   "key": "guid:6b2bf7a7c665ec000859d7fd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T16:33:57+00:00",
+   "status": "pending",
+   "title": "Planalto afirma que segurança para a posse de Lula está garantida",
+   "updated_at": "2026-12-23T16:40:19+00:00",
+   "url": "https://marioadolfo.com/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida/",
+   "url_hash": "c7fd0cca570125b6043b2027"
+  },
+  "guid:6b2bf85fc665ec000859d815": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Empresa vai mobilizar 488 profissionais para reduzir riscos de interrupções não programadas, durante as festas de fim de ano",
+   "discovered_at": "2026-12-23T16:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bf85fc665ec000859d815",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/04e41f05-17bc-40fc-ac3d-3dd19805e781.jpeg",
+   "key": "guid:6b2bf85fc665ec000859d815",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T13:00:00+00:00",
+   "status": "pending",
+   "title": "Âmbar Energia reforça sistema elétrico para Natal e Réveillon",
+   "updated_at": "2026-12-23T16:40:19+00:00",
+   "url": "https://marioadolfo.com/ambar-energia-reforca-sistema-eletrico-para-natal-e-reveillon/",
+   "url_hash": "1ef20c5e080da5f26f501451"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T16:30:09+00:00",
+  "last_run_at": "2026-12-23T16:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T16:30:09+00:00"
+  "saved_at": "2026-12-23T16:40:20+00:00"
  },
  "schema": 1
 }
