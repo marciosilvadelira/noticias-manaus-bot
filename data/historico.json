@@ -62,27 +62,6 @@
    "url": "https://marioadolfo.com/segundo-turno-saiba-como-consultar-local-de-votacao-para-domingo/",
    "url_hash": "4cdf9c9521c1b5fcc2c5e1a0"
   },
-  "guid:6adbc3e752c09500099de62c": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Serviço oferece acompanhamento terapêutico a 250 crianças e contribui para o desenvolvimento de habilidades motoras, cognitivas, comunicativas e sociais",
-   "discovered_at": "2026-10-23T20:40:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbc3e752c09500099de62c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62db74e9-3f9e-4a88-af71-9eeea0a5bb24.jpeg",
-   "key": "guid:6adbc3e752c09500099de62c",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-23T20:32:47+00:00",
-   "status": "skipped",
-   "title": "Mais de 74 mil sessões terapêuticas foram realizadas no Caic TEA Gilson Moreira",
-   "updated_at": "2026-10-24T20:40:13+00:00",
-   "url": "https://marioadolfo.com/mais-de-74-mil-sessoes-terapeuticas-foram-realizadas-no-caic-tea-gilson-moreira/",
-   "url_hash": "63613954049ca6ba204ffd67"
-  },
   "guid:6adbc51b52c09500099de647": {
    "attempts": [
     {
@@ -47292,9 +47271,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T20:30:41+00:00",
+  "last_run_at": "2026-12-23T20:40:38+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T20:30:42+00:00"
+  "saved_at": "2026-12-23T20:40:39+00:00"
  },
  "schema": 1
 }
