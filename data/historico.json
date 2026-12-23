@@ -1,98 +1,5 @@
 {
  "items": {
-  "guid:6adb9b2c52c09500099de4e8": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:31:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517030650447826",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Julgamentos ocorrem na segunda-feira (26), a partir das 10h, com transmissão pelo Facebook e YouTube.",
-   "discovered_at": "2026-10-23T17:40:15+00:00",
-   "fb_post_id": "107393769293726_1517030650447826",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb9b2c52c09500099de4e8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/db02bdc0-3816-4a74-89ec-b6c1a03eb34d.jpg",
-   "key": "guid:6adb9b2c52c09500099de4e8",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517030650447826"
-   },
-   "source_published_at": "2026-10-23T17:39:18+00:00",
-   "status": "published",
-   "title": "TCE-AM aprecia 69 processos na sessão de segunda-feira, dia 26",
-   "updated_at": "2026-10-24T04:31:12+00:00",
-   "url": "https://marioadolfo.com/tce-am-aprecia-69-processos-na-sessao-de-segunda-feira-dia-26/",
-   "url_hash": "098a5b80428dc828ba9ed0ba"
-  },
-  "guid:6adb9ca352c09500099de512": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:31:37+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517031107114447",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Projeto da Prefeitura de Manaus prevê retirar cabos aéreos, renovar o espaço público e preservar as 17 árvores da rua.",
-   "discovered_at": "2026-10-23T17:50:14+00:00",
-   "fb_post_id": "107393769293726_1517031107114447",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb9ca352c09500099de512",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7cc8cb4c-9133-4916-a637-f318c52a045f.jpg",
-   "key": "guid:6adb9ca352c09500099de512",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517031107114447"
-   },
-   "source_published_at": "2026-10-23T17:44:19+00:00",
-   "status": "published",
-   "title": "Obra na Ferreira Pena avança com calçamento e instalação de infraestrutura subterrânea",
-   "updated_at": "2026-10-24T04:31:37+00:00",
-   "url": "https://marioadolfo.com/obra-na-ferreira-pena-avanca-com-calcamento-e-instalacao-de-infraestrutura-subterranea/",
-   "url_hash": "e63f6091ecd4a6a9655823a4"
-  },
-  "guid:6adb9cdc52c09500099de51a": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:32:02+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517031343781090",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A Maternidade Dr. Moura Tapajóz mantém plantão 24 horas para assistência hospitalar a mulheres durante a gravidez, parto e puerpério",
-   "discovered_at": "2026-10-23T17:50:14+00:00",
-   "fb_post_id": "107393769293726_1517031343781090",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb9cdc52c09500099de51a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3ad9ae13-a523-4b71-8a76-7434580727ea.jpeg",
-   "key": "guid:6adb9cdc52c09500099de51a",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517031343781090"
-   },
-   "source_published_at": "2026-10-23T17:48:18+00:00",
-   "status": "published",
-   "title": "Prefeitura garante serviços essenciais no aniversário de Manaus e no ponto facultativo do Servidor",
-   "updated_at": "2026-10-24T04:32:02+00:00",
-   "url": "https://marioadolfo.com/prefeitura-garante-servicos-essenciais-no-aniversario-de-manaus-e-no-ponto-facultativo-do-servidor/",
-   "url_hash": "350d4a2454c60813b9c3a387"
-  },
   "guid:6adb9dae52c09500099de537": {
    "attempts": [],
    "category": "Amazonas",
@@ -46872,9 +46779,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T04:30:24+00:00",
+  "last_run_at": "2026-12-23T04:40:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T04:30:53+00:00"
+  "saved_at": "2026-12-23T04:40:19+00:00"
  },
  "schema": 1
 }
