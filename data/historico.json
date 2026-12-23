@@ -1,67 +1,5 @@
 {
  "items": {
-  "guid:6adb966252c09500099de4b0": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:22:02+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517024413781783",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Durante as diligências, os policiais trocaram tiros com os suspeitos. Os homens conseguiram fugir e abandonaram a droga no local",
-   "discovered_at": "2026-10-23T17:40:15+00:00",
-   "fb_post_id": "107393769293726_1517024413781783",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb966252c09500099de4b0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8c40cac3-29f4-40f3-863e-6ac8dddb83d6.jpeg",
-   "key": "guid:6adb966252c09500099de4b0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517024413781783"
-   },
-   "source_published_at": "2026-10-23T17:32:12+00:00",
-   "status": "published",
-   "title": "Polícia apreende 1,5 tonelada de skunk após troca de tiros em Novo Airão",
-   "updated_at": "2026-10-24T04:22:02+00:00",
-   "url": "https://marioadolfo.com/policia-apreende-1-5-tonelada-de-skunk-apos-troca-de-tiros-em-novo-airao/",
-   "url_hash": "11d3a434a86753af0531a60e"
-  },
-  "guid:6adb99fb52c09500099de4be": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:30:22+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517030057114552",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Demandas foram enviadas à instituição por associações, lideranças indígenas e organizações representativas de comunidades tradicionais após eleitores de diversas regiões do Amazonas enfrentarem dificuldades para votar no primeiro turno",
-   "discovered_at": "2026-10-23T17:40:15+00:00",
-   "fb_post_id": "107393769293726_1517030057114552",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb99fb52c09500099de4be",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/126ac0de-6793-4502-a16b-75ac4a11aae4.jpeg",
-   "key": "guid:6adb99fb52c09500099de4be",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517030057114552"
-   },
-   "source_published_at": "2026-10-23T17:34:09+00:00",
-   "status": "published",
-   "title": "Mais de 1,7 mil eleitores de comunidades no AM relatam falta de transporte no 2º turno",
-   "updated_at": "2026-10-24T04:30:22+00:00",
-   "url": "https://marioadolfo.com/eleicoes-2026-mais-de-1-7-mil-eleitores-de-comunidades-no-am-relataram-dificuldade-de-transporte/",
-   "url_hash": "579230a581c034847d98f64c"
-  },
   "guid:6adb9b2c52c09500099de4e8": {
    "attempts": [
     {
@@ -92,37 +30,6 @@
    "updated_at": "2026-10-24T04:31:12+00:00",
    "url": "https://marioadolfo.com/tce-am-aprecia-69-processos-na-sessao-de-segunda-feira-dia-26/",
    "url_hash": "098a5b80428dc828ba9ed0ba"
-  },
-  "guid:6adb9b6452c09500099de4ee": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:30:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517030350447856",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Comparecimento às urnas confirma que beneficiário está vivo",
-   "discovered_at": "2026-10-23T17:40:15+00:00",
-   "fb_post_id": "107393769293726_1517030350447856",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb9b6452c09500099de4ee",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/11532a6c-9a74-47e8-aca0-68cadfab84ea.jpeg",
-   "key": "guid:6adb9b6452c09500099de4ee",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517030350447856"
-   },
-   "source_published_at": "2026-10-23T17:38:43+00:00",
-   "status": "published",
-   "title": "Voto no 2º turno pode atualizar Prova de Vida do INSS",
-   "updated_at": "2026-10-24T04:30:47+00:00",
-   "url": "https://marioadolfo.com/voto-no-2o-turno-pode-atualizar-prova-de-vida-do-inss/",
-   "url_hash": "685bd08d6f5ba859ea55f064"
   },
   "guid:6adb9ca352c09500099de512": {
    "attempts": [
@@ -46900,11 +46807,19 @@
    "url_hash": "0ee6f540f37d026fce681b2d"
   },
   "guid:6b2ac9b7c665ec000859d60e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:30:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583169857167238",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O pagamento será realizado entre os dias 20 e 30 de janeiro de 2027, segundo a prefeitura de Manaus",
    "discovered_at": "2026-12-22T19:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583169857167238",
    "formats": [
     "link"
    ],
@@ -46912,20 +46827,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/52e16356-18a9-4c93-be6a-34e8b861ad76.jpeg",
    "key": "guid:6b2ac9b7c665ec000859d60e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583169857167238"
+   },
    "source_published_at": "2026-12-22T19:08:26+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Profissionais da educação municipal de Manaus vão receber abono de até R$ 7,5 mil",
-   "updated_at": "2026-12-22T19:20:20+00:00",
+   "updated_at": "2026-12-23T04:30:29+00:00",
    "url": "https://marioadolfo.com/profissionais-da-educacao-municipal-de-manaus-vao-receber-abono-de-ate-r-7-5-mil/",
    "url_hash": "696ff65abc34b6121905cdd0"
   },
   "guid:6b2ae6c2c665ec000859d631": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:30:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583170140500543",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Operação conta com reforço do policiamento terrestre, aéreo e fluvial, além de ações de fiscalização de trânsito em Manaus e no interior",
    "discovered_at": "2026-12-22T21:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583170140500543",
    "formats": [
     "link"
    ],
@@ -46933,11 +46858,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/20253679-f2b7-4999-9076-0134cf31ca9a.jpeg",
    "key": "guid:6b2ae6c2c665ec000859d631",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583170140500543"
+   },
    "source_published_at": "2026-12-22T21:10:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo do Amazonas lança Operação Final de Ano Mais Seguro 2026",
-   "updated_at": "2026-12-22T21:20:20+00:00",
+   "updated_at": "2026-12-23T04:30:53+00:00",
    "url": "https://marioadolfo.com/governo-do-amazonas-lanca-operacao-final-de-ano-mais-seguro-2026/",
    "url_hash": "c2306b48dbc0810d01a35483"
   }
@@ -46945,9 +46872,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T04:20:20+00:00",
+  "last_run_at": "2026-12-23T04:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T04:22:00+00:00"
+  "saved_at": "2026-12-23T04:30:53+00:00"
  },
  "schema": 1
 }
