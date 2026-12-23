@@ -47035,14 +47035,77 @@
    "updated_at": "2026-12-23T15:40:19+00:00",
    "url": "https://marioadolfo.com/idoso-de-78-anos-e-preso-suspeito-de-estuprar-neta-de-1-ano-no-am/",
    "url_hash": "c0e3f4386d9881e5bcf3d3fb"
+  },
+  "guid:6b2bea84c665ec000859d75c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Instituto fiscalizou 1,1 milhão de itens na Operação Natal Seguro",
+   "discovered_at": "2026-12-23T15:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bea84c665ec000859d75c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/50e12323-2174-4f92-9489-3286e1eb419d.jpg",
+   "key": "guid:6b2bea84c665ec000859d75c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:38:32+00:00",
+   "status": "pending",
+   "title": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
+   "updated_at": "2026-12-23T15:50:20+00:00",
+   "url": "https://marioadolfo.com/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares/",
+   "url_hash": "21d296f6966981ffe00af731"
+  },
+  "guid:6b2beb82c665ec000859d770": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Estruturas foram instaladas no Maranhão e em Santo Antônio do Tracajá e atenderão ao transporte de passageiros, estudantes e pacientes.",
+   "discovered_at": "2026-12-23T15:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2beb82c665ec000859d770",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8790726c-5b09-42eb-85d2-893b0f2ad7d8.jpeg",
+   "key": "guid:6b2beb82c665ec000859d770",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:41:50+00:00",
+   "status": "pending",
+   "title": "Parintins entrega portos flutuantes em duas comunidades rurais",
+   "updated_at": "2026-12-23T15:50:20+00:00",
+   "url": "https://marioadolfo.com/parintins-entrega-portos-flutuantes-em-duas-comunidades-rurais/",
+   "url_hash": "4e2191dd082650b075c8ba1c"
+  },
+  "guid:6b2bebe9c665ec000859d784": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Samu, maternidade e duas unidades de saúde funcionarão normalmente ou em regime especial durante a véspera e o feriado.",
+   "discovered_at": "2026-12-23T15:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bebe9c665ec000859d784",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f208474-e33d-4dc0-ad56-867b81678b3e.jpg",
+   "key": "guid:6b2bebe9c665ec000859d784",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:44:20+00:00",
+   "status": "pending",
+   "title": "Manaus mantém serviços essenciais durante o Natal; veja horários",
+   "updated_at": "2026-12-23T15:50:20+00:00",
+   "url": "https://marioadolfo.com/manaus-mantem-servicos-essenciais-durante-o-natal-veja-horarios/",
+   "url_hash": "d6ce6d46d1ac49e50853c006"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T15:40:19+00:00",
+  "last_run_at": "2026-12-23T15:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T15:40:20+00:00"
+  "saved_at": "2026-12-23T15:50:21+00:00"
  },
  "schema": 1
 }
