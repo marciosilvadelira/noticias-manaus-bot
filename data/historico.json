@@ -46774,14 +46774,45 @@
    "updated_at": "2026-12-23T04:30:53+00:00",
    "url": "https://marioadolfo.com/governo-do-amazonas-lanca-operacao-final-de-ano-mais-seguro-2026/",
    "url_hash": "c2306b48dbc0810d01a35483"
+  },
+  "guid:6b2b137fc665ec000859d64a": {
+   "attempts": [
+    {
+     "at": "2026-12-23T11:30:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583466550470902",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Arrecadação mobilizou servidores de 15 órgãos estaduais; programação contou com atividades culturais e recreativas",
+   "discovered_at": "2026-12-23T11:30:23+00:00",
+   "fb_post_id": "107393769293726_1583466550470902",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2b137fc665ec000859d64a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c56b11c1-2ec8-436f-b593-ff1cb25abbaa.jpeg",
+   "key": "guid:6b2b137fc665ec000859d64a",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1583466550470902"
+   },
+   "source_published_at": "2026-12-23T11:20:00+00:00",
+   "status": "published",
+   "title": "Crianças recebem brinquedos da campanha Natal do Coração 2026",
+   "updated_at": "2026-12-23T11:30:26+00:00",
+   "url": "https://marioadolfo.com/criancas-recebem-brinquedos-da-campanha-natal-do-coracao-2026/",
+   "url_hash": "f73f835a7213565acebfb3c5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T11:20:35+00:00",
+  "last_run_at": "2026-12-23T11:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T11:20:36+00:00"
+  "saved_at": "2026-12-23T11:30:26+00:00"
  },
  "schema": 1
 }
