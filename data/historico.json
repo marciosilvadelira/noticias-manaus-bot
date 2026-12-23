@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6adb4f3a52c09500099de32b": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:00:32+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517010117116546",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Candidata Maria do Carmo tem uma longa trajetória de problemas com pagamentos como dívida milionária com instituições financeiras, calote no  IPTU e até “gato” na conta de água da Fametro",
-   "discovered_at": "2026-10-23T12:20:17+00:00",
-   "fb_post_id": "107393769293726_1517010117116546",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb4f3a52c09500099de32b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/90551b0b-aeee-4f03-b828-ca0617ed2185.webp",
-   "key": "guid:6adb4f3a52c09500099de32b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517010117116546"
-   },
-   "source_published_at": "2026-10-23T12:15:07+00:00",
-   "status": "published",
-   "title": "Justiça condena funcionários de Maria do Carmo por pagar conta de luz da Fametro com dinheiro da Seduc",
-   "updated_at": "2026-10-24T04:00:32+00:00",
-   "url": "https://marioadolfo.com/justica-condena-funcionarios-de-maria-do-carmo-por-pagar-conta-de-luz-da-fametro-com-dinheiro-da-seduc/",
-   "url_hash": "c0830acdf2b01c1bb7b37c19"
-  },
-  "guid:6adb522552c09500099de351": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:01:03+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517010380449853",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Apesar da diferença de quatro pontos percentuais, os candidatos estão tecnicamente empatados, considerando a margem de erro de dois pontos percentuais para mais ou para menos.",
-   "discovered_at": "2026-10-23T12:30:18+00:00",
-   "fb_post_id": "107393769293726_1517010380449853",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb522552c09500099de351",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8a434e70-6861-47e8-8cfa-53fb39e4bdb8.jpg",
-   "key": "guid:6adb522552c09500099de351",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517010380449853"
-   },
-   "source_published_at": "2026-10-23T12:28:51+00:00",
-   "status": "published",
-   "title": "Flávio Bolsonaro tem 52% e Lula, 48% dos votos válidos, aponta Real Time Big Data",
-   "updated_at": "2026-10-24T04:01:03+00:00",
-   "url": "https://marioadolfo.com/flavio-bolsonaro-tem-52-e-lula-48-dos-votos-validos-aponta-real-time-big-data/",
-   "url_hash": "9e186a3197ec7fa82ba4a2c3"
-  },
-  "guid:6adb64a252c09500099de36c": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:01:30+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517010700449821",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Passeatas e carreatas ainda podem ocorrer até amanhã",
-   "discovered_at": "2026-10-23T13:50:15+00:00",
-   "fb_post_id": "107393769293726_1517010700449821",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb64a252c09500099de36c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aed35e29-d56e-4091-929d-7dbb455f5e4f.jpg",
-   "key": "guid:6adb64a252c09500099de36c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517010700449821"
-   },
-   "source_published_at": "2026-10-23T13:45:51+00:00",
-   "status": "published",
-   "title": "Propaganda eleitoral gratuita termina nesta sexta-feira",
-   "updated_at": "2026-10-24T04:01:30+00:00",
-   "url": "https://marioadolfo.com/propaganda-eleitoral-gratuita-termina-nesta-sexta-feira/",
-   "url_hash": "059cc5f8cbd686d876d5db18"
-  },
-  "guid:6adb65ea52c09500099de386": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:01:56+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517011023783122",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "São necessários R$ 43,9 milhões para garantir a conclusão da pavimentação do Lote 1C até o final de 2027.",
-   "discovered_at": "2026-10-23T14:00:25+00:00",
-   "fb_post_id": "107393769293726_1517011023783122",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb65ea52c09500099de386",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2ede413-0f07-474c-a604-da69986124ce.jpg",
-   "key": "guid:6adb65ea52c09500099de386",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517011023783122"
-   },
-   "source_published_at": "2026-10-23T13:51:55+00:00",
-   "status": "published",
-   "title": "TCU aponta pavimentação do Lote 1C da BR-319 como obra prioritária",
-   "updated_at": "2026-10-24T04:01:56+00:00",
-   "url": "https://marioadolfo.com/tcu-aponta-pavimentacao-do-lote-1c-da-br-319-como-obra-prioritaria/",
-   "url_hash": "5fc1eee2cae17deaeca53c8c"
-  },
   "guid:6adb669452c09500099de39f": {
    "attempts": [
     {
@@ -46869,11 +46745,19 @@
    "url_hash": "bee0ea959db0f231b001583c"
   },
   "guid:6b2a8580c665ec000859d499": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583150117169212",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Bombeiros finalizaram operação após quatro dias sem encontrar dois bebês e uma adolescente.",
    "discovered_at": "2026-12-22T14:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583150117169212",
    "formats": [
     "link"
    ],
@@ -46881,20 +46765,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/37e5a7ee-76e9-4e6c-ac8d-a0338f9de00b.jpg",
    "key": "guid:6b2a8580c665ec000859d499",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583150117169212"
+   },
    "source_published_at": "2026-12-22T14:15:13+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Buscas por crianças desaparecidas em naufrágio no AM são encerradas",
-   "updated_at": "2026-12-22T14:20:20+00:00",
+   "updated_at": "2026-12-23T04:00:31+00:00",
    "url": "https://marioadolfo.com/buscas-por-criancas-desaparecidas-em-naufragio-no-am-sao-encerradas/",
    "url_hash": "489cc3ec34b7cdecb77a670f"
   },
   "guid:6b2a9641c665ec000859d4ae": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:00:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583150453835845",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Instituição pediu à Justiça a realização de audiência de conciliação para discutir a realocação dos custodiados e a reforma ou construção de uma unidade prisional específica",
    "discovered_at": "2026-12-22T15:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583150453835845",
    "formats": [
     "link"
    ],
@@ -46902,20 +46796,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8af08e6d-64b4-4ef6-8f4a-dbaf7f74f425.jpeg",
    "key": "guid:6b2a9641c665ec000859d4ae",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583150453835845"
+   },
    "source_published_at": "2026-12-22T15:28:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria pede unidade exclusiva para policiais militares presos no AM",
-   "updated_at": "2026-12-22T15:40:19+00:00",
+   "updated_at": "2026-12-23T04:00:55+00:00",
    "url": "https://marioadolfo.com/defensoria-pede-unidade-exclusiva-para-policiais-militares-presos-no-am/",
    "url_hash": "b97550e32f87187824192468"
   },
   "guid:6b2a97b2c665ec000859d4c7": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:01:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583150787169145",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Espetáculo gratuito segue até 27 de dezembro em cinco unidades da Nova Igreja Batista, com tema inspirado na Amazônia.",
    "discovered_at": "2026-12-22T15:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583150787169145",
    "formats": [
     "link"
    ],
@@ -46923,20 +46827,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8fffda3b-27ef-4fa1-b0b7-818f812f0a64.jpeg",
    "key": "guid:6b2a97b2c665ec000859d4c7",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583150787169145"
+   },
    "source_published_at": "2026-12-22T15:36:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "“Um Sonho de Natal na Floresta Encantada” entra na última semana de apresentações em Manaus",
-   "updated_at": "2026-12-22T15:40:19+00:00",
+   "updated_at": "2026-12-23T04:01:22+00:00",
    "url": "https://marioadolfo.com/um-sonho-de-natal-na-floresta-encantada-entra-na-ultima-semana-de-apresentacoes-em-manaus/",
    "url_hash": "555dc4c4cab68f4e0e155c3e"
   },
   "guid:6b2a9930c665ec000859d4db": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:01:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583151057169118",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A vítima relatou que já havia sido agredida pelo filho em outras ocasiões e que sofreu sequelas em decorrência das agressões",
    "discovered_at": "2026-12-22T15:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583151057169118",
    "formats": [
     "link"
    ],
@@ -46944,20 +46858,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e834acbe-6b2f-4cfd-a65e-6b3835eb0465.jpg",
    "key": "guid:6b2a9930c665ec000859d4db",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583151057169118"
+   },
    "source_published_at": "2026-12-22T15:39:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é investigado por agredir o próprio pai em comunidade indígena de Alvarães",
-   "updated_at": "2026-12-22T15:40:19+00:00",
+   "updated_at": "2026-12-23T04:01:47+00:00",
    "url": "https://marioadolfo.com/homem-e-investigado-por-agredir-o-proprio-pai-em-comunidade-indigena-de-alvaraes/",
    "url_hash": "b4a82f2f7274dfa36376ef26"
   },
   "guid:6b2aa5c0c665ec000859d4ef": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:02:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583151340502423",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Balanço da Sudam mostra que incentivos fiscais beneficiaram 599 empreendimentos e geraram mais de 404 mil empregos na região",
    "discovered_at": "2026-12-22T16:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583151340502423",
    "formats": [
     "link"
    ],
@@ -46965,11 +46889,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f6e3ead1-69c2-4ebd-bf2a-3dc0d9109431.jpg",
    "key": "guid:6b2aa5c0c665ec000859d4ef",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583151340502423"
+   },
    "source_published_at": "2026-12-22T16:33:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo Federal investe R$ 101,8 bi na Amazônia Legal entre 2023 e 2026",
-   "updated_at": "2026-12-22T16:40:21+00:00",
+   "updated_at": "2026-12-23T04:02:12+00:00",
    "url": "https://marioadolfo.com/governo-federal-investe-r-101-8-bi-na-amazonia-legal-entre-2023-e-2026/",
    "url_hash": "871eb17229defc4ef20ed818"
   },
@@ -47229,9 +47155,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T03:50:17+00:00",
+  "last_run_at": "2026-12-23T04:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T03:50:18+00:00"
+  "saved_at": "2026-12-23T04:02:12+00:00"
  },
  "schema": 1
 }
