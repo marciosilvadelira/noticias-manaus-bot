@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6adb669452c09500099de39f": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:02:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517011283783096",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Dito & Feito",
-   "description": "Federal descobre sala secreta blindada, equipada com máquina de contar dinheiro, pertence ao  advogado Willer Tomaz ligado ao senador Flávio Bolsonaro",
-   "discovered_at": "2026-10-23T14:00:25+00:00",
-   "fb_post_id": "107393769293726_1517011283783096",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb669452c09500099de39f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3cf806d-3c44-4898-bfcf-b660dce47c0a.jpeg",
-   "key": "guid:6adb669452c09500099de39f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517011283783096"
-   },
-   "source_published_at": "2026-10-23T13:59:51+00:00",
-   "status": "published",
-   "title": "Dito & Feito: MAIS UMA BOMBA NA RETA FINAL DAS ELEIÇÕES",
-   "updated_at": "2026-10-24T04:02:21+00:00",
-   "url": "https://marioadolfo.com/dito-feito-mais-uma-bomba-na-reta-final-das-eleicoes/",
-   "url_hash": "f548adb38aff832e6e16c662"
-  },
-  "guid:6adb72fa52c09500099de3d4": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:10:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517016523782572",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Os interessados podem se inscrever até o dia 28 de outubro",
-   "discovered_at": "2026-10-23T14:50:15+00:00",
-   "fb_post_id": "107393769293726_1517016523782572",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb72fa52c09500099de3d4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5b76ed0-ef36-4020-b724-da65735d94eb.jpeg",
-   "key": "guid:6adb72fa52c09500099de3d4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517016523782572"
-   },
-   "source_published_at": "2026-10-23T14:47:13+00:00",
-   "status": "published",
-   "title": "Prefeitura de Manaus abre inscrições para nova turma do Empretec com 25 vagas",
-   "updated_at": "2026-10-24T04:10:21+00:00",
-   "url": "https://marioadolfo.com/prefeitura-de-manaus-abre-inscricoes-para-nova-turma-do-empretec-com-25-vagas-2/",
-   "url_hash": "c37741ea37c1801a31cdc2be"
-  },
-  "guid:6adb788052c09500099de3eb": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:10:46+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517016817115876",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "No interior do Amazonas, caberá aos juízes eleitorais decidir sobre a restrição ao consumo de bebidas alcoólicas",
-   "discovered_at": "2026-10-23T15:20:20+00:00",
-   "fb_post_id": "107393769293726_1517016817115876",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb788052c09500099de3eb",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b86223d7-030f-483a-8680-a3bc0a63f2d6.webp",
-   "key": "guid:6adb788052c09500099de3eb",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517016817115876"
-   },
-   "source_published_at": "2026-10-23T15:10:45+00:00",
-   "status": "published",
-   "title": "TRE-AM e SSP-AM revogam Lei Seca em Manaus para o segundo turno",
-   "updated_at": "2026-10-24T04:10:46+00:00",
-   "url": "https://marioadolfo.com/tre-am-e-ssp-am-revogam-lei-seca-em-manaus-para-o-segundo-turno/",
-   "url_hash": "0e46242ef859b381e5cbe246"
-  },
-  "guid:6adb798252c09500099de404": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:11:35+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517017410449150",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Empresas do setor manterão equipes de sobreaviso durante votação",
-   "discovered_at": "2026-10-23T15:40:15+00:00",
-   "fb_post_id": "107393769293726_1517017410449150",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb798252c09500099de404",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/328a0d50-b06d-4d53-af85-648efa297970.jpg",
-   "key": "guid:6adb798252c09500099de404",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517017410449150"
-   },
-   "source_published_at": "2026-10-23T15:36:42+00:00",
-   "status": "published",
-   "title": "ONS fará operação especial para garantir energia no segundo turno",
-   "updated_at": "2026-10-24T04:11:35+00:00",
-   "url": "https://marioadolfo.com/ons-fara-operacao-especial-para-garantir-energia-no-segundo-turno/",
-   "url_hash": "c0f3c93f9ce17c005f053d43"
-  },
-  "guid:6adb7c6452c09500099de411": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:11:10+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517017023782522",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Mais de 400 profissionais estarão de prontidão em Manaus e no interior durante a votação e a apuração",
-   "discovered_at": "2026-10-23T15:30:18+00:00",
-   "fb_post_id": "107393769293726_1517017023782522",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb7c6452c09500099de411",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1429d3dc-6096-4806-91b5-0625bfc492cf.jpeg",
-   "key": "guid:6adb7c6452c09500099de411",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517017023782522"
-   },
-   "source_published_at": "2026-10-23T15:27:52+00:00",
-   "status": "published",
-   "title": "Âmbar Energia reforça operação para o segundo turno das eleições no Amazonas",
-   "updated_at": "2026-10-24T04:11:10+00:00",
-   "url": "https://marioadolfo.com/ambar-energia-reforca-operacao-para-o-segundo-turno-das-eleicoes-no-amazonas/",
-   "url_hash": "6523470945694328a5af4d1d"
-  },
   "guid:6adb7d8c52c09500099de42f": {
    "attempts": [
     {
@@ -46900,11 +46745,19 @@
    "url_hash": "871eb17229defc4ef20ed818"
   },
   "guid:6b2aa6cdc665ec000859d50b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583156987168525",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Colegiado exercerá atribuições urgentes até 1º fevereiro de 2027",
    "discovered_at": "2026-12-22T16:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583156987168525",
    "formats": [
     "link"
    ],
@@ -46912,20 +46765,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/294cb323-69d8-4e00-bc09-2ebdf1c4a2b2.jpg",
    "key": "guid:6b2aa6cdc665ec000859d50b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583156987168525"
+   },
    "source_published_at": "2026-12-22T16:37:44+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Recesso parlamentar começa nesta quarta-feira",
-   "updated_at": "2026-12-22T16:40:21+00:00",
+   "updated_at": "2026-12-23T04:10:23+00:00",
    "url": "https://marioadolfo.com/recesso-parlamentar-comeca-nesta-quarta-feira/",
    "url_hash": "519e1b8efc54736494fe5767"
   },
   "guid:6b2ab863c665ec000859d51e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:10:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583157213835169",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Licenciado pelo Ipaam, criadouro estuda o veneno das espécies amazônicas para buscar tratamentos mais eficazes contra acidentes",
    "discovered_at": "2026-12-22T18:00:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583157213835169",
    "formats": [
     "link"
    ],
@@ -46933,20 +46796,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/70ce0885-e5c9-4b48-9987-c54aa88613a0.jpeg",
    "key": "guid:6b2ab863c665ec000859d51e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583157213835169"
+   },
    "source_published_at": "2026-12-22T17:52:48+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas incentiva criadouro de escorpiões para pesquisas científicas",
-   "updated_at": "2026-12-22T18:00:26+00:00",
+   "updated_at": "2026-12-23T04:10:47+00:00",
    "url": "https://marioadolfo.com/amazonas-incentiva-criadouro-de-escorpioes-para-pesquisas-cientificas/",
    "url_hash": "3547e6fd3ca7a382acdb2839"
   },
   "guid:6b2ab954c665ec000859d538": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:11:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583157573835133",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo",
    "discovered_at": "2026-12-22T18:00:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583157573835133",
    "formats": [
     "link"
    ],
@@ -46954,20 +46827,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f905c636-8884-4c8e-9dc3-d9fd4bb8d54d.webp",
    "key": "guid:6b2ab954c665ec000859d538",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583157573835133"
+   },
    "source_published_at": "2026-12-22T17:56:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Com 3.379 casos de Mpox em 2026, Brasil reforça vacinação",
-   "updated_at": "2026-12-22T18:00:26+00:00",
+   "updated_at": "2026-12-23T04:11:10+00:00",
    "url": "https://marioadolfo.com/com-3-379-casos-de-mpox-em-2026-brasil-reforca-vacinacao/",
    "url_hash": "8cd8ef8fa2c8981261a7edfc"
   },
   "guid:6b2abcbac665ec000859d54e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:11:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583157820501775",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O piloto não teria conseguido acionar o trem de pouso. Com isso, a aeronave tocou a pista sem o trem e deslizou até parar",
    "discovered_at": "2026-12-22T18:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583157820501775",
    "formats": [
     "link"
    ],
@@ -46975,20 +46858,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1882cbd7-b432-4820-8445-da02a2da1c29.webp",
    "key": "guid:6b2abcbac665ec000859d54e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583157820501775"
+   },
    "source_published_at": "2026-12-22T18:11:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Avião pousa no Aeroclube de Manaus sem acionar trem de pouso",
-   "updated_at": "2026-12-22T18:20:18+00:00",
+   "updated_at": "2026-12-23T04:11:35+00:00",
    "url": "https://marioadolfo.com/aviao-pousa-no-aeroclube-de-manaus-sem-acionar-trem-de-pouso/",
    "url_hash": "f1c0a8e7be6a321fecb88cd3"
   },
   "guid:6b2ac3bdc665ec000859d569": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:11:59+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583158093835081",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Agressão ocorreu após um desentendimento entre o suspeito e a vítima por causa de uma dívida financeira",
    "discovered_at": "2026-12-22T18:50:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583158093835081",
    "formats": [
     "link"
    ],
@@ -46996,11 +46889,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8ec47e7f-5aa5-459d-a8c4-307f4058b48a.jpeg",
    "key": "guid:6b2ac3bdc665ec000859d569",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583158093835081"
+   },
    "source_published_at": "2026-12-22T18:40:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por lesão corporal grave motivada por dívida",
-   "updated_at": "2026-12-22T18:50:37+00:00",
+   "updated_at": "2026-12-23T04:11:59+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-lesao-corporal-grave-motivada-por-divida/",
    "url_hash": "c89cdae16029124cecea9e8d"
   },
@@ -47155,9 +47050,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T04:00:24+00:00",
+  "last_run_at": "2026-12-23T04:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T04:02:12+00:00"
+  "saved_at": "2026-12-23T04:11:59+00:00"
  },
  "schema": 1
 }
