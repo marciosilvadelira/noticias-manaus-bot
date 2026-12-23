@@ -62,27 +62,6 @@
    "url": "https://marioadolfo.com/segundo-turno-saiba-como-consultar-local-de-votacao-para-domingo/",
    "url_hash": "4cdf9c9521c1b5fcc2c5e1a0"
   },
-  "guid:6adbb7ba52c09500099de5be": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "Não cabe ao TSE fiscalizar \"desafios\" dos candidatos, diz ministro",
-   "discovered_at": "2026-10-23T19:40:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbb7ba52c09500099de5be",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5f6b8540-9984-4d64-b867-fb4a3ea9274a.jpg",
-   "key": "guid:6adbb7ba52c09500099de5be",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-23T19:39:16+00:00",
-   "status": "skipped",
-   "title": "Mendonça reitera que Lula e Flávio podem abrir sigilos por ato próprio",
-   "updated_at": "2026-10-24T19:40:16+00:00",
-   "url": "https://marioadolfo.com/mendonca-reitera-que-lula-e-flavio-podem-abrir-sigilos-por-ato-proprio/",
-   "url_hash": "6e427152cddab86e23f2b144"
-  },
   "guid:6adbb8b052c09500099de5d3": {
    "attempts": [],
    "category": "Amazonas",
@@ -47376,9 +47355,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T19:30:25+00:00",
+  "last_run_at": "2026-12-23T19:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T19:30:27+00:00"
+  "saved_at": "2026-12-23T19:40:20+00:00"
  },
  "schema": 1
 }
