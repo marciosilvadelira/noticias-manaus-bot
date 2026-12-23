@@ -47224,14 +47224,35 @@
    "updated_at": "2026-12-23T16:40:19+00:00",
    "url": "https://marioadolfo.com/ambar-energia-reforca-sistema-eletrico-para-natal-e-reveillon/",
    "url_hash": "1ef20c5e080da5f26f501451"
+  },
+  "guid:6b2bf8cfc665ec000859d82b": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O homem apresentava diversas marcas de agressões pelo corpo e estava com as mãos e os pés amarrados juntos",
+   "discovered_at": "2026-12-23T16:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2bf8cfc665ec000859d82b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9a896765-ec19-4251-bc7f-d5307021f3ae.webp",
+   "key": "guid:6b2bf8cfc665ec000859d82b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T16:39:30+00:00",
+   "status": "pending",
+   "title": "Suspeito de assalto é amarrado e espancado na avenida Cosme Ferreira",
+   "updated_at": "2026-12-23T16:50:18+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-assalto-e-amarrado-e-espancado-na-avenida-cosme-ferreira/",
+   "url_hash": "94e7384f036c7d5562d5e074"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T16:40:19+00:00",
+  "last_run_at": "2026-12-23T16:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T16:40:20+00:00"
+  "saved_at": "2026-12-23T16:50:19+00:00"
  },
  "schema": 1
 }
