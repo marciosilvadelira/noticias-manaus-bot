@@ -46972,14 +46972,35 @@
    "updated_at": "2026-12-23T15:10:19+00:00",
    "url": "https://marioadolfo.com/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia/",
    "url_hash": "3010e7094d91c26a7fa72878"
+  },
+  "guid:6b2be511c665ec000859d71c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Kits podem ser retirados por usuários da rede municipal e também são distribuídos em ações públicas; resultado sai em cerca de 20 minutos",
+   "discovered_at": "2026-12-23T15:20:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2be511c665ec000859d71c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b79e2d22-a005-4752-8f5d-c0eb35acb78a.jpeg",
+   "key": "guid:6b2be511c665ec000859d71c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:15:28+00:00",
+   "status": "pending",
+   "title": "Manaus oferece autoteste de HIV gratuito em 34 unidades de saúde",
+   "updated_at": "2026-12-23T15:20:21+00:00",
+   "url": "https://marioadolfo.com/manaus-oferece-autoteste-de-hiv-gratuito-em-34-unidades-de-saude/",
+   "url_hash": "3f0e25887e214d175c0417f7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T15:10:19+00:00",
+  "last_run_at": "2026-12-23T15:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T15:10:20+00:00"
+  "saved_at": "2026-12-23T15:20:22+00:00"
  },
  "schema": 1
 }
