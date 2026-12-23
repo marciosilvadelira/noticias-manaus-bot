@@ -62,27 +62,6 @@
    "url": "https://marioadolfo.com/segundo-turno-saiba-como-consultar-local-de-votacao-para-domingo/",
    "url_hash": "4cdf9c9521c1b5fcc2c5e1a0"
   },
-  "guid:6adbb8b052c09500099de5d3": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Decisão reconhece bom comportamento, participação em atividades de ressocialização e cumprimento dos requisitos legais; saída está prevista para as 10h deste sábado (24/10)",
-   "discovered_at": "2026-10-23T19:50:19+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbb8b052c09500099de5d3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7fd559d0-55c8-4c65-b288-ba09701baa26.jpg",
-   "key": "guid:6adbb8b052c09500099de5d3",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-23T19:46:03+00:00",
-   "status": "skipped",
-   "title": "Justiça concede progressão ao semiaberto para irmão de Djidja Cardoso",
-   "updated_at": "2026-10-24T19:50:12+00:00",
-   "url": "https://marioadolfo.com/justica-concede-progressao-ao-semiaberto-para-irmao-de-djidja-cardoso/",
-   "url_hash": "962107cac32adf061f6c237d"
-  },
   "guid:6adbc25352c09500099de5f0": {
    "attempts": [],
    "category": "Amazonas",
@@ -47355,9 +47334,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T19:40:19+00:00",
+  "last_run_at": "2026-12-23T19:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T19:40:20+00:00"
+  "saved_at": "2026-12-23T19:50:20+00:00"
  },
  "schema": 1
 }
