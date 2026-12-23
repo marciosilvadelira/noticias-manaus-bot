@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6adb7d8c52c09500099de42f": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:12:01+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517017807115777",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "A vítima fatal foi identificada como Ezequias Glória da Silva, que foi atingida por golpes de terçado",
-   "discovered_at": "2026-10-23T15:40:15+00:00",
-   "fb_post_id": "107393769293726_1517017807115777",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb7d8c52c09500099de42f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce478034-6ed8-419e-a28f-1ed08be492a1.jpeg",
-   "key": "guid:6adb7d8c52c09500099de42f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517017807115777"
-   },
-   "source_published_at": "2026-10-23T15:37:22+00:00",
-   "status": "published",
-   "title": "Confusão acaba em morte, homem baleado e mulher ferida em Maués",
-   "updated_at": "2026-10-24T04:12:01+00:00",
-   "url": "https://marioadolfo.com/confusao-acaba-em-morte-homem-baleado-e-mulher-ferida-em-maues/",
-   "url_hash": "838c60d4c281888f558801bc"
-  },
-  "guid:6adb7f2352c09500099de44d": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:20:22+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517023283781896",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Ações para garantir votação e apuração vão chegar a 306 municípios",
-   "discovered_at": "2026-10-23T15:40:15+00:00",
-   "fb_post_id": "107393769293726_1517023283781896",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb7f2352c09500099de44d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/660466ae-a759-4636-bc21-6de35c2e27e1.jpg",
-   "key": "guid:6adb7f2352c09500099de44d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517023283781896"
-   },
-   "source_published_at": "2026-10-23T15:39:23+00:00",
-   "status": "published",
-   "title": "Forças Armadas mobilizam 25 mil militares para o segundo turno",
-   "updated_at": "2026-10-24T04:20:22+00:00",
-   "url": "https://marioadolfo.com/forcas-armadas-mobilizam-25-mil-militares-para-o-segundo-turno/",
-   "url_hash": "a5b641830f0c70ed85548d24"
-  },
-  "guid:6adb7fda52c09500099de466": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:20:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517023520448539",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Segundo o delegado plantonista Daniel Vezzani, a vítima apresentava sinais de tortura, estava amordaçada e tinha as mãos e os pés amarrados.",
-   "discovered_at": "2026-10-23T15:50:14+00:00",
-   "fb_post_id": "107393769293726_1517023520448539",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb7fda52c09500099de466",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/44b010a3-6495-4943-a6db-bf7a0589a8d4.png",
-   "key": "guid:6adb7fda52c09500099de466",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517023520448539"
-   },
-   "source_published_at": "2026-10-23T15:41:23+00:00",
-   "status": "published",
-   "title": "Homem é morto com cerca de 10 tiros no bairro Compensa",
-   "updated_at": "2026-10-24T04:20:47+00:00",
-   "url": "https://marioadolfo.com/homem-e-morto-com-cerca-de-10-tiros-no-bairro-compensa/",
-   "url_hash": "a18387eb905a19e9848cb3ed"
-  },
-  "guid:6adb814c52c09500099de47c": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:21:13+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517023800448511",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "O crime foi cometido por dois homens armados e registrado por câmeras de vídeo",
-   "discovered_at": "2026-10-23T16:00:22+00:00",
-   "fb_post_id": "107393769293726_1517023800448511",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb814c52c09500099de47c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3af66a3-b928-4b70-b5e6-2ce922a20eac.jpeg",
-   "key": "guid:6adb814c52c09500099de47c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517023800448511"
-   },
-   "source_published_at": "2026-10-23T15:54:16+00:00",
-   "status": "published",
-   "title": "Vídeo: Homem é perseguido e morto a tiros em campo de futebol em Manaus",
-   "updated_at": "2026-10-24T04:21:13+00:00",
-   "url": "https://marioadolfo.com/video-homem-e-perseguido-e-morto-a-tiros-em-campo-de-futebol-em-manaus/",
-   "url_hash": "bdeea97ac7bcafb786f60e39"
-  },
-  "guid:6adb834b52c09500099de49a": {
-   "attempts": [
-    {
-     "at": "2026-10-24T04:21:37+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517024100448481",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Oportunidades são para trabalhar e morar em municípios do Paraná e de Santa Catarina; entrevistas serão realizadas em Manaus na segunda-feira (26/10)",
-   "discovered_at": "2026-10-23T16:00:22+00:00",
-   "fb_post_id": "107393769293726_1517024100448481",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adb834b52c09500099de49a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2db45cb4-1a4d-4c1e-a8eb-dc108b11ab76.jpeg",
-   "key": "guid:6adb834b52c09500099de49a",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517024100448481"
-   },
-   "source_published_at": "2026-10-23T15:55:42+00:00",
-   "status": "published",
-   "title": "Sine Amazonas realiza seleção com mais de 300 vagas para área operacional",
-   "updated_at": "2026-10-24T04:21:37+00:00",
-   "url": "https://marioadolfo.com/sine-amazonas-realiza-selecao-com-mais-de-300-vagas-para-area-operacional/",
-   "url_hash": "68b0d679fbe89c8d2685ab36"
-  },
   "guid:6adb966252c09500099de4b0": {
    "attempts": [
     {
@@ -46900,11 +46745,19 @@
    "url_hash": "c89cdae16029124cecea9e8d"
   },
   "guid:6b2ac43bc665ec000859d580": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:20:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583163420501215",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Em conversas com outro suspeito por meio de um aplicativo de mensagens, o autor chegou a detalhar e compartilhar registros de abusos sexuais",
    "discovered_at": "2026-12-22T18:50:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583163420501215",
    "formats": [
     "link"
    ],
@@ -46912,20 +46765,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ce4ec830-9182-41d0-83e7-39966c462405.png",
    "key": "guid:6b2ac43bc665ec000859d580",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583163420501215"
+   },
    "source_published_at": "2026-12-22T18:44:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Jovem é preso em Manaus por estupro e armazenar pornografia infantojuvenil",
-   "updated_at": "2026-12-22T18:50:37+00:00",
+   "updated_at": "2026-12-23T04:20:25+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-em-manaus-por-estupro-e-armazenar-pornografia-infantojuvenil/",
    "url_hash": "9e9eaffe910b1c5e7d257619"
   },
   "guid:6b2ac58dc665ec000859d59e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:21:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583163997167824",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Modelo de Humaitá ganhou projeção internacional após se tornar a primeira mulher nascida no Amazonas a desfilar para a Victoria’s Secret",
    "discovered_at": "2026-12-22T19:00:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583163997167824",
    "formats": [
     "link"
    ],
@@ -46933,20 +46796,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/64a2dd16-f585-4272-9826-51ddcc7a1ce0.jpeg",
    "key": "guid:6b2ac58dc665ec000859d59e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583163997167824"
+   },
    "source_published_at": "2026-12-22T18:55:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonense Luiza Perote entra na lista Forbes Under 30 Brasil 2026",
-   "updated_at": "2026-12-22T19:00:24+00:00",
+   "updated_at": "2026-12-23T04:21:13+00:00",
    "url": "https://marioadolfo.com/amazonense-luiza-perote-entra-na-lista-forbes-under-30-brasil-2026/",
    "url_hash": "89712ad6c245d46af22194ab"
   },
   "guid:6b2ac62fc665ec000859d5a3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:20:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583163683834522",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A agenda buscou o fortalecimento da advocacia e a construção de caminhos que contribuam para o desenvolvimento do Amazonas",
    "discovered_at": "2026-12-22T19:00:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583163683834522",
    "formats": [
     "link"
    ],
@@ -46954,20 +46827,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41972244-f5fa-4a09-9599-b01406f29708.jpeg",
    "key": "guid:6b2ac62fc665ec000859d5a3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583163683834522"
+   },
    "source_published_at": "2026-12-22T18:52:33+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Beto Simonetti e representantes da OAB-AM se reúnem com Omar Aziz",
-   "updated_at": "2026-12-22T19:00:24+00:00",
+   "updated_at": "2026-12-23T04:20:49+00:00",
    "url": "https://marioadolfo.com/beto-simonetti-e-representantes-da-oab-am-se-reunem-com-omar-aziz/",
    "url_hash": "127804e1637a7b589047a5e2"
   },
   "guid:6b2ac7c9c665ec000859d5ce": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:21:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583164320501125",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Os serviços contemplam o trecho entre os quilômetros 346,2 e 433,1 da rodovia federal",
    "discovered_at": "2026-12-22T19:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583164320501125",
    "formats": [
     "link"
    ],
@@ -46975,20 +46858,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb8c6dc8-df7b-4dcd-a6b7-ef3eba172b45.jpeg",
    "key": "guid:6b2ac7c9c665ec000859d5ce",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583164320501125"
+   },
    "source_published_at": "2026-12-22T18:59:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "BR-319: DNIT reabre licitação manutenção de 86,9 km no Amazonas",
-   "updated_at": "2026-12-22T19:10:17+00:00",
+   "updated_at": "2026-12-23T04:21:37+00:00",
    "url": "https://marioadolfo.com/br-319-dnit-reabre-licitacao-manutencao-de-86-9-km-no-amazonas/",
    "url_hash": "03b611f5e40c1a30ec59ab8f"
   },
   "guid:6b2ac8e1c665ec000859d5f1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-23T04:22:00+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583164760501081",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Apreensões representaram um prejuízo estimado em mais de R$ 342,8 milhões ao crime organizado",
    "discovered_at": "2026-12-22T19:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1583164760501081",
    "formats": [
     "link"
    ],
@@ -46996,11 +46889,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a86d6d57-a817-447b-889c-0453e95e2def.jpeg",
    "key": "guid:6b2ac8e1c665ec000859d5f1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1583164760501081"
+   },
    "source_published_at": "2026-12-22T19:02:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Polícia Civil apreende 17 toneladas de drogas no Amazonas em 2026",
-   "updated_at": "2026-12-22T19:10:17+00:00",
+   "updated_at": "2026-12-23T04:22:00+00:00",
    "url": "https://marioadolfo.com/policia-civil-apreende-17-toneladas-de-drogas-no-amazonas-em-2026/",
    "url_hash": "0ee6f540f37d026fce681b2d"
   },
@@ -47050,9 +46945,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T04:10:18+00:00",
+  "last_run_at": "2026-12-23T04:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T04:11:59+00:00"
+  "saved_at": "2026-12-23T04:22:00+00:00"
  },
  "schema": 1
 }
