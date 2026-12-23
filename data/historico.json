@@ -46909,14 +46909,35 @@
    "updated_at": "2026-12-23T11:40:40+00:00",
    "url": "https://marioadolfo.com/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo/",
    "url_hash": "e9ba10e00437bfacf35c4bda"
+  },
+  "guid:6b2b27c3c665ec000859d6d0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Duas escolas serão nos bairros Nova Cidade e Lago Azul e uma no Parque Mosaico. As unidades vão atender 1.750 alunos",
+   "discovered_at": "2026-12-23T11:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2b27c3c665ec000859d6d0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d6aa0caf-8eae-4029-99a2-1e52607691fe.jpeg",
+   "key": "guid:6b2b27c3c665ec000859d6d0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T11:40:00+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus vai construir três escolas de tempo integral com piscina e laboratório",
+   "updated_at": "2026-12-23T11:50:18+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-vai-construir-tres-escolas-de-tempo-integral-com-piscina-e-laboratorio/",
+   "url_hash": "b79de7861689c4b93f20b72e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T11:40:34+00:00",
+  "last_run_at": "2026-12-23T11:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T11:41:04+00:00"
+  "saved_at": "2026-12-23T11:50:19+00:00"
  },
  "schema": 1
 }
