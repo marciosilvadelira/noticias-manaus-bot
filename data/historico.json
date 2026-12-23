@@ -207,27 +207,6 @@
    "url": "https://marioadolfo.com/governo-federal-libera-r-7-9-milhoes-para-acoes-emergenciais-no-amazonas/",
    "url_hash": "cbc4a1f406455c7f637e92f7"
   },
-  "guid:6adbce2e52c09500099de6bc": {
-   "attempts": [],
-   "category": "Parintins",
-   "description": "Os entorpecentes estariam escondidos em contêineres da embarcação no Porto do Dodó",
-   "discovered_at": "2026-10-23T21:20:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbce2e52c09500099de6bc",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/46d9f382-48f4-4e0e-8335-868061404f00.png",
-   "key": "guid:6adbce2e52c09500099de6bc",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-23T21:16:43+00:00",
-   "status": "skipped",
-   "title": "Mais de 72 kg de drogas são apreendidos no porto de Parintins",
-   "updated_at": "2026-10-24T21:20:14+00:00",
-   "url": "https://marioadolfo.com/mais-de-72-kg-de-drogas-sao-apreendidos-no-porto-de-parintins/",
-   "url_hash": "8f97126ec45bfae129c453ec"
-  },
   "guid:6adbd01b52c09500099de6d5": {
    "attempts": [],
    "category": "Parintins",
@@ -47308,14 +47287,35 @@
    "updated_at": "2026-12-23T21:10:18+00:00",
    "url": "https://marioadolfo.com/ses-am-divulga-esquema-de-funcionamento-da-rede-de-urgencia-e-emergencia-no-natal/",
    "url_hash": "ffdfe8b9408762f4a92fcfa8"
+  },
+  "guid:6b2c392ec665ec000859d95d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O rio sobe em média 19 centímetros ao dia. Nas outras estações da bacia do rio Negro, foram observados comportamentos distintos",
+   "discovered_at": "2026-12-23T21:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c392ec665ec000859d95d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4a7fd79c-bd66-4b4b-936f-ba53c9b123ff.webp",
+   "key": "guid:6b2c392ec665ec000859d95d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T21:16:04+00:00",
+   "status": "pending",
+   "title": "Rio Negro sobe mais e chega a cota de 17,89 m em Manaus",
+   "updated_at": "2026-12-23T21:20:19+00:00",
+   "url": "https://marioadolfo.com/rio-negro-sobe-mais-e-chega-a-cota-de-17-89-m-em-manaus/",
+   "url_hash": "aee9f581895bdae8ffaffe73"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T21:10:18+00:00",
+  "last_run_at": "2026-12-23T21:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T21:10:18+00:00"
+  "saved_at": "2026-12-23T21:20:20+00:00"
  },
  "schema": 1
 }
