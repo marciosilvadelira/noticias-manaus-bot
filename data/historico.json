@@ -47308,14 +47308,77 @@
    "updated_at": "2026-12-23T18:10:20+00:00",
    "url": "https://marioadolfo.com/pf-indicia-ex-ministro-paulo-guedes-e-outras-14-pessoas-por-crimes-contra-sistema-financeiro/",
    "url_hash": "b0d53dc23d788c0cb33550e5"
+  },
+  "guid:6b2c1df4c665ec000859d8c3": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Decreto perdoa presos em casos específicos e barra condenados por facções, crimes financeiros e contra mulheres",
+   "discovered_at": "2026-12-23T19:30:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c1df4c665ec000859d8c3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/89916adc-4d00-43d0-9b0b-e086d43b2437.jpeg",
+   "key": "guid:6b2c1df4c665ec000859d8c3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T19:19:47+00:00",
+   "status": "pending",
+   "title": "Presidente Lula exclui do indulto de Natal condenados pelo 8 de janeiro",
+   "updated_at": "2026-12-23T19:30:26+00:00",
+   "url": "https://marioadolfo.com/presidente-lula-exclui-do-indulto-de-natal-condenados-pelo-8-de-janeiro/",
+   "url_hash": "8e4d6286b80f0604c8e5426c"
+  },
+  "guid:6b2c1f83c665ec000859d8e7": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Petista é senador eleito pela Bahia e já liderou a Casa Civil",
+   "discovered_at": "2026-12-23T19:30:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c1f83c665ec000859d8e7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0b7dab53-e701-4085-b3eb-195c684bda68.webp",
+   "key": "guid:6b2c1f83c665ec000859d8e7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T19:23:44+00:00",
+   "status": "pending",
+   "title": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
+   "updated_at": "2026-12-23T19:30:26+00:00",
+   "url": "https://marioadolfo.com/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia/",
+   "url_hash": "fbf344c143b030679cf25487"
+  },
+  "guid:6b2c1fe8c665ec000859d8fb": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Crime foi denunciado após tia da vítima perceber que a adolescente estava grávida",
+   "discovered_at": "2026-12-23T19:30:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c1fe8c665ec000859d8fb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a0300636-64a6-445a-b604-0d007f34f8e9.jpeg",
+   "key": "guid:6b2c1fe8c665ec000859d8fb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T19:26:15+00:00",
+   "status": "pending",
+   "title": "Condenado a 13 anos por estupro da enteada é preso em Tabatinga",
+   "updated_at": "2026-12-23T19:30:26+00:00",
+   "url": "https://marioadolfo.com/condenado-a-13-anos-por-estupro-da-enteada-e-preso-em-tabatinga/",
+   "url_hash": "3e188f16644a12c0a2c788f6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T19:20:19+00:00",
+  "last_run_at": "2026-12-23T19:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T19:20:20+00:00"
+  "saved_at": "2026-12-23T19:30:27+00:00"
  },
  "schema": 1
 }
