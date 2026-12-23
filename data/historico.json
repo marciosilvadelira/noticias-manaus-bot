@@ -46951,14 +46951,35 @@
    "updated_at": "2026-12-23T14:20:18+00:00",
    "url": "https://marioadolfo.com/ipaam-interdita-em-parintins-area-atingida-por-queimadas-equivalente-a-quase-2-mil-campos-de-futebol/",
    "url_hash": "29362b20d67a19e1d21eb370"
+  },
+  "guid:6b2be405c665ec000859d708": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Mandados estão sendo cumpridos em oito estados",
+   "discovered_at": "2026-12-23T15:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2be405c665ec000859d708",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec98b0db-187e-41ef-beed-1e077bacbd1b.jpeg",
+   "key": "guid:6b2be405c665ec000859d708",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T15:09:55+00:00",
+   "status": "pending",
+   "title": "Operação busca 15 suspeitos de planejar ataques em Brasília",
+   "updated_at": "2026-12-23T15:10:19+00:00",
+   "url": "https://marioadolfo.com/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia/",
+   "url_hash": "3010e7094d91c26a7fa72878"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T15:00:28+00:00",
+  "last_run_at": "2026-12-23T15:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T15:00:29+00:00"
+  "saved_at": "2026-12-23T15:10:20+00:00"
  },
  "schema": 1
 }
