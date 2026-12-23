@@ -46805,14 +46805,118 @@
    "updated_at": "2026-12-23T11:30:26+00:00",
    "url": "https://marioadolfo.com/criancas-recebem-brinquedos-da-campanha-natal-do-coracao-2026/",
    "url_hash": "f73f835a7213565acebfb3c5"
+  },
+  "guid:6b2b1418c665ec000859d663": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os banhistas já podem voltar a frequentar a praia durante as férias escolares e as festas de fim de ano",
+   "discovered_at": "2026-12-23T11:40:34+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2b1418c665ec000859d663",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/21a50c8a-d4a4-4af3-8234-3dbd6a0d78c3.jpeg",
+   "key": "guid:6b2b1418c665ec000859d663",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T11:30:00+00:00",
+   "status": "pending",
+   "title": "Praia da Ponta Negra é liberada para banho após subida do rio Negro",
+   "updated_at": "2026-12-23T11:40:34+00:00",
+   "url": "https://marioadolfo.com/praia-da-ponta-negra-e-liberada-para-banho-apos-subida-do-rio-negro/",
+   "url_hash": "b23dd0f6fee599ef4757f817"
+  },
+  "guid:6b2b1594c665ec000859d67e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Para usar o benefício, basta adquirir créditos no próprio Cartão PassaFácil Estudantil, por meio dos canais oficiais de recarga do Sinetram",
+   "discovered_at": "2026-12-23T11:40:34+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2b1594c665ec000859d67e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e075f53f-3b3e-41fb-9f25-7d2d44457cf7.jpeg",
+   "key": "guid:6b2b1594c665ec000859d67e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T11:30:00+00:00",
+   "status": "pending",
+   "title": "Estudantes terão direito à meia-passagem durante as férias escolares em Manaus",
+   "updated_at": "2026-12-23T11:40:34+00:00",
+   "url": "https://marioadolfo.com/estudantes-terao-direito-a-meia-passagem-durante-as-ferias-escolares-em-manaus/",
+   "url_hash": "e8895ca2a9d749acfdcec802"
+  },
+  "guid:6b2b258ec665ec000859d698": {
+   "attempts": [
+    {
+     "at": "2026-12-23T11:41:04+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583474777136746",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Imunização é destinada aos grupos prioritários e está disponível de segunda a sexta-feira, sem necessidade de agendamento prévio",
+   "discovered_at": "2026-12-23T11:40:34+00:00",
+   "fb_post_id": "107393769293726_1583474777136746",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2b258ec665ec000859d698",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dd2b60bf-cf18-423f-ad9b-7d36d277ddd2.jpeg",
+   "key": "guid:6b2b258ec665ec000859d698",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1583474777136746"
+   },
+   "source_published_at": "2026-12-23T11:30:00+00:00",
+   "status": "published",
+   "title": "Mpox: saiba quem pode receber a vacina e como ter acesso",
+   "updated_at": "2026-12-23T11:41:04+00:00",
+   "url": "https://marioadolfo.com/mpox-saiba-quem-pode-receber-a-vacina-e-como-ter-acesso/",
+   "url_hash": "152aeac77805ba108068bef7"
+  },
+  "guid:6b2b2744c665ec000859d6b6": {
+   "attempts": [
+    {
+     "at": "2026-12-23T11:40:40+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1583474463803444",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Embaixadora Maria Luiza Viiotti tem visto diplomático restaurado",
+   "discovered_at": "2026-12-23T11:40:34+00:00",
+   "fb_post_id": "107393769293726_1583474463803444",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2b2744c665ec000859d6b6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/35fce32d-7977-412c-b94f-08439936d4ef.webp",
+   "key": "guid:6b2b2744c665ec000859d6b6",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1583474463803444"
+   },
+   "source_published_at": "2026-12-23T11:30:00+00:00",
+   "status": "published",
+   "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+   "updated_at": "2026-12-23T11:40:40+00:00",
+   "url": "https://marioadolfo.com/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo/",
+   "url_hash": "e9ba10e00437bfacf35c4bda"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T11:30:22+00:00",
+  "last_run_at": "2026-12-23T11:40:34+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T11:30:26+00:00"
+  "saved_at": "2026-12-23T11:41:04+00:00"
  },
  "schema": 1
 }
