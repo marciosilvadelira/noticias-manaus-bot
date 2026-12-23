@@ -47245,14 +47245,98 @@
    "updated_at": "2026-12-23T16:50:18+00:00",
    "url": "https://marioadolfo.com/suspeito-de-assalto-e-amarrado-e-espancado-na-avenida-cosme-ferreira/",
    "url_hash": "94e7384f036c7d5562d5e074"
+  },
+  "guid:6b2c04ccc665ec000859d841": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O cronograma prevê o atendimento dos 1.500 nomeados até 12 de janeiro de 2027",
+   "discovered_at": "2026-12-23T17:40:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c04ccc665ec000859d841",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/38624c8b-597d-4f90-a3db-9f51f5da6e65.jpeg",
+   "key": "guid:6b2c04ccc665ec000859d841",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T17:29:56+00:00",
+   "status": "pending",
+   "title": "Semed inicia posse de 1,5 mil profissionais do magistério aprovados em concurso",
+   "updated_at": "2026-12-23T17:40:22+00:00",
+   "url": "https://marioadolfo.com/semed-inicia-posse-de-1-5-mil-profissionais-do-magisterio-aprovados-em-concurso/",
+   "url_hash": "2f616920be8cd5a9051086ed"
+  },
+  "guid:6b2c04f4c665ec000859d84a": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A investigação identificou seis vítimas e contabilizou um prejuízo financeiro de aproximadamente R$ 12,8 mil",
+   "discovered_at": "2026-12-23T17:40:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c04f4c665ec000859d84a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d9e973f2-7240-4bbd-b4f7-b2dabd5d01e9.jpeg",
+   "key": "guid:6b2c04f4c665ec000859d84a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T17:30:30+00:00",
+   "status": "pending",
+   "title": "Suspeito de aplicar golpes na venda de planos de saúde é preso em Manaus",
+   "updated_at": "2026-12-23T17:40:22+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-aplicar-golpes-na-venda-de-planos-de-saude-e-preso-em-manaus/",
+   "url_hash": "6a75e1be48fef07d3348b849"
+  },
+  "guid:6b2c0533c665ec000859d868": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com entrada gratuita, evento acontece neste sábado (26/12), no Parque Rio Negro, em Manaus, e também reúne as bandas Jambu e Johnny Jack Mesclado",
+   "discovered_at": "2026-12-23T17:40:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c0533c665ec000859d868",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd0b4d02-fcb4-4642-b005-1fb416ab06d6.jpeg",
+   "key": "guid:6b2c0533c665ec000859d868",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T17:34:01+00:00",
+   "status": "pending",
+   "title": "Banda ‘Não Existe Saudade em Inglês’ é atração do Sabadão do Pirão",
+   "updated_at": "2026-12-23T17:40:22+00:00",
+   "url": "https://marioadolfo.com/banda-nao-existe-saudade-em-ingles-e-atracao-do-sabadao-do-pirao/",
+   "url_hash": "12b207b089a22e07adc40ea0"
+  },
+  "guid:6b2c061fc665ec000859d87d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Espaço revitalizado conta com um acervo de mais de 500 livros arrecadado para fortalecer o direito à leitura e à cidadania",
+   "discovered_at": "2026-12-23T17:40:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c061fc665ec000859d87d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a540ebb6-b113-4e8d-a62f-0267676ad275.jpeg",
+   "key": "guid:6b2c061fc665ec000859d87d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-23T17:35:33+00:00",
+   "status": "pending",
+   "title": "Sejusc inaugura minibiblioteca no Centro Socioeducativo de Internação Feminina",
+   "updated_at": "2026-12-23T17:40:22+00:00",
+   "url": "https://marioadolfo.com/sejusc-inaugura-minibiblioteca-no-centro-socioeducativo-de-internacao-feminina/",
+   "url_hash": "b1448bafb4155343ace5722b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-23T17:30:23+00:00",
+  "last_run_at": "2026-12-23T17:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-23T17:30:24+00:00"
+  "saved_at": "2026-12-23T17:40:23+00:00"
  },
  "schema": 1
 }
