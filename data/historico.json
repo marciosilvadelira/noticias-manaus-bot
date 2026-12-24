@@ -46784,6 +46784,27 @@
    "url": "https://marioadolfo.com/condenado-a-13-anos-por-estupro-da-enteada-e-preso-em-tabatinga/",
    "url_hash": "3e188f16644a12c0a2c788f6"
   },
+  "guid:6b2c33f7c665ec000859d911": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Unidades de saúde e segurança funcionam em plantão 24 horas; atendimentos administrativos e espaços culturais terão horários especiais",
+   "discovered_at": "2026-12-24T12:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c33f7c665ec000859d911",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30651d7a-0948-4094-881c-71e3bcbd39a7.jpeg",
+   "key": "guid:6b2c33f7c665ec000859d911",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T12:00:00+00:00",
+   "status": "pending",
+   "title": "Confira o que abre e fecha durante ponto facultativo e feriado de Natal em Manaus",
+   "updated_at": "2026-12-24T12:10:17+00:00",
+   "url": "https://marioadolfo.com/confira-o-que-abre-e-fecha-durante-ponto-facultativo-e-feriado-de-natal-em-manaus/",
+   "url_hash": "35228dd69e21a9ed962afbc9"
+  },
   "guid:6b2c3509c665ec000859d92a": {
    "attempts": [],
    "category": "Polícia",
@@ -46846,14 +46867,56 @@
    "updated_at": "2026-12-23T21:20:19+00:00",
    "url": "https://marioadolfo.com/rio-negro-sobe-mais-e-chega-a-cota-de-17-89-m-em-manaus/",
    "url_hash": "aee9f581895bdae8ffaffe73"
+  },
+  "guid:6b2c5dc0c665ec000859da06": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Petista aceitou convite de Lula para articulação no Congresso",
+   "discovered_at": "2026-12-24T12:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c5dc0c665ec000859da06",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b4a716a-a04a-4f59-94cb-5d388b2f7c05.webp",
+   "key": "guid:6b2c5dc0c665ec000859da06",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T12:00:00+00:00",
+   "status": "pending",
+   "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+   "updated_at": "2026-12-24T12:10:17+00:00",
+   "url": "https://marioadolfo.com/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado/",
+   "url_hash": "16cfa1137f8a404f9954915a"
+  },
+  "guid:6b2c84d1c665ec000859da33": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A festa terá mais de 40 artistas locais, além  das apresentações gospel de Gabriela Rocha e Davi Sacer no dia 30",
+   "discovered_at": "2026-12-24T12:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c84d1c665ec000859da33",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1c666e50-c9a0-4248-9cad-d80721e2045f.jpeg",
+   "key": "guid:6b2c84d1c665ec000859da33",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T12:00:00+00:00",
+   "status": "pending",
+   "title": "Simaria e Raça Negra são as atrações do Réveillon 2027 em Manaus",
+   "updated_at": "2026-12-24T12:10:17+00:00",
+   "url": "https://marioadolfo.com/simaria-e-raca-negra-sao-as-atracoes-do-reveillon-2027-em-manaus/",
+   "url_hash": "d165848c378aa573139d0ff4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T12:00:38+00:00",
+  "last_run_at": "2026-12-24T12:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T12:00:39+00:00"
+  "saved_at": "2026-12-24T12:10:18+00:00"
  },
  "schema": 1
 }
