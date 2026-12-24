@@ -47098,14 +47098,35 @@
    "updated_at": "2026-12-24T14:20:20+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-violencia-fisica-e-psicologica-contra-ex-mulher-no-am/",
    "url_hash": "342805b09833a572de363db4"
+  },
+  "guid:6b2d451ec665ec000859daeb": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial",
+   "discovered_at": "2026-12-24T16:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d451ec665ec000859daeb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a325a04e-9167-48ab-9d48-8d310813fabf.jpeg",
+   "key": "guid:6b2d451ec665ec000859daeb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T16:16:38+00:00",
+   "status": "pending",
+   "title": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
+   "updated_at": "2026-12-24T16:20:20+00:00",
+   "url": "https://marioadolfo.com/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027/",
+   "url_hash": "726c7b56c65bae5a4430a05b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T16:10:19+00:00",
+  "last_run_at": "2026-12-24T16:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T16:10:20+00:00"
+  "saved_at": "2026-12-24T16:20:20+00:00"
  },
  "schema": 1
 }
