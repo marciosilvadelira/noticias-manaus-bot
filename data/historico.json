@@ -47245,14 +47245,56 @@
    "updated_at": "2026-12-24T17:20:20+00:00",
    "url": "https://marioadolfo.com/festival-de-yemanja-tera-tres-dias-de-celebracoes-gratuitas-na-praia-da-ponta/",
    "url_hash": "b9554735e5ff858b9db007e1"
+  },
+  "guid:6b2d7596c665ec000859dc23": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Abastecimento de água foi comprometido após uma manutenção emergencial no Complexo de Produção de Água Ponta do Ismael",
+   "discovered_at": "2026-12-24T20:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d7596c665ec000859dc23",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8890d81c-d4aa-4a7c-915e-56892d335e86.jpeg",
+   "key": "guid:6b2d7596c665ec000859dc23",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T19:45:47+00:00",
+   "status": "pending",
+   "title": "Mais da metade dos bairros afetados já teve fornecimento de água restabelecido em Manaus",
+   "updated_at": "2026-12-24T20:00:28+00:00",
+   "url": "https://marioadolfo.com/mais-da-metade-dos-bairros-afetados-ja-teve-fornecimento-de-agua-restabelecido-em-manaus/",
+   "url_hash": "dcdedf83d12239820b136f29"
+  },
+  "guid:6b2d7696c665ec000859dc3f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Senador reafirma parceria com o governador eleito Omar Aziz e o prefeito Renato Junior, a",
+   "discovered_at": "2026-12-24T20:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d7696c665ec000859dc3f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2e764722-e62c-4d4c-81fe-dda6f3a097af.jpeg",
+   "key": "guid:6b2d7696c665ec000859dc3f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T19:47:54+00:00",
+   "status": "pending",
+   "title": "Braga reúne lideranças na véspera de Natal e defende união de forças pelo Amazonas",
+   "updated_at": "2026-12-24T20:00:28+00:00",
+   "url": "https://marioadolfo.com/braga-reune-liderancas-na-vespera-de-natal-e-defende-uniao-de-forcas-pelo-amazonas/",
+   "url_hash": "b270e7af1da822b51bc9975f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T19:50:19+00:00",
+  "last_run_at": "2026-12-24T20:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T19:50:20+00:00"
+  "saved_at": "2026-12-24T20:00:28+00:00"
  },
  "schema": 1
 }
