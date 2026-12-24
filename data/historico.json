@@ -31,37 +31,6 @@
    "url": "https://marioadolfo.com/segundo-turno-tudo-o-que-voce-precisa-saber-para-votar-no-amazonas/",
    "url_hash": "05ed9c6959252104c62a7d77"
   },
-  "guid:6adbc5de52c09500099de65e": {
-   "attempts": [
-    {
-     "at": "2026-10-25T11:40:19+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518270886990469",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Omar Aziz (PSD) e Professora Maria do Carmo (PL) disputam o segundo turno da eleição para governador",
-   "discovered_at": "2026-10-25T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1518270886990469",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbc5de52c09500099de65e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0d3a3e57-d96b-4c52-ae77-60264878c0ee.webp",
-   "key": "guid:6adbc5de52c09500099de65e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518270886990469"
-   },
-   "source_published_at": "2026-10-25T11:36:05+00:00",
-   "status": "published",
-   "title": "Amazonas é um dos cincos estados que irá eleger governador neste domingo (25)",
-   "updated_at": "2026-10-25T11:40:19+00:00",
-   "url": "https://marioadolfo.com/amazonas-e-um-dos-cincos-estados-que-ira-eleger-governador-neste-domingo-25/",
-   "url_hash": "5fbd4aec08eb1ab97c0f8526"
-  },
   "guid:6adbc7cb52c09500099de675": {
    "attempts": [],
    "category": "Amazonas",
@@ -46882,9 +46851,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T11:30:36+00:00",
+  "last_run_at": "2026-12-24T11:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T11:30:37+00:00"
+  "saved_at": "2026-12-24T11:40:20+00:00"
  },
  "schema": 1
 }
