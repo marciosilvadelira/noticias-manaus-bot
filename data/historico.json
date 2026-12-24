@@ -47119,14 +47119,35 @@
    "updated_at": "2026-12-24T16:20:20+00:00",
    "url": "https://marioadolfo.com/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027/",
    "url_hash": "726c7b56c65bae5a4430a05b"
+  },
+  "guid:6b2d4587c665ec000859db02": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
+   "discovered_at": "2026-12-24T16:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d4587c665ec000859db02",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/517381d7-056a-4b82-9c32-1f00f342b8d7.webp",
+   "key": "guid:6b2d4587c665ec000859db02",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T16:18:37+00:00",
+   "status": "pending",
+   "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "updated_at": "2026-12-24T16:30:22+00:00",
+   "url": "https://marioadolfo.com/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
+   "url_hash": "5cae914bb629f6e8ab04b190"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T16:20:19+00:00",
+  "last_run_at": "2026-12-24T16:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T16:20:20+00:00"
+  "saved_at": "2026-12-24T16:30:23+00:00"
  },
  "schema": 1
 }
