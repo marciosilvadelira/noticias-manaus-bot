@@ -46649,12 +46649,12 @@
    "guid": "6b2c0533c665ec000859d868",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd0b4d02-fcb4-4642-b005-1fb416ab06d6.jpeg",
    "key": "guid:6b2c0533c665ec000859d868",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-23T17:34:01+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Banda ‘Não Existe Saudade em Inglês’ é atração do Sabadão do Pirão",
-   "updated_at": "2026-12-23T17:40:22+00:00",
+   "updated_at": "2026-12-24T17:40:19+00:00",
    "url": "https://marioadolfo.com/banda-nao-existe-saudade-em-ingles-e-atracao-do-sabadao-do-pirao/",
    "url_hash": "12b207b089a22e07adc40ea0"
   },
@@ -46670,12 +46670,12 @@
    "guid": "6b2c061fc665ec000859d87d",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a540ebb6-b113-4e8d-a62f-0267676ad275.jpeg",
    "key": "guid:6b2c061fc665ec000859d87d",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-23T17:35:33+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Sejusc inaugura minibiblioteca no Centro Socioeducativo de Internação Feminina",
-   "updated_at": "2026-12-23T17:40:22+00:00",
+   "updated_at": "2026-12-24T17:40:19+00:00",
    "url": "https://marioadolfo.com/sejusc-inaugura-minibiblioteca-no-centro-socioeducativo-de-internacao-feminina/",
    "url_hash": "b1448bafb4155343ace5722b"
   },
@@ -47250,9 +47250,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T17:30:21+00:00",
+  "last_run_at": "2026-12-24T17:40:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T17:30:22+00:00"
+  "saved_at": "2026-12-24T17:40:19+00:00"
  },
  "schema": 1
 }
