@@ -47140,14 +47140,35 @@
    "updated_at": "2026-12-24T16:30:22+00:00",
    "url": "https://marioadolfo.com/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
    "url_hash": "5cae914bb629f6e8ab04b190"
+  },
+  "guid:6b2d486bc665ec000859db1c": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Gravação mostra Fabíola Araújo da Silva, de 49 anos, discutindo com o esposo, antes de deixar a mesa; marido é apontado como principal suspeito do caso",
+   "discovered_at": "2026-12-24T16:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d486bc665ec000859db1c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5b22587a-98eb-49b4-b78f-f554c20b70dc.jpg",
+   "key": "guid:6b2d486bc665ec000859db1c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T16:32:00+00:00",
+   "status": "pending",
+   "title": "Vídeo mostra discussão entre enfermeira encontrada morta em casa e o marido",
+   "updated_at": "2026-12-24T16:40:19+00:00",
+   "url": "https://marioadolfo.com/video-mostra-discussao-entre-enfermeira-encontrada-morta-em-casa-e-o-marido/",
+   "url_hash": "abc70d35d5002fddf92b4d79"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T16:30:22+00:00",
+  "last_run_at": "2026-12-24T16:40:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T16:30:23+00:00"
+  "saved_at": "2026-12-24T16:40:19+00:00"
  },
  "schema": 1
 }
