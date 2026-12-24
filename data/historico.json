@@ -83,99 +83,6 @@
    "url": "https://marioadolfo.com/omar-aziz-e-eleito-governador-do-amazonas/",
    "url_hash": "a12a46a56593ecd84dfb0306"
   },
-  "guid:6adcf23452c09500099de80f": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:22:03+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517987567018801",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A iniciativa integra os mecanismos de fiscalização do processo eleitoral e busca demonstrar a transparência, a segurança e a possibilidade de auditoria dos sistemas utilizados na votação.",
-   "discovered_at": "2026-10-24T18:10:16+00:00",
-   "fb_post_id": "107393769293726_1517987567018801",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcf23452c09500099de80f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/94f5be66-fa2f-45ca-9336-91c0a687ca7a.jpg",
-   "key": "guid:6adcf23452c09500099de80f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517987567018801"
-   },
-   "source_published_at": "2026-10-24T18:05:18+00:00",
-   "status": "published",
-   "title": "Eleições 2026: TRE-AM sorteia urnas para auditorias da votação no 2º Turno",
-   "updated_at": "2026-10-25T04:22:03+00:00",
-   "url": "https://marioadolfo.com/eleicoes-2026-tre-am-sorteia-urnas-para-auditorias-da-votacao-no-2o-turno/",
-   "url_hash": "f4e05c3a81adf12983c7bd0c"
-  },
-  "guid:6add110f52c09500099de841": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:30:27+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517994557018102",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Pedidos específicos deverão ser aprovados por um juiz",
-   "discovered_at": "2026-10-24T20:20:17+00:00",
-   "fb_post_id": "107393769293726_1517994557018102",
-   "formats": [
-    "link"
-   ],
-   "guid": "6add110f52c09500099de841",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0d8560a3-a2d1-4a81-98a9-6aea2bd75cd8.jpg",
-   "key": "guid:6add110f52c09500099de841",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517994557018102"
-   },
-   "source_published_at": "2026-10-24T20:15:01+00:00",
-   "status": "published",
-   "title": "Nunes Marques nega autorização para transporte de eleitores indígenas",
-   "updated_at": "2026-10-25T04:30:27+00:00",
-   "url": "https://marioadolfo.com/nunes-marques-nega-autorizacao-para-transporte-de-eleitores-indigenas/",
-   "url_hash": "10d08f93056871bbc3ef7f54"
-  },
-  "guid:6add11f052c09500099de858": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:30:51+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517994857018072",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Instituição encaminhou demandas aos órgãos competentes e participou de articulação para viabilizar o deslocamento de comunidades indígenas aos locais de votação no segundo turno das eleições, neste domingo",
-   "discovered_at": "2026-10-24T20:20:17+00:00",
-   "fb_post_id": "107393769293726_1517994857018072",
-   "formats": [
-    "link"
-   ],
-   "guid": "6add11f052c09500099de858",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/062e497d-02a1-4291-b671-a06a9d02deba.jpeg",
-   "key": "guid:6add11f052c09500099de858",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517994857018072"
-   },
-   "source_published_at": "2026-10-24T20:17:36+00:00",
-   "status": "published",
-   "title": "DPE-AM articula transporte de eleitores indígenas em Tonantins e Boca do Acre",
-   "updated_at": "2026-10-25T04:30:51+00:00",
-   "url": "https://marioadolfo.com/dpe-am-articula-transporte-de-eleitores-indigenas-em-tonantins-e-boca-do-acre/",
-   "url_hash": "b28919ed8ff2ac396fee88c8"
-  },
   "guid:6add129252c09500099de86e": {
    "attempts": [
     {
@@ -268,37 +175,6 @@
    "updated_at": "2026-10-26T04:01:47+00:00",
    "url": "https://marioadolfo.com/bombeiros-intensificam-combate-a-incendios-apos-aumento-de-540-nas-ocorrencias-no-am/",
    "url_hash": "aafc5ba96f46946a09e9768e"
-  },
-  "guid:6add24f652c09500099de8a6": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:31:17+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517995097018048",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Aulas presenciais serão retomadas em todos os turnos, segundo a Secretaria de Educação.",
-   "discovered_at": "2026-10-24T21:40:16+00:00",
-   "fb_post_id": "107393769293726_1517995097018048",
-   "formats": [
-    "link"
-   ],
-   "guid": "6add24f652c09500099de8a6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ecdfedf6-6d9a-42db-9ccf-a9f2d55ae40b.jpg",
-   "key": "guid:6add24f652c09500099de8a6",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517995097018048"
-   },
-   "source_published_at": "2026-10-24T21:38:18+00:00",
-   "status": "published",
-   "title": "Após suspensão por fumaça, escolas estaduais do AM voltam na segunda",
-   "updated_at": "2026-10-25T04:31:17+00:00",
-   "url": "https://marioadolfo.com/apos-suspensao-por-fumaca-escolas-estaduais-do-am-voltam-na-segunda/",
-   "url_hash": "971fef0e0538ec60259c99a5"
   },
   "guid:6adde5d552c09500099de8be": {
    "attempts": [
@@ -46638,11 +46514,19 @@
    "url_hash": "3a0543e41b57c1762d1333b2"
   },
   "guid:6b2bf6a8c665ec000859d7d8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:30:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584260237058200",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Município acumula dívida previdenciária de R$ 19,4 milhões e registrou 177 exonerações e rescisões de contratos no mês passado",
    "discovered_at": "2026-12-23T16:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584260237058200",
    "formats": [
     "link"
    ],
@@ -46650,20 +46534,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ba286432-d370-4b54-85c3-0724de190500.jpeg",
    "key": "guid:6b2bf6a8c665ec000859d7d8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584260237058200"
+   },
    "source_published_at": "2026-12-23T16:30:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Show de R$ 800 mil para o réveillon de Borba é investigado pelo MPAM",
-   "updated_at": "2026-12-23T16:40:19+00:00",
+   "updated_at": "2026-12-24T04:30:29+00:00",
    "url": "https://marioadolfo.com/show-de-r-800-mil-para-o-reveillon-de-borba-e-investigado-pelo-mpam/",
    "url_hash": "0a4811f9b26d38bd346beb22"
   },
   "guid:6b2bf7a7c665ec000859d7fd": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:30:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584260537058170",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Operação demonstra efetividade de trabalho integrado, diz nota",
    "discovered_at": "2026-12-23T16:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584260537058170",
    "formats": [
     "link"
    ],
@@ -46671,11 +46565,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d787b3a-e4c5-4290-94c7-8c38bd9d3946.webp",
    "key": "guid:6b2bf7a7c665ec000859d7fd",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584260537058170"
+   },
    "source_published_at": "2026-12-23T16:33:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Planalto afirma que segurança para a posse de Lula está garantida",
-   "updated_at": "2026-12-23T16:40:19+00:00",
+   "updated_at": "2026-12-24T04:30:52+00:00",
    "url": "https://marioadolfo.com/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida/",
    "url_hash": "c7fd0cca570125b6043b2027"
   },
@@ -46711,11 +46607,19 @@
    "url_hash": "1ef20c5e080da5f26f501451"
   },
   "guid:6b2bf8cfc665ec000859d82b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:31:15+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584261163724774",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O homem apresentava diversas marcas de agressões pelo corpo e estava com as mãos e os pés amarrados juntos",
    "discovered_at": "2026-12-23T16:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584261163724774",
    "formats": [
     "link"
    ],
@@ -46723,20 +46627,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9a896765-ec19-4251-bc7f-d5307021f3ae.webp",
    "key": "guid:6b2bf8cfc665ec000859d82b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584261163724774"
+   },
    "source_published_at": "2026-12-23T16:39:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito de assalto é amarrado e espancado na avenida Cosme Ferreira",
-   "updated_at": "2026-12-23T16:50:18+00:00",
+   "updated_at": "2026-12-24T04:31:15+00:00",
    "url": "https://marioadolfo.com/suspeito-de-assalto-e-amarrado-e-espancado-na-avenida-cosme-ferreira/",
    "url_hash": "94e7384f036c7d5562d5e074"
   },
   "guid:6b2c04ccc665ec000859d841": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:31:39+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584261403724750",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O cronograma prevê o atendimento dos 1.500 nomeados até 12 de janeiro de 2027",
    "discovered_at": "2026-12-23T17:40:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584261403724750",
    "formats": [
     "link"
    ],
@@ -46744,20 +46658,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/38624c8b-597d-4f90-a3db-9f51f5da6e65.jpeg",
    "key": "guid:6b2c04ccc665ec000859d841",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584261403724750"
+   },
    "source_published_at": "2026-12-23T17:29:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Semed inicia posse de 1,5 mil profissionais do magistério aprovados em concurso",
-   "updated_at": "2026-12-23T17:40:22+00:00",
+   "updated_at": "2026-12-24T04:31:39+00:00",
    "url": "https://marioadolfo.com/semed-inicia-posse-de-1-5-mil-profissionais-do-magisterio-aprovados-em-concurso/",
    "url_hash": "2f616920be8cd5a9051086ed"
   },
   "guid:6b2c04f4c665ec000859d84a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:32:02+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584261783724712",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "A investigação identificou seis vítimas e contabilizou um prejuízo financeiro de aproximadamente R$ 12,8 mil",
    "discovered_at": "2026-12-23T17:40:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584261783724712",
    "formats": [
     "link"
    ],
@@ -46765,11 +46689,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d9e973f2-7240-4bbd-b4f7-b2dabd5d01e9.jpeg",
    "key": "guid:6b2c04f4c665ec000859d84a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584261783724712"
+   },
    "source_published_at": "2026-12-23T17:30:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito de aplicar golpes na venda de planos de saúde é preso em Manaus",
-   "updated_at": "2026-12-23T17:40:22+00:00",
+   "updated_at": "2026-12-24T04:32:02+00:00",
    "url": "https://marioadolfo.com/suspeito-de-aplicar-golpes-na-venda-de-planos-de-saude-e-preso-em-manaus/",
    "url_hash": "6a75e1be48fef07d3348b849"
   },
@@ -46987,9 +46913,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T04:20:18+00:00",
+  "last_run_at": "2026-12-24T04:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T04:21:59+00:00"
+  "saved_at": "2026-12-24T04:32:02+00:00"
  },
  "schema": 1
 }
