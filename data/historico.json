@@ -46910,6 +46910,27 @@
    "url": "https://marioadolfo.com/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado/",
    "url_hash": "16cfa1137f8a404f9954915a"
   },
+  "guid:6b2c840bc665ec000859da1c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A operação resultou em 234 produtos retirados de circulação, na apreensão e inutilização de 50,75 quilos de alimentos impróprios para o consumo",
+   "discovered_at": "2026-12-24T12:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c840bc665ec000859da1c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/487f96fb-f965-4593-b1ab-81b1cc5b24f0.jpeg",
+   "key": "guid:6b2c840bc665ec000859da1c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T12:40:00+00:00",
+   "status": "pending",
+   "title": "Natal: Procon apreende mais de 50 kg de alimentos impróprios para consumo em Manaus",
+   "updated_at": "2026-12-24T12:50:18+00:00",
+   "url": "https://marioadolfo.com/natal-procon-apreende-mais-de-50-kg-de-alimentos-improprios-para-consumo-em-manaus/",
+   "url_hash": "a6fe100a0e97419cadd3f973"
+  },
   "guid:6b2c84d1c665ec000859da33": {
    "attempts": [],
    "category": "Amazonas",
@@ -46935,9 +46956,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T12:40:19+00:00",
+  "last_run_at": "2026-12-24T12:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T12:40:20+00:00"
+  "saved_at": "2026-12-24T12:50:19+00:00"
  },
  "schema": 1
 }
