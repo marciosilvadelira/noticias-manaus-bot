@@ -47182,14 +47182,35 @@
    "updated_at": "2026-12-24T16:50:19+00:00",
    "url": "https://marioadolfo.com/video-dois-jovens-morrem-em-acidente-com-jet-ski-no-taruma/",
    "url_hash": "d2fcdbde8c27e2f9797297b2"
+  },
+  "guid:6b2d4d66c665ec000859db8b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A mulher foi atingida por um disparo na testa, em casa, na manhã de quarta-feira (23/12), após discussão com o acusado",
+   "discovered_at": "2026-12-24T17:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d4d66c665ec000859db8b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6c878e2e-8a2a-4d3a-b0ff-754d386e25ca.jpg",
+   "key": "guid:6b2d4d66c665ec000859db8b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T16:58:49+00:00",
+   "status": "pending",
+   "title": "Justiça decreta prisão preventiva de marido investigado por feminicídio de enfermeira",
+   "updated_at": "2026-12-24T17:00:27+00:00",
+   "url": "https://marioadolfo.com/justica-decreta-prisao-preventiva-de-marido-investigado-por-feminicidio-de-enfermeira/",
+   "url_hash": "812d38ff84e71658e0195319"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T16:50:19+00:00",
+  "last_run_at": "2026-12-24T17:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T16:50:20+00:00"
+  "saved_at": "2026-12-24T17:00:28+00:00"
  },
  "schema": 1
 }
