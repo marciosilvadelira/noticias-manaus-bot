@@ -83,161 +83,6 @@
    "url": "https://marioadolfo.com/omar-aziz-e-eleito-governador-do-amazonas/",
    "url_hash": "a12a46a56593ecd84dfb0306"
   },
-  "guid:6adbcb2452c09500099de694": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:20:49+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517986623685562",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Há vagas para cidades como Manaus, Parintins, Itacoatiara, Manacapuru, Coari, Tefé, Tabatinga e Maués",
-   "discovered_at": "2026-10-24T15:00:21+00:00",
-   "fb_post_id": "107393769293726_1517986623685562",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbcb2452c09500099de694",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ffc2c9c0-524a-4787-8986-54e66a9b5e1c.jpg",
-   "key": "guid:6adbcb2452c09500099de694",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517986623685562"
-   },
-   "source_published_at": "2026-10-24T14:56:44+00:00",
-   "status": "published",
-   "title": "Americanas abre 33 vagas temporárias para a Black Friday no Amazonas",
-   "updated_at": "2026-10-25T04:20:49+00:00",
-   "url": "https://marioadolfo.com/americanas-abre-33-vagas-temporarias-para-a-black-friday-no-amazonas/",
-   "url_hash": "f59921dda12ca29498a25dbb"
-  },
-  "guid:6adcb9b852c09500099de784": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:12:07+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517979603686264",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Equipamentos instalados na Compensa e no ramal do Brasileirinho medem a concentração de partículas e ajudam a identificar riscos provocados pela fumaça",
-   "discovered_at": "2026-10-24T14:10:14+00:00",
-   "fb_post_id": "107393769293726_1517979603686264",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcb9b852c09500099de784",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/51aa0513-a2de-43df-abdd-ed9dddcf8328.jpeg",
-   "key": "guid:6adcb9b852c09500099de784",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517979603686264"
-   },
-   "source_published_at": "2026-10-24T14:01:29+00:00",
-   "status": "published",
-   "title": "Prefeitura monitora qualidade do ar em Manaus e estuda ampliar sensores",
-   "updated_at": "2026-10-25T04:12:07+00:00",
-   "url": "https://marioadolfo.com/prefeitura-monitora-qualidade-do-ar-em-manaus-e-estuda-ampliar-sensores/",
-   "url_hash": "c294af3366bfdfffe8fdb675"
-  },
-  "guid:6adcbe4f52c09500099de799": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:20:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517986303685594",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Homem foi agredido por um grupo e teve o corpo jogado em uma área de mata na avenida Criciúma, no Grande Vitória.",
-   "discovered_at": "2026-10-24T14:30:17+00:00",
-   "fb_post_id": "107393769293726_1517986303685594",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcbe4f52c09500099de799",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d7fe87e6-1277-4340-91e9-bc67d9a0b90b.jpeg",
-   "key": "guid:6adcbe4f52c09500099de799",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517986303685594"
-   },
-   "source_published_at": "2026-10-24T14:21:56+00:00",
-   "status": "published",
-   "title": "Suspeito de tentar matar duas adolescentes morre após espancamento em Manaus",
-   "updated_at": "2026-10-25T04:20:23+00:00",
-   "url": "https://marioadolfo.com/suspeito-de-tentar-matar-duas-adolescentes-morre-apos-espancamento-em-manaus/",
-   "url_hash": "99b8746e816169e21771b67f"
-  },
-  "guid:6adcd87252c09500099de7d1": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:21:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517986833685541",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Concentração no Largo de São Sebastião começa às 16h, e a organização promete dois carros de som e grupos de batucada",
-   "discovered_at": "2026-10-24T16:20:15+00:00",
-   "fb_post_id": "107393769293726_1517986833685541",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcd87252c09500099de7d1",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b63e70da-6e59-4c54-a356-064787c95ce5.jpg",
-   "key": "guid:6adcd87252c09500099de7d1",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517986833685541"
-   },
-   "source_published_at": "2026-10-24T16:16:02+00:00",
-   "status": "published",
-   "title": "'Vira Vira Lula': apoiadores do presidente fazem ato no Largo de São Sebastião neste sábado",
-   "updated_at": "2026-10-25T04:21:12+00:00",
-   "url": "https://marioadolfo.com/vira-vira-lula-apoiadores-do-presidente-fazem-ato-no-largo-de-sao-sebastiao-em-manaus-neste-sabado/",
-   "url_hash": "a2cb4cb3656bbbc143d3dad0"
-  },
-  "guid:6adceaa752c09500099de7f3": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:21:38+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517987180352173",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "De acordo com a Defesa Civil, 113.900 famílias foram atingidas pelo desastre de estiagem.",
-   "discovered_at": "2026-10-24T17:38:18+00:00",
-   "fb_post_id": "107393769293726_1517987180352173",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adceaa752c09500099de7f3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/83d91361-7b7a-4fc2-948f-b5ff58fec42c.jpg",
-   "key": "guid:6adceaa752c09500099de7f3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517987180352173"
-   },
-   "source_published_at": "2026-10-24T17:30:27+00:00",
-   "status": "published",
-   "title": "Estiagem deixa 46 municípios em emergência no AM",
-   "updated_at": "2026-10-25T04:21:38+00:00",
-   "url": "https://marioadolfo.com/estiagem-deixa-46-municipios-em-emergencia-no-am/",
-   "url_hash": "44d2c038bf42daa2966117cb"
-  },
   "guid:6adcf23452c09500099de80f": {
    "attempts": [
     {
@@ -46638,11 +46483,19 @@
    "url_hash": "21d296f6966981ffe00af731"
   },
   "guid:6b2beb82c665ec000859d770": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:20:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584253280392229",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Estruturas foram instaladas no Maranhão e em Santo Antônio do Tracajá e atenderão ao transporte de passageiros, estudantes e pacientes.",
    "discovered_at": "2026-12-23T15:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584253280392229",
    "formats": [
     "link"
    ],
@@ -46650,20 +46503,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8790726c-5b09-42eb-85d2-893b0f2ad7d8.jpeg",
    "key": "guid:6b2beb82c665ec000859d770",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584253280392229"
+   },
    "source_published_at": "2026-12-23T15:41:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Parintins entrega portos flutuantes em duas comunidades rurais",
-   "updated_at": "2026-12-23T15:50:20+00:00",
+   "updated_at": "2026-12-24T04:20:23+00:00",
    "url": "https://marioadolfo.com/parintins-entrega-portos-flutuantes-em-duas-comunidades-rurais/",
    "url_hash": "4e2191dd082650b075c8ba1c"
   },
   "guid:6b2bebe9c665ec000859d784": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:20:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584253743725516",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Samu, maternidade e duas unidades de saúde funcionarão normalmente ou em regime especial durante a véspera e o feriado.",
    "discovered_at": "2026-12-23T15:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584253743725516",
    "formats": [
     "link"
    ],
@@ -46671,20 +46534,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f208474-e33d-4dc0-ad56-867b81678b3e.jpg",
    "key": "guid:6b2bebe9c665ec000859d784",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584253743725516"
+   },
    "source_published_at": "2026-12-23T15:44:20+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus mantém serviços essenciais durante o Natal; veja horários",
-   "updated_at": "2026-12-23T15:50:20+00:00",
+   "updated_at": "2026-12-24T04:20:47+00:00",
    "url": "https://marioadolfo.com/manaus-mantem-servicos-essenciais-durante-o-natal-veja-horarios/",
    "url_hash": "d6ce6d46d1ac49e50853c006"
   },
   "guid:6b2becc7c665ec000859d79a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:21:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584254230392134",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Ação nas estradas vai até 27 de dezembro",
    "discovered_at": "2026-12-23T16:00:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584254230392134",
    "formats": [
     "link"
    ],
@@ -46692,20 +46565,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fb9ad145-6087-4ff7-8fa4-488abe44fe00.jpeg",
    "key": "guid:6b2becc7c665ec000859d79a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584254230392134"
+   },
    "source_published_at": "2026-12-23T15:47:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-   "updated_at": "2026-12-23T16:00:31+00:00",
+   "updated_at": "2026-12-24T04:21:10+00:00",
    "url": "https://marioadolfo.com/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira/",
    "url_hash": "df3d55b3e020998df0778f68"
   },
   "guid:6b2bed4ac665ec000859d7af": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:21:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584254497058774",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Procedimento busca fiscalizar o planejamento da prefeitura para preenchimento de cargos efetivos; último certame municipal foi realizado em 2007",
    "discovered_at": "2026-12-23T16:00:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584254497058774",
    "formats": [
     "link"
    ],
@@ -46713,20 +46596,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0924391c-cd2d-421c-a549-e4b42266bd13.jpeg",
    "key": "guid:6b2bed4ac665ec000859d7af",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584254497058774"
+   },
    "source_published_at": "2026-12-23T15:51:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MPAM acompanha medidas para realização de concurso público em Eirunepé",
-   "updated_at": "2026-12-23T16:00:31+00:00",
+   "updated_at": "2026-12-24T04:21:34+00:00",
    "url": "https://marioadolfo.com/mpam-acompanha-medidas-para-realizacao-de-concurso-publico-em-eirunepe/",
    "url_hash": "b1402e5a8ed0291fd6a5e704"
   },
   "guid:6b2bee9cc665ec000859d7c3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:21:59+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584254770392080",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Pereira de Souza, de 29 anos, na zona Norte de Manaus.\nO condutor havia sido preso em flagrante após a colisão, ocorrida nas proximidades da entrada do residencial Viver Melhor",
    "discovered_at": "2026-12-23T16:00:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584254770392080",
    "formats": [
     "link"
    ],
@@ -46734,11 +46627,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ecf8ff6f-f91f-4e65-b955-de79deec7b51.webp",
    "key": "guid:6b2bee9cc665ec000859d7c3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584254770392080"
+   },
    "source_published_at": "2026-12-23T15:54:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Motorista de amarelinho envolvido em acidente que matou motociclista é solto em Manaus",
-   "updated_at": "2026-12-23T16:00:31+00:00",
+   "updated_at": "2026-12-24T04:21:59+00:00",
    "url": "https://marioadolfo.com/motorista-de-amarelinho-envolvido-em-acidente-que-matou-motociclista-e-solto-em-manaus/",
    "url_hash": "3a0543e41b57c1762d1333b2"
   },
@@ -47092,9 +46987,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T04:10:17+00:00",
+  "last_run_at": "2026-12-24T04:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T04:11:56+00:00"
+  "saved_at": "2026-12-24T04:21:59+00:00"
  },
  "schema": 1
 }
