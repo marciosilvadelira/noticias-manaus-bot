@@ -46889,6 +46889,27 @@
    "url": "https://marioadolfo.com/pmam-apreende-232-pessoas-por-crimes-ambientais-em-2026/",
    "url_hash": "e7549fafbfa32870aba83a1a"
   },
+  "guid:6b2c5c12c665ec000859d9d2": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O Governo implantou bases permanentes do Corpo de Bombeiros em Barcelos, Manicoré, Envira e Nhamundá",
+   "discovered_at": "2026-12-24T13:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c5c12c665ec000859d9d2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a8ca36ec-600a-4c84-85f8-8454ed9061bd.jpeg",
+   "key": "guid:6b2c5c12c665ec000859d9d2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T13:00:00+00:00",
+   "status": "pending",
+   "title": "Quatro municípios do AM ganharam bases permanentes dos Bombeiros em 2026",
+   "updated_at": "2026-12-24T13:10:19+00:00",
+   "url": "https://marioadolfo.com/quatro-municipios-do-am-ganharam-bases-permanentes-dos-bombeiros-em-2026/",
+   "url_hash": "3ffceaebd5c9aff1e7e740a4"
+  },
   "guid:6b2c5d0fc665ec000859d9ea": {
    "attempts": [],
    "category": "Amazonas",
@@ -46972,14 +46993,35 @@
    "updated_at": "2026-12-24T12:10:17+00:00",
    "url": "https://marioadolfo.com/simaria-e-raca-negra-sao-as-atracoes-do-reveillon-2027-em-manaus/",
    "url_hash": "d165848c378aa573139d0ff4"
+  },
+  "guid:6b2c8669c665ec000859da57": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Decisão da Aneel reflete condições favoráveis de geração no país",
+   "discovered_at": "2026-12-24T13:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c8669c665ec000859da57",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2c57891d-e012-49be-b023-de76f931a826.webp",
+   "key": "guid:6b2c8669c665ec000859da57",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T13:00:00+00:00",
+   "status": "pending",
+   "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "updated_at": "2026-12-24T13:10:19+00:00",
+   "url": "https://marioadolfo.com/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro/",
+   "url_hash": "82a64e435b782243a55c8200"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T13:00:24+00:00",
+  "last_run_at": "2026-12-24T13:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T13:00:24+00:00"
+  "saved_at": "2026-12-24T13:10:20+00:00"
  },
  "schema": 1
 }
