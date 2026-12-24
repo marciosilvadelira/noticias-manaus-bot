@@ -1,67 +1,5 @@
 {
  "items": {
-  "guid:6adbaba852c09500099de57f": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:00:54+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517971877020370",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Sindicato alerta que a falta de investimentos e a insegurança nos rios comprometem a eficiência do transporte de cargas",
-   "discovered_at": "2026-10-24T12:10:14+00:00",
-   "fb_post_id": "107393769293726_1517971877020370",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbaba852c09500099de57f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d7c8808d-8d55-48a5-b6bf-31adc329a692.jpeg",
-   "key": "guid:6adbaba852c09500099de57f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517971877020370"
-   },
-   "source_published_at": "2026-10-24T12:00:02+00:00",
-   "status": "published",
-   "title": "Sindarma aponta desafios para o futuro da navegação fluvial em Manaus",
-   "updated_at": "2026-10-25T04:00:54+00:00",
-   "url": "https://marioadolfo.com/sindarma-aponta-desafios-para-o-futuro-da-navegacao-fluvial-em-manaus/",
-   "url_hash": "b2e7fcc24b0e40d9b854fc8f"
-  },
-  "guid:6adbb6fb52c09500099de5a4": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:01:44+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517972297020328",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Checagem pode ser feita no-Título, Autoatendimento Eleitoral e ChatVot",
-   "discovered_at": "2026-10-24T12:20:14+00:00",
-   "fb_post_id": "107393769293726_1517972297020328",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbb6fb52c09500099de5a4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9418344b-1178-465b-823d-a6c916c656dc.jpg",
-   "key": "guid:6adbb6fb52c09500099de5a4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517972297020328"
-   },
-   "source_published_at": "2026-10-24T12:10:56+00:00",
-   "status": "published",
-   "title": "Segundo turno: saiba como consultar local de votação para domingo",
-   "updated_at": "2026-10-25T04:01:44+00:00",
-   "url": "https://marioadolfo.com/segundo-turno-saiba-como-consultar-local-de-votacao-para-domingo/",
-   "url_hash": "4cdf9c9521c1b5fcc2c5e1a0"
-  },
   "guid:6adbc51b52c09500099de647": {
    "attempts": [
     {
@@ -237,99 +175,6 @@
    "updated_at": "2026-10-25T04:10:48+00:00",
    "url": "https://marioadolfo.com/justica-converte-em-preventiva-prisao-de-acusado-de-incendios-em-boa-vista-do-ramos/",
    "url_hash": "2104b9a6f0628b72d6a852a8"
-  },
-  "guid:6adc2abe52c09500099de6ff": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:00:28+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517971607020397",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Medida foi tomada após PF constatar viagem de Willer, amigo próximo do candidato de Flávio Bolsonaro, para os EUA",
-   "discovered_at": "2026-10-24T12:10:14+00:00",
-   "fb_post_id": "107393769293726_1517971607020397",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adc2abe52c09500099de6ff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d78aa48-ec23-45de-89a7-bcef6d8c7cc8.webp",
-   "key": "guid:6adc2abe52c09500099de6ff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517971607020397"
-   },
-   "source_published_at": "2026-10-24T12:00:00+00:00",
-   "status": "published",
-   "title": "Moraes determina bloqueio de até R$ 6 bilhões do advogado Willer Tomaz",
-   "updated_at": "2026-10-25T04:00:28+00:00",
-   "url": "https://marioadolfo.com/moraes-determina-bloqueio-de-ate-r-6-bilhoes-do-advogado-willer-tomaz/",
-   "url_hash": "ca2c1b8e7ae94dbff8302e09"
-  },
-  "guid:6adc9df052c09500099de716": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:01:19+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517972103687014",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Levantamento divulgado na manhã deste sábado (24) mostra Omar com 21,2 pontos percentuais de vantagem sobre Maria do Carmo no interior do Amazonas; na capital, disputa aparece mais equilibrada",
-   "discovered_at": "2026-10-24T12:10:14+00:00",
-   "fb_post_id": "107393769293726_1517972103687014",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adc9df052c09500099de716",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8c3d82ce-3647-453f-8d44-a7892213957d.jpg",
-   "key": "guid:6adc9df052c09500099de716",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517972103687014"
-   },
-   "source_published_at": "2026-10-24T12:03:41+00:00",
-   "status": "published",
-   "title": "Nova pesquisa aponta que Omar Aziz chega à véspera do segundo turno com 60,6% dos votos válidos",
-   "updated_at": "2026-10-25T04:01:19+00:00",
-   "url": "https://marioadolfo.com/nova-pesquisa-aponta-que-omar-aziz-chega-a-vespera-do-segundo-turno-com-60-6-dos-votos-validos/",
-   "url_hash": "0bae02cd53398dc4a957daab"
-  },
-  "guid:6adcb5c452c09500099de738": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:02:08+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517972577020300",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Em debate, Lula questionou atuação do senador na banca de advogados",
-   "discovered_at": "2026-10-24T13:50:15+00:00",
-   "fb_post_id": "107393769293726_1517972577020300",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcb5c452c09500099de738",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4bd20da0-b2c7-43aa-a5fa-f2d7e037e8d5.jpg",
-   "key": "guid:6adcb5c452c09500099de738",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517972577020300"
-   },
-   "source_published_at": "2026-10-24T13:46:14+00:00",
-   "status": "published",
-   "title": "Flávio defende inocência do único acusado pela morte de Ana Clara",
-   "updated_at": "2026-10-25T04:02:08+00:00",
-   "url": "https://marioadolfo.com/flavio-defende-inocencia-do-unico-acusado-pela-morte-de-ana-clara/",
-   "url_hash": "87070f6bd44586515e789035"
   },
   "guid:6adcb70e52c09500099de750": {
    "attempts": [
@@ -46576,11 +46421,19 @@
    "url_hash": "f73f835a7213565acebfb3c5"
   },
   "guid:6b2b1418c665ec000859d663": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:00:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584239043726986",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Os banhistas já podem voltar a frequentar a praia durante as férias escolares e as festas de fim de ano",
    "discovered_at": "2026-12-23T11:40:34+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584239043726986",
    "formats": [
     "link"
    ],
@@ -46588,20 +46441,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/21a50c8a-d4a4-4af3-8234-3dbd6a0d78c3.jpeg",
    "key": "guid:6b2b1418c665ec000859d663",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584239043726986"
+   },
    "source_published_at": "2026-12-23T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Praia da Ponta Negra é liberada para banho após subida do rio Negro",
-   "updated_at": "2026-12-23T11:40:34+00:00",
+   "updated_at": "2026-12-24T04:00:32+00:00",
    "url": "https://marioadolfo.com/praia-da-ponta-negra-e-liberada-para-banho-apos-subida-do-rio-negro/",
    "url_hash": "b23dd0f6fee599ef4757f817"
   },
   "guid:6b2b1594c665ec000859d67e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:00:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584239470393610",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Para usar o benefício, basta adquirir créditos no próprio Cartão PassaFácil Estudantil, por meio dos canais oficiais de recarga do Sinetram",
    "discovered_at": "2026-12-23T11:40:34+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584239470393610",
    "formats": [
     "link"
    ],
@@ -46609,11 +46472,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e075f53f-3b3e-41fb-9f25-7d2d44457cf7.jpeg",
    "key": "guid:6b2b1594c665ec000859d67e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584239470393610"
+   },
    "source_published_at": "2026-12-23T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Estudantes terão direito à meia-passagem durante as férias escolares em Manaus",
-   "updated_at": "2026-12-23T11:40:34+00:00",
+   "updated_at": "2026-12-24T04:00:56+00:00",
    "url": "https://marioadolfo.com/estudantes-terao-direito-a-meia-passagem-durante-as-ferias-escolares-em-manaus/",
    "url_hash": "e8895ca2a9d749acfdcec802"
   },
@@ -46680,11 +46545,19 @@
    "url_hash": "e9ba10e00437bfacf35c4bda"
   },
   "guid:6b2b27c3c665ec000859d6d0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:01:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584239700393587",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Duas escolas serão nos bairros Nova Cidade e Lago Azul e uma no Parque Mosaico. As unidades vão atender 1.750 alunos",
    "discovered_at": "2026-12-23T11:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584239700393587",
    "formats": [
     "link"
    ],
@@ -46692,20 +46565,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d6aa0caf-8eae-4029-99a2-1e52607691fe.jpeg",
    "key": "guid:6b2b27c3c665ec000859d6d0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584239700393587"
+   },
    "source_published_at": "2026-12-23T11:40:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus vai construir três escolas de tempo integral com piscina e laboratório",
-   "updated_at": "2026-12-23T11:50:18+00:00",
+   "updated_at": "2026-12-24T04:01:20+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-vai-construir-tres-escolas-de-tempo-integral-com-piscina-e-laboratorio/",
    "url_hash": "b79de7861689c4b93f20b72e"
   },
   "guid:6b2bd23dc665ec000859d6f3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:02:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584240390393518",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Fiscalização identificou indícios de exploração madeireira e produção de carvão vegetal na Vila Amazônia",
    "discovered_at": "2026-12-23T14:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584240390393518",
    "formats": [
     "link"
    ],
@@ -46713,11 +46596,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2ef5bb2f-3d2b-4e5b-bbad-5b6547ca1652.jpeg",
    "key": "guid:6b2bd23dc665ec000859d6f3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584240390393518"
+   },
    "source_published_at": "2026-12-23T14:13:17+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ipaam interdita em Parintins área atingida por queimadas equivalente a quase 2 mil campos de futebol",
-   "updated_at": "2026-12-23T14:20:18+00:00",
+   "updated_at": "2026-12-24T04:02:08+00:00",
    "url": "https://marioadolfo.com/ipaam-interdita-em-parintins-area-atingida-por-queimadas-equivalente-a-quase-2-mil-campos-de-futebol/",
    "url_hash": "29362b20d67a19e1d21eb370"
   },
@@ -46974,11 +46859,19 @@
    "url_hash": "c7fd0cca570125b6043b2027"
   },
   "guid:6b2bf85fc665ec000859d815": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:01:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584240043726886",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Empresa vai mobilizar 488 profissionais para reduzir riscos de interrupções não programadas, durante as festas de fim de ano",
    "discovered_at": "2026-12-23T16:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584240043726886",
    "formats": [
     "link"
    ],
@@ -46986,11 +46879,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/04e41f05-17bc-40fc-ac3d-3dd19805e781.jpeg",
    "key": "guid:6b2bf85fc665ec000859d815",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584240043726886"
+   },
    "source_published_at": "2026-12-23T13:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Âmbar Energia reforça sistema elétrico para Natal e Réveillon",
-   "updated_at": "2026-12-23T16:40:19+00:00",
+   "updated_at": "2026-12-24T04:01:44+00:00",
    "url": "https://marioadolfo.com/ambar-energia-reforca-sistema-eletrico-para-natal-e-reveillon/",
    "url_hash": "1ef20c5e080da5f26f501451"
   },
@@ -47271,9 +47166,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T03:50:19+00:00",
+  "last_run_at": "2026-12-24T04:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T03:50:20+00:00"
+  "saved_at": "2026-12-24T04:02:08+00:00"
  },
  "schema": 1
 }
