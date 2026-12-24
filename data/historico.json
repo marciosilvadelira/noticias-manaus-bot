@@ -47224,14 +47224,35 @@
    "updated_at": "2026-12-24T17:10:28+00:00",
    "url": "https://marioadolfo.com/manaus-registra-avancos-na-educacao-em-2026-aponta-balanco-da-prefeitura/",
    "url_hash": "f18a1456057c253d252128bd"
+  },
+  "guid:6b2d5266c665ec000859dc0a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programação de 29 a 31 de dezembro reúne ritos religiosos, manifestações culturais e atrações musicais na Praia da Ponta",
+   "discovered_at": "2026-12-24T17:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d5266c665ec000859dc0a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a1691ebc-cbfc-44c3-acf7-582b1eea2918.jpeg",
+   "key": "guid:6b2d5266c665ec000859dc0a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T17:13:26+00:00",
+   "status": "pending",
+   "title": "Festival de Yemanjá terá três dias de celebrações gratuitas na Praia da Ponta",
+   "updated_at": "2026-12-24T17:20:20+00:00",
+   "url": "https://marioadolfo.com/festival-de-yemanja-tera-tres-dias-de-celebracoes-gratuitas-na-praia-da-ponta/",
+   "url_hash": "b9554735e5ff858b9db007e1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T17:10:27+00:00",
+  "last_run_at": "2026-12-24T17:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T17:10:28+00:00"
+  "saved_at": "2026-12-24T17:20:21+00:00"
  },
  "schema": 1
 }
