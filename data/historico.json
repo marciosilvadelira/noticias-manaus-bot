@@ -46859,12 +46859,12 @@
    "guid": "6b2c392ec665ec000859d95d",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4a7fd79c-bd66-4b4b-936f-ba53c9b123ff.webp",
    "key": "guid:6b2c392ec665ec000859d95d",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-23T21:16:04+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Rio Negro sobe mais e chega a cota de 17,89 m em Manaus",
-   "updated_at": "2026-12-23T21:20:19+00:00",
+   "updated_at": "2026-12-24T21:20:18+00:00",
    "url": "https://marioadolfo.com/rio-negro-sobe-mais-e-chega-a-cota-de-17-89-m-em-manaus/",
    "url_hash": "aee9f581895bdae8ffaffe73"
   },
@@ -47313,9 +47313,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T21:10:20+00:00",
+  "last_run_at": "2026-12-24T21:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T21:10:21+00:00"
+  "saved_at": "2026-12-24T21:20:18+00:00"
  },
  "schema": 1
 }
