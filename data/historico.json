@@ -46868,6 +46868,27 @@
    "url": "https://marioadolfo.com/rio-negro-sobe-mais-e-chega-a-cota-de-17-89-m-em-manaus/",
    "url_hash": "aee9f581895bdae8ffaffe73"
   },
+  "guid:6b2c3bbdc665ec000859d99d": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Balanço aponta apreensão de 3,6 toneladas de pirarucu, 290 metros cúbicos de madeira e 187 resgates de animais",
+   "discovered_at": "2026-12-24T12:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c3bbdc665ec000859d99d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d923e5d3-4087-48cd-a9ee-fff1e3c91d75.jpeg",
+   "key": "guid:6b2c3bbdc665ec000859d99d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T12:30:00+00:00",
+   "status": "pending",
+   "title": "PMAM apreende 232 pessoas por crimes ambientais em 2026",
+   "updated_at": "2026-12-24T12:40:19+00:00",
+   "url": "https://marioadolfo.com/pmam-apreende-232-pessoas-por-crimes-ambientais-em-2026/",
+   "url_hash": "e7549fafbfa32870aba83a1a"
+  },
   "guid:6b2c5dc0c665ec000859da06": {
    "attempts": [],
    "category": "Brasil",
@@ -46914,9 +46935,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T12:30:21+00:00",
+  "last_run_at": "2026-12-24T12:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T12:30:22+00:00"
+  "saved_at": "2026-12-24T12:40:20+00:00"
  },
  "schema": 1
 }
