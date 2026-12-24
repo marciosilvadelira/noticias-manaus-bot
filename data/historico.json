@@ -47161,14 +47161,35 @@
    "updated_at": "2026-12-24T16:40:19+00:00",
    "url": "https://marioadolfo.com/video-mostra-discussao-entre-enfermeira-encontrada-morta-em-casa-e-o-marido/",
    "url_hash": "abc70d35d5002fddf92b4d79"
+  },
+  "guid:6b2d4a16c665ec000859db64": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As vítimas fatais trabalhavam no flutuante que teve a estrutura atingida pela motoaquática nesta quinta-feira (24)",
+   "discovered_at": "2026-12-24T16:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d4a16c665ec000859db64",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/669dce74-8678-4739-9740-1f7d229e0b14.jpg",
+   "key": "guid:6b2d4a16c665ec000859db64",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T16:48:12+00:00",
+   "status": "pending",
+   "title": "Vídeo: dois jovens morrem em acidente com jet ski  no Tarumã",
+   "updated_at": "2026-12-24T16:50:19+00:00",
+   "url": "https://marioadolfo.com/video-dois-jovens-morrem-em-acidente-com-jet-ski-no-taruma/",
+   "url_hash": "d2fcdbde8c27e2f9797297b2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T16:40:18+00:00",
+  "last_run_at": "2026-12-24T16:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T16:40:19+00:00"
+  "saved_at": "2026-12-24T16:50:20+00:00"
  },
  "schema": 1
 }
