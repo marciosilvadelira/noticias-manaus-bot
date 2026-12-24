@@ -114,130 +114,6 @@
    "url": "https://marioadolfo.com/americanas-abre-33-vagas-temporarias-para-a-black-friday-no-amazonas/",
    "url_hash": "f59921dda12ca29498a25dbb"
   },
-  "guid:6adbcd2d52c09500099de6a7": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:11:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517978703686354",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O dinheiro é para ações de resposta a desastres naturais em seis municípios",
-   "discovered_at": "2026-10-24T14:00:22+00:00",
-   "fb_post_id": "107393769293726_1517978703686354",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbcd2d52c09500099de6a7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8000e6dc-5c66-4095-9fe9-69fc17886264.jpeg",
-   "key": "guid:6adbcd2d52c09500099de6a7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517978703686354"
-   },
-   "source_published_at": "2026-10-24T13:55:46+00:00",
-   "status": "published",
-   "title": "Governo federal libera R$ 7,9 milhões para ações emergenciais no Amazonas",
-   "updated_at": "2026-10-25T04:11:15+00:00",
-   "url": "https://marioadolfo.com/governo-federal-libera-r-7-9-milhoes-para-acoes-emergenciais-no-amazonas/",
-   "url_hash": "cbc4a1f406455c7f637e92f7"
-  },
-  "guid:6adbdb8452c09500099de6ea": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:10:48+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517978073686417",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O crime ocorreu no dia 22 de outubro de 2026, na comunidade rural Enseada do Massauari",
-   "discovered_at": "2026-10-24T14:00:22+00:00",
-   "fb_post_id": "107393769293726_1517978073686417",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbdb8452c09500099de6ea",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/838ec9ab-1410-4ce7-a4e3-ddccde7c9711.jpg",
-   "key": "guid:6adbdb8452c09500099de6ea",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517978073686417"
-   },
-   "source_published_at": "2026-10-24T13:53:54+00:00",
-   "status": "published",
-   "title": "Justiça converte em preventiva prisão de acusado de incêndios em Boa Vista do Ramos",
-   "updated_at": "2026-10-25T04:10:48+00:00",
-   "url": "https://marioadolfo.com/justica-converte-em-preventiva-prisao-de-acusado-de-incendios-em-boa-vista-do-ramos/",
-   "url_hash": "2104b9a6f0628b72d6a852a8"
-  },
-  "guid:6adcb70e52c09500099de750": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:10:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517977697019788",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Documentos oficiais podem ser usados mesmo que estejam vencidos",
-   "discovered_at": "2026-10-24T14:00:22+00:00",
-   "fb_post_id": "107393769293726_1517977697019788",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcb70e52c09500099de750",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5cfd3333-e19e-4500-8278-adbfe379293d.jpg",
-   "key": "guid:6adcb70e52c09500099de750",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517977697019788"
-   },
-   "source_published_at": "2026-10-24T13:52:03+00:00",
-   "status": "published",
-   "title": "Saiba quais documentos são aceitos para votar neste domingo",
-   "updated_at": "2026-10-25T04:10:23+00:00",
-   "url": "https://marioadolfo.com/saiba-quais-documentos-sao-aceitos-para-votar-neste-domingo/",
-   "url_hash": "99ffd68cf4585b613c94daff"
-  },
-  "guid:6adcb8f252c09500099de76b": {
-   "attempts": [
-    {
-     "at": "2026-10-25T04:11:40+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1517978990352992",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Inscrições estão abertas até dia 29 na Universidade Aberta do SUS",
-   "discovered_at": "2026-10-24T14:00:22+00:00",
-   "fb_post_id": "107393769293726_1517978990352992",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adcb8f252c09500099de76b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/52361da2-38cf-4d65-896f-9305dcea0bc5.jpg",
-   "key": "guid:6adcb8f252c09500099de76b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1517978990352992"
-   },
-   "source_published_at": "2026-10-24T13:56:48+00:00",
-   "status": "published",
-   "title": "Mais Médicos Especialistas oferece 224 vagas imediatas em nova chamada",
-   "updated_at": "2026-10-25T04:11:40+00:00",
-   "url": "https://marioadolfo.com/mais-medicos-especialistas-oferece-224-vagas-imediatas-em-nova-chamada/",
-   "url_hash": "4edd28190782a72638a3fe58"
-  },
   "guid:6adcb9b852c09500099de784": {
    "attempts": [
     {
@@ -46607,11 +46483,19 @@
    "url_hash": "29362b20d67a19e1d21eb370"
   },
   "guid:6b2be405c665ec000859d708": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584246110392946",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Mandados estão sendo cumpridos em oito estados",
    "discovered_at": "2026-12-23T15:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584246110392946",
    "formats": [
     "link"
    ],
@@ -46619,20 +46503,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec98b0db-187e-41ef-beed-1e077bacbd1b.jpeg",
    "key": "guid:6b2be405c665ec000859d708",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584246110392946"
+   },
    "source_published_at": "2026-12-23T15:09:55+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Operação busca 15 suspeitos de planejar ataques em Brasília",
-   "updated_at": "2026-12-23T15:10:19+00:00",
+   "updated_at": "2026-12-24T04:10:23+00:00",
    "url": "https://marioadolfo.com/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia/",
    "url_hash": "3010e7094d91c26a7fa72878"
   },
   "guid:6b2be511c665ec000859d71c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:10:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584246497059574",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Kits podem ser retirados por usuários da rede municipal e também são distribuídos em ações públicas; resultado sai em cerca de 20 minutos",
    "discovered_at": "2026-12-23T15:20:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584246497059574",
    "formats": [
     "link"
    ],
@@ -46640,20 +46534,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b79e2d22-a005-4752-8f5d-c0eb35acb78a.jpeg",
    "key": "guid:6b2be511c665ec000859d71c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584246497059574"
+   },
    "source_published_at": "2026-12-23T15:15:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus oferece autoteste de HIV gratuito em 34 unidades de saúde",
-   "updated_at": "2026-12-23T15:20:21+00:00",
+   "updated_at": "2026-12-24T04:10:46+00:00",
    "url": "https://marioadolfo.com/manaus-oferece-autoteste-de-hiv-gratuito-em-34-unidades-de-saude/",
    "url_hash": "3f0e25887e214d175c0417f7"
   },
   "guid:6b2be802c665ec000859d732": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:11:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584246717059552",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Polícia Civil apreendeu um Volkswagen Tera em uma loja no Monte das Oliveiras; investigação começou em agosto.",
    "discovered_at": "2026-12-23T15:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584246717059552",
    "formats": [
     "link"
    ],
@@ -46661,20 +46565,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b61f121e-406a-42be-aba6-bfbd7d7bf871.jpeg",
    "key": "guid:6b2be802c665ec000859d732",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584246717059552"
+   },
    "source_published_at": "2026-12-23T15:27:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dois empresários são presos por revenda de carros alugados com fraude em Manaus",
-   "updated_at": "2026-12-23T15:40:19+00:00",
+   "updated_at": "2026-12-24T04:11:09+00:00",
    "url": "https://marioadolfo.com/dois-empresarios-sao-presos-por-revenda-de-carros-alugados-com-fraude-em-manaus/",
    "url_hash": "e932d890d5e862fbabbc99d5"
   },
   "guid:6b2be8aac665ec000859d747": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:11:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584247040392853",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Investigação em Tonantins também apura relato de outra neta, que afirmou ter sofrido abusos durante a infância",
    "discovered_at": "2026-12-23T15:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584247040392853",
    "formats": [
     "link"
    ],
@@ -46682,20 +46596,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/03400e21-b2a4-4c93-bb80-a81a540b60dd.jpg",
    "key": "guid:6b2be8aac665ec000859d747",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584247040392853"
+   },
    "source_published_at": "2026-12-23T15:30:29+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Idoso de 78 anos é preso suspeito de estuprar neta de 1 ano no AM",
-   "updated_at": "2026-12-23T15:40:19+00:00",
+   "updated_at": "2026-12-24T04:11:33+00:00",
    "url": "https://marioadolfo.com/idoso-de-78-anos-e-preso-suspeito-de-estuprar-neta-de-1-ano-no-am/",
    "url_hash": "c0e3f4386d9881e5bcf3d3fb"
   },
   "guid:6b2bea84c665ec000859d75c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-24T04:11:56+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1584247353726155",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Instituto fiscalizou 1,1 milhão de itens na Operação Natal Seguro",
    "discovered_at": "2026-12-23T15:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1584247353726155",
    "formats": [
     "link"
    ],
@@ -46703,11 +46627,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/50e12323-2174-4f92-9489-3286e1eb419d.jpg",
    "key": "guid:6b2bea84c665ec000859d75c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1584247353726155"
+   },
    "source_published_at": "2026-12-23T15:38:32+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
-   "updated_at": "2026-12-23T15:50:20+00:00",
+   "updated_at": "2026-12-24T04:11:56+00:00",
    "url": "https://marioadolfo.com/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares/",
    "url_hash": "21d296f6966981ffe00af731"
   },
@@ -47166,9 +47092,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T04:00:26+00:00",
+  "last_run_at": "2026-12-24T04:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T04:02:08+00:00"
+  "saved_at": "2026-12-24T04:11:56+00:00"
  },
  "schema": 1
 }
