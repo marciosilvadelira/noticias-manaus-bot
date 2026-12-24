@@ -47203,14 +47203,35 @@
    "updated_at": "2026-12-24T17:00:27+00:00",
    "url": "https://marioadolfo.com/justica-decreta-prisao-preventiva-de-marido-investigado-por-feminicidio-de-enfermeira/",
    "url_hash": "812d38ff84e71658e0195319"
+  },
+  "guid:6b2d4fa4c665ec000859dbc0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Entre os destaques está a bonificação de até R$ 7,5 mil concedida aos profissionais da rede municipal de ensino, que repercutiu em todo o país",
+   "discovered_at": "2026-12-24T17:10:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d4fa4c665ec000859dbc0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86318bc7-42e4-45ec-94e1-72842f518b5b.jpg",
+   "key": "guid:6b2d4fa4c665ec000859dbc0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T17:02:16+00:00",
+   "status": "pending",
+   "title": "Manaus registra avanços na Educação em 2026, aponta balanço da prefeitura",
+   "updated_at": "2026-12-24T17:10:28+00:00",
+   "url": "https://marioadolfo.com/manaus-registra-avancos-na-educacao-em-2026-aponta-balanco-da-prefeitura/",
+   "url_hash": "f18a1456057c253d252128bd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T17:00:27+00:00",
+  "last_run_at": "2026-12-24T17:10:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T17:00:28+00:00"
+  "saved_at": "2026-12-24T17:10:28+00:00"
  },
  "schema": 1
 }
