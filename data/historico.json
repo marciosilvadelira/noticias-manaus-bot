@@ -46817,12 +46817,12 @@
    "guid": "6b2c3509c665ec000859d92a",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4dd2ea95-7676-47d0-9a90-445cda21e2c5.png",
    "key": "guid:6b2c3509c665ec000859d92a",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-23T20:56:24+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Feminicídio: Enfermeira é encontrada morta no quintal de casa no AM",
-   "updated_at": "2026-12-23T21:10:18+00:00",
+   "updated_at": "2026-12-24T21:00:24+00:00",
    "url": "https://marioadolfo.com/feminicidio-enfermeira-e-encontrada-morta-no-quintal-de-casa-no-am/",
    "url_hash": "86491f57f6d98c4b5c48aa7b"
   },
@@ -46838,12 +46838,12 @@
    "guid": "6b2c3588c665ec000859d942",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cf5ecf66-68cf-426b-8129-d67c4b668898.jpeg",
    "key": "guid:6b2c3588c665ec000859d942",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-23T20:57:56+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "SES-AM divulga o funcionamento da rede de urgência e emergência no feriado de Natal",
-   "updated_at": "2026-12-23T21:10:18+00:00",
+   "updated_at": "2026-12-24T21:00:24+00:00",
    "url": "https://marioadolfo.com/ses-am-divulga-esquema-de-funcionamento-da-rede-de-urgencia-e-emergencia-no-natal/",
    "url_hash": "ffdfe8b9408762f4a92fcfa8"
   },
@@ -47313,9 +47313,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T20:50:17+00:00",
+  "last_run_at": "2026-12-24T21:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T20:50:18+00:00"
+  "saved_at": "2026-12-24T21:00:24+00:00"
  },
  "schema": 1
 }
