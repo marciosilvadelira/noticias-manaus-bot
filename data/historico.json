@@ -46712,12 +46712,12 @@
    "guid": "6b2c0b20c665ec000859d8ad",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/956c220d-2ac5-4df2-b7ed-e1a0e20a572e.webp",
    "key": "guid:6b2c0b20c665ec000859d8ad",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-23T17:58:13+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "PF indicia ex-ministro Paulo Guedes e outras 14 pessoas por crimes contra sistema financeiro",
-   "updated_at": "2026-12-23T18:10:20+00:00",
+   "updated_at": "2026-12-24T18:00:25+00:00",
    "url": "https://marioadolfo.com/pf-indicia-ex-ministro-paulo-guedes-e-outras-14-pessoas-por-crimes-contra-sistema-financeiro/",
    "url_hash": "b0d53dc23d788c0cb33550e5"
   },
@@ -47250,9 +47250,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T17:50:19+00:00",
+  "last_run_at": "2026-12-24T18:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T17:50:20+00:00"
+  "saved_at": "2026-12-24T18:00:25+00:00"
  },
  "schema": 1
 }
