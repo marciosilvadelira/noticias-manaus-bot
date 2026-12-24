@@ -47077,14 +47077,35 @@
    "updated_at": "2026-12-24T14:10:19+00:00",
    "url": "https://marioadolfo.com/queda-de-energia-afeta-abastecimento-de-agua-em-bairros-de-manaus-no-natal/",
    "url_hash": "27c8a53f914899b6cdf19632"
+  },
+  "guid:6b2d273fc665ec000859dad1": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O autor enviava mensagens constantemente à vítima, inclusive na tentativa de fazê-la desistir de dar continuidade à denúncia",
+   "discovered_at": "2026-12-24T14:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d273fc665ec000859dad1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c52fb924-1e95-486c-8217-0cb1411f9c7f.jpeg",
+   "key": "guid:6b2d273fc665ec000859dad1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T14:10:06+00:00",
+   "status": "pending",
+   "title": "Homem é preso por violência física e psicológica contra ex-mulher no AM",
+   "updated_at": "2026-12-24T14:20:20+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-violencia-fisica-e-psicologica-contra-ex-mulher-no-am/",
+   "url_hash": "342805b09833a572de363db4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T14:10:18+00:00",
+  "last_run_at": "2026-12-24T14:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T14:10:19+00:00"
+  "saved_at": "2026-12-24T14:20:21+00:00"
  },
  "schema": 1
 }
