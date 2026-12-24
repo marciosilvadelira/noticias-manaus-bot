@@ -46889,6 +46889,27 @@
    "url": "https://marioadolfo.com/pmam-apreende-232-pessoas-por-crimes-ambientais-em-2026/",
    "url_hash": "e7549fafbfa32870aba83a1a"
   },
+  "guid:6b2c5d0fc665ec000859d9ea": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Nenhum supermercado inspecionado registrou ocorrências de irregularidades sanitárias que levassem à apreensão e inutilização de produtos.",
+   "discovered_at": "2026-12-24T13:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c5d0fc665ec000859d9ea",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30aebd31-c6c3-44ae-84d7-edd70ee430a8.jpeg",
+   "key": "guid:6b2c5d0fc665ec000859d9ea",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-24T12:45:00+00:00",
+   "status": "pending",
+   "title": "Visa Manaus fiscalizou 30 supermercados na operação ‘Natal com Saúde 2026’",
+   "updated_at": "2026-12-24T13:00:24+00:00",
+   "url": "https://marioadolfo.com/visa-manaus-fiscalizou-30-supermercados-na-operacao-natal-com-saude-2026/",
+   "url_hash": "06ea0548b40c2353759392b9"
+  },
   "guid:6b2c5dc0c665ec000859da06": {
    "attempts": [],
    "category": "Brasil",
@@ -46956,9 +46977,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-24T12:50:18+00:00",
+  "last_run_at": "2026-12-24T13:00:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-24T12:50:19+00:00"
+  "saved_at": "2026-12-24T13:00:24+00:00"
  },
  "schema": 1
 }
