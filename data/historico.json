@@ -21,68 +21,6 @@
    "url": "https://marioadolfo.com/omar-aziz-e-eleito-governador-do-amazonas/",
    "url_hash": "a12a46a56593ecd84dfb0306"
   },
-  "guid:6ade19b952c09500099dea2b": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:30:28+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518967913587433",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Número corresponde a 0,09% das 499.248 urnas empregadas",
-   "discovered_at": "2026-10-25T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1518967913587433",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade19b952c09500099dea2b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1a25cf40-38cf-4c07-8506-b98814f0354b.jpg",
-   "key": "guid:6ade19b952c09500099dea2b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518967913587433"
-   },
-   "source_published_at": "2026-10-25T15:02:48+00:00",
-   "status": "published",
-   "title": "Nas duas primeiras horas de votação, 467 urnas foram substituídas",
-   "updated_at": "2026-10-26T04:30:28+00:00",
-   "url": "https://marioadolfo.com/nas-duas-primeiras-horas-de-votacao-467-urnas-foram-substituidas/",
-   "url_hash": "8d3f909edaf700b7749eee27"
-  },
-  "guid:6ade1b0b52c09500099dea49": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:30:55+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518968143587410",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Balanço inicial ponta votação pacífica no AM, com poucas ocorrências, controle de focos de queimada e apoio integrado das Forças Armadas e de Segurança",
-   "discovered_at": "2026-10-25T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1518968143587410",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade1b0b52c09500099dea49",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e5b4339e-8c5d-4c27-9c4c-85d59d8f7e2b.jpeg",
-   "key": "guid:6ade1b0b52c09500099dea49",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518968143587410"
-   },
-   "source_published_at": "2026-10-25T15:09:03+00:00",
-   "status": "published",
-   "title": "TRE-AM destaca tranquilidade no início do 2º turno das Eleições 2026",
-   "updated_at": "2026-10-26T04:30:55+00:00",
-   "url": "https://marioadolfo.com/tre-am-destaca-tranquilidade-no-inicio-do-2o-turno-das-eleicoes-2026/",
-   "url_hash": "ab602222c6da687651d11cd0"
-  },
   "guid:6ade1ed452c09500099dea71": {
    "attempts": [
     {
@@ -114,37 +52,6 @@
    "url": "https://marioadolfo.com/lula-toma-posse-em-5-de-janeiro-de-2027-e-omar-aziz-no-dia-6/",
    "url_hash": "b0755643d2df6b2ef6817ddc"
   },
-  "guid:6ade224452c09500099deaa1": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:31:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518968403587384",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Defesa ao resultado das eleições ocorre em meio à crise no STF",
-   "discovered_at": "2026-10-25T15:40:17+00:00",
-   "fb_post_id": "107393769293726_1518968403587384",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade224452c09500099deaa1",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a9bb5da4-1f9f-43a8-936b-e3de9b04409f.jpg",
-   "key": "guid:6ade224452c09500099deaa1",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518968403587384"
-   },
-   "source_published_at": "2026-10-25T15:38:40+00:00",
-   "status": "published",
-   "title": "Vontade das urnas precisa ser respeitada, afirma Fachin após votar",
-   "updated_at": "2026-10-26T04:31:23+00:00",
-   "url": "https://marioadolfo.com/vontade-das-urnas-precisa-ser-respeitada-afirma-fachin-apos-votar/",
-   "url_hash": "c5fcc4f01df348cc87e46449"
-  },
   "guid:6ade23dc52c09500099deab6": {
    "attempts": [
     {
@@ -175,37 +82,6 @@
    "updated_at": "2026-10-27T04:00:24+00:00",
    "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-participam-atendimentos-no-shopping-phelippe-daou/",
    "url_hash": "b9174e2a00d19bf94a8fd6ac"
-  },
-  "guid:6ade249a52c09500099deace": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:31:51+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518968676920690",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Senador recebeu o carinho dos eleitores. Braga declarou esperança na vitória de Lula e Omar Aziz",
-   "discovered_at": "2026-10-25T15:50:16+00:00",
-   "fb_post_id": "107393769293726_1518968676920690",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade249a52c09500099deace",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/70f6a4a3-04a2-43b7-9d42-9899060a5caa.jpeg",
-   "key": "guid:6ade249a52c09500099deace",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518968676920690"
-   },
-   "source_published_at": "2026-10-25T15:49:32+00:00",
-   "status": "published",
-   "title": "Eduardo Braga vota no segundo turno e reafirma confiança nas urnas",
-   "updated_at": "2026-10-26T04:31:51+00:00",
-   "url": "https://marioadolfo.com/eduardo-braga-vota-no-segundo-turno-e-reafirma-confianca-nas-urnas/",
-   "url_hash": "d57a1386dffdbbbcc0df5b87"
   },
   "guid:6ade2cae52c09500099deaed": {
    "attempts": [
@@ -46848,11 +46724,19 @@
    "url_hash": "abc70d35d5002fddf92b4d79"
   },
   "guid:6b2d4a16c665ec000859db64": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:30:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585345360283021",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As vítimas fatais trabalhavam no flutuante que teve a estrutura atingida pela motoaquática nesta quinta-feira (24)",
    "discovered_at": "2026-12-24T16:50:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585345360283021",
    "formats": [
     "link"
    ],
@@ -46860,20 +46744,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/669dce74-8678-4739-9740-1f7d229e0b14.jpg",
    "key": "guid:6b2d4a16c665ec000859db64",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585345360283021"
+   },
    "source_published_at": "2026-12-24T16:48:12+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo: dois jovens morrem em acidente com jet ski  no Tarumã",
-   "updated_at": "2026-12-24T16:50:19+00:00",
+   "updated_at": "2026-12-25T04:30:24+00:00",
    "url": "https://marioadolfo.com/video-dois-jovens-morrem-em-acidente-com-jet-ski-no-taruma/",
    "url_hash": "d2fcdbde8c27e2f9797297b2"
   },
   "guid:6b2d4d66c665ec000859db8b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:30:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585345780282979",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A mulher foi atingida por um disparo na testa, em casa, na manhã de quarta-feira (23/12), após discussão com o acusado",
    "discovered_at": "2026-12-24T17:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585345780282979",
    "formats": [
     "link"
    ],
@@ -46881,20 +46775,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6c878e2e-8a2a-4d3a-b0ff-754d386e25ca.jpg",
    "key": "guid:6b2d4d66c665ec000859db8b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585345780282979"
+   },
    "source_published_at": "2026-12-24T16:58:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça decreta prisão preventiva de marido investigado por feminicídio de enfermeira",
-   "updated_at": "2026-12-24T17:00:27+00:00",
+   "updated_at": "2026-12-25T04:30:48+00:00",
    "url": "https://marioadolfo.com/justica-decreta-prisao-preventiva-de-marido-investigado-por-feminicidio-de-enfermeira/",
    "url_hash": "812d38ff84e71658e0195319"
   },
   "guid:6b2d4fa4c665ec000859dbc0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:31:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585346116949612",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Entre os destaques está a bonificação de até R$ 7,5 mil concedida aos profissionais da rede municipal de ensino, que repercutiu em todo o país",
    "discovered_at": "2026-12-24T17:10:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585346116949612",
    "formats": [
     "link"
    ],
@@ -46902,20 +46806,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86318bc7-42e4-45ec-94e1-72842f518b5b.jpg",
    "key": "guid:6b2d4fa4c665ec000859dbc0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585346116949612"
+   },
    "source_published_at": "2026-12-24T17:02:16+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus registra avanços na Educação em 2026, aponta balanço da prefeitura",
-   "updated_at": "2026-12-24T17:10:28+00:00",
+   "updated_at": "2026-12-25T04:31:11+00:00",
    "url": "https://marioadolfo.com/manaus-registra-avancos-na-educacao-em-2026-aponta-balanco-da-prefeitura/",
    "url_hash": "f18a1456057c253d252128bd"
   },
   "guid:6b2d5266c665ec000859dc0a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:31:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585346393616251",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Programação de 29 a 31 de dezembro reúne ritos religiosos, manifestações culturais e atrações musicais na Praia da Ponta",
    "discovered_at": "2026-12-24T17:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585346393616251",
    "formats": [
     "link"
    ],
@@ -46923,20 +46837,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a1691ebc-cbfc-44c3-acf7-582b1eea2918.jpeg",
    "key": "guid:6b2d5266c665ec000859dc0a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585346393616251"
+   },
    "source_published_at": "2026-12-24T17:13:26+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Festival de Yemanjá terá três dias de celebrações gratuitas na Praia da Ponta",
-   "updated_at": "2026-12-24T17:20:20+00:00",
+   "updated_at": "2026-12-25T04:31:35+00:00",
    "url": "https://marioadolfo.com/festival-de-yemanja-tera-tres-dias-de-celebracoes-gratuitas-na-praia-da-ponta/",
    "url_hash": "b9554735e5ff858b9db007e1"
   },
   "guid:6b2d7596c665ec000859dc23": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:31:58+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585346716949552",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Abastecimento de água foi comprometido após uma manutenção emergencial no Complexo de Produção de Água Ponta do Ismael",
    "discovered_at": "2026-12-24T20:00:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585346716949552",
    "formats": [
     "link"
    ],
@@ -46944,11 +46868,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8890d81c-d4aa-4a7c-915e-56892d335e86.jpeg",
    "key": "guid:6b2d7596c665ec000859dc23",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585346716949552"
+   },
    "source_published_at": "2026-12-24T19:45:47+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mais da metade dos bairros afetados já teve fornecimento de água restabelecido em Manaus",
-   "updated_at": "2026-12-24T20:00:28+00:00",
+   "updated_at": "2026-12-25T04:31:58+00:00",
    "url": "https://marioadolfo.com/mais-da-metade-dos-bairros-afetados-ja-teve-fornecimento-de-agua-restabelecido-em-manaus/",
    "url_hash": "dcdedf83d12239820b136f29"
   },
@@ -46998,9 +46924,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T04:20:17+00:00",
+  "last_run_at": "2026-12-25T04:30:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T04:22:01+00:00"
+  "saved_at": "2026-12-25T04:31:58+00:00"
  },
  "schema": 1
 }
