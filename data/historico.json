@@ -47056,14 +47056,35 @@
    "updated_at": "2026-12-25T16:00:37+00:00",
    "url": "https://marioadolfo.com/espetaculo-um-sonho-de-natal-segue-ate-o-dia-27-de-dezembro/",
    "url_hash": "90329aa27d4552ff29c11906"
+  },
+  "guid:6b2e93b9c665ec000859dd1d": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "O caso aconteceu na quinta-feira (24), véspera de Natal, e terminou com o capotamento do veículo durante uma perseguição policial",
+   "discovered_at": "2026-12-25T16:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e93b9c665ec000859dd1d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/08932938-e46d-4baf-85f5-17aec1c9dfd5.jpg",
+   "key": "guid:6b2e93b9c665ec000859dd1d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T16:04:30+00:00",
+   "status": "pending",
+   "title": "Suspeito de esfaquear ex-mulher foge com vítima no porta-malas e filho de 1 ano em Manaus",
+   "updated_at": "2026-12-25T16:10:18+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-esfaquear-ex-mulher-foge-com-vitima-no-porta-malas-e-filho-de-1-ano-em-manaus/",
+   "url_hash": "24073f1c30ebf71e745e3c51"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T16:00:36+00:00",
+  "last_run_at": "2026-12-25T16:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T16:00:37+00:00"
+  "saved_at": "2026-12-25T16:10:19+00:00"
  },
  "schema": 1
 }
