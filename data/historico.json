@@ -83,27 +83,6 @@
    "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-participam-atendimentos-no-shopping-phelippe-daou/",
    "url_hash": "b9174e2a00d19bf94a8fd6ac"
   },
-  "guid:6ade5c2152c09500099dec0f": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "A ação conta com aproximadamente 300 agentes e gratuidade no transporte coletivo com 1.340 ônibus circulando",
-   "discovered_at": "2026-10-25T19:50:14+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade5c2152c09500099dec0f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9bcef86f-c9dd-4b4e-b989-091af43bcc26.jpg",
-   "key": "guid:6ade5c2152c09500099dec0f",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-25T19:46:08+00:00",
-   "status": "skipped",
-   "title": "Prefeitura de Manaus realiza operação especial de trânsito e transporte",
-   "updated_at": "2026-10-26T19:50:17+00:00",
-   "url": "https://marioadolfo.com/prefeitura-de-manaus-realiza-operacao-especial-de-transito-e-transporte/",
-   "url_hash": "bbd19c10ef4b1d712a564c1c"
-  },
   "guid:6ade600d52c09500099dec25": {
    "attempts": [],
    "category": "Brasil",
@@ -46691,12 +46670,12 @@
    "guid": "6b2d7696c665ec000859dc3f",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2e764722-e62c-4d4c-81fe-dda6f3a097af.jpeg",
    "key": "guid:6b2d7696c665ec000859dc3f",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-24T19:47:54+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Braga reúne lideranças na véspera de Natal e defende união de forças pelo Amazonas",
-   "updated_at": "2026-12-24T20:00:28+00:00",
+   "updated_at": "2026-12-25T19:50:20+00:00",
    "url": "https://marioadolfo.com/braga-reune-liderancas-na-vespera-de-natal-e-defende-uniao-de-forcas-pelo-amazonas/",
    "url_hash": "b270e7af1da822b51bc9975f"
   },
@@ -46935,9 +46914,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T19:40:20+00:00",
+  "last_run_at": "2026-12-25T19:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T19:40:21+00:00"
+  "saved_at": "2026-12-25T19:50:20+00:00"
  },
  "schema": 1
 }
