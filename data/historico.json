@@ -46993,14 +46993,35 @@
    "updated_at": "2026-12-25T13:50:19+00:00",
    "url": "https://marioadolfo.com/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master/",
    "url_hash": "f3bbe6af2e98cd7d4b73b30d"
+  },
+  "guid:6b2e74ecc665ec000859dcc8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A vítima estava na garupa de uma motocicleta que colidiu contra o tronco",
+   "discovered_at": "2026-12-25T14:00:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e74ecc665ec000859dcc8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c6039164-a6d8-45dd-8d82-8046b39e9bfb.jpeg",
+   "key": "guid:6b2e74ecc665ec000859dcc8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T13:00:00+00:00",
+   "status": "pending",
+   "title": "Jovem morre após galho de árvore atingir moto durante temporal em Maués",
+   "updated_at": "2026-12-25T14:00:25+00:00",
+   "url": "https://marioadolfo.com/jovem-morre-apos-galho-de-arvore-atingir-moto-durante-temporal-em-maues/",
+   "url_hash": "a82f6e88fbb0ae9c6eaec4a0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T13:50:18+00:00",
+  "last_run_at": "2026-12-25T14:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T13:50:19+00:00"
+  "saved_at": "2026-12-25T14:00:26+00:00"
  },
  "schema": 1
 }
