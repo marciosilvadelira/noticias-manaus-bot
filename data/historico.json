@@ -47014,14 +47014,56 @@
    "updated_at": "2026-12-25T14:00:25+00:00",
    "url": "https://marioadolfo.com/jovem-morre-apos-galho-de-arvore-atingir-moto-durante-temporal-em-maues/",
    "url_hash": "a82f6e88fbb0ae9c6eaec4a0"
+  },
+  "guid:6b2e8fd5c665ec000859dcea": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O vídeo reúne momentos importantes que marcaram a gestão ao longo de 2026, como a reforma de casas de famílias",
+   "discovered_at": "2026-12-25T16:00:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e8fd5c665ec000859dcea",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/99fef7bc-3a11-4111-ab47-6ccfbe8ec90f.jpeg",
+   "key": "guid:6b2e8fd5c665ec000859dcea",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T15:48:58+00:00",
+   "status": "pending",
+   "title": "Prefeito de Manaus deseja Feliz Natal e faz balanço da gestão",
+   "updated_at": "2026-12-25T16:00:37+00:00",
+   "url": "https://marioadolfo.com/prefeito-de-manaus-deseja-feliz-natal-e-faz-balanco-da-gestao/",
+   "url_hash": "1bb9dc62c59472d105637098"
+  },
+  "guid:6b2e90a3c665ec000859dd06": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Neste ano, o espetáculo retrata o nascimento de Jesus Cristo a partir da cultura amazônica",
+   "discovered_at": "2026-12-25T16:00:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e90a3c665ec000859dd06",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b03c11d2-9c6e-4da8-8f70-7e78f6a7469a.jpeg",
+   "key": "guid:6b2e90a3c665ec000859dd06",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T15:52:00+00:00",
+   "status": "pending",
+   "title": "Espetáculo ‘Um Sonho de Natal’ segue até o dia 27 de dezembro",
+   "updated_at": "2026-12-25T16:00:37+00:00",
+   "url": "https://marioadolfo.com/espetaculo-um-sonho-de-natal-segue-ate-o-dia-27-de-dezembro/",
+   "url_hash": "90329aa27d4552ff29c11906"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T15:50:19+00:00",
+  "last_run_at": "2026-12-25T16:00:36+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T15:50:20+00:00"
+  "saved_at": "2026-12-25T16:00:37+00:00"
  },
  "schema": 1
 }
