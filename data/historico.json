@@ -83,27 +83,6 @@
    "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-participam-atendimentos-no-shopping-phelippe-daou/",
    "url_hash": "b9174e2a00d19bf94a8fd6ac"
   },
-  "guid:6ade3a1052c09500099deb9b": {
-   "attempts": [],
-   "category": "Polícia",
-   "description": "Foram nove prisões em flagrante em todo o país, segundo Ministério da Justiça",
-   "discovered_at": "2026-10-25T17:30:18+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade3a1052c09500099deb9b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/46f3ed91-7620-4458-b6fe-5f7f22a88dda.jpg",
-   "key": "guid:6ade3a1052c09500099deb9b",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-25T17:20:26+00:00",
-   "status": "skipped",
-   "title": "Crimes eleitorais: balanço parcial aponta 89 ocorrências neste domingo",
-   "updated_at": "2026-10-26T17:30:19+00:00",
-   "url": "https://marioadolfo.com/crimes-eleitorais-balanco-parcial-aponta-89-ocorrencias-neste-domingo/",
-   "url_hash": "46d900d9a421828afbf8d25a"
-  },
   "guid:6ade3d6752c09500099debb7": {
    "attempts": [],
    "category": "Amazonas",
@@ -47019,9 +46998,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T17:20:36+00:00",
+  "last_run_at": "2026-12-25T17:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T17:20:36+00:00"
+  "saved_at": "2026-12-25T17:30:25+00:00"
  },
  "schema": 1
 }
