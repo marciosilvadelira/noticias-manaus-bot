@@ -83,27 +83,6 @@
    "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-participam-atendimentos-no-shopping-phelippe-daou/",
    "url_hash": "b9174e2a00d19bf94a8fd6ac"
   },
-  "guid:6ade627752c09500099dec54": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "A medida é resultado da diminuição da circulação de ônibus e outras modalidades de transporte em massa em diversas regiões do país",
-   "discovered_at": "2026-10-25T20:20:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade627752c09500099dec54",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4063ec2f-ffdc-4ce7-97c1-80a712cdaf29.webp",
-   "key": "guid:6ade627752c09500099dec54",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-25T20:16:44+00:00",
-   "status": "skipped",
-   "title": "Zanin prorroga eleição em todo país por quebra em transporte público",
-   "updated_at": "2026-10-26T20:20:18+00:00",
-   "url": "https://marioadolfo.com/zanin-prorroga-eleicao-em-todo-pais-por-quebra-em-transporte-publico/",
-   "url_hash": "338ba77480ed4048cda25923"
-  },
   "guid:6ade66d452c09500099dec78": {
    "attempts": [],
    "category": "Amazonas",
@@ -46872,9 +46851,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T20:10:19+00:00",
+  "last_run_at": "2026-12-25T20:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T20:10:20+00:00"
+  "saved_at": "2026-12-25T20:20:18+00:00"
  },
  "schema": 1
 }
