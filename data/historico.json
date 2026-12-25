@@ -21,192 +21,6 @@
    "url": "https://marioadolfo.com/omar-aziz-e-eleito-governador-do-amazonas/",
    "url_hash": "a12a46a56593ecd84dfb0306"
   },
-  "guid:6ade076452c09500099de990": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:12:05+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518956653588559",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Presidente do Tribunal Regional Eleitoral informou sobre ocorrências de incêndios criminosos em Autazes e em Parintins",
-   "discovered_at": "2026-10-25T14:00:19+00:00",
-   "fb_post_id": "107393769293726_1518956653588559",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade076452c09500099de990",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62f8ad3e-1f84-4fc0-8b6f-4daccf86a1a4.jpg",
-   "key": "guid:6ade076452c09500099de990",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518956653588559"
-   },
-   "source_published_at": "2026-10-25T13:54:07+00:00",
-   "status": "published",
-   "title": "Carla Reis fala sobre incêndios criminosos e desmente fake news sobre Atalaia do Norte",
-   "updated_at": "2026-10-26T04:12:05+00:00",
-   "url": "https://marioadolfo.com/carla-reis-fala-sobre-incendios-criminosos-e-desmente-fake-news-sobre-atalaia-do-norte/",
-   "url_hash": "4724161ca69e4edc2b479f94"
-  },
-  "guid:6ade0a9f52c09500099de9bd": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:20:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518961393588085",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Aos 80 anos, ele destacou a importância de disputar um quarto mandato presidencial e agradeceu à população pelo apoio recebido ao longo da campanha",
-   "discovered_at": "2026-10-25T14:10:17+00:00",
-   "fb_post_id": "107393769293726_1518961393588085",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade0a9f52c09500099de9bd",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2c5f5313-d703-43c8-b6b1-238b3cfb2b7a.jpg",
-   "key": "guid:6ade0a9f52c09500099de9bd",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518961393588085"
-   },
-   "source_published_at": "2026-10-25T14:00:52+00:00",
-   "status": "published",
-   "title": "Lula vota e agradece mobilização popular no 2º turno: 'Nunca vi nada igual'",
-   "updated_at": "2026-10-26T04:20:21+00:00",
-   "url": "https://marioadolfo.com/lula-vota-e-agradece-mobilizacao-popular-no-2o-turno-nunca-vi-nada-igual/",
-   "url_hash": "a01e7c486b6e4b812d5f3c72"
-  },
-  "guid:6ade150e52c09500099de9d3": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:20:46+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518961720254719",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Candidato do PSD destacou propostas para saúde, segurança e educação e afirmou que pretende governar para todos, caso seja eleito",
-   "discovered_at": "2026-10-25T14:50:15+00:00",
-   "fb_post_id": "107393769293726_1518961720254719",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade150e52c09500099de9d3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/281754c4-4f05-4550-a431-db6d832d63d2.jpg",
-   "key": "guid:6ade150e52c09500099de9d3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518961720254719"
-   },
-   "source_published_at": "2026-10-25T14:43:10+00:00",
-   "status": "published",
-   "title": "Omar Aziz vota em Manaus e diz esperar que democracia prevaleça no segundo turno",
-   "updated_at": "2026-10-26T04:20:46+00:00",
-   "url": "https://marioadolfo.com/omar-aziz-vota-em-manaus-e-diz-esperar-que-democracia-prevaleca-no-segundo-turno/",
-   "url_hash": "b06e862c9794cd1151653c9c"
-  },
-  "guid:6ade163a52c09500099de9e8": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:21:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518961926921365",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Área nas proximidades da Escola Estadual Osmar Pedrosa foi isolada preventivamente para averiguação.",
-   "discovered_at": "2026-10-25T14:50:15+00:00",
-   "fb_post_id": "107393769293726_1518961926921365",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade163a52c09500099de9e8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/399bdaea-1c64-4318-9adb-6a2bfbbb636e.jpg",
-   "key": "guid:6ade163a52c09500099de9e8",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518961926921365"
-   },
-   "source_published_at": "2026-10-25T14:47:38+00:00",
-   "status": "published",
-   "title": "Objeto suspeito mobiliza Grupo Marte perto de local de votação em Manaus",
-   "updated_at": "2026-10-26T04:21:12+00:00",
-   "url": "https://marioadolfo.com/objeto-suspeito-mobiliza-grupo-marte-perto-de-local-de-votacao-em-manaus/",
-   "url_hash": "243e13beaf023cb5b306768c"
-  },
-  "guid:6ade18c052c09500099de9ff": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:21:35+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518962226921335",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A candidata do PL disse que acompanhará a apuração dos votos em casa",
-   "discovered_at": "2026-10-25T15:00:23+00:00",
-   "fb_post_id": "107393769293726_1518962226921335",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade18c052c09500099de9ff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5c29de7c-eab2-4b36-b7b4-57586a8b3ec5.jpeg",
-   "key": "guid:6ade18c052c09500099de9ff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518962226921335"
-   },
-   "source_published_at": "2026-10-25T14:58:35+00:00",
-   "status": "published",
-   "title": "Maria do Carmo vota em Manaus e diz ter feito o que pôde na campanha",
-   "updated_at": "2026-10-26T04:21:35+00:00",
-   "url": "https://marioadolfo.com/maria-do-carmo-vota-em-manaus-e-diz-ter-feito-o-que-pode-na-campanha/",
-   "url_hash": "0337a01d73e5164fe744300a"
-  },
-  "guid:6ade194e52c09500099dea17": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:22:00+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518962573587967",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Serviço está disponível no site solicitetransporte.serpro.gov.br",
-   "discovered_at": "2026-10-25T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1518962573587967",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade194e52c09500099dea17",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/34fbfd2a-6a34-4f9b-ae1c-dc40a2fa7973.jpg",
-   "key": "guid:6ade194e52c09500099dea17",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518962573587967"
-   },
-   "source_published_at": "2026-10-25T15:01:07+00:00",
-   "status": "published",
-   "title": "Eleições: indígenas e quilombolas têm transporte garantido",
-   "updated_at": "2026-10-26T04:22:00+00:00",
-   "url": "https://marioadolfo.com/eleicoes-indigenas-e-quilombolas-tem-transporte-garantido/",
-   "url_hash": "3c605c146cb8e0d10f104231"
-  },
   "guid:6ade19b952c09500099dea2b": {
    "attempts": [
     {
@@ -46879,11 +46693,19 @@
    "url_hash": "ea31370a5acbd215534a7c36"
   },
   "guid:6b2d25d1c665ec000859dab0": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:20:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585337943617096",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A concessionária prevê que o fornecimento seja completamente normalizado até a manhã de sexta-feira (25)",
    "discovered_at": "2026-12-24T14:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585337943617096",
    "formats": [
     "link"
    ],
@@ -46891,20 +46713,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b9f4c0e1-2736-4563-a8ed-b3d1ccff7564.webp",
    "key": "guid:6b2d25d1c665ec000859dab0",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585337943617096"
+   },
    "source_published_at": "2026-12-24T14:06:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Queda de energia afeta abastecimento de água em bairros de Manaus no Natal",
-   "updated_at": "2026-12-24T14:10:19+00:00",
+   "updated_at": "2026-12-25T04:20:23+00:00",
    "url": "https://marioadolfo.com/queda-de-energia-afeta-abastecimento-de-agua-em-bairros-de-manaus-no-natal/",
    "url_hash": "27c8a53f914899b6cdf19632"
   },
   "guid:6b2d273fc665ec000859dad1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:20:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585338253617065",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O autor enviava mensagens constantemente à vítima, inclusive na tentativa de fazê-la desistir de dar continuidade à denúncia",
    "discovered_at": "2026-12-24T14:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585338253617065",
    "formats": [
     "link"
    ],
@@ -46912,20 +46744,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c52fb924-1e95-486c-8217-0cb1411f9c7f.jpeg",
    "key": "guid:6b2d273fc665ec000859dad1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585338253617065"
+   },
    "source_published_at": "2026-12-24T14:10:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por violência física e psicológica contra ex-mulher no AM",
-   "updated_at": "2026-12-24T14:20:20+00:00",
+   "updated_at": "2026-12-25T04:20:48+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-violencia-fisica-e-psicologica-contra-ex-mulher-no-am/",
    "url_hash": "342805b09833a572de363db4"
   },
   "guid:6b2d451ec665ec000859daeb": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:21:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585338760283681",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial",
    "discovered_at": "2026-12-24T16:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585338760283681",
    "formats": [
     "link"
    ],
@@ -46933,20 +46775,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a325a04e-9167-48ab-9d48-8d310813fabf.jpeg",
    "key": "guid:6b2d451ec665ec000859daeb",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585338760283681"
+   },
    "source_published_at": "2026-12-24T16:16:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
-   "updated_at": "2026-12-24T16:20:20+00:00",
+   "updated_at": "2026-12-25T04:21:12+00:00",
    "url": "https://marioadolfo.com/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027/",
    "url_hash": "726c7b56c65bae5a4430a05b"
   },
   "guid:6b2d4587c665ec000859db02": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:21:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585339093616981",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
    "discovered_at": "2026-12-24T16:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585339093616981",
    "formats": [
     "link"
    ],
@@ -46954,20 +46806,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/517381d7-056a-4b82-9c32-1f00f342b8d7.webp",
    "key": "guid:6b2d4587c665ec000859db02",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585339093616981"
+   },
    "source_published_at": "2026-12-24T16:18:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "updated_at": "2026-12-24T16:30:22+00:00",
+   "updated_at": "2026-12-25T04:21:37+00:00",
    "url": "https://marioadolfo.com/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
    "url_hash": "5cae914bb629f6e8ab04b190"
   },
   "guid:6b2d486bc665ec000859db1c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:22:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585339363616954",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Gravação mostra Fabíola Araújo da Silva, de 49 anos, discutindo com o esposo, antes de deixar a mesa; marido é apontado como principal suspeito do caso",
    "discovered_at": "2026-12-24T16:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585339363616954",
    "formats": [
     "link"
    ],
@@ -46975,11 +46837,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5b22587a-98eb-49b4-b78f-f554c20b70dc.jpg",
    "key": "guid:6b2d486bc665ec000859db1c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585339363616954"
+   },
    "source_published_at": "2026-12-24T16:32:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo mostra discussão entre enfermeira encontrada morta em casa e o marido",
-   "updated_at": "2026-12-24T16:40:19+00:00",
+   "updated_at": "2026-12-25T04:22:01+00:00",
    "url": "https://marioadolfo.com/video-mostra-discussao-entre-enfermeira-encontrada-morta-em-casa-e-o-marido/",
    "url_hash": "abc70d35d5002fddf92b4d79"
   },
@@ -47134,9 +46998,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T04:10:18+00:00",
+  "last_run_at": "2026-12-25T04:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T04:12:01+00:00"
+  "saved_at": "2026-12-25T04:22:01+00:00"
  },
  "schema": 1
 }
