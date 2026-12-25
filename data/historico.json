@@ -47077,14 +47077,35 @@
    "updated_at": "2026-12-25T16:10:18+00:00",
    "url": "https://marioadolfo.com/suspeito-de-esfaquear-ex-mulher-foge-com-vitima-no-porta-malas-e-filho-de-1-ano-em-manaus/",
    "url_hash": "24073f1c30ebf71e745e3c51"
+  },
+  "guid:6b2e9434c665ec000859dd31": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Além do carro, os suspeitos levaram joias e dinheiro da vítima. Adria Mendes foi encontrada no Distrito Industrial",
+   "discovered_at": "2026-12-25T16:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e9434c665ec000859dd31",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e740be4f-dd8b-41b8-a9ee-9eadc964f333.jpg",
+   "key": "guid:6b2e9434c665ec000859dd31",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T16:11:34+00:00",
+   "status": "pending",
+   "title": "Vídeo mostra sequestro de empresária em Manaus na véspera de Natal",
+   "updated_at": "2026-12-25T16:20:20+00:00",
+   "url": "https://marioadolfo.com/video-mostra-sequestro-de-empresaria-em-manaus-na-vespera-de-natal/",
+   "url_hash": "662873996292dadadeecd5a6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T16:10:18+00:00",
+  "last_run_at": "2026-12-25T16:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T16:10:19+00:00"
+  "saved_at": "2026-12-25T16:20:21+00:00"
  },
  "schema": 1
 }
