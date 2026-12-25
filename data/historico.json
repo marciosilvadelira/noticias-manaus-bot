@@ -46951,14 +46951,56 @@
    "updated_at": "2026-12-24T20:10:28+00:00",
    "url": "https://marioadolfo.com/marido-e-preso-pelo-feminicidio-de-enfermeira-no-careiro/",
    "url_hash": "2faf6d4ae1306270ec0f8335"
+  },
+  "guid:6b2e7290c665ec000859dc7f": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente destacou ainda prioridades para próximo mandato",
+   "discovered_at": "2026-12-25T13:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e7290c665ec000859dc7f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3dbb1de-f5d2-454f-b0b4-183ce4764c63.webp",
+   "key": "guid:6b2e7290c665ec000859dc7f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T13:42:36+00:00",
+   "status": "pending",
+   "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "updated_at": "2026-12-25T13:50:19+00:00",
+   "url": "https://marioadolfo.com/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets/",
+   "url_hash": "2418e767de1f67a36211dace"
+  },
+  "guid:6b2e72f8c665ec000859dc97": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Gonet alega necessidade de eliminar riscos à validade jurídica",
+   "discovered_at": "2026-12-25T13:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e72f8c665ec000859dc97",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d129d5d0-52c0-4a3d-bd67-81f0f594e9d5.webp",
+   "key": "guid:6b2e72f8c665ec000859dc97",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T13:44:19+00:00",
+   "status": "pending",
+   "title": "PGR pede que Fachin reassuma relatoria do caso Master",
+   "updated_at": "2026-12-25T13:50:19+00:00",
+   "url": "https://marioadolfo.com/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master/",
+   "url_hash": "f3bbe6af2e98cd7d4b73b30d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T13:40:17+00:00",
+  "last_run_at": "2026-12-25T13:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T13:40:19+00:00"
+  "saved_at": "2026-12-25T13:50:19+00:00"
  },
  "schema": 1
 }
