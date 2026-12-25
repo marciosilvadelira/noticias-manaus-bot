@@ -46692,6 +46692,27 @@
    "url": "https://marioadolfo.com/video-mostra-discussao-entre-enfermeira-encontrada-morta-em-casa-e-o-marido/",
    "url_hash": "abc70d35d5002fddf92b4d79"
   },
+  "guid:6b2d4912c665ec000859db38": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Até o dia 21 de dezembro, o país contabilizou 412.300 casos em 2026",
+   "discovered_at": "2026-12-25T12:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d4912c665ec000859db38",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e73de1c5-95ac-45ea-9e2f-784e8e26e508.jpg",
+   "key": "guid:6b2d4912c665ec000859db38",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T12:30:00+00:00",
+   "status": "pending",
+   "title": "Mesmo com alta de casos de Covid-19, vacinação está abaixo da meta",
+   "updated_at": "2026-12-25T12:40:20+00:00",
+   "url": "https://marioadolfo.com/mesmo-com-alta-de-casos-de-covid-19-vacinacao-esta-abaixo-da-meta/",
+   "url_hash": "d16575a46cf0f83ffbd0fbf4"
+  },
   "guid:6b2d4a16c665ec000859db64": {
    "attempts": [
     {
@@ -46893,9 +46914,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T12:30:21+00:00",
+  "last_run_at": "2026-12-25T12:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T12:30:22+00:00"
+  "saved_at": "2026-12-25T12:40:20+00:00"
  },
  "schema": 1
 }
