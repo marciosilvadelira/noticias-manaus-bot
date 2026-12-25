@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6adbc51b52c09500099de647": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:00:27+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518948693589355",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Eleitores amazonenses voltam às urnas para escolher governador e presidente da República neste domingo (25)",
-   "discovered_at": "2026-10-25T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1518948693589355",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adbc51b52c09500099de647",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f819126c-6f07-4da9-a88a-d1a0c8ef39bb.jpeg",
-   "key": "guid:6adbc51b52c09500099de647",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518948693589355"
-   },
-   "source_published_at": "2026-10-25T11:36:58+00:00",
-   "status": "published",
-   "title": "Segundo turno: tudo o que você precisa saber para votar no Amazonas",
-   "updated_at": "2026-10-26T04:00:27+00:00",
-   "url": "https://marioadolfo.com/segundo-turno-tudo-o-que-voce-precisa-saber-para-votar-no-amazonas/",
-   "url_hash": "05ed9c6959252104c62a7d77"
-  },
   "guid:6adbc7cb52c09500099de675": {
    "attempts": [],
    "category": "Amazonas",
@@ -51,99 +20,6 @@
    "updated_at": "2026-10-26T23:20:14+00:00",
    "url": "https://marioadolfo.com/omar-aziz-e-eleito-governador-do-amazonas/",
    "url_hash": "a12a46a56593ecd84dfb0306"
-  },
-  "guid:6add129252c09500099de86e": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:01:22+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518949610255930",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Tentar impedir o exercício do voto é crime eleitoral",
-   "discovered_at": "2026-10-25T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1518949610255930",
-   "formats": [
-    "link"
-   ],
-   "guid": "6add129252c09500099de86e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/68dcfb6e-5108-48c6-9b07-8e4d92684c96.jpg",
-   "key": "guid:6add129252c09500099de86e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518949610255930"
-   },
-   "source_published_at": "2026-10-25T11:37:38+00:00",
-   "status": "published",
-   "title": "Trabalhador tem direito de sair do serviço para votar; confira a lei",
-   "updated_at": "2026-10-26T04:01:22+00:00",
-   "url": "https://marioadolfo.com/trabalhador-tem-direito-de-sair-do-servico-para-votar-confira-a-lei/",
-   "url_hash": "2ca757f23a8965c82cbc7c3b"
-  },
-  "guid:6add132552c09500099de882": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:00:52+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518949326922625",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Eleitor não pode pedir voto, mas pode usar camiseta de candidato",
-   "discovered_at": "2026-10-25T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1518949326922625",
-   "formats": [
-    "link"
-   ],
-   "guid": "6add132552c09500099de882",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a2e74feb-04a0-4c42-b890-89dafb853628.jpg",
-   "key": "guid:6add132552c09500099de882",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518949326922625"
-   },
-   "source_published_at": "2026-10-25T11:37:26+00:00",
-   "status": "published",
-   "title": "Eleições 2026: saiba o que caracteriza o crime de boca de urna",
-   "updated_at": "2026-10-26T04:00:52+00:00",
-   "url": "https://marioadolfo.com/eleicoes-2026-saiba-o-que-caracteriza-o-crime-de-boca-de-urna/",
-   "url_hash": "f2eb084587a1da089fdbd718"
-  },
-  "guid:6add18a852c09500099de898": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:01:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518949893589235",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Mais de 5,4 mil incêndios urbanos e florestais foram combatidos neste ano",
-   "discovered_at": "2026-10-25T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1518949893589235",
-   "formats": [
-    "link"
-   ],
-   "guid": "6add18a852c09500099de898",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af2e1979-26e2-4b3a-b250-6d2d76c7f8a6.jpeg",
-   "key": "guid:6add18a852c09500099de898",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518949893589235"
-   },
-   "source_published_at": "2026-10-25T11:39:18+00:00",
-   "status": "published",
-   "title": "Bombeiros intensificam combate a incêndios após aumento de 540% nas ocorrências no AM",
-   "updated_at": "2026-10-26T04:01:47+00:00",
-   "url": "https://marioadolfo.com/bombeiros-intensificam-combate-a-incendios-apos-aumento-de-540-nas-ocorrencias-no-am/",
-   "url_hash": "aafc5ba96f46946a09e9768e"
   },
   "guid:6addfaea52c09500099de908": {
    "attempts": [
@@ -46785,11 +46661,19 @@
    "url_hash": "3e188f16644a12c0a2c788f6"
   },
   "guid:6b2c33f7c665ec000859d911": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585322213618669",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Unidades de saúde e segurança funcionam em plantão 24 horas; atendimentos administrativos e espaços culturais terão horários especiais",
    "discovered_at": "2026-12-24T12:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585322213618669",
    "formats": [
     "link"
    ],
@@ -46797,11 +46681,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30651d7a-0948-4094-881c-71e3bcbd39a7.jpeg",
    "key": "guid:6b2c33f7c665ec000859d911",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585322213618669"
+   },
    "source_published_at": "2026-12-24T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Confira o que abre e fecha durante ponto facultativo e feriado de Natal em Manaus",
-   "updated_at": "2026-12-24T12:10:17+00:00",
+   "updated_at": "2026-12-25T04:00:29+00:00",
    "url": "https://marioadolfo.com/confira-o-que-abre-e-fecha-durante-ponto-facultativo-e-feriado-de-natal-em-manaus/",
    "url_hash": "35228dd69e21a9ed962afbc9"
   },
@@ -46869,11 +46755,19 @@
    "url_hash": "aee9f581895bdae8ffaffe73"
   },
   "guid:6b2c3bbdc665ec000859d99d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:01:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585323336951890",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Balanço aponta apreensão de 3,6 toneladas de pirarucu, 290 metros cúbicos de madeira e 187 resgates de animais",
    "discovered_at": "2026-12-24T12:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585323336951890",
    "formats": [
     "link"
    ],
@@ -46881,11 +46775,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d923e5d3-4087-48cd-a9ee-fff1e3c91d75.jpeg",
    "key": "guid:6b2c3bbdc665ec000859d99d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585323336951890"
+   },
    "source_published_at": "2026-12-24T12:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PMAM apreende 232 pessoas por crimes ambientais em 2026",
-   "updated_at": "2026-12-24T12:40:19+00:00",
+   "updated_at": "2026-12-25T04:01:42+00:00",
    "url": "https://marioadolfo.com/pmam-apreende-232-pessoas-por-crimes-ambientais-em-2026/",
    "url_hash": "e7549fafbfa32870aba83a1a"
   },
@@ -46932,11 +46828,19 @@
    "url_hash": "06ea0548b40c2353759392b9"
   },
   "guid:6b2c5dc0c665ec000859da06": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:00:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585322593618631",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Petista aceitou convite de Lula para articulação no Congresso",
    "discovered_at": "2026-12-24T12:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585322593618631",
    "formats": [
     "link"
    ],
@@ -46944,20 +46848,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b4a716a-a04a-4f59-94cb-5d388b2f7c05.webp",
    "key": "guid:6b2c5dc0c665ec000859da06",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585322593618631"
+   },
    "source_published_at": "2026-12-24T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-   "updated_at": "2026-12-24T12:10:17+00:00",
+   "updated_at": "2026-12-25T04:00:54+00:00",
    "url": "https://marioadolfo.com/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado/",
    "url_hash": "16cfa1137f8a404f9954915a"
   },
   "guid:6b2c840bc665ec000859da1c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:02:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585323926951831",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A operação resultou em 234 produtos retirados de circulação, na apreensão e inutilização de 50,75 quilos de alimentos impróprios para o consumo",
    "discovered_at": "2026-12-24T12:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585323926951831",
    "formats": [
     "link"
    ],
@@ -46965,20 +46879,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/487f96fb-f965-4593-b1ab-81b1cc5b24f0.jpeg",
    "key": "guid:6b2c840bc665ec000859da1c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585323926951831"
+   },
    "source_published_at": "2026-12-24T12:40:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Natal: Procon apreende mais de 50 kg de alimentos impróprios para consumo em Manaus",
-   "updated_at": "2026-12-24T12:50:18+00:00",
+   "updated_at": "2026-12-25T04:02:06+00:00",
    "url": "https://marioadolfo.com/natal-procon-apreende-mais-de-50-kg-de-alimentos-improprios-para-consumo-em-manaus/",
    "url_hash": "a6fe100a0e97419cadd3f973"
   },
   "guid:6b2c84d1c665ec000859da33": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:01:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585323073618583",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A festa terá mais de 40 artistas locais, além  das apresentações gospel de Gabriela Rocha e Davi Sacer no dia 30",
    "discovered_at": "2026-12-24T12:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585323073618583",
    "formats": [
     "link"
    ],
@@ -46986,11 +46910,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1c666e50-c9a0-4248-9cad-d80721e2045f.jpeg",
    "key": "guid:6b2c84d1c665ec000859da33",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585323073618583"
+   },
    "source_published_at": "2026-12-24T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Simaria e Raça Negra são as atrações do Réveillon 2027 em Manaus",
-   "updated_at": "2026-12-24T12:10:17+00:00",
+   "updated_at": "2026-12-25T04:01:17+00:00",
    "url": "https://marioadolfo.com/simaria-e-raca-negra-sao-as-atracoes-do-reveillon-2027-em-manaus/",
    "url_hash": "d165848c378aa573139d0ff4"
   },
@@ -47313,9 +47239,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T03:50:17+00:00",
+  "last_run_at": "2026-12-25T04:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T03:50:17+00:00"
+  "saved_at": "2026-12-25T04:02:06+00:00"
  },
  "schema": 1
 }
