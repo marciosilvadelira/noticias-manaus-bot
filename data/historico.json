@@ -47035,14 +47035,35 @@
    "updated_at": "2026-12-25T17:00:23+00:00",
    "url": "https://marioadolfo.com/primeiro-bebe-do-natal-2026-nasce-na-maternidade-ana-braga/",
    "url_hash": "4c15a2e4e65610de063a8136"
+  },
+  "guid:6b2ea050c665ec000859ddab": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Mobilização permitiu que toda a área amanhecesse limpa e organizada nesta sexta-feira (25/12) feriado do Natal",
+   "discovered_at": "2026-12-25T17:10:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ea050c665ec000859ddab",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f209c4d-0590-460c-8456-8b10836d4e31.jpeg",
+   "key": "guid:6b2ea050c665ec000859ddab",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T16:59:38+00:00",
+   "status": "pending",
+   "title": "Mais de 500 garis fazem operação de limpeza no Centro de Manaus no Natal",
+   "updated_at": "2026-12-25T17:10:37+00:00",
+   "url": "https://marioadolfo.com/mais-de-500-garis-fazem-operacao-de-limpeza-no-centro-de-manaus-no-natal/",
+   "url_hash": "ba279349ddc04618f47f7240"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T17:00:23+00:00",
+  "last_run_at": "2026-12-25T17:10:36+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T17:00:24+00:00"
+  "saved_at": "2026-12-25T17:10:38+00:00"
  },
  "schema": 1
 }
