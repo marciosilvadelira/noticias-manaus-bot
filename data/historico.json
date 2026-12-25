@@ -47014,14 +47014,35 @@
    "updated_at": "2026-12-25T16:20:20+00:00",
    "url": "https://marioadolfo.com/video-mostra-sequestro-de-empresaria-em-manaus-na-vespera-de-natal/",
    "url_hash": "662873996292dadadeecd5a6"
+  },
+  "guid:6b2e9fc9c665ec000859dd8f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Joaquin Lucas veio ao mundo às 0h08, de parto cesariano, pesando 3,5 kg",
+   "discovered_at": "2026-12-25T17:00:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e9fc9c665ec000859dd8f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7fe219a2-1852-4c0a-b340-120b927c8ab6.jpeg",
+   "key": "guid:6b2e9fc9c665ec000859dd8f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T16:56:04+00:00",
+   "status": "pending",
+   "title": "Primeiro bebê do Natal 2026 nasce na Maternidade Ana Braga",
+   "updated_at": "2026-12-25T17:00:23+00:00",
+   "url": "https://marioadolfo.com/primeiro-bebe-do-natal-2026-nasce-na-maternidade-ana-braga/",
+   "url_hash": "4c15a2e4e65610de063a8136"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T16:50:31+00:00",
+  "last_run_at": "2026-12-25T17:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T16:50:31+00:00"
+  "saved_at": "2026-12-25T17:00:24+00:00"
  },
  "schema": 1
 }
