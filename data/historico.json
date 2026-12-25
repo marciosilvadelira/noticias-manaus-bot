@@ -46310,6 +46310,27 @@
    "url": "https://marioadolfo.com/pmam-apreende-232-pessoas-por-crimes-ambientais-em-2026/",
    "url_hash": "e7549fafbfa32870aba83a1a"
   },
+  "guid:6b2c3cbbc665ec000859d9ba": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Operação com o Banco Mundial prevê refinanciamento de dívidas estaduais",
+   "discovered_at": "2026-12-25T13:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c3cbbc665ec000859d9ba",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0054eb9a-25e0-4dff-9006-3a44c00feede.jpeg",
+   "key": "guid:6b2c3cbbc665ec000859d9ba",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T13:00:00+00:00",
+   "status": "pending",
+   "title": "Amazonas recebe aval do governo federal para empréstimo de R$ 3,31 bilhões",
+   "updated_at": "2026-12-25T13:10:19+00:00",
+   "url": "https://marioadolfo.com/amazonas-recebe-aval-do-governo-federal-para-emprestimo-de-r-3-31-bilhoes/",
+   "url_hash": "e7dfecf184ac02e96eebc2af"
+  },
   "guid:6b2c5c12c665ec000859d9d2": {
    "attempts": [
     {
@@ -46935,9 +46956,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T13:00:26+00:00",
+  "last_run_at": "2026-12-25T13:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T13:00:27+00:00"
+  "saved_at": "2026-12-25T13:10:20+00:00"
  },
  "schema": 1
 }
