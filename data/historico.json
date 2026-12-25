@@ -46691,12 +46691,12 @@
    "guid": "6b2d7772c665ec000859dc57",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6252ec8f-ad25-4f8e-acdd-f8896065dac3.png",
    "key": "guid:6b2d7772c665ec000859dc57",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-24T19:54:23+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Marido é preso pelo feminicídio de enfermeira no Careiro",
-   "updated_at": "2026-12-24T20:10:28+00:00",
+   "updated_at": "2026-12-25T20:00:28+00:00",
    "url": "https://marioadolfo.com/marido-e-preso-pelo-feminicidio-de-enfermeira-no-careiro/",
    "url_hash": "2faf6d4ae1306270ec0f8335"
   },
@@ -46914,9 +46914,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T19:50:19+00:00",
+  "last_run_at": "2026-12-25T20:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T19:50:20+00:00"
+  "saved_at": "2026-12-25T20:00:29+00:00"
  },
  "schema": 1
 }
