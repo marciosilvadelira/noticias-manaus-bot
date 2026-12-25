@@ -21,161 +21,6 @@
    "url": "https://marioadolfo.com/omar-aziz-e-eleito-governador-do-amazonas/",
    "url_hash": "a12a46a56593ecd84dfb0306"
   },
-  "guid:6addfaea52c09500099de908": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:02:13+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518950253589199",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Candidato do PL chegou à seção de votação acompanhado da mulher",
-   "discovered_at": "2026-10-25T13:00:19+00:00",
-   "fb_post_id": "107393769293726_1518950253589199",
-   "formats": [
-    "link"
-   ],
-   "guid": "6addfaea52c09500099de908",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e6217b35-4546-42b0-b148-7500825da019.jpg",
-   "key": "guid:6addfaea52c09500099de908",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518950253589199"
-   },
-   "source_published_at": "2026-10-25T12:50:38+00:00",
-   "status": "published",
-   "title": "Ao votar no Rio de Janeiro, Flávio diz que representa a mudança",
-   "updated_at": "2026-10-26T04:02:13+00:00",
-   "url": "https://marioadolfo.com/ao-votar-no-rio-de-janeiro-flavio-diz-que-representa-a-mudanca/",
-   "url_hash": "2990abe221119b5f52cc1a60"
-  },
-  "guid:6addfb8852c09500099de91e": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:10:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518955610255330",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "A operação conta com efetivos na capital e no interior, além de monitoramento integrado pelo CICC",
-   "discovered_at": "2026-10-25T13:00:19+00:00",
-   "fb_post_id": "107393769293726_1518955610255330",
-   "formats": [
-    "link"
-   ],
-   "guid": "6addfb8852c09500099de91e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/951bdefc-3eb7-4ad4-b197-9289e48993f8.jpeg",
-   "key": "guid:6addfb8852c09500099de91e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518955610255330"
-   },
-   "source_published_at": "2026-10-25T12:54:33+00:00",
-   "status": "published",
-   "title": "SSP-AM mobiliza 3,6 mil servidores das Forças de Segurança para o 2º turno",
-   "updated_at": "2026-10-26T04:10:23+00:00",
-   "url": "https://marioadolfo.com/ssp-am-mobiliza-3-6-mil-servidores-das-forcas-de-seguranca-para-o-2o-turno/",
-   "url_hash": "25f33eb3f460d782ff926a0b"
-  },
-  "guid:6addfcd952c09500099de935": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:10:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518955830255308",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Mundo",
-   "description": "Presidente recebeu 418 votos, contra 101 do senador. A Nova Zelândia foi o primeiro país a encerrar a votação entre os brasileiros que vivem no exterior",
-   "discovered_at": "2026-10-25T13:10:15+00:00",
-   "fb_post_id": "107393769293726_1518955830255308",
-   "formats": [
-    "link"
-   ],
-   "guid": "6addfcd952c09500099de935",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e5dd13d7-eec8-480f-b64f-4a1eba886bca.JPG",
-   "key": "guid:6addfcd952c09500099de935",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518955830255308"
-   },
-   "source_published_at": "2026-10-25T13:01:28+00:00",
-   "status": "published",
-   "title": "Votos no exterior: Lula vence na Nova Zelândia e outros países seguem em apuração",
-   "updated_at": "2026-10-26T04:10:47+00:00",
-   "url": "https://marioadolfo.com/votos-no-exterior-lula-vence-na-nova-zelandia-e-outros-paises-seguem-em-apuracao/",
-   "url_hash": "ccf7d6702b459966ca04eb0b"
-  },
-  "guid:6addfd8652c09500099de940": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:11:13+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518956123588612",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Veículo transportava equipamentos para as eleições deste domingo (25); vítimas foram encaminhadas a uma unidade de saúde no Acre",
-   "discovered_at": "2026-10-25T13:10:15+00:00",
-   "fb_post_id": "107393769293726_1518956123588612",
-   "formats": [
-    "link"
-   ],
-   "guid": "6addfd8652c09500099de940",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/91befd9b-38b6-4e81-be26-3c20cba995bf.png",
-   "key": "guid:6addfd8652c09500099de940",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518956123588612"
-   },
-   "source_published_at": "2026-10-25T13:04:14+00:00",
-   "status": "published",
-   "title": "Acidente com carro que levava urnas eletrônicas deixa duas feridas em Lábrea",
-   "updated_at": "2026-10-26T04:11:13+00:00",
-   "url": "https://marioadolfo.com/acidente-com-carro-que-levava-urnas-eletronicas-deixa-duas-feridas-em-labrea/",
-   "url_hash": "0cb5279a25e9487839dcaf69"
-  },
-  "guid:6ade001c52c09500099de977": {
-   "attempts": [
-    {
-     "at": "2026-10-26T04:11:39+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1518956410255250",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O prefeito de Manaus destacou a importância da cooperação entre os governos para atender às demandas da população",
-   "discovered_at": "2026-10-25T13:19:22+00:00",
-   "fb_post_id": "107393769293726_1518956410255250",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade001c52c09500099de977",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4087c1df-9b03-44d8-8ab5-82f00c5fc9d0.jpg",
-   "key": "guid:6ade001c52c09500099de977",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1518956410255250"
-   },
-   "source_published_at": "2026-10-25T13:14:21+00:00",
-   "status": "published",
-   "title": "Renato Júnior afirma que manterá diálogo com governador e presidente eleitos",
-   "updated_at": "2026-10-26T04:11:39+00:00",
-   "url": "https://marioadolfo.com/renato-junior-afirma-que-mantera-dialogo-com-governador-e-presidente-eleitos/",
-   "url_hash": "055d292dcd47abb8b5579deb"
-  },
   "guid:6ade076452c09500099de990": {
    "attempts": [
     {
@@ -46786,11 +46631,19 @@
    "url_hash": "e7549fafbfa32870aba83a1a"
   },
   "guid:6b2c5c12c665ec000859d9d2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:10:50+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585330583617832",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O Governo implantou bases permanentes do Corpo de Bombeiros em Barcelos, Manicoré, Envira e Nhamundá",
    "discovered_at": "2026-12-24T13:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585330583617832",
    "formats": [
     "link"
    ],
@@ -46798,20 +46651,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a8ca36ec-600a-4c84-85f8-8454ed9061bd.jpeg",
    "key": "guid:6b2c5c12c665ec000859d9d2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585330583617832"
+   },
    "source_published_at": "2026-12-24T13:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Quatro municípios do AM ganharam bases permanentes dos Bombeiros em 2026",
-   "updated_at": "2026-12-24T13:10:19+00:00",
+   "updated_at": "2026-12-25T04:10:50+00:00",
    "url": "https://marioadolfo.com/quatro-municipios-do-am-ganharam-bases-permanentes-dos-bombeiros-em-2026/",
    "url_hash": "3ffceaebd5c9aff1e7e740a4"
   },
   "guid:6b2c5d0fc665ec000859d9ea": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585330346951189",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Nenhum supermercado inspecionado registrou ocorrências de irregularidades sanitárias que levassem à apreensão e inutilização de produtos.",
    "discovered_at": "2026-12-24T13:00:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585330346951189",
    "formats": [
     "link"
    ],
@@ -46819,11 +46682,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/30aebd31-c6c3-44ae-84d7-edd70ee430a8.jpeg",
    "key": "guid:6b2c5d0fc665ec000859d9ea",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585330346951189"
+   },
    "source_published_at": "2026-12-24T12:45:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Visa Manaus fiscalizou 30 supermercados na operação ‘Natal com Saúde 2026’",
-   "updated_at": "2026-12-24T13:00:24+00:00",
+   "updated_at": "2026-12-25T04:10:24+00:00",
    "url": "https://marioadolfo.com/visa-manaus-fiscalizou-30-supermercados-na-operacao-natal-com-saude-2026/",
    "url_hash": "06ea0548b40c2353759392b9"
   },
@@ -46921,11 +46786,19 @@
    "url_hash": "d165848c378aa573139d0ff4"
   },
   "guid:6b2c8669c665ec000859da57": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:11:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585330950284462",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Decisão da Aneel reflete condições favoráveis de geração no país",
    "discovered_at": "2026-12-24T13:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585330950284462",
    "formats": [
     "link"
    ],
@@ -46933,20 +46806,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2c57891d-e012-49be-b023-de76f931a826.webp",
    "key": "guid:6b2c8669c665ec000859da57",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585330950284462"
+   },
    "source_published_at": "2026-12-24T13:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-   "updated_at": "2026-12-24T13:10:19+00:00",
+   "updated_at": "2026-12-25T04:11:14+00:00",
    "url": "https://marioadolfo.com/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro/",
    "url_hash": "82a64e435b782243a55c8200"
   },
   "guid:6b2d1c36c665ec000859da7a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:11:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585331320284425",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Decisão foi após instauração de inquérito e recomendação do MP para suspender a apresentação do cantor Murilo Huff, prevista para a virada do ano",
    "discovered_at": "2026-12-24T13:30:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585331320284425",
    "formats": [
     "link"
    ],
@@ -46954,20 +46837,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ecf09322-4c4a-4530-9285-8dd1a3a92c56.jpeg",
    "key": "guid:6b2d1c36c665ec000859da7a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585331320284425"
+   },
    "source_published_at": "2026-12-24T13:24:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Borba cancela show de R$ 800 mil para o Réveillon",
-   "updated_at": "2026-12-24T13:30:23+00:00",
+   "updated_at": "2026-12-25T04:11:37+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-borba-cancela-show-de-r-800-mil-para-o-reveillon/",
    "url_hash": "97aa4c7b5add49cae31ec628"
   },
   "guid:6b2d1d59c665ec000859da99": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-25T04:12:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1585331690284388",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Com esta atualização, chegam a 18 o número de ministros confirmados para o quarto governo Lula",
    "discovered_at": "2026-12-24T13:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1585331690284388",
    "formats": [
     "link"
    ],
@@ -46975,11 +46868,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/300fd3e9-e633-4303-a38e-5ba33fb72f3a.jpeg",
    "key": "guid:6b2d1d59c665ec000859da99",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1585331690284388"
+   },
    "source_published_at": "2026-12-24T13:28:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ministros: Lula anuncia 18 nomes para o governo em 2027",
-   "updated_at": "2026-12-24T13:40:19+00:00",
+   "updated_at": "2026-12-25T04:12:01+00:00",
    "url": "https://marioadolfo.com/ministros-lula-anuncia-18-nomes-para-o-governo-em-2027/",
    "url_hash": "ea31370a5acbd215534a7c36"
   },
@@ -47239,9 +47134,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T04:00:25+00:00",
+  "last_run_at": "2026-12-25T04:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T04:02:06+00:00"
+  "saved_at": "2026-12-25T04:12:01+00:00"
  },
  "schema": 1
 }
