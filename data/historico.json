@@ -46258,6 +46258,27 @@
    "url": "https://marioadolfo.com/rio-negro-sobe-mais-e-chega-a-cota-de-17-89-m-em-manaus/",
    "url_hash": "aee9f581895bdae8ffaffe73"
   },
+  "guid:6b2c3a5cc665ec000859d97d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A vacina tríplice viral protege contra sarampo, caxumba e rubéola e está disponível gratuitamente pelo SUS",
+   "discovered_at": "2026-12-25T13:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2c3a5cc665ec000859d97d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/524ce7cb-9180-4847-95e9-4ffdb9252707.jpeg",
+   "key": "guid:6b2c3a5cc665ec000859d97d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T12:45:00+00:00",
+   "status": "pending",
+   "title": "Amazonas confirma 48 casos de sarampo na região do Alto Solimões",
+   "updated_at": "2026-12-25T13:00:26+00:00",
+   "url": "https://marioadolfo.com/amazonas-confirma-48-casos-de-sarampo-na-regiao-do-alto-solimoes/",
+   "url_hash": "23d2cca7cbc8469889f0b760"
+  },
   "guid:6b2c3bbdc665ec000859d99d": {
    "attempts": [
     {
@@ -46914,9 +46935,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T12:50:19+00:00",
+  "last_run_at": "2026-12-25T13:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T12:50:21+00:00"
+  "saved_at": "2026-12-25T13:00:27+00:00"
  },
  "schema": 1
 }
