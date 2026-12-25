@@ -46931,6 +46931,27 @@
    "url": "https://marioadolfo.com/video-mostra-sequestro-de-empresaria-em-manaus-na-vespera-de-natal/",
    "url_hash": "662873996292dadadeecd5a6"
   },
+  "guid:6b2e9601c665ec000859dd56": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Virologista ressalta que não há vidências de maior gravidade da doença",
+   "discovered_at": "2026-12-25T18:10:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e9601c665ec000859dd56",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/002b3fa8-09b2-42a8-a66f-df2f4cab5e17.jpg",
+   "key": "guid:6b2e9601c665ec000859dd56",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-25T18:00:00+00:00",
+   "status": "pending",
+   "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+   "updated_at": "2026-12-25T18:10:21+00:00",
+   "url": "https://marioadolfo.com/covid-19-nova-variante-ja-se-espalhou-para-todas-as-regioes-do-brasil/",
+   "url_hash": "bfe36bd1169765c37f9ad60b"
+  },
   "guid:6b2e9fc9c665ec000859dd8f": {
    "attempts": [],
    "category": "Amazonas",
@@ -46977,9 +46998,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-25T18:00:29+00:00",
+  "last_run_at": "2026-12-25T18:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-25T18:00:30+00:00"
+  "saved_at": "2026-12-25T18:10:21+00:00"
  },
  "schema": 1
 }
