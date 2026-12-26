@@ -124,27 +124,6 @@
    "url": "https://marioadolfo.com/omar-aziz-so-perdeu-para-maria-do-carmo-apenas-em-apui-e-humaita/",
    "url_hash": "161d412a1a32a5cb375e67e6"
   },
-  "guid:6adea28752c09500099dee35": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "Até o momento, candidato do PT obteve 50,71% dos votos válidos",
-   "discovered_at": "2026-10-26T00:50:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adea28752c09500099dee35",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41c5629c-328d-4a4b-ab08-8793805e6382.jpg",
-   "key": "guid:6adea28752c09500099dee35",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-26T00:45:44+00:00",
-   "status": "skipped",
-   "title": "Rio Grande do Norte elege Cadu de Lula governador do estado",
-   "updated_at": "2026-10-27T00:50:15+00:00",
-   "url": "https://marioadolfo.com/rio-grande-do-norte-elege-cadu-de-lula-governador-do-estado/",
-   "url_hash": "b8a370adfdc94753fde988ea"
-  },
   "guid:6adea7b552c09500099dee51": {
    "attempts": [],
    "category": "Amazonas",
@@ -46552,14 +46531,35 @@
    "updated_at": "2026-12-25T17:10:37+00:00",
    "url": "https://marioadolfo.com/mais-de-500-garis-fazem-operacao-de-limpeza-no-centro-de-manaus-no-natal/",
    "url_hash": "ba279349ddc04618f47f7240"
+  },
+  "guid:6b2f0e1ac665ec000859ddca": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ele construiu uma longa trajetória na imprensa local, na política e, nos últimos anos e na literatura",
+   "discovered_at": "2026-12-26T00:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2f0e1ac665ec000859ddca",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1bec40cb-f998-4d8f-856c-b818721ad1d9.jpeg",
+   "key": "guid:6b2f0e1ac665ec000859ddca",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T00:48:44+00:00",
+   "status": "pending",
+   "title": "Morre o jornalista e escritor Gabriel Andrade",
+   "updated_at": "2026-12-26T00:50:18+00:00",
+   "url": "https://marioadolfo.com/morre-o-jornalista-e-escritor-gabriel-andrade/",
+   "url_hash": "6a39c453ba9891f4597568a6"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T00:40:19+00:00",
+  "last_run_at": "2026-12-26T00:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T00:40:19+00:00"
+  "saved_at": "2026-12-26T00:50:18+00:00"
  },
  "schema": 1
 }
