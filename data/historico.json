@@ -46111,14 +46111,35 @@
    "updated_at": "2026-12-26T20:20:19+00:00",
    "url": "https://marioadolfo.com/natal-hospitais-de-manaus-registram-197-atendimentos-por-acidentes/",
    "url_hash": "265f6f47233eb05a1ab87459"
+  },
+  "guid:6b301ff3c665ec000859df33": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Unidades ofertam consultas médicas e de enfermagem, mamografia, ultrassonografia, coleta do exame preventivo, consulta inicial de pré-natal, entre outros serviços",
+   "discovered_at": "2026-12-26T20:24:09+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b301ff3c665ec000859df33",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5e032745-2a4c-4a34-a199-05f13dd281bf.jpg",
+   "key": "guid:6b301ff3c665ec000859df33",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T20:15:46+00:00",
+   "status": "pending",
+   "title": "Unidades Móveis de Saúde da Mulher atendem em três zonas de Manaus",
+   "updated_at": "2026-12-26T20:24:09+00:00",
+   "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-atendem-em-tres-zonas-de-manaus/",
+   "url_hash": "8f3ac4411070343fc8b43cc1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T20:20:18+00:00",
+  "last_run_at": "2026-12-26T20:24:09+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T20:20:19+00:00"
+  "saved_at": "2026-12-26T20:24:10+00:00"
  },
  "schema": 1
 }
