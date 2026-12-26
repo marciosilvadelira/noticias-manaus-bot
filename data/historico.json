@@ -46216,14 +46216,35 @@
    "updated_at": "2026-12-26T15:50:20+00:00",
    "url": "https://marioadolfo.com/atelie-23-encerra-o-ano-com-quatro-sessoes-do-premiado-espetaculo-sebastiao-em-manaus/",
    "url_hash": "54a1a0fb32d7b7b5b061bd20"
+  },
+  "guid:6b2ff8c1c665ec000859deac": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "PM dirigia motocicleta que colidiu contra uma barreira de ferro instalada em frente ao Batalhão dos Bombeiros",
+   "discovered_at": "2026-12-26T17:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ff8c1c665ec000859deac",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/77e8b44d-95b0-44f0-8dba-b4493576bdd0.jpeg",
+   "key": "guid:6b2ff8c1c665ec000859deac",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T17:30:37+00:00",
+   "status": "pending",
+   "title": "Policial militar de 32 anos morre após acidente em Manacapuru",
+   "updated_at": "2026-12-26T17:40:20+00:00",
+   "url": "https://marioadolfo.com/policial-militar-de-32-anos-morre-apos-colisao-em-manacapuru/",
+   "url_hash": "12bb08269d2344bbeb086a8d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T17:30:24+00:00",
+  "last_run_at": "2026-12-26T17:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T17:30:25+00:00"
+  "saved_at": "2026-12-26T17:40:20+00:00"
  },
  "schema": 1
 }
