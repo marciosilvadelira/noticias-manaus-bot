@@ -21,48 +21,6 @@
    "url": "https://marioadolfo.com/omar-aziz-se-torna-o-governador-mais-votado-da-historia-do-amazonas/",
    "url_hash": "d4bfe750e1f01d9d4f8c817c"
   },
-  "guid:6adfb3d152c09500099df181": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "O PL ficou com o maior número de governos estaduais, seis",
-   "discovered_at": "2026-10-26T20:20:18+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adfb3d152c09500099df181",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/95483676-126e-4c97-ba43-25feb0224fea.jpg",
-   "key": "guid:6adfb3d152c09500099df181",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-26T20:13:09+00:00",
-   "status": "skipped",
-   "title": "Eleições 2026: oito partidos vão comandar 26 estados e o DF",
-   "updated_at": "2026-10-27T20:20:16+00:00",
-   "url": "https://marioadolfo.com/eleicoes-2026-oito-partidos-vao-comandar-26-estados-e-o-df/",
-   "url_hash": "d5d39d9c50a6c7cff2127130"
-  },
-  "guid:6adfb53952c09500099df198": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Ação determina pagamento de R$ 200 mil por danos morais coletivos, destinados ao Fundo Estadual de Direitos da Pessoa com Deficiência",
-   "discovered_at": "2026-10-26T20:20:18+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adfb53952c09500099df198",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0b9b8a7b-dfd9-4301-96b0-927017242ab0.jpeg",
-   "key": "guid:6adfb53952c09500099df198",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-26T20:18:45+00:00",
-   "status": "skipped",
-   "title": "Justiça determina reserva de vagas para pessoas com deficiência em concursos da PMAM",
-   "updated_at": "2026-10-27T20:20:16+00:00",
-   "url": "https://marioadolfo.com/justica-determina-reserva-de-vagas-para-pessoas-com-deficiencia-em-concursos-da-pmam/",
-   "url_hash": "7611926acfc8522bf9ff73e2"
-  },
   "guid:6adfc0a552c09500099df1b5": {
    "attempts": [],
    "category": "Brasil",
@@ -46132,14 +46090,35 @@
    "updated_at": "2026-12-26T20:10:20+00:00",
    "url": "https://marioadolfo.com/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr/",
    "url_hash": "e547d1e57b3a56b84970e5b4"
+  },
+  "guid:6b301e45c665ec000859df17": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os acidentes com motocicletas correspondem por 148 das entradas registradas em 2026",
+   "discovered_at": "2026-12-26T20:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b301e45c665ec000859df17",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a2a36b3b-4985-47ea-9712-0d481a543704.jpg",
+   "key": "guid:6b301e45c665ec000859df17",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T20:09:46+00:00",
+   "status": "pending",
+   "title": "Natal: hospitais de Manaus registram 197 atendimentos por acidentes",
+   "updated_at": "2026-12-26T20:20:19+00:00",
+   "url": "https://marioadolfo.com/natal-hospitais-de-manaus-registram-197-atendimentos-por-acidentes/",
+   "url_hash": "265f6f47233eb05a1ab87459"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T20:10:19+00:00",
+  "last_run_at": "2026-12-26T20:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T20:10:20+00:00"
+  "saved_at": "2026-12-26T20:20:19+00:00"
  },
  "schema": 1
 }
