@@ -31,37 +31,6 @@
    "url": "https://marioadolfo.com/lula-toma-posse-em-5-de-janeiro-de-2027-e-omar-aziz-no-dia-6/",
    "url_hash": "b0755643d2df6b2ef6817ddc"
   },
-  "guid:6ade23dc52c09500099deab6": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:00:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519915190159372",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Três das cinco unidades móveis estão no shopping Phelippe Daou, localizado na avenida Camapuã, até o dia 30 deste mês",
-   "discovered_at": "2026-10-26T11:40:14+00:00",
-   "fb_post_id": "107393769293726_1519915190159372",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade23dc52c09500099deab6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0b81b15a-7579-4d62-aa6d-d98269adc774.jpg",
-   "key": "guid:6ade23dc52c09500099deab6",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519915190159372"
-   },
-   "source_published_at": "2026-10-26T11:30:53+00:00",
-   "status": "published",
-   "title": "Unidades Móveis de Saúde da Mulher participam atendimentos no shopping Phelippe Daou",
-   "updated_at": "2026-10-27T04:00:24+00:00",
-   "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-participam-atendimentos-no-shopping-phelippe-daou/",
-   "url_hash": "b9174e2a00d19bf94a8fd6ac"
-  },
   "guid:6ade8cd952c09500099decff": {
    "attempts": [
     {
@@ -92,130 +61,6 @@
    "updated_at": "2026-10-27T04:10:47+00:00",
    "url": "https://marioadolfo.com/cheila-moreira-ira-assumir-vaga-de-omar-aziz-no-senado/",
    "url_hash": "ecfd8a54cecf7677a15c14ec"
-  },
-  "guid:6ade9fa652c09500099dee0d": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:00:50+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519915453492679",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A candidata do PL conseguiu manter os votos e repetir no segundo turno a vitória obtida nessas cidades no primeiro turno",
-   "discovered_at": "2026-10-26T12:30:18+00:00",
-   "fb_post_id": "107393769293726_1519915453492679",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade9fa652c09500099dee0d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e4866a07-2aa1-4af7-b5d8-e815e432c564.jpeg",
-   "key": "guid:6ade9fa652c09500099dee0d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519915453492679"
-   },
-   "source_published_at": "2026-10-26T12:29:22+00:00",
-   "status": "published",
-   "title": "Omar Aziz só perdeu para Maria do Carmo apenas em Apuí e Humaitá",
-   "updated_at": "2026-10-27T04:00:50+00:00",
-   "url": "https://marioadolfo.com/omar-aziz-so-perdeu-para-maria-do-carmo-apenas-em-apui-e-humaita/",
-   "url_hash": "161d412a1a32a5cb375e67e6"
-  },
-  "guid:6adf47c252c09500099deeac": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:01:17+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519915706825987",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Efetivo atuará por 90 dias no âmbito do Plano Amazônia",
-   "discovered_at": "2026-10-26T12:40:15+00:00",
-   "fb_post_id": "107393769293726_1519915706825987",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf47c252c09500099deeac",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c04350ef-b979-4e53-83bb-ae91a37f7611.webp",
-   "key": "guid:6adf47c252c09500099deeac",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519915706825987"
-   },
-   "source_published_at": "2026-10-26T12:31:23+00:00",
-   "status": "published",
-   "title": "Força Nacional reforçará segurança na fronteira com a Colômbia",
-   "updated_at": "2026-10-27T04:01:17+00:00",
-   "url": "https://marioadolfo.com/forca-nacional-reforcara-seguranca-na-fronteira-com-a-colombia/",
-   "url_hash": "dc83d5938496a19cf6d6bbcc"
-  },
-  "guid:6adf4b1852c09500099deec4": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:01:42+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519915956825962",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Candidato derrotado questionou decisão que estendeu horário de votação",
-   "discovered_at": "2026-10-26T12:50:17+00:00",
-   "fb_post_id": "107393769293726_1519915956825962",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf4b1852c09500099deec4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7393826-a85e-4ebf-89bf-28074ffcf241.jpg",
-   "key": "guid:6adf4b1852c09500099deec4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519915956825962"
-   },
-   "source_published_at": "2026-10-26T12:45:43+00:00",
-   "status": "published",
-   "title": "Flávio não reconhece vitória de Lula e tentará anulação do pleito",
-   "updated_at": "2026-10-27T04:01:42+00:00",
-   "url": "https://marioadolfo.com/flavio-nao-reconhece-vitoria-de-lula-e-tentara-anulacao-do-pleito/",
-   "url_hash": "414876fbab91e31fbc9370a7"
-  },
-  "guid:6adf5e8052c09500099deedd": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:02:09+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519916370159254",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "\"Sala-cofre do TSE não é espaço aberto à visitação\", disse ministro",
-   "discovered_at": "2026-10-26T14:40:16+00:00",
-   "fb_post_id": "107393769293726_1519916370159254",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf5e8052c09500099deedd",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f7b7dada-c9c3-4bb1-98ce-70c0f8f5e717.jpg",
-   "key": "guid:6adf5e8052c09500099deedd",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519916370159254"
-   },
-   "source_published_at": "2026-10-26T14:34:16+00:00",
-   "status": "published",
-   "title": "TSE nega acusação de Flávio sobre expulsão de fiscais de sala-cofre",
-   "updated_at": "2026-10-27T04:02:09+00:00",
-   "url": "https://marioadolfo.com/tse-nega-acusacao-de-flavio-sobre-expulsao-de-fiscais-de-sala-cofre/",
-   "url_hash": "a179aa6682108039e0fc0c7d"
   },
   "guid:6adf660052c09500099def0c": {
    "attempts": [
@@ -45566,11 +45411,19 @@
    "url_hash": "aee9f581895bdae8ffaffe73"
   },
   "guid:6b2c3a5cc665ec000859d97d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:00:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586411373509753",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A vacina tríplice viral protege contra sarampo, caxumba e rubéola e está disponível gratuitamente pelo SUS",
    "discovered_at": "2026-12-25T13:00:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586411373509753",
    "formats": [
     "link"
    ],
@@ -45578,11 +45431,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/524ce7cb-9180-4847-95e9-4ffdb9252707.jpeg",
    "key": "guid:6b2c3a5cc665ec000859d97d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586411373509753"
+   },
    "source_published_at": "2026-12-25T12:45:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas confirma 48 casos de sarampo na região do Alto Solimões",
-   "updated_at": "2026-12-25T13:00:26+00:00",
+   "updated_at": "2026-12-26T04:00:57+00:00",
    "url": "https://marioadolfo.com/amazonas-confirma-48-casos-de-sarampo-na-regiao-do-alto-solimoes/",
    "url_hash": "23d2cca7cbc8469889f0b760"
   },
@@ -45618,11 +45473,19 @@
    "url_hash": "e7549fafbfa32870aba83a1a"
   },
   "guid:6b2c3cbbc665ec000859d9ba": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:01:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586411843509706",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Operação com o Banco Mundial prevê refinanciamento de dívidas estaduais",
    "discovered_at": "2026-12-25T13:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586411843509706",
    "formats": [
     "link"
    ],
@@ -45630,11 +45493,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0054eb9a-25e0-4dff-9006-3a44c00feede.jpeg",
    "key": "guid:6b2c3cbbc665ec000859d9ba",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586411843509706"
+   },
    "source_published_at": "2026-12-25T13:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Amazonas recebe aval do governo federal para empréstimo de R$ 3,31 bilhões",
-   "updated_at": "2026-12-25T13:10:19+00:00",
+   "updated_at": "2026-12-26T04:01:20+00:00",
    "url": "https://marioadolfo.com/amazonas-recebe-aval-do-governo-federal-para-emprestimo-de-r-3-31-bilhoes/",
    "url_hash": "e7dfecf184ac02e96eebc2af"
   },
@@ -46042,11 +45907,19 @@
    "url_hash": "abc70d35d5002fddf92b4d79"
   },
   "guid:6b2d4912c665ec000859db38": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:00:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586410996843124",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Até o dia 21 de dezembro, o país contabilizou 412.300 casos em 2026",
    "discovered_at": "2026-12-25T12:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586410996843124",
    "formats": [
     "link"
    ],
@@ -46054,11 +45927,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e73de1c5-95ac-45ea-9e2f-784e8e26e508.jpg",
    "key": "guid:6b2d4912c665ec000859db38",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586410996843124"
+   },
    "source_published_at": "2026-12-25T12:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mesmo com alta de casos de Covid-19, vacinação está abaixo da meta",
-   "updated_at": "2026-12-25T12:40:20+00:00",
+   "updated_at": "2026-12-26T04:00:33+00:00",
    "url": "https://marioadolfo.com/mesmo-com-alta-de-casos-de-covid-19-vacinacao-esta-abaixo-da-meta/",
    "url_hash": "d16575a46cf0f83ffbd0fbf4"
   },
@@ -46260,11 +46135,19 @@
    "url_hash": "2faf6d4ae1306270ec0f8335"
   },
   "guid:6b2e7290c665ec000859dc7f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:02:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586412483509642",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Presidente destacou ainda prioridades para próximo mandato",
    "discovered_at": "2026-12-25T13:50:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586412483509642",
    "formats": [
     "link"
    ],
@@ -46272,11 +46155,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3dbb1de-f5d2-454f-b0b4-183ce4764c63.webp",
    "key": "guid:6b2e7290c665ec000859dc7f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586412483509642"
+   },
    "source_published_at": "2026-12-25T13:42:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-   "updated_at": "2026-12-25T13:50:19+00:00",
+   "updated_at": "2026-12-26T04:02:09+00:00",
    "url": "https://marioadolfo.com/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets/",
    "url_hash": "2418e767de1f67a36211dace"
   },
@@ -46302,11 +46187,19 @@
    "url_hash": "f3bbe6af2e98cd7d4b73b30d"
   },
   "guid:6b2e74ecc665ec000859dcc8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:01:44+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586412166843007",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A vítima estava na garupa de uma motocicleta que colidiu contra o tronco",
    "discovered_at": "2026-12-25T14:00:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586412166843007",
    "formats": [
     "link"
    ],
@@ -46314,11 +46207,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c6039164-a6d8-45dd-8d82-8046b39e9bfb.jpeg",
    "key": "guid:6b2e74ecc665ec000859dcc8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586412166843007"
+   },
    "source_published_at": "2026-12-25T13:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Jovem morre após galho de árvore atingir moto durante temporal em Maués",
-   "updated_at": "2026-12-25T14:00:25+00:00",
+   "updated_at": "2026-12-26T04:01:44+00:00",
    "url": "https://marioadolfo.com/jovem-morre-apos-galho-de-arvore-atingir-moto-durante-temporal-em-maues/",
    "url_hash": "a82f6e88fbb0ae9c6eaec4a0"
   },
@@ -46494,9 +46389,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T03:50:31+00:00",
+  "last_run_at": "2026-12-26T04:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T03:50:32+00:00"
+  "saved_at": "2026-12-26T04:02:09+00:00"
  },
  "schema": 1
 }
