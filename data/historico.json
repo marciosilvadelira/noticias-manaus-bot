@@ -1,47 +1,5 @@
 {
  "items": {
-  "guid:6adfa15b52c09500099df0d8": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "No domingo, 19,22% dos eleitores aptos se ausentaram do pleito",
-   "discovered_at": "2026-10-26T19:00:21+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adfa15b52c09500099df0d8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a4c9c402-a336-411f-95a7-da296fc6d76b.jpg",
-   "key": "guid:6adfa15b52c09500099df0d8",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-26T18:53:38+00:00",
-   "status": "skipped",
-   "title": "Segundo turno das eleições registra menor abstenção em 20 anos",
-   "updated_at": "2026-10-27T19:00:26+00:00",
-   "url": "https://marioadolfo.com/segundo-turno-das-eleicoes-registra-menor-abstencao-em-20-anos/",
-   "url_hash": "9535ba9d4d9d8d0d2f6552d5"
-  },
-  "guid:6adfa3b052c09500099df0f7": {
-   "attempts": [],
-   "category": "Polícia",
-   "description": "O empresário e lutador de jiu-jítsu Rodney  Ferreira do Vale (foto) é investigado por perseguir e assediar mulheres",
-   "discovered_at": "2026-10-26T19:10:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6adfa3b052c09500099df0f7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a34d9274-74a4-40c3-baf6-bd637715303a.jpg",
-   "key": "guid:6adfa3b052c09500099df0f7",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-26T19:06:43+00:00",
-   "status": "skipped",
-   "title": "Vídeos: 'Tarado do BYD' tem pistola apreendida em Manaus",
-   "updated_at": "2026-10-27T19:10:17+00:00",
-   "url": "https://marioadolfo.com/empresario-investigado-por-perseguir-mulheres-tem-arma-apreendida-em-manaus/",
-   "url_hash": "b12c67c990c6b85f68fd2bc8"
-  },
   "guid:6adfa4e752c09500099df11c": {
    "attempts": [],
    "category": "Amazonas",
@@ -46179,9 +46137,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T19:00:22+00:00",
+  "last_run_at": "2026-12-26T19:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T19:00:22+00:00"
+  "saved_at": "2026-12-26T19:10:19+00:00"
  },
  "schema": 1
 }
