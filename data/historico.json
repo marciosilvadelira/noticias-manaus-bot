@@ -45565,6 +45565,37 @@
    "url": "https://marioadolfo.com/manaus-registra-avancos-na-educacao-em-2026-aponta-balanco-da-prefeitura/",
    "url_hash": "f18a1456057c253d252128bd"
   },
+  "guid:6b2d51a4c665ec000859dbf3": {
+   "attempts": [
+    {
+     "at": "2026-12-26T12:41:13+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586782650139292",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Empresa LCM Construção e Comércio venceu licitação para executar serviços de conservação e recuperação entre os km 261,1 e 346,2 da estrada",
+   "discovered_at": "2026-12-26T12:40:17+00:00",
+   "fb_post_id": "107393769293726_1586782650139292",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d51a4c665ec000859dbf3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/490204d2-e898-4761-b68a-27461d2caa6e.jpg",
+   "key": "guid:6b2d51a4c665ec000859dbf3",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1586782650139292"
+   },
+   "source_published_at": "2026-12-26T12:30:00+00:00",
+   "status": "published",
+   "title": "DNIT homologa contrato de R$ 171,7 milhões para manutenção na BR-319",
+   "updated_at": "2026-12-26T12:41:13+00:00",
+   "url": "https://marioadolfo.com/dnit-homologa-contrato-de-r-171-7-milhoes-para-manutencao-na-br-319/",
+   "url_hash": "a84595dd2d5a67a96f90e4f9"
+  },
   "guid:6b2d5266c665ec000859dc0a": {
    "attempts": [
     {
@@ -45730,6 +45761,37 @@
    "updated_at": "2026-12-26T04:10:25+00:00",
    "url": "https://marioadolfo.com/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master/",
    "url_hash": "f3bbe6af2e98cd7d4b73b30d"
+  },
+  "guid:6b2e7353c665ec000859dcb0": {
+   "attempts": [
+    {
+     "at": "2026-12-26T12:40:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586782276805996",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Regras podem ser diferentes em caso de lojas física e online",
+   "discovered_at": "2026-12-26T12:40:17+00:00",
+   "fb_post_id": "107393769293726_1586782276805996",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e7353c665ec000859dcb0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8aed0a17-48b5-49fe-87f3-714e065ca48f.webp",
+   "key": "guid:6b2e7353c665ec000859dcb0",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1586782276805996"
+   },
+   "source_published_at": "2026-12-26T12:30:00+00:00",
+   "status": "published",
+   "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+   "updated_at": "2026-12-26T12:40:48+00:00",
+   "url": "https://marioadolfo.com/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/",
+   "url_hash": "e78cfa66f3ea8ddad749c320"
   },
   "guid:6b2e74ecc665ec000859dcc8": {
    "attempts": [
@@ -45917,6 +45979,37 @@
    "url": "https://marioadolfo.com/covid-19-nova-variante-ja-se-espalhou-para-todas-as-regioes-do-brasil/",
    "url_hash": "bfe36bd1169765c37f9ad60b"
   },
+  "guid:6b2e9f1fc665ec000859dd70": {
+   "attempts": [
+    {
+     "at": "2026-12-26T12:40:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586781886806035",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Esse mercado global deverá movimentar US$ 1,8 trilhão em 2026, com projeção de US$ 2,6 trilhões em 2027",
+   "discovered_at": "2026-12-26T12:40:17+00:00",
+   "fb_post_id": "107393769293726_1586781886806035",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2e9f1fc665ec000859dd70",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c7f8839d-e005-4a55-b2eb-774335c2627e.jpeg",
+   "key": "guid:6b2e9f1fc665ec000859dd70",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1586781886806035"
+   },
+   "source_published_at": "2026-12-26T12:30:00+00:00",
+   "status": "published",
+   "title": "Zona Franca de Manaus amplia oportunidades na cadeia mundial de semicondutores",
+   "updated_at": "2026-12-26T12:40:23+00:00",
+   "url": "https://marioadolfo.com/zona-franca-de-manaus-amplia-oportunidades-na-cadeia-mundial-de-semicondutores/",
+   "url_hash": "acd30b2c860368ab440d3306"
+  },
   "guid:6b2e9fc9c665ec000859dd8f": {
    "attempts": [
     {
@@ -46045,9 +46138,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T12:30:21+00:00",
+  "last_run_at": "2026-12-26T12:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T12:30:22+00:00"
+  "saved_at": "2026-12-26T12:41:13+00:00"
  },
  "schema": 1
 }
