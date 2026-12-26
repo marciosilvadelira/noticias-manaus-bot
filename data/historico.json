@@ -31,68 +31,6 @@
    "url": "https://marioadolfo.com/lula-toma-posse-em-5-de-janeiro-de-2027-e-omar-aziz-no-dia-6/",
    "url_hash": "b0755643d2df6b2ef6817ddc"
   },
-  "guid:6ade8cd952c09500099decff": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:10:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519922166825341",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A ex-vereadora de Itacoatiara é a primeira suplente do governador eleito no Amazonas. O ex-senador João Pedro é o segundo suplente",
-   "discovered_at": "2026-10-26T14:50:15+00:00",
-   "fb_post_id": "107393769293726_1519922166825341",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ade8cd952c09500099decff",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ea46181c-b0c1-4299-a104-528282aef684.jpg",
-   "key": "guid:6ade8cd952c09500099decff",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519922166825341"
-   },
-   "source_published_at": "2026-10-26T14:42:03+00:00",
-   "status": "published",
-   "title": "Cheila Moreira irá assumir vaga de Omar Aziz no Senado",
-   "updated_at": "2026-10-27T04:10:47+00:00",
-   "url": "https://marioadolfo.com/cheila-moreira-ira-assumir-vaga-de-omar-aziz-no-senado/",
-   "url_hash": "ecfd8a54cecf7677a15c14ec"
-  },
-  "guid:6adf660052c09500099def0c": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:10:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519921796825378",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Eleições suplementares ocorreram paralelamente à disputa presidencial",
-   "discovered_at": "2026-10-26T14:50:15+00:00",
-   "fb_post_id": "107393769293726_1519921796825378",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf660052c09500099def0c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b8892caa-dc41-40b8-bfa8-a9e33e40a723.jpg",
-   "key": "guid:6adf660052c09500099def0c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519921796825378"
-   },
-   "source_published_at": "2026-10-26T14:40:54+00:00",
-   "status": "published",
-   "title": "Eleitores de sete cidades escolheram seus prefeitos neste 2º turno",
-   "updated_at": "2026-10-27T04:10:21+00:00",
-   "url": "https://marioadolfo.com/eleitores-de-sete-cidades-escolheram-seus-prefeitos-neste-2o-turno/",
-   "url_hash": "cda4f09394276061f7b31879"
-  },
   "guid:6adf66d552c09500099def23": {
    "attempts": [
     {
@@ -123,68 +61,6 @@
    "updated_at": "2026-10-27T04:21:40+00:00",
    "url": "https://marioadolfo.com/amazonas-e-minas-gerais-repetem-tradicao-e-cravam-todos-os-resultados-presidenciais-desde-1989/",
    "url_hash": "44a727e4e0dced234e2450ec"
-  },
-  "guid:6adf6c8b52c09500099def42": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:11:14+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519922510158640",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Subcomissão do Senado visitará unidades de saúde, ouvirá lideranças indígenas e apurará denúncias de insegurança na fronteira",
-   "discovered_at": "2026-10-26T15:30:19+00:00",
-   "fb_post_id": "107393769293726_1519922510158640",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf6c8b52c09500099def42",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c1104cb3-a69b-4258-93e6-d9e389d1a74d.jpg",
-   "key": "guid:6adf6c8b52c09500099def42",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519922510158640"
-   },
-   "source_published_at": "2026-10-26T15:24:03+00:00",
-   "status": "published",
-   "title": "Senado fará diligência no Amazonas para acompanhar políticas voltadas a indígenas",
-   "updated_at": "2026-10-27T04:11:14+00:00",
-   "url": "https://marioadolfo.com/senado-fara-diligencia-no-amazonas-para-acompanhar-politicas-voltadas-a-indigenas/",
-   "url_hash": "cef8d8ef7d3c4c38e4468ec4"
-  },
-  "guid:6adf709e52c09500099def59": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:11:41+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519922806825277",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Sobrinho da vítima também foi baleado, mas conseguiu fugir do local do crime",
-   "discovered_at": "2026-10-26T15:30:19+00:00",
-   "fb_post_id": "107393769293726_1519922806825277",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf709e52c09500099def59",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e3ec0a99-d540-4394-9335-3eafb0677763.jpg",
-   "key": "guid:6adf709e52c09500099def59",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519922806825277"
-   },
-   "source_published_at": "2026-10-26T15:26:52+00:00",
-   "status": "published",
-   "title": "Homem é executado dentro de carro no Parque 10",
-   "updated_at": "2026-10-27T04:11:41+00:00",
-   "url": "https://marioadolfo.com/homem-e-executado-dentro-de-carro-no-parque-10/",
-   "url_hash": "12dc4ec7e920a361a25d5b52"
   },
   "guid:6adf726752c09500099def75": {
    "attempts": [
@@ -46166,11 +46042,19 @@
    "url_hash": "2418e767de1f67a36211dace"
   },
   "guid:6b2e72f8c665ec000859dc97": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:10:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586419113508979",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Gonet alega necessidade de eliminar riscos à validade jurídica",
    "discovered_at": "2026-12-25T13:50:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586419113508979",
    "formats": [
     "link"
    ],
@@ -46178,11 +46062,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d129d5d0-52c0-4a3d-bd67-81f0f594e9d5.webp",
    "key": "guid:6b2e72f8c665ec000859dc97",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586419113508979"
+   },
    "source_published_at": "2026-12-25T13:44:19+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "PGR pede que Fachin reassuma relatoria do caso Master",
-   "updated_at": "2026-12-25T13:50:19+00:00",
+   "updated_at": "2026-12-26T04:10:25+00:00",
    "url": "https://marioadolfo.com/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master/",
    "url_hash": "f3bbe6af2e98cd7d4b73b30d"
   },
@@ -46218,11 +46104,19 @@
    "url_hash": "a82f6e88fbb0ae9c6eaec4a0"
   },
   "guid:6b2e8fd5c665ec000859dcea": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586419353508955",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O vídeo reúne momentos importantes que marcaram a gestão ao longo de 2026, como a reforma de casas de famílias",
    "discovered_at": "2026-12-25T16:00:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586419353508955",
    "formats": [
     "link"
    ],
@@ -46230,20 +46124,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/99fef7bc-3a11-4111-ab47-6ccfbe8ec90f.jpeg",
    "key": "guid:6b2e8fd5c665ec000859dcea",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586419353508955"
+   },
    "source_published_at": "2026-12-25T15:48:58+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeito de Manaus deseja Feliz Natal e faz balanço da gestão",
-   "updated_at": "2026-12-25T16:00:37+00:00",
+   "updated_at": "2026-12-26T04:10:48+00:00",
    "url": "https://marioadolfo.com/prefeito-de-manaus-deseja-feliz-natal-e-faz-balanco-da-gestao/",
    "url_hash": "1bb9dc62c59472d105637098"
   },
   "guid:6b2e90a3c665ec000859dd06": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:11:12+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586419586842265",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Neste ano, o espetáculo retrata o nascimento de Jesus Cristo a partir da cultura amazônica",
    "discovered_at": "2026-12-25T16:00:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586419586842265",
    "formats": [
     "link"
    ],
@@ -46251,20 +46155,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b03c11d2-9c6e-4da8-8f70-7e78f6a7469a.jpeg",
    "key": "guid:6b2e90a3c665ec000859dd06",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586419586842265"
+   },
    "source_published_at": "2026-12-25T15:52:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Espetáculo ‘Um Sonho de Natal’ segue até o dia 27 de dezembro",
-   "updated_at": "2026-12-25T16:00:37+00:00",
+   "updated_at": "2026-12-26T04:11:12+00:00",
    "url": "https://marioadolfo.com/espetaculo-um-sonho-de-natal-segue-ate-o-dia-27-de-dezembro/",
    "url_hash": "90329aa27d4552ff29c11906"
   },
   "guid:6b2e93b9c665ec000859dd1d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:11:36+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586420063508884",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "O caso aconteceu na quinta-feira (24), véspera de Natal, e terminou com o capotamento do veículo durante uma perseguição policial",
    "discovered_at": "2026-12-25T16:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586420063508884",
    "formats": [
     "link"
    ],
@@ -46272,20 +46186,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/08932938-e46d-4baf-85f5-17aec1c9dfd5.jpg",
    "key": "guid:6b2e93b9c665ec000859dd1d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586420063508884"
+   },
    "source_published_at": "2026-12-25T16:04:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito de esfaquear ex-mulher foge com vítima no porta-malas e filho de 1 ano em Manaus",
-   "updated_at": "2026-12-25T16:10:18+00:00",
+   "updated_at": "2026-12-26T04:11:36+00:00",
    "url": "https://marioadolfo.com/suspeito-de-esfaquear-ex-mulher-foge-com-vitima-no-porta-malas-e-filho-de-1-ano-em-manaus/",
    "url_hash": "24073f1c30ebf71e745e3c51"
   },
   "guid:6b2e9434c665ec000859dd31": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:12:01+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586420400175517",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Além do carro, os suspeitos levaram joias e dinheiro da vítima. Adria Mendes foi encontrada no Distrito Industrial",
    "discovered_at": "2026-12-25T16:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586420400175517",
    "formats": [
     "link"
    ],
@@ -46293,11 +46217,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e740be4f-dd8b-41b8-a9ee-9eadc964f333.jpg",
    "key": "guid:6b2e9434c665ec000859dd31",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586420400175517"
+   },
    "source_published_at": "2026-12-25T16:11:34+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Vídeo mostra sequestro de empresária em Manaus na véspera de Natal",
-   "updated_at": "2026-12-25T16:20:20+00:00",
+   "updated_at": "2026-12-26T04:12:01+00:00",
    "url": "https://marioadolfo.com/video-mostra-sequestro-de-empresaria-em-manaus-na-vespera-de-natal/",
    "url_hash": "662873996292dadadeecd5a6"
   },
@@ -46389,9 +46315,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T04:00:26+00:00",
+  "last_run_at": "2026-12-26T04:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T04:02:09+00:00"
+  "saved_at": "2026-12-26T04:12:01+00:00"
  },
  "schema": 1
 }
