@@ -46195,14 +46195,35 @@
    "updated_at": "2026-12-26T14:20:47+00:00",
    "url": "https://marioadolfo.com/incendio-em-lar-de-idosos-deixa-14-mortos-em-santa-catarina/",
    "url_hash": "7ac06edf0474008a5d18d5bd"
+  },
+  "guid:6b2fccc4c665ec000859de62": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Vídeo anexado ao processo mostrou o veículo da empresa derramando combustível na pista",
+   "discovered_at": "2026-12-26T14:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2fccc4c665ec000859de62",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c0f92202-1af2-47c9-99b5-708c7beebb55.webp",
+   "key": "guid:6b2fccc4c665ec000859de62",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T14:20:39+00:00",
+   "status": "pending",
+   "title": "Empresa de ônibus é condenada a indenizar motociclista que caiu em mancha de óleo",
+   "updated_at": "2026-12-26T14:30:22+00:00",
+   "url": "https://marioadolfo.com/empresa-de-onibus-e-condenada-a-indenizar-motociclista-que-caiu-em-mancha-de-oleo/",
+   "url_hash": "2593756672cfd35169b2cb43"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T14:20:20+00:00",
+  "last_run_at": "2026-12-26T14:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T14:20:47+00:00"
+  "saved_at": "2026-12-26T14:30:22+00:00"
  },
  "schema": 1
 }
