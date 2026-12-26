@@ -46009,14 +46009,45 @@
    "updated_at": "2026-12-26T04:21:35+00:00",
    "url": "https://marioadolfo.com/morre-o-jornalista-e-escritor-gabriel-andrade/",
    "url_hash": "6a39c453ba9891f4597568a6"
+  },
+  "guid:6b2f1c1ec665ec000859ddee": {
+   "attempts": [
+    {
+     "at": "2026-12-26T12:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586757476808476",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "A suspeita também era procurada pela Interpol por porte ilegal de arma de fogo",
+   "discovered_at": "2026-12-26T12:10:17+00:00",
+   "fb_post_id": "107393769293726_1586757476808476",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2f1c1ec665ec000859ddee",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/be5e31e1-3ae9-45d2-897d-becd8eb5736a.png",
+   "key": "guid:6b2f1c1ec665ec000859ddee",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1586757476808476"
+   },
+   "source_published_at": "2026-12-26T12:00:00+00:00",
+   "status": "published",
+   "title": "Mulher foragida por tráfico de drogas em Japurá é presa em flagrante",
+   "updated_at": "2026-12-26T12:10:22+00:00",
+   "url": "https://marioadolfo.com/mulher-foragida-por-trafico-de-drogas-em-japura-e-presa-em-flagrante/",
+   "url_hash": "daff7f99f0dab00bb83a7c5c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T12:00:29+00:00",
+  "last_run_at": "2026-12-26T12:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T12:00:29+00:00"
+  "saved_at": "2026-12-26T12:10:22+00:00"
  },
  "schema": 1
 }
