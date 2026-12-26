@@ -46133,14 +46133,76 @@
    "updated_at": "2026-12-26T12:10:22+00:00",
    "url": "https://marioadolfo.com/mulher-foragida-por-trafico-de-drogas-em-japura-e-presa-em-flagrante/",
    "url_hash": "daff7f99f0dab00bb83a7c5c"
+  },
+  "guid:6b2fcbb4c665ec000859de39": {
+   "attempts": [
+    {
+     "at": "2026-12-26T14:20:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586869170130640",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Entre os feridos estão o filho da vítima, de um ano, a avó da criança, de 61 anos, e uma mulher",
+   "discovered_at": "2026-12-26T14:20:21+00:00",
+   "fb_post_id": "107393769293726_1586869170130640",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2fcbb4c665ec000859de39",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a9259d46-31f5-4ca8-a11f-f8e35ede304c.jpeg",
+   "key": "guid:6b2fcbb4c665ec000859de39",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1586869170130640"
+   },
+   "source_published_at": "2026-12-26T14:16:06+00:00",
+   "status": "published",
+   "title": "Ataque a tiros mata jovem e fere outras três pessoas em Tabatinga",
+   "updated_at": "2026-12-26T14:20:24+00:00",
+   "url": "https://marioadolfo.com/ataque-a-tiros-mata-jovem-e-fere-outras-tres-pessoas-em-tabatinga/",
+   "url_hash": "aec9763eec96448cea5a3db3"
+  },
+  "guid:6b2fcc4ac665ec000859de4e": {
+   "attempts": [
+    {
+     "at": "2026-12-26T14:20:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586869486797275",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Sete pessoas foram hospitalizadas",
+   "discovered_at": "2026-12-26T14:20:21+00:00",
+   "fb_post_id": "107393769293726_1586869486797275",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2fcc4ac665ec000859de4e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/84313a1d-35e0-4ed9-9f5d-1cd3dbb0aa6c.webp",
+   "key": "guid:6b2fcc4ac665ec000859de4e",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1586869486797275"
+   },
+   "source_published_at": "2026-12-26T14:17:35+00:00",
+   "status": "published",
+   "title": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+   "updated_at": "2026-12-26T14:20:47+00:00",
+   "url": "https://marioadolfo.com/incendio-em-lar-de-idosos-deixa-14-mortos-em-santa-catarina/",
+   "url_hash": "7ac06edf0474008a5d18d5bd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T14:10:23+00:00",
+  "last_run_at": "2026-12-26T14:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T14:10:24+00:00"
+  "saved_at": "2026-12-26T14:20:47+00:00"
  },
  "schema": 1
 }
