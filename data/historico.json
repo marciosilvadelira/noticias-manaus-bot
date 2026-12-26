@@ -46111,14 +46111,35 @@
    "updated_at": "2026-12-26T17:40:20+00:00",
    "url": "https://marioadolfo.com/policial-militar-de-32-anos-morre-apos-colisao-em-manacapuru/",
    "url_hash": "12bb08269d2344bbeb086a8d"
+  },
+  "guid:6b3019d2c665ec000859dee7": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Presidente diz que equipe ministerial está quase toda definida",
+   "discovered_at": "2026-12-26T20:00:24+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3019d2c665ec000859dee7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/53724d2e-0e36-44fb-bfd1-ab5b28e0e569.webp",
+   "key": "guid:6b3019d2c665ec000859dee7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T19:48:50+00:00",
+   "status": "pending",
+   "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+   "updated_at": "2026-12-26T20:00:24+00:00",
+   "url": "https://marioadolfo.com/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres/",
+   "url_hash": "611e25c04638b2409f4b55fc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T19:50:19+00:00",
+  "last_run_at": "2026-12-26T20:00:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T19:50:20+00:00"
+  "saved_at": "2026-12-26T20:00:24+00:00"
  },
  "schema": 1
 }
