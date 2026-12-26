@@ -62,130 +62,6 @@
    "url": "https://marioadolfo.com/amazonas-e-minas-gerais-repetem-tradicao-e-cravam-todos-os-resultados-presidenciais-desde-1989/",
    "url_hash": "44a727e4e0dced234e2450ec"
   },
-  "guid:6adf726752c09500099def75": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:12:07+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519923113491913",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Após anos de convivência com o casal, adolescente teve o desejo de formalizar os vínculos familiares reconhecido pela Justiça, com atuação da Defensoria no processo",
-   "discovered_at": "2026-10-26T15:40:17+00:00",
-   "fb_post_id": "107393769293726_1519923113491913",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf726752c09500099def75",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/56651a75-fe34-4f83-be20-a453c7018166.jpeg",
-   "key": "guid:6adf726752c09500099def75",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519923113491913"
-   },
-   "source_published_at": "2026-10-26T15:33:02+00:00",
-   "status": "published",
-   "title": "DPAM garante adoção de adolescente durante audiência em Tonantins",
-   "updated_at": "2026-10-27T04:12:07+00:00",
-   "url": "https://marioadolfo.com/dpam-garante-adocao-de-adolescente-durante-audiencia-em-tonantins/",
-   "url_hash": "e76730c8a0cad56a73e8fbb7"
-  },
-  "guid:6adf75ca52c09500099def8a": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:20:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519928460158045",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Quem faltou ao primeiro turno tem até 3 de dezembro",
-   "discovered_at": "2026-10-26T15:50:16+00:00",
-   "fb_post_id": "107393769293726_1519928460158045",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf75ca52c09500099def8a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4b430f62-e95a-443e-a3d9-c4e8b8aa219b.webp",
-   "key": "guid:6adf75ca52c09500099def8a",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519928460158045"
-   },
-   "source_published_at": "2026-10-26T15:47:39+00:00",
-   "status": "published",
-   "title": "Eleitor pode justificar ausência no segundo turno até 8 de janeiro",
-   "updated_at": "2026-10-27T04:20:23+00:00",
-   "url": "https://marioadolfo.com/eleitor-pode-justificar-ausencia-no-segundo-turno-ate-8-de-janeiro/",
-   "url_hash": "5c771efaf1e2f54416341f66"
-  },
-  "guid:6adf763d52c09500099def9f": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:20:48+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519928663491358",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Apurações estão sendo feitas sobre ocorrências em cinco estados",
-   "discovered_at": "2026-10-26T15:50:16+00:00",
-   "fb_post_id": "107393769293726_1519928663491358",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf763d52c09500099def9f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/85664ffb-1560-4f8f-8ced-e7c8846bd74a.webp",
-   "key": "guid:6adf763d52c09500099def9f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519928663491358"
-   },
-   "source_published_at": "2026-10-26T15:49:55+00:00",
-   "status": "published",
-   "title": "PF investiga se problemas na circulação de ônibus prejudicaram eleitor",
-   "updated_at": "2026-10-27T04:20:48+00:00",
-   "url": "https://marioadolfo.com/pf-investiga-se-problemas-na-circulacao-de-onibus-prejudicaram-eleitor/",
-   "url_hash": "b8a549463dd31a13b0fb1d55"
-  },
-  "guid:6adf77a452c09500099defb7": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:21:14+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519928920157999",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Equipe do 8º CMPM venceu a Jornada de Foguetes com lançamento de foguete a 239,7 metros",
-   "discovered_at": "2026-10-26T16:00:24+00:00",
-   "fb_post_id": "107393769293726_1519928920157999",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf77a452c09500099defb7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1f34289f-2c77-4667-8ad3-8eff56052e76.jpeg",
-   "key": "guid:6adf77a452c09500099defb7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519928920157999"
-   },
-   "source_published_at": "2026-10-26T15:56:12+00:00",
-   "status": "published",
-   "title": "Estudantes amazonenses conquistam ouro em competição nacional de foguetes no RJ",
-   "updated_at": "2026-10-27T04:21:14+00:00",
-   "url": "https://marioadolfo.com/estudantes-amazonenses-conquistam-ouro-em-competicao-nacional-de-foguetes-no-rj/",
-   "url_hash": "0d18f8d5a3e5058813271d46"
-  },
   "guid:6adf799852c09500099defd0": {
    "attempts": [
     {
@@ -46228,11 +46104,19 @@
    "url_hash": "662873996292dadadeecd5a6"
   },
   "guid:6b2e9601c665ec000859dd56": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:21:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586426580174899",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Virologista ressalta que não há vidências de maior gravidade da doença",
    "discovered_at": "2026-12-25T18:10:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586426580174899",
    "formats": [
     "link"
    ],
@@ -46240,20 +46124,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/002b3fa8-09b2-42a8-a66f-df2f4cab5e17.jpg",
    "key": "guid:6b2e9601c665ec000859dd56",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586426580174899"
+   },
    "source_published_at": "2026-12-25T18:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-   "updated_at": "2026-12-25T18:10:21+00:00",
+   "updated_at": "2026-12-26T04:21:11+00:00",
    "url": "https://marioadolfo.com/covid-19-nova-variante-ja-se-espalhou-para-todas-as-regioes-do-brasil/",
    "url_hash": "bfe36bd1169765c37f9ad60b"
   },
   "guid:6b2e9fc9c665ec000859dd8f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:20:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586425986841625",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Joaquin Lucas veio ao mundo às 0h08, de parto cesariano, pesando 3,5 kg",
    "discovered_at": "2026-12-25T17:00:23+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586425986841625",
    "formats": [
     "link"
    ],
@@ -46261,20 +46155,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7fe219a2-1852-4c0a-b340-120b927c8ab6.jpeg",
    "key": "guid:6b2e9fc9c665ec000859dd8f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586425986841625"
+   },
    "source_published_at": "2026-12-25T16:56:04+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Primeiro bebê do Natal 2026 nasce na Maternidade Ana Braga",
-   "updated_at": "2026-12-25T17:00:23+00:00",
+   "updated_at": "2026-12-26T04:20:23+00:00",
    "url": "https://marioadolfo.com/primeiro-bebe-do-natal-2026-nasce-na-maternidade-ana-braga/",
    "url_hash": "4c15a2e4e65610de063a8136"
   },
   "guid:6b2ea050c665ec000859ddab": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:20:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586426286841595",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Mobilização permitiu que toda a área amanhecesse limpa e organizada nesta sexta-feira (25/12) feriado do Natal",
    "discovered_at": "2026-12-25T17:10:37+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586426286841595",
    "formats": [
     "link"
    ],
@@ -46282,20 +46186,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f209c4d-0590-460c-8456-8b10836d4e31.jpeg",
    "key": "guid:6b2ea050c665ec000859ddab",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586426286841595"
+   },
    "source_published_at": "2026-12-25T16:59:38+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mais de 500 garis fazem operação de limpeza no Centro de Manaus no Natal",
-   "updated_at": "2026-12-25T17:10:37+00:00",
+   "updated_at": "2026-12-26T04:20:47+00:00",
    "url": "https://marioadolfo.com/mais-de-500-garis-fazem-operacao-de-limpeza-no-centro-de-manaus-no-natal/",
    "url_hash": "ba279349ddc04618f47f7240"
   },
   "guid:6b2f0e1ac665ec000859ddca": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-26T04:21:35+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1586426846841539",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ele construiu uma longa trajetória na imprensa local, na política e, nos últimos anos e na literatura",
    "discovered_at": "2026-12-26T00:50:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1586426846841539",
    "formats": [
     "link"
    ],
@@ -46303,11 +46217,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1bec40cb-f998-4d8f-856c-b818721ad1d9.jpeg",
    "key": "guid:6b2f0e1ac665ec000859ddca",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1586426846841539"
+   },
    "source_published_at": "2026-12-26T00:48:44+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Morre o jornalista e escritor Gabriel Andrade",
-   "updated_at": "2026-12-26T00:50:18+00:00",
+   "updated_at": "2026-12-26T04:21:35+00:00",
    "url": "https://marioadolfo.com/morre-o-jornalista-e-escritor-gabriel-andrade/",
    "url_hash": "6a39c453ba9891f4597568a6"
   }
@@ -46315,9 +46231,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T04:10:18+00:00",
+  "last_run_at": "2026-12-26T04:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T04:12:01+00:00"
+  "saved_at": "2026-12-26T04:21:35+00:00"
  },
  "schema": 1
 }
