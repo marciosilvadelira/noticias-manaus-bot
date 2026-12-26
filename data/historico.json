@@ -46134,6 +46134,27 @@
    "url": "https://marioadolfo.com/mulher-foragida-por-trafico-de-drogas-em-japura-e-presa-em-flagrante/",
    "url_hash": "daff7f99f0dab00bb83a7c5c"
   },
+  "guid:6b2fc9ddc665ec000859de20": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O atendimento acontece na sede do Juizado da Infância e Juventude Infracional e no posto localizado no Aeroporto Eduardo Gomes",
+   "discovered_at": "2026-12-26T17:10:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2fc9ddc665ec000859de20",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aaf80d27-e974-455d-a95c-dad456ea7275.png",
+   "key": "guid:6b2fc9ddc665ec000859de20",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T17:00:00+00:00",
+   "status": "pending",
+   "title": "Justiça mantém plantão para autorizar viagens de crianças e adolescentes durante recesso forense",
+   "updated_at": "2026-12-26T17:10:20+00:00",
+   "url": "https://marioadolfo.com/justica-mantem-plantao-para-autorizar-viagens-de-criancas-e-adolescentes-durante-recesso-forense/",
+   "url_hash": "59a66f46e7cdb50fa870d77a"
+  },
   "guid:6b2fcbb4c665ec000859de39": {
    "attempts": [
     {
@@ -46217,6 +46238,27 @@
    "url": "https://marioadolfo.com/empresa-de-onibus-e-condenada-a-indenizar-motociclista-que-caiu-em-mancha-de-oleo/",
    "url_hash": "2593756672cfd35169b2cb43"
   },
+  "guid:6b2fcd8fc665ec000859de79": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Serão ouvidas testemunhas de acusação e defesa, além dos interrogatórios da médica Juliana Brasil e da técnica de enfermagem Raíza Bentes",
+   "discovered_at": "2026-12-26T17:10:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2fcd8fc665ec000859de79",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2260c5b2-ba0a-441a-a673-e6014452fd1a.webp",
+   "key": "guid:6b2fcd8fc665ec000859de79",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-26T17:00:00+00:00",
+   "status": "pending",
+   "title": "Caso Benício: Justiça marca audiência para 21 de janeiro de 2027",
+   "updated_at": "2026-12-26T17:10:20+00:00",
+   "url": "https://marioadolfo.com/caso-benicio-justica-marca-audiencia-para-21-de-janeiro-de-2027/",
+   "url_hash": "66a6b4296796364e342e5c0f"
+  },
   "guid:6b2fdf23c665ec000859de95": {
    "attempts": [],
    "category": "Amazonas",
@@ -46242,9 +46284,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T17:00:23+00:00",
+  "last_run_at": "2026-12-26T17:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T17:00:24+00:00"
+  "saved_at": "2026-12-26T17:10:20+00:00"
  },
  "schema": 1
 }
