@@ -31,68 +31,6 @@
    "url": "https://marioadolfo.com/lula-toma-posse-em-5-de-janeiro-de-2027-e-omar-aziz-no-dia-6/",
    "url_hash": "b0755643d2df6b2ef6817ddc"
   },
-  "guid:6adf66d552c09500099def23": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:21:40+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519929326824625",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Estados acompanharam a vitória de Lula sobre Flávio Bolsonaro no segundo turno de 2026 e mantêm histórico de escolhas alinhadas ao resultado nacional desde 1989",
-   "discovered_at": "2026-10-26T16:10:17+00:00",
-   "fb_post_id": "107393769293726_1519929326824625",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf66d552c09500099def23",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3201a573-1ddd-439d-ad60-5c6ceb40cb02.webp",
-   "key": "guid:6adf66d552c09500099def23",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519929326824625"
-   },
-   "source_published_at": "2026-10-26T16:00:36+00:00",
-   "status": "published",
-   "title": "Amazonas e Minas Gerais repetem tradição e cravam vencedor para presidente desde 1989",
-   "updated_at": "2026-10-27T04:21:40+00:00",
-   "url": "https://marioadolfo.com/amazonas-e-minas-gerais-repetem-tradicao-e-cravam-todos-os-resultados-presidenciais-desde-1989/",
-   "url_hash": "44a727e4e0dced234e2450ec"
-  },
-  "guid:6adf799852c09500099defd0": {
-   "attempts": [
-    {
-     "at": "2026-10-27T04:22:06+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1519929690157922",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "As oportunidades contemplam diferentes áreas de formação, incluindo Administração, Educação, Direito, Contabilidade, Marketing e Construção Civil",
-   "discovered_at": "2026-10-26T16:10:17+00:00",
-   "fb_post_id": "107393769293726_1519929690157922",
-   "formats": [
-    "link"
-   ],
-   "guid": "6adf799852c09500099defd0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b8d53e9d-cff2-4cc8-9c10-a2b1b045f437.jpeg",
-   "key": "guid:6adf799852c09500099defd0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1519929690157922"
-   },
-   "source_published_at": "2026-10-26T16:04:07+00:00",
-   "status": "published",
-   "title": "CIEE disponibiliza 90 vagas de estágio para estudantes do Amazonas",
-   "updated_at": "2026-10-27T04:22:06+00:00",
-   "url": "https://marioadolfo.com/ciee-disponibiliza-90-vagas-de-estagio-para-estudantes-do-amazonas/",
-   "url_hash": "78834d129f4b97b958a5b99e"
-  },
   "guid:6adf7aae52c09500099defeb": {
    "attempts": [
     {
@@ -46231,9 +46169,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-26T04:20:18+00:00",
+  "last_run_at": "2026-12-26T04:30:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-26T04:21:35+00:00"
+  "saved_at": "2026-12-26T04:30:22+00:00"
  },
  "schema": 1
 }
