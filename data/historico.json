@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6ae07afc52c09500099df1fd": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:00:33+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520973506720207",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Líder do MDB no Senado avalia que novo equilíbrio de forças em Brasília exigirá diálogo e destaca parceria com Lula e Omar para garantir obras, empregos e melhorias nos serviços públicos do Amazonas",
-   "discovered_at": "2026-10-27T10:30:21+00:00",
-   "fb_post_id": "107393769293726_1520973506720207",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae07afc52c09500099df1fd",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/784fc6de-4eb6-4ae5-bed4-861e7fe9cba3.jpg",
-   "key": "guid:6ae07afc52c09500099df1fd",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520973506720207"
-   },
-   "source_published_at": "2026-10-27T10:27:22+00:00",
-   "status": "published",
-   "title": "Braga vê MDB fortalecido na articulação entre governo e Congresso",
-   "updated_at": "2026-10-28T04:00:33+00:00",
-   "url": "https://marioadolfo.com/braga-ve-mdb-fortalecido-na-articulacao-entre-governo-e-congresso-e-defende-investimentos-para-o-am/",
-   "url_hash": "14202ef7248ef8b19ceb6170"
-  },
-  "guid:6ae088c352c09500099df226": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:00:58+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520973996720158",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Saúde, BR-319 e impactos da reforma tributária sobre a Zona Franca estão entre os temas que devem entrar na pauta",
-   "discovered_at": "2026-10-27T11:30:18+00:00",
-   "fb_post_id": "107393769293726_1520973996720158",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae088c352c09500099df226",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b0da5e32-80b8-4d67-b759-49817de72525.jpg",
-   "key": "guid:6ae088c352c09500099df226",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520973996720158"
-   },
-   "source_published_at": "2026-10-27T11:22:48+00:00",
-   "status": "published",
-   "title": "Omar Aziz se reúne com Lula para discutir prioridades do Amazonas para 2027",
-   "updated_at": "2026-10-28T04:00:58+00:00",
-   "url": "https://marioadolfo.com/omar-aziz-se-reune-com-lula-para-discutir-prioridades-do-amazonas-para-2027/",
-   "url_hash": "22c1a52fc12bd0ff0e7ed1fe"
-  },
-  "guid:6ae0a18552c09500099df247": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:01:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520974280053463",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "A apuração ocorre após o portal argentino Infobae divulgar, na madrugada desta terça-feira (27), que o ex-candidato à Presidência teria deixado o território brasileiro.",
-   "discovered_at": "2026-10-27T13:10:18+00:00",
-   "fb_post_id": "107393769293726_1520974280053463",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0a18552c09500099df247",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ec96cae9-fff4-47af-8a72-165608b763da.jpg",
-   "key": "guid:6ae0a18552c09500099df247",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520974280053463"
-   },
-   "source_published_at": "2026-10-27T13:07:12+00:00",
-   "status": "published",
-   "title": "PF apura suposta fuga de Flávio Bolsonaro para a Argentina",
-   "updated_at": "2026-10-28T04:01:23+00:00",
-   "url": "https://marioadolfo.com/pf-apura-suposta-fuga-de-flavio-bolsonaro-para-a-argentina/",
-   "url_hash": "c91844098c5075938708c654"
-  },
-  "guid:6ae0aea352c09500099df261": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:01:48+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520974616720096",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Até o momento, já são 47 planos de trabalho para assistência humanitária para apoiar as ações de resposta aos incêndios florestais e ao período de estiagem no estado",
-   "discovered_at": "2026-10-27T14:10:17+00:00",
-   "fb_post_id": "107393769293726_1520974616720096",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0aea352c09500099df261",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/71f55eb2-268a-4483-85ca-b6009036f907.jpg",
-   "key": "guid:6ae0aea352c09500099df261",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520974616720096"
-   },
-   "source_published_at": "2026-10-27T14:03:23+00:00",
-   "status": "published",
-   "title": "Governo do Brasil aprova R$ 45,2 milhões para ajudar o Amazonas",
-   "updated_at": "2026-10-28T04:01:48+00:00",
-   "url": "https://marioadolfo.com/governo-do-brasil-aprova-r-45-2-milhoes-para-ajudar-o-amazonas/",
-   "url_hash": "6e8ed7943d6e6964a3a97a7f"
-  },
   "guid:6ae0b19c52c09500099df278": {
    "attempts": [
     {
@@ -45820,11 +45696,19 @@
    "url_hash": "daff7f99f0dab00bb83a7c5c"
   },
   "guid:6b2fc9ddc665ec000859de20": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:01:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587429733407917",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O atendimento acontece na sede do Juizado da Infância e Juventude Infracional e no posto localizado no Aeroporto Eduardo Gomes",
    "discovered_at": "2026-12-26T17:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587429733407917",
    "formats": [
     "link"
    ],
@@ -45832,11 +45716,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aaf80d27-e974-455d-a95c-dad456ea7275.png",
    "key": "guid:6b2fc9ddc665ec000859de20",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587429733407917"
+   },
    "source_published_at": "2026-12-26T17:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça mantém plantão para autorizar viagens de crianças e adolescentes durante recesso forense",
-   "updated_at": "2026-12-26T17:10:20+00:00",
+   "updated_at": "2026-12-27T04:01:18+00:00",
    "url": "https://marioadolfo.com/justica-mantem-plantao-para-autorizar-viagens-de-criancas-e-adolescentes-durante-recesso-forense/",
    "url_hash": "59a66f46e7cdb50fa870d77a"
   },
@@ -45903,11 +45789,19 @@
    "url_hash": "7ac06edf0474008a5d18d5bd"
   },
   "guid:6b2fccc4c665ec000859de62": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587429076741316",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Vídeo anexado ao processo mostrou o veículo da empresa derramando combustível na pista",
    "discovered_at": "2026-12-26T14:30:22+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587429076741316",
    "formats": [
     "link"
    ],
@@ -45915,20 +45809,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c0f92202-1af2-47c9-99b5-708c7beebb55.webp",
    "key": "guid:6b2fccc4c665ec000859de62",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587429076741316"
+   },
    "source_published_at": "2026-12-26T14:20:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Empresa de ônibus é condenada a indenizar motociclista que caiu em mancha de óleo",
-   "updated_at": "2026-12-26T14:30:22+00:00",
+   "updated_at": "2026-12-27T04:00:31+00:00",
    "url": "https://marioadolfo.com/empresa-de-onibus-e-condenada-a-indenizar-motociclista-que-caiu-em-mancha-de-oleo/",
    "url_hash": "2593756672cfd35169b2cb43"
   },
   "guid:6b2fcd8fc665ec000859de79": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:01:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587430026741221",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Serão ouvidas testemunhas de acusação e defesa, além dos interrogatórios da médica Juliana Brasil e da técnica de enfermagem Raíza Bentes",
    "discovered_at": "2026-12-26T17:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587430026741221",
    "formats": [
     "link"
    ],
@@ -45936,20 +45840,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2260c5b2-ba0a-441a-a673-e6014452fd1a.webp",
    "key": "guid:6b2fcd8fc665ec000859de79",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587430026741221"
+   },
    "source_published_at": "2026-12-26T17:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caso Benício: Justiça marca audiência para 21 de janeiro de 2027",
-   "updated_at": "2026-12-26T17:10:20+00:00",
+   "updated_at": "2026-12-27T04:01:42+00:00",
    "url": "https://marioadolfo.com/caso-benicio-justica-marca-audiencia-para-21-de-janeiro-de-2027/",
    "url_hash": "66a6b4296796364e342e5c0f"
   },
   "guid:6b2fdf23c665ec000859de95": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:00:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587429386741285",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Musical que resgata a história das drag queens do Bar Patrícia terá apresentações neste sábado e domingo (26 e 27/12), no Teatro Gebes Medeiros",
    "discovered_at": "2026-12-26T15:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587429386741285",
    "formats": [
     "link"
    ],
@@ -45957,20 +45871,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7dc15d56-0660-4c97-baed-55e6ab88d4a3.jpeg",
    "key": "guid:6b2fdf23c665ec000859de95",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587429386741285"
+   },
    "source_published_at": "2026-12-26T15:38:23+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ateliê 23 encerra o ano com quatro sessões do premiado espetáculo ‘Sebastião’ em Manaus",
-   "updated_at": "2026-12-26T15:50:20+00:00",
+   "updated_at": "2026-12-27T04:00:55+00:00",
    "url": "https://marioadolfo.com/atelie-23-encerra-o-ano-com-quatro-sessoes-do-premiado-espetaculo-sebastiao-em-manaus/",
    "url_hash": "54a1a0fb32d7b7b5b061bd20"
   },
   "guid:6b2ff8c1c665ec000859deac": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:02:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587430530074504",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "PM dirigia motocicleta que colidiu contra uma barreira de ferro instalada em frente ao Batalhão dos Bombeiros",
    "discovered_at": "2026-12-26T17:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587430530074504",
    "formats": [
     "link"
    ],
@@ -45978,11 +45902,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/77e8b44d-95b0-44f0-8dba-b4493576bdd0.jpeg",
    "key": "guid:6b2ff8c1c665ec000859deac",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587430530074504"
+   },
    "source_published_at": "2026-12-26T17:30:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Policial militar de 32 anos morre após acidente em Manacapuru",
-   "updated_at": "2026-12-26T17:40:20+00:00",
+   "updated_at": "2026-12-27T04:02:06+00:00",
    "url": "https://marioadolfo.com/policial-militar-de-32-anos-morre-apos-colisao-em-manacapuru/",
    "url_hash": "12bb08269d2344bbeb086a8d"
   },
@@ -46095,9 +46021,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T03:50:19+00:00",
+  "last_run_at": "2026-12-27T04:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T03:50:20+00:00"
+  "saved_at": "2026-12-27T04:02:06+00:00"
  },
  "schema": 1
 }
