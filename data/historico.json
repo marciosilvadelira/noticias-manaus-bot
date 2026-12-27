@@ -45628,14 +45628,35 @@
    "updated_at": "2026-12-27T19:10:31+00:00",
    "url": "https://marioadolfo.com/sine-manaus-oferta-180-vagas-de-emprego-nesta-segunda-feira-28/",
    "url_hash": "38c220365f168d0e1b976702"
+  },
+  "guid:6b319639c665ec000859e07d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ação civil pública pede o restabelecimento do serviço em até 12 horas, medidas emergenciais para garantir energia a serviços essenciais",
+   "discovered_at": "2026-12-27T23:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b319639c665ec000859e07d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aac21a33-0e8a-4214-8a60-fd9ccda45ed4.jpeg",
+   "key": "guid:6b319639c665ec000859e07d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-27T22:54:06+00:00",
+   "status": "pending",
+   "title": "Justiça é acionada após mais de 20 horas de apagão em Carauari",
+   "updated_at": "2026-12-27T23:00:27+00:00",
+   "url": "https://marioadolfo.com/justica-e-acionada-apos-mais-de-20-horas-de-apagao-em-carauari/",
+   "url_hash": "7be4d98ea0b03db49c97e698"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T22:50:19+00:00",
+  "last_run_at": "2026-12-27T23:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T22:50:20+00:00"
+  "saved_at": "2026-12-27T23:00:28+00:00"
  },
  "schema": 1
 }
