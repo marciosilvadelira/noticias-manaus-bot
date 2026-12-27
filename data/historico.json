@@ -45787,14 +45787,76 @@
    "updated_at": "2026-12-27T14:20:45+00:00",
    "url": "https://marioadolfo.com/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula/",
    "url_hash": "87a7e217750f896c3f9b2e19"
+  },
+  "guid:6b314479c665ec000859e031": {
+   "attempts": [
+    {
+     "at": "2026-12-27T17:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588041090013448",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Testemunhas relataram à Polícia Militar que a vítima atravessava a via no bairro Colônia Terra Nova quando foi atingida",
+   "discovered_at": "2026-12-27T17:10:19+00:00",
+   "fb_post_id": "107393769293726_1588041090013448",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b314479c665ec000859e031",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f65f0d90-5668-411f-a52d-87cf2b518d6d.jpeg",
+   "key": "guid:6b314479c665ec000859e031",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588041090013448"
+   },
+   "source_published_at": "2026-12-27T17:03:46+00:00",
+   "status": "published",
+   "title": "Homem em situação de rua é atropelado por motociclista em Manaus",
+   "updated_at": "2026-12-27T17:10:24+00:00",
+   "url": "https://marioadolfo.com/homem-em-situacao-de-rua-e-atropelado-por-motociclista-em-manaus/",
+   "url_hash": "a4d909b72cd9409583c39678"
+  },
+  "guid:6b31453fc665ec000859e04c": {
+   "attempts": [
+    {
+     "at": "2026-12-27T17:10:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588041396680084",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "A suspeita é de que o crime tenha relação com uma cobrança do tráfico de drogas",
+   "discovered_at": "2026-12-27T17:10:19+00:00",
+   "fb_post_id": "107393769293726_1588041396680084",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b31453fc665ec000859e04c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/73861beb-5649-47c9-827b-798d4e9c4373.jpg",
+   "key": "guid:6b31453fc665ec000859e04c",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588041396680084"
+   },
+   "source_published_at": "2026-12-27T17:06:49+00:00",
+   "status": "published",
+   "title": "'Peteca' é morto a golpes de terçado em Itapiranga",
+   "updated_at": "2026-12-27T17:10:47+00:00",
+   "url": "https://marioadolfo.com/peteca-e-morto-a-golpes-de-tercado-em-itapiranga/",
+   "url_hash": "f7742f2bb545eff3e254c0eb"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T17:00:25+00:00",
+  "last_run_at": "2026-12-27T17:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T17:00:26+00:00"
+  "saved_at": "2026-12-27T17:10:47+00:00"
  },
  "schema": 1
 }
