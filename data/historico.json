@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ae0b19c52c09500099df278": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:02:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520974940053397",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Entre as vítimas está uma adolescente ferida com um golpe de faca no braço enquanto seguia na garupa de uma motocicleta por aplicativo",
-   "discovered_at": "2026-10-27T14:20:16+00:00",
-   "fb_post_id": "107393769293726_1520974940053397",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0b19c52c09500099df278",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c5302740-9282-4843-a447-4844587d4b61.webp",
-   "key": "guid:6ae0b19c52c09500099df278",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520974940053397"
-   },
-   "source_published_at": "2026-10-27T14:17:45+00:00",
-   "status": "published",
-   "title": "Suspeita de atacar pessoas com faca é presa na região central de Manaus",
-   "updated_at": "2026-10-28T04:02:12+00:00",
-   "url": "https://marioadolfo.com/suspeita-de-atacar-pessoas-com-faca-e-presa-na-regiao-central-de-manaus/",
-   "url_hash": "7cdf7d99c2cb14b50c250a6c"
-  },
-  "guid:6ae0b39952c09500099df296": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:10:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520979620052929",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Apuração começou após sistemas de monitoramento identificarem focos de calor e avançou com diligências em campo.",
-   "discovered_at": "2026-10-27T14:30:21+00:00",
-   "fb_post_id": "107393769293726_1520979620052929",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0b39952c09500099df296",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a822c26c-d883-4996-88c0-b40e4f56a016.png",
-   "key": "guid:6ae0b39952c09500099df296",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520979620052929"
-   },
-   "source_published_at": "2026-10-27T14:23:20+00:00",
-   "status": "published",
-   "title": "PF faz buscas em Manaus em investigação sobre crimes ambientais no Amazonas",
-   "updated_at": "2026-10-28T04:10:21+00:00",
-   "url": "https://marioadolfo.com/pf-faz-buscas-em-manaus-em-investigacao-sobre-crimes-ambientais-no-amazonas/",
-   "url_hash": "4345ea392d4307484b3b0231"
-  },
-  "guid:6ae0b54f52c09500099df2ab": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:10:47+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520979893386235",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Operação investiga a importação e a comercialização irregular de produtos; uma pessoa foi presa em flagrante",
-   "discovered_at": "2026-10-27T14:40:19+00:00",
-   "fb_post_id": "107393769293726_1520979893386235",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0b54f52c09500099df2ab",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b9d70ed9-b6b0-4066-ae16-3dcba4ec0974.jpg",
-   "key": "guid:6ae0b54f52c09500099df2ab",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520979893386235"
-   },
-   "source_published_at": "2026-10-27T14:33:37+00:00",
-   "status": "published",
-   "title": "Operação apreende anabolizantes, peptídeos e emagrecedores no AM",
-   "updated_at": "2026-10-28T04:10:47+00:00",
-   "url": "https://marioadolfo.com/operacao-apreende-anabolizantes-peptideos-e-emagrecedores-no-am/",
-   "url_hash": "936435dd3126a578a0447f92"
-  },
-  "guid:6ae0b8f652c09500099df2bf": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:11:13+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520980240052867",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A intervenção é necessária para a conservação da estrutura, que recebe diariamente um fluxo intenso de veículo",
-   "discovered_at": "2026-10-27T15:20:18+00:00",
-   "fb_post_id": "107393769293726_1520980240052867",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0b8f652c09500099df2bf",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a0bab4cd-e1c8-4283-8a5b-0e328dc675ad.jpg",
-   "key": "guid:6ae0b8f652c09500099df2bf",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520980240052867"
-   },
-   "source_published_at": "2026-10-27T15:15:51+00:00",
-   "status": "published",
-   "title": "Prefeitura de Manaus inicia manutenção no viaduto Ayrton Senna",
-   "updated_at": "2026-10-28T04:11:13+00:00",
-   "url": "https://marioadolfo.com/prefeitura-de-manaus-inicia-manutencao-no-viaduto-ayrton-senna/",
-   "url_hash": "776224b9d0f0491cb95bc004"
-  },
-  "guid:6ae0c19552c09500099df2d6": {
-   "attempts": [
-    {
-     "at": "2026-10-28T04:11:39+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1520980493386175",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Apresentação da Orquestra de Câmara do Amazonas combina projeções de ‘Metrópolis’ com repertório que vai do Barroco à música contemporânea.",
-   "discovered_at": "2026-10-27T15:30:19+00:00",
-   "fb_post_id": "107393769293726_1520980493386175",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0c19552c09500099df2d6",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/800cebfd-bf3f-4026-9814-74cd234e70c6.jpeg",
-   "key": "guid:6ae0c19552c09500099df2d6",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1520980493386175"
-   },
-   "source_published_at": "2026-10-27T15:24:42+00:00",
-   "status": "published",
-   "title": "Clássico da ficção científica inspira concerto no Teatro Amazonas",
-   "updated_at": "2026-10-28T04:11:39+00:00",
-   "url": "https://marioadolfo.com/classico-da-ficcao-cientifica-inspira-concerto-no-teatro-amazonas/",
-   "url_hash": "77dd989948410a3d5fe782ef"
-  },
   "guid:6ae0cebd52c09500099df2ec": {
    "attempts": [
     {
@@ -45913,11 +45758,19 @@
    "url_hash": "12bb08269d2344bbeb086a8d"
   },
   "guid:6b3019d2c665ec000859dee7": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587436833407207",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Presidente diz que equipe ministerial está quase toda definida",
    "discovered_at": "2026-12-26T20:00:24+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587436833407207",
    "formats": [
     "link"
    ],
@@ -45925,20 +45778,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/53724d2e-0e36-44fb-bfd1-ab5b28e0e569.webp",
    "key": "guid:6b3019d2c665ec000859dee7",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587436833407207"
+   },
    "source_published_at": "2026-12-26T19:48:50+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-   "updated_at": "2026-12-26T20:00:24+00:00",
+   "updated_at": "2026-12-27T04:10:23+00:00",
    "url": "https://marioadolfo.com/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres/",
    "url_hash": "611e25c04638b2409f4b55fc"
   },
   "guid:6b301a75c665ec000859defd": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:10:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587437100073847",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Ministro diz que notificação enviada neste sábado é etapa inicial",
    "discovered_at": "2026-12-26T20:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587437100073847",
    "formats": [
     "link"
    ],
@@ -45946,20 +45809,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b83f84a1-1bd9-45c0-b5c6-0882a5a8ca7d.webp",
    "key": "guid:6b301a75c665ec000859defd",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587437100073847"
+   },
    "source_published_at": "2026-12-26T19:57:21+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-   "updated_at": "2026-12-26T20:10:20+00:00",
+   "updated_at": "2026-12-27T04:10:47+00:00",
    "url": "https://marioadolfo.com/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr/",
    "url_hash": "e547d1e57b3a56b84970e5b4"
   },
   "guid:6b301e45c665ec000859df17": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:11:10+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587437333407157",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Os acidentes com motocicletas correspondem por 148 das entradas registradas em 2026",
    "discovered_at": "2026-12-26T20:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587437333407157",
    "formats": [
     "link"
    ],
@@ -45967,20 +45840,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a2a36b3b-4985-47ea-9712-0d481a543704.jpg",
    "key": "guid:6b301e45c665ec000859df17",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587437333407157"
+   },
    "source_published_at": "2026-12-26T20:09:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Natal: hospitais de Manaus registram 197 atendimentos por acidentes",
-   "updated_at": "2026-12-26T20:20:19+00:00",
+   "updated_at": "2026-12-27T04:11:10+00:00",
    "url": "https://marioadolfo.com/natal-hospitais-de-manaus-registram-197-atendimentos-por-acidentes/",
    "url_hash": "265f6f47233eb05a1ab87459"
   },
   "guid:6b301ff3c665ec000859df33": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:11:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587437626740461",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Unidades ofertam consultas médicas e de enfermagem, mamografia, ultrassonografia, coleta do exame preventivo, consulta inicial de pré-natal, entre outros serviços",
    "discovered_at": "2026-12-26T20:24:09+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587437626740461",
    "formats": [
     "link"
    ],
@@ -45988,20 +45871,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5e032745-2a4c-4a34-a199-05f13dd281bf.jpg",
    "key": "guid:6b301ff3c665ec000859df33",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587437626740461"
+   },
    "source_published_at": "2026-12-26T20:15:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Unidades Móveis de Saúde da Mulher atendem em três zonas de Manaus",
-   "updated_at": "2026-12-26T20:24:09+00:00",
+   "updated_at": "2026-12-27T04:11:34+00:00",
    "url": "https://marioadolfo.com/unidades-moveis-de-saude-da-mulher-atendem-em-tres-zonas-de-manaus/",
    "url_hash": "8f3ac4411070343fc8b43cc1"
   },
   "guid:6b30218ac665ec000859df4c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-27T04:11:58+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587437843407106",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Volume de decisões cresceu 22,1% em 2026, na comparação com o ano anterior, e medidas têm sido concedidas com celeridade, em um tempo médio de 24h",
    "discovered_at": "2026-12-26T20:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1587437843407106",
    "formats": [
     "link"
    ],
@@ -46009,11 +45902,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd598bc0-cd88-4a34-8367-5274aec069ab.png",
    "key": "guid:6b30218ac665ec000859df4c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1587437843407106"
+   },
    "source_published_at": "2026-12-26T20:23:36+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça do AM concede mais de 20 mil medidas protetivas em dois anos",
-   "updated_at": "2026-12-26T20:40:21+00:00",
+   "updated_at": "2026-12-27T04:11:58+00:00",
    "url": "https://marioadolfo.com/justica-do-am-concede-mais-de-20-mil-medidas-protetivas-em-dois-anos/",
    "url_hash": "37ef7f6fbed5497c0531d146"
   }
@@ -46021,9 +45916,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T04:00:27+00:00",
+  "last_run_at": "2026-12-27T04:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T04:02:06+00:00"
+  "saved_at": "2026-12-27T04:11:58+00:00"
  },
  "schema": 1
 }
