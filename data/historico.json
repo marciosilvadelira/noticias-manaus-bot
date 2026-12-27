@@ -45570,14 +45570,45 @@
    "updated_at": "2026-12-27T04:11:58+00:00",
    "url": "https://marioadolfo.com/justica-do-am-concede-mais-de-20-mil-medidas-protetivas-em-dois-anos/",
    "url_hash": "37ef7f6fbed5497c0531d146"
+  },
+  "guid:6b305cf8c665ec000859df62": {
+   "attempts": [
+    {
+     "at": "2026-12-27T12:10:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587785073372383",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "No palco do teatro, disputavam-se até “peladas de futebol”. O pano de boca, pintado em Paris por Crispim do Amaral, servia de rede para as traves. Foi em meio a essa “ópera buffa” que Amazonino bateu na mesa e promoveu a maior restauração da história do monumento",
+   "discovered_at": "2026-12-27T12:10:18+00:00",
+   "fb_post_id": "107393769293726_1587785073372383",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b305cf8c665ec000859df62",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d74df4b-d626-4f42-a520-a4dace215b5c.jpg",
+   "key": "guid:6b305cf8c665ec000859df62",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1587785073372383"
+   },
+   "source_published_at": "2026-12-27T12:00:00+00:00",
+   "status": "published",
+   "title": "1988, o ano em que Amazonino salvou o Teatro Amazonas",
+   "updated_at": "2026-12-27T12:10:24+00:00",
+   "url": "https://marioadolfo.com/1988-o-ano-em-que-amazonino-salvou-o-teatro-amazonas/",
+   "url_hash": "6aef93a507d47f6677a8bbfe"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T12:00:27+00:00",
+  "last_run_at": "2026-12-27T12:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T12:00:28+00:00"
+  "saved_at": "2026-12-27T12:10:24+00:00"
  },
  "schema": 1
 }
