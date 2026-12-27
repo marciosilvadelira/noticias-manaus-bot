@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ae0f57252c09500099df451": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "Senador descumpriu ordem do STF para entregar passaportes",
-   "discovered_at": "2026-10-27T19:10:17+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae0f57252c09500099df451",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/74ab603a-a846-4fae-85d9-4172731df1b6.jpg",
-   "key": "guid:6ae0f57252c09500099df451",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-27T19:04:39+00:00",
-   "status": "skipped",
-   "title": "Flávio Bolsonaro fugiu para os EUA, diz Agência Reuters",
-   "updated_at": "2026-10-28T19:10:16+00:00",
-   "url": "https://marioadolfo.com/flavio-bolsonaro-fugiu-para-os-eua-diz-agencia-reuters/",
-   "url_hash": "4c5957b88ec3d2cb1d5cf0cb"
-  },
   "guid:6ae0f75352c09500099df488": {
    "attempts": [],
    "category": "Amazonas",
@@ -45744,14 +45723,45 @@
    "updated_at": "2026-12-27T17:10:47+00:00",
    "url": "https://marioadolfo.com/peteca-e-morto-a-golpes-de-tercado-em-itapiranga/",
    "url_hash": "f7742f2bb545eff3e254c0eb"
+  },
+  "guid:6b3145dfc665ec000859e066": {
+   "attempts": [
+    {
+     "at": "2026-12-27T19:10:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588133600004197",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "os candidatos devem comparecer a Candidatos devem comparecer um dos postos do Sine Manaus: na avenida Constantino Nery ou no shopping Phelippe Daou,",
+   "discovered_at": "2026-12-27T19:10:25+00:00",
+   "fb_post_id": "107393769293726_1588133600004197",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3145dfc665ec000859e066",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b9e4ffb7-3293-4ab6-9e8a-77cae0d1bd1e.jpeg",
+   "key": "guid:6b3145dfc665ec000859e066",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588133600004197"
+   },
+   "source_published_at": "2026-12-27T19:00:00+00:00",
+   "status": "published",
+   "title": "Sine Manaus oferta 180 vagas de emprego nesta segunda-feira (28)",
+   "updated_at": "2026-12-27T19:10:31+00:00",
+   "url": "https://marioadolfo.com/sine-manaus-oferta-180-vagas-de-emprego-nesta-segunda-feira-28/",
+   "url_hash": "38c220365f168d0e1b976702"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T19:00:26+00:00",
+  "last_run_at": "2026-12-27T19:10:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T19:00:26+00:00"
+  "saved_at": "2026-12-27T19:10:31+00:00"
  },
  "schema": 1
 }
