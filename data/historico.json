@@ -44537,6 +44537,37 @@
    "url": "https://marioadolfo.com/mesmo-com-alta-de-casos-de-covid-19-vacinacao-esta-abaixo-da-meta/",
    "url_hash": "d16575a46cf0f83ffbd0fbf4"
   },
+  "guid:6b2d4988c665ec000859db4f": {
+   "attempts": [
+    {
+     "at": "2026-12-27T13:10:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587833856700838",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Medida zera INSS vencido até outubro para 4 milhões de empreendedores",
+   "discovered_at": "2026-12-27T13:10:19+00:00",
+   "fb_post_id": "107393769293726_1587833856700838",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d4988c665ec000859db4f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d09689da-2b1b-4a4c-8476-f2ff6d28e7f8.jpg",
+   "key": "guid:6b2d4988c665ec000859db4f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1587833856700838"
+   },
+   "source_published_at": "2026-12-27T13:00:00+00:00",
+   "status": "published",
+   "title": "Dívidas previdenciárias de MEIs começam a ser perdoadas em janeiro",
+   "updated_at": "2026-12-27T13:10:46+00:00",
+   "url": "https://marioadolfo.com/dividas-previdenciarias-de-meis-comecam-a-ser-perdoadas-em-janeiro/",
+   "url_hash": "f182a1390802e67f15e60a09"
+  },
   "guid:6b2d4a16c665ec000859db64": {
    "attempts": [
     {
@@ -44629,6 +44660,37 @@
    "updated_at": "2026-12-25T04:31:11+00:00",
    "url": "https://marioadolfo.com/manaus-registra-avancos-na-educacao-em-2026-aponta-balanco-da-prefeitura/",
    "url_hash": "f18a1456057c253d252128bd"
+  },
+  "guid:6b2d502dc665ec000859dbd6": {
+   "attempts": [
+    {
+     "at": "2026-12-27T13:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587833486700875",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "A resolução da Sefaz não estabelece prazo para a retomada dos sorteios",
+   "discovered_at": "2026-12-27T13:10:19+00:00",
+   "fb_post_id": "107393769293726_1587833486700875",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2d502dc665ec000859dbd6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b2208073-97dd-4c47-bd77-430e9a1f99b2.jpg",
+   "key": "guid:6b2d502dc665ec000859dbd6",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1587833486700875"
+   },
+   "source_published_at": "2026-12-27T13:00:00+00:00",
+   "status": "published",
+   "title": "Sorteios da Nota Fiscal Amazonense são suspensos por corte de gastos",
+   "updated_at": "2026-12-27T13:10:23+00:00",
+   "url": "https://marioadolfo.com/sorteios-da-nota-fiscal-amazonense-sao-suspensos-por-corte-de-gastos/",
+   "url_hash": "6c059035265887230e0488ba"
   },
   "guid:6b2d51a4c665ec000859dbf3": {
    "attempts": [
@@ -45637,9 +45699,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T13:00:25+00:00",
+  "last_run_at": "2026-12-27T13:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T13:00:26+00:00"
+  "saved_at": "2026-12-27T13:10:46+00:00"
  },
  "schema": 1
 }
