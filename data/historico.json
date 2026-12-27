@@ -45416,6 +45416,37 @@
    "url": "https://marioadolfo.com/policial-militar-de-32-anos-morre-apos-colisao-em-manacapuru/",
    "url_hash": "12bb08269d2344bbeb086a8d"
   },
+  "guid:6b2ffa50c665ec000859decc": {
+   "attempts": [
+    {
+     "at": "2026-12-27T12:50:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587818223369068",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "O volume de entorpecentes apreendido supera em 15,5 toneladas o quantitativo de todo o ano de 2025",
+   "discovered_at": "2026-12-27T12:50:19+00:00",
+   "fb_post_id": "107393769293726_1587818223369068",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b2ffa50c665ec000859decc",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/05596195-95f4-45a0-8cc6-be61770860d3.jpeg",
+   "key": "guid:6b2ffa50c665ec000859decc",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1587818223369068"
+   },
+   "source_published_at": "2026-12-27T12:37:00+00:00",
+   "status": "published",
+   "title": "Amazonas bate recorde com mais de 62 toneladas de drogas apreendidas",
+   "updated_at": "2026-12-27T12:50:25+00:00",
+   "url": "https://marioadolfo.com/amazonas-bate-recorde-com-mais-de-62-toneladas-de-drogas-apreendidas/",
+   "url_hash": "13c0ea4c6b79b51ca03490a8"
+  },
   "guid:6b3019d2c665ec000859dee7": {
    "attempts": [
     {
@@ -45606,9 +45637,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T12:40:16+00:00",
+  "last_run_at": "2026-12-27T12:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T12:40:17+00:00"
+  "saved_at": "2026-12-27T12:50:25+00:00"
  },
  "schema": 1
 }
