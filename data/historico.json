@@ -45725,14 +45725,76 @@
    "updated_at": "2026-12-27T13:30:24+00:00",
    "url": "https://marioadolfo.com/idoso-e-preso-por-importunar-profissionais-de-saude-no-am/",
    "url_hash": "576048496cdc3c46d9e52cb9"
+  },
+  "guid:6b311d31c665ec000859dff8": {
+   "attempts": [
+    {
+     "at": "2026-12-27T14:20:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587891350028422",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "A distribuição de senhas e o atendimento são realizadas das 8h às 13h",
+   "discovered_at": "2026-12-27T14:20:18+00:00",
+   "fb_post_id": "107393769293726_1587891350028422",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b311d31c665ec000859dff8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fd78898e-c5c9-4eb0-9ebd-24d164480956.jpeg",
+   "key": "guid:6b311d31c665ec000859dff8",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1587891350028422"
+   },
+   "source_published_at": "2026-12-27T14:15:24+00:00",
+   "status": "published",
+   "title": "Sine Amazonas divulga 75 vagas de emprego para segunda-feira",
+   "updated_at": "2026-12-27T14:20:22+00:00",
+   "url": "https://marioadolfo.com/sine-amazonas-divulga-75-vagas-de-emprego-para-segunda-feira/",
+   "url_hash": "2725b43622a728f1221a21bd"
+  },
+  "guid:6b311db2c665ec000859e012": {
+   "attempts": [
+    {
+     "at": "2026-12-27T14:20:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1587891893361701",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Matheus Sathler foi detido em MG após divulgação de novo vídeo",
+   "discovered_at": "2026-12-27T14:20:18+00:00",
+   "fb_post_id": "107393769293726_1587891893361701",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b311db2c665ec000859e012",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7c9c1947-1ccd-4715-a495-e7ff706d00ac.webp",
+   "key": "guid:6b311db2c665ec000859e012",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1587891893361701"
+   },
+   "source_published_at": "2026-12-27T14:19:15+00:00",
+   "status": "published",
+   "title": "PF prende advogado investigado por incitar atentado contra Lula",
+   "updated_at": "2026-12-27T14:20:45+00:00",
+   "url": "https://marioadolfo.com/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula/",
+   "url_hash": "87a7e217750f896c3f9b2e19"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-27T14:10:17+00:00",
+  "last_run_at": "2026-12-27T14:20:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-27T14:10:17+00:00"
+  "saved_at": "2026-12-27T14:20:45+00:00"
  },
  "schema": 1
 }
