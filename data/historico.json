@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ae2450b52c09500099df79d": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Equipes da Seminf trabalham na preparação para a concretagem da laje do bloco principal do complexo",
-   "discovered_at": "2026-10-28T19:00:22+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae2450b52c09500099df79d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e9401cae-f2c5-4273-bb29-eb1f4652b03e.jpg",
-   "key": "guid:6ae2450b52c09500099df79d",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-28T18:57:19+00:00",
-   "status": "skipped",
-   "title": "Prefeitura de Manaus avança na construção da Fundação Municipal TEA",
-   "updated_at": "2026-10-29T19:00:21+00:00",
-   "url": "https://marioadolfo.com/prefeitura-de-manaus-avanca-na-construcao-da-fundacao-municipal-tea/",
-   "url_hash": "84512469643955c1874ff7d0"
-  },
   "guid:6ae24cd452c09500099df7b8": {
    "attempts": [],
    "category": "Amazonas",
@@ -45733,14 +45712,77 @@
    "updated_at": "2026-12-28T18:40:35+00:00",
    "url": "https://marioadolfo.com/justica-determina-que-ambar-restabeleca-energia-eletrica-em-carauari/",
    "url_hash": "abe01ac3754fd9ed8707e7b3"
+  },
+  "guid:6b32aec8c665ec000859e389": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Os serviços contemplam a implantação de sinalização vertical de regulamentação, com placas do tipo R-10, que determinam a proibição do trânsito de veículos automotores no espaço",
+   "discovered_at": "2026-12-28T19:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32aec8c665ec000859e389",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d2d5501f-8df3-4798-90c9-788df1aa6594.jpeg",
+   "key": "guid:6b32aec8c665ec000859e389",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:49:28+00:00",
+   "status": "pending",
+   "title": "Rua gastronômica de Manaus recebe sinalização para segurança dos pedestres",
+   "updated_at": "2026-12-28T19:00:27+00:00",
+   "url": "https://marioadolfo.com/rua-gastronomica-de-manaus-recebe-sinalizacao-para-seguranca-dos-pedestres/",
+   "url_hash": "42df013b67ddd607105eab6a"
+  },
+  "guid:6b32af70c665ec000859e39d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "As aulas nas escolas municipais começam antecipadamente, em 7 de janeiro, na zona ribeirinha, em razão do período de cheia dos rios",
+   "discovered_at": "2026-12-28T19:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32af70c665ec000859e39d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2fbfaab8-be79-42d1-b836-365326739dba.jpeg",
+   "key": "guid:6b32af70c665ec000859e39d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:53:49+00:00",
+   "status": "pending",
+   "title": "Escolas ribeirinhas do rio Negro recebem alimentos e materiais para o ano letivo de 2027",
+   "updated_at": "2026-12-28T19:00:27+00:00",
+   "url": "https://marioadolfo.com/escolas-ribeirinhas-do-rio-negro-recebem-alimentos-e-materiais-para-o-ano-letivo-de-2027/",
+   "url_hash": "3a3f1b0ea3708e64c43773f8"
+  },
+  "guid:6b32b067c665ec000859e3b3": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Medicamento tem ação prolongada e eliminação mais lenta",
+   "discovered_at": "2026-12-28T19:00:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32b067c665ec000859e3b3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/321bb0d4-9c8c-4e09-ba3f-5c8322109489.jpeg",
+   "key": "guid:6b32b067c665ec000859e3b3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:56:16+00:00",
+   "status": "pending",
+   "title": "Anvisa aprova registro de insulina de aplicação semanal",
+   "updated_at": "2026-12-28T19:00:27+00:00",
+   "url": "https://marioadolfo.com/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal/",
+   "url_hash": "94ba1391d55c911abe8194b1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T18:50:19+00:00",
+  "last_run_at": "2026-12-28T19:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T18:50:20+00:00"
+  "saved_at": "2026-12-28T19:00:28+00:00"
  },
  "schema": 1
 }
