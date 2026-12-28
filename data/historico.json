@@ -45287,14 +45287,45 @@
    "updated_at": "2026-12-28T15:10:25+00:00",
    "url": "https://marioadolfo.com/festival-das-pastorinhas-reune-sete-cordoes-e-fortalece-a-cultura-popular-de-parintins/",
    "url_hash": "848528e4e00beb000b130159"
+  },
+  "guid:6b327b3ac665ec000859e1a4": {
+   "attempts": [
+    {
+     "at": "2026-12-28T15:20:43+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588996313251259",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Espaço oferece apoio, descanso e serviços do Detran-AM para motofretistas, mototaxistas e motociclistas por aplicativo",
+   "discovered_at": "2026-12-28T15:20:38+00:00",
+   "fb_post_id": "107393769293726_1588996313251259",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b327b3ac665ec000859e1a4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0eb29e51-2a72-40bb-8598-bc051a557047.jpeg",
+   "key": "guid:6b327b3ac665ec000859e1a4",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588996313251259"
+   },
+   "source_published_at": "2026-12-28T15:09:00+00:00",
+   "status": "published",
+   "title": "Pit Stop Motociclista Legal é inaugurado na zona sul de Manaus",
+   "updated_at": "2026-12-28T15:20:43+00:00",
+   "url": "https://marioadolfo.com/pit-stop-motociclista-legal-e-inaugurado-na-zona-sul-de-manaus/",
+   "url_hash": "3fd4fa00167e357b42296be2"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T15:10:19+00:00",
+  "last_run_at": "2026-12-28T15:20:37+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T15:10:25+00:00"
+  "saved_at": "2026-12-28T15:20:43+00:00"
  },
  "schema": 1
 }
