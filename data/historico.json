@@ -45535,14 +45535,128 @@
    "updated_at": "2026-12-28T16:51:20+00:00",
    "url": "https://marioadolfo.com/concerto-sons-do-amazonas-marca-celebracao-de-130-anos-do-teatro-amazonas/",
    "url_hash": "caaa8445a333d52933db472d"
+  },
+  "guid:6b3290cdc665ec000859e26d": {
+   "attempts": [
+    {
+     "at": "2026-12-28T17:00:38+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589081663242724",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Crime teria ocorrido após a vítima se recusar a manter relações sexuais com o suspeito",
+   "discovered_at": "2026-12-28T17:00:32+00:00",
+   "fb_post_id": "107393769293726_1589081663242724",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3290cdc665ec000859e26d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/46feb2e5-a9ce-4454-b9af-21e4a8930ac7.png",
+   "key": "guid:6b3290cdc665ec000859e26d",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589081663242724"
+   },
+   "source_published_at": "2026-12-28T16:43:25+00:00",
+   "status": "published",
+   "title": "Homem é preso por agredir companheira no bairro Compensa",
+   "updated_at": "2026-12-28T17:00:38+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-agredir-companheira-no-bairro-compensa/",
+   "url_hash": "406bac293b565517c1ebaf77"
+  },
+  "guid:6b3291c5c665ec000859e289": {
+   "attempts": [
+    {
+     "at": "2026-12-28T17:01:02+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589081996576024",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Companheira do suspeito, grávida de sete meses, denunciou agressões, ameaças e injúrias",
+   "discovered_at": "2026-12-28T17:00:32+00:00",
+   "fb_post_id": "107393769293726_1589081996576024",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3291c5c665ec000859e289",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/43ddfb44-a415-4c48-ab82-dcc9f15b2121.png",
+   "key": "guid:6b3291c5c665ec000859e289",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589081996576024"
+   },
+   "source_published_at": "2026-12-28T16:46:11+00:00",
+   "status": "published",
+   "title": "Suspeito é preso por roubo após ser denunciado por violência doméstica, no Tarumã",
+   "updated_at": "2026-12-28T17:01:02+00:00",
+   "url": "https://marioadolfo.com/suspeito-e-preso-por-roubo-apos-ser-denunciado-por-violencia-domestica-no-taruma/",
+   "url_hash": "cb87a1b790e4c818e9a63989"
+  },
+  "guid:6b3292d1c665ec000859e2a5": {
+   "attempts": [
+    {
+     "at": "2026-12-28T17:01:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589082359909321",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Beneficiados com validação da Lei da Dosimetria já chegam a 383",
+   "discovered_at": "2026-12-28T17:00:32+00:00",
+   "fb_post_id": "107393769293726_1589082359909321",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3292d1c665ec000859e2a5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/79d86d57-679d-41d8-a8ba-a3561cda8162.jpeg",
+   "key": "guid:6b3292d1c665ec000859e2a5",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589082359909321"
+   },
+   "source_published_at": "2026-12-28T16:49:25+00:00",
+   "status": "published",
+   "title": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
+   "updated_at": "2026-12-28T17:01:26+00:00",
+   "url": "https://marioadolfo.com/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro/",
+   "url_hash": "874e3440300f2d42216880de"
+  },
+  "guid:6b32935fc665ec000859e2bf": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Nudecon recomenda uso consciente do 13º salário, redução de gastos supérfluos e planejamento do orçamento familiar nesta reta final do ano",
+   "discovered_at": "2026-12-28T17:00:32+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32935fc665ec000859e2bf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/16e518ce-3dbc-4f17-8f5b-27d4d5af25f2.jpeg",
+   "key": "guid:6b32935fc665ec000859e2bf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T16:51:45+00:00",
+   "status": "pending",
+   "title": "Defensoria orienta consumidores a organizar as finanças para começar 2027 no azul",
+   "updated_at": "2026-12-28T17:00:32+00:00",
+   "url": "https://marioadolfo.com/defensoria-orienta-consumidores-a-organizar-as-financas-para-comecar-2027-no-azul/",
+   "url_hash": "043bf212019b65f1a8a82b1d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T16:50:19+00:00",
+  "last_run_at": "2026-12-28T17:00:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T16:51:20+00:00"
+  "saved_at": "2026-12-28T17:01:26+00:00"
  },
  "schema": 1
 }
