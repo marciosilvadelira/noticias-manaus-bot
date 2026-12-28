@@ -45649,14 +45649,35 @@
    "updated_at": "2026-12-28T19:00:27+00:00",
    "url": "https://marioadolfo.com/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal/",
    "url_hash": "94ba1391d55c911abe8194b1"
+  },
+  "guid:6b32c775c665ec000859e3d6": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Orientações podem ser buscadas nos Centros Integrados de Proteção e Defesa da Pessoa Idosa (Cipdis)",
+   "discovered_at": "2026-12-28T20:50:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32c775c665ec000859e3d6",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/434149c0-372a-4b75-8467-f64269406770.jpeg",
+   "key": "guid:6b32c775c665ec000859e3d6",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T20:34:02+00:00",
+   "status": "pending",
+   "title": "Golpes digitais: Sejusc orienta pessoas idosas e faz alerta de prevenção",
+   "updated_at": "2026-12-28T20:50:19+00:00",
+   "url": "https://marioadolfo.com/golpes-digitais-sejusc-orienta-pessoas-idosas-e-faz-alerta-de-prevencao/",
+   "url_hash": "06fafdd6de244f13dfcdcd81"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T20:40:39+00:00",
+  "last_run_at": "2026-12-28T20:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T20:40:40+00:00"
+  "saved_at": "2026-12-28T20:50:20+00:00"
  },
  "schema": 1
 }
