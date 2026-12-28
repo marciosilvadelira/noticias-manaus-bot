@@ -45039,14 +45039,45 @@
    "updated_at": "2026-12-28T04:00:34+00:00",
    "url": "https://marioadolfo.com/justica-e-acionada-apos-mais-de-20-horas-de-apagao-em-carauari/",
    "url_hash": "7be4d98ea0b03db49c97e698"
+  },
+  "guid:6b324b6bc665ec000859e09e": {
+   "attempts": [
+    {
+     "at": "2026-12-28T11:50:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588806373270253",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Seleção é exclusiva para candidatos indígenas e oferece formação gratuita em São Gabriel da Cachoeira; provas serão aplicadas em 11 municípios do Amazonas",
+   "discovered_at": "2026-12-28T11:50:21+00:00",
+   "fb_post_id": "107393769293726_1588806373270253",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b324b6bc665ec000859e09e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9033070f-71be-462a-9369-24ea0119ea9e.jpg",
+   "key": "guid:6b324b6bc665ec000859e09e",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588806373270253"
+   },
+   "source_published_at": "2026-12-28T11:46:19+00:00",
+   "status": "published",
+   "title": "Ufam abre inscrições para 120 vagas em curso de formação de professores indígenas",
+   "updated_at": "2026-12-28T11:50:25+00:00",
+   "url": "https://marioadolfo.com/ufam-abre-inscricoes-para-120-vagas-em-curso-de-formacao-de-professores-indigenas/",
+   "url_hash": "b208860b1f498a98e38a0d47"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T11:40:20+00:00",
+  "last_run_at": "2026-12-28T11:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T11:40:21+00:00"
+  "saved_at": "2026-12-28T11:50:25+00:00"
  },
  "schema": 1
 }
