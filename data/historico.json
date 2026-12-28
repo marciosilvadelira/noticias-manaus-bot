@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ae27ea352c09500099df88a": {
-   "attempts": [],
-   "category": "Brasil",
-   "description": "Indiciamento se refere à fraude bilionária do BRB, banco público do DF",
-   "discovered_at": "2026-10-28T23:10:15+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae27ea352c09500099df88a",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d8fe065f-1a0a-4bd5-8ac1-9fa7115fc89c.webp",
-   "key": "guid:6ae27ea352c09500099df88a",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-28T23:03:45+00:00",
-   "status": "skipped",
-   "title": "PF indicia Vorcaro e mais 14 investigados no caso Master",
-   "updated_at": "2026-10-29T23:10:16+00:00",
-   "url": "https://marioadolfo.com/pf-indicia-vorcaro-e-mais-14-investigados-no-caso-master/",
-   "url_hash": "4c652841501529e9c75971ea"
-  },
   "guid:6ae3371d52c09500099df8a0": {
    "attempts": [
     {
@@ -45654,9 +45633,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T23:00:41+00:00",
+  "last_run_at": "2026-12-28T23:10:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T23:00:42+00:00"
+  "saved_at": "2026-12-28T23:10:21+00:00"
  },
  "schema": 1
 }
