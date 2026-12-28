@@ -45380,14 +45380,76 @@
    "updated_at": "2026-12-28T15:31:05+00:00",
    "url": "https://marioadolfo.com/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf/",
    "url_hash": "5085dfd829166e5dd4d0455b"
+  },
+  "guid:6b32808ac665ec000859e1eb": {
+   "attempts": [
+    {
+     "at": "2026-12-28T15:40:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589013699916187",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Linhas de ônibus terão itinerários alterados, vias serão interditadas e 145 coletivos atenderão o público da Ponta Negra.",
+   "discovered_at": "2026-12-28T15:40:22+00:00",
+   "fb_post_id": "107393769293726_1589013699916187",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32808ac665ec000859e1eb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f585cc9d-d8e4-4e63-b23f-c7d1f7ad8e18.jpeg",
+   "key": "guid:6b32808ac665ec000859e1eb",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589013699916187"
+   },
+   "source_published_at": "2026-12-28T15:33:09+00:00",
+   "status": "published",
+   "title": "Réveillon terá mudanças no trânsito e no transporte em três pontos de Manaus",
+   "updated_at": "2026-12-28T15:40:27+00:00",
+   "url": "https://marioadolfo.com/reveillon-tera-mudancas-no-transito-e-no-transporte-em-tres-pontos-de-manaus/",
+   "url_hash": "71d18c6ad6a74e7713e11705"
+  },
+  "guid:6b328182c665ec000859e208": {
+   "attempts": [
+    {
+     "at": "2026-12-28T15:40:50+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589014136582810",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Entregas ocorrem entre segunda (28) e quarta-feira (30) e fazem parte de um total de 20 obras realizadas pelo Tribunal no biênio 2025-2026.",
+   "discovered_at": "2026-12-28T15:40:22+00:00",
+   "fb_post_id": "107393769293726_1589014136582810",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b328182c665ec000859e208",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c75249ff-981e-4602-b9b1-c3c46854aa72.jpg",
+   "key": "guid:6b328182c665ec000859e208",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589014136582810"
+   },
+   "source_published_at": "2026-12-28T15:38:41+00:00",
+   "status": "published",
+   "title": "Lábrea, Japurá e Careiro da Várzea recebem novos Fóruns de Justiça neste fim de ano",
+   "updated_at": "2026-12-28T15:40:50+00:00",
+   "url": "https://marioadolfo.com/labrea-japura-e-careiro-da-varzea-recebem-novos-foruns-de-justica-neste-fim-de-ano/",
+   "url_hash": "a07324c1a959240091122ae5"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T15:30:35+00:00",
+  "last_run_at": "2026-12-28T15:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T15:31:05+00:00"
+  "saved_at": "2026-12-28T15:40:50+00:00"
  },
  "schema": 1
 }
