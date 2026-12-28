@@ -45101,14 +45101,45 @@
    "updated_at": "2026-12-28T12:00:37+00:00",
    "url": "https://marioadolfo.com/trump-diz-que-eua-atacaram-alvos-militares-em-cuba/",
    "url_hash": "e6f2789caf6cde63acfa33f0"
+  },
+  "guid:6b325c79c665ec000859e0dc": {
+   "attempts": [
+    {
+     "at": "2026-12-28T13:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588877853263105",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Pesquisa Top of Mind 2026 destaca a força da empresa amazonense, que mantém a liderança no segmento de eletrodomésticos há 27 anos.",
+   "discovered_at": "2026-12-28T13:10:20+00:00",
+   "fb_post_id": "107393769293726_1588877853263105",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b325c79c665ec000859e0dc",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/08d748c2-640c-41bc-b652-b37f4f14df54.jpg",
+   "key": "guid:6b325c79c665ec000859e0dc",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588877853263105"
+   },
+   "source_published_at": "2026-12-28T13:05:44+00:00",
+   "status": "published",
+   "title": "Bemol é líder em duas categorias e está entre as marcas mais lembradas de Manaus",
+   "updated_at": "2026-12-28T13:10:23+00:00",
+   "url": "https://marioadolfo.com/bemol-e-lider-em-duas-categorias-e-esta-entre-as-marcas-mais-lembradas-de-manaus/",
+   "url_hash": "d4f78a3e0624bf89d844925f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T13:00:30+00:00",
+  "last_run_at": "2026-12-28T13:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T13:00:31+00:00"
+  "saved_at": "2026-12-28T13:10:23+00:00"
  },
  "schema": 1
 }
