@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ae27dd052c09500099df871": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "A medida atende recomendação enquanto durar a crise das queimadas, com exceções de serviços essenciais, comunidades isoladas",
-   "discovered_at": "2026-10-28T23:00:24+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae27dd052c09500099df871",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/63dab9b4-0d94-4873-85ff-f1d5b9ae46fb.jpeg",
-   "key": "guid:6ae27dd052c09500099df871",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-28T22:59:59+00:00",
-   "status": "skipped",
-   "title": "Amazonas suspende venda de combustíveis em recipientes portáteis",
-   "updated_at": "2026-10-29T23:00:22+00:00",
-   "url": "https://marioadolfo.com/amazonas-suspende-venda-de-combustiveis-em-recipientes-portateis/",
-   "url_hash": "7a82a8253dcc8112d833105d"
-  },
   "guid:6ae27ea352c09500099df88a": {
    "attempts": [],
    "category": "Brasil",
@@ -45675,9 +45654,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T22:50:30+00:00",
+  "last_run_at": "2026-12-28T23:00:41+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T22:50:31+00:00"
+  "saved_at": "2026-12-28T23:00:42+00:00"
  },
  "schema": 1
 }
