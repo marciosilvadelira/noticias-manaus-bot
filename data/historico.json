@@ -62,37 +62,6 @@
    "url": "https://marioadolfo.com/dito-feito-fugiu-desapareceu-escafedeu-se/",
    "url_hash": "b9a3827d0ffd33ed5c48cb38"
   },
-  "guid:6ae2012b52c09500099df569": {
-   "attempts": [
-    {
-     "at": "2026-10-29T04:00:28+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1522046033279621",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Matrículas começam nesta quarta-feira (28) e seguem até quinta (29), presencialmente ou por e-mail.",
-   "discovered_at": "2026-10-28T14:10:18+00:00",
-   "fb_post_id": "107393769293726_1522046033279621",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae2012b52c09500099df569",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cbf0ca40-3024-4906-a0ce-eb52bd080a2c.jpg",
-   "key": "guid:6ae2012b52c09500099df569",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1522046033279621"
-   },
-   "source_published_at": "2026-10-28T12:06:00+00:00",
-   "status": "published",
-   "title": "Guarda Municipal de Manaus convoca 200 candidatos para curso de formação",
-   "updated_at": "2026-10-29T04:00:28+00:00",
-   "url": "https://marioadolfo.com/guarda-municipal-de-manaus-convoca-200-candidatos-para-curso-de-formacao/",
-   "url_hash": "9c86b2b4903be0524e522c90"
-  },
   "guid:6ae201bf52c09500099df581": {
    "attempts": [
     {
@@ -45630,11 +45599,19 @@
    "url_hash": "38c220365f168d0e1b976702"
   },
   "guid:6b319639c665ec000859e07d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-28T04:00:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588460543304836",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ação civil pública pede o restabelecimento do serviço em até 12 horas, medidas emergenciais para garantir energia a serviços essenciais",
    "discovered_at": "2026-12-27T23:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1588460543304836",
    "formats": [
     "link"
    ],
@@ -45642,11 +45619,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/aac21a33-0e8a-4214-8a60-fd9ccda45ed4.jpeg",
    "key": "guid:6b319639c665ec000859e07d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1588460543304836"
+   },
    "source_published_at": "2026-12-27T22:54:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça é acionada após mais de 20 horas de apagão em Carauari",
-   "updated_at": "2026-12-27T23:00:27+00:00",
+   "updated_at": "2026-12-28T04:00:34+00:00",
    "url": "https://marioadolfo.com/justica-e-acionada-apos-mais-de-20-horas-de-apagao-em-carauari/",
    "url_hash": "7be4d98ea0b03db49c97e698"
   }
@@ -45654,9 +45633,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T03:50:18+00:00",
+  "last_run_at": "2026-12-28T04:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T03:50:19+00:00"
+  "saved_at": "2026-12-28T04:00:34+00:00"
  },
  "schema": 1
 }
