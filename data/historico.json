@@ -45318,14 +45318,76 @@
    "updated_at": "2026-12-28T15:20:43+00:00",
    "url": "https://marioadolfo.com/pit-stop-motociclista-legal-e-inaugurado-na-zona-sul-de-manaus/",
    "url_hash": "3fd4fa00167e357b42296be2"
+  },
+  "guid:6b327cf9c665ec000859e1b8": {
+   "attempts": [
+    {
+     "at": "2026-12-28T15:30:40+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589005333250357",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Rompimento de um cabo fez o brinquedo girar sem controle em Humaitá; uma pessoa teve ferimento leve na cabeça e foi liberada após atendimento médico",
+   "discovered_at": "2026-12-28T15:30:36+00:00",
+   "fb_post_id": "107393769293726_1589005333250357",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b327cf9c665ec000859e1b8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5a71ad90-d393-4a23-8b2d-9a649d05251f.webp",
+   "key": "guid:6b327cf9c665ec000859e1b8",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589005333250357"
+   },
+   "source_published_at": "2026-12-28T15:20:07+00:00",
+   "status": "published",
+   "title": "Vídeo: falha em roda-gigante provoca pânico em parque de diversões no AM",
+   "updated_at": "2026-12-28T15:30:40+00:00",
+   "url": "https://marioadolfo.com/video-falha-em-roda-gigante-provoca-panico-em-parque-de-diversoes-no-am/",
+   "url_hash": "b3fd60053b08c303cfb94e29"
+  },
+  "guid:6b327e66c665ec000859e1d1": {
+   "attempts": [
+    {
+     "at": "2026-12-28T15:31:05+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589005743250316",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Segundo o STF, objetivo é ““fortalecer a colegialidade na Corte”",
+   "discovered_at": "2026-12-28T15:30:36+00:00",
+   "fb_post_id": "107393769293726_1589005743250316",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b327e66c665ec000859e1d1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/31fe22c2-8043-49b1-9056-d0974369b3c2.jpg",
+   "key": "guid:6b327e66c665ec000859e1d1",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589005743250316"
+   },
+   "source_published_at": "2026-12-28T15:23:40+00:00",
+   "status": "published",
+   "title": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+   "updated_at": "2026-12-28T15:31:05+00:00",
+   "url": "https://marioadolfo.com/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf/",
+   "url_hash": "5085dfd829166e5dd4d0455b"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T15:20:37+00:00",
+  "last_run_at": "2026-12-28T15:30:35+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T15:20:43+00:00"
+  "saved_at": "2026-12-28T15:31:05+00:00"
  },
  "schema": 1
 }
