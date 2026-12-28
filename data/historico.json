@@ -45670,14 +45670,35 @@
    "updated_at": "2026-12-28T17:56:36+00:00",
    "url": "https://marioadolfo.com/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira/",
    "url_hash": "fad953f0e8814d655b1d72c3"
+  },
+  "guid:6b32a2a2c665ec000859e318": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "O Programa de transferência de renda completou cinco anos contribuindo para o combate à fome e a segurança alimentar das famílias amazonenses.",
+   "discovered_at": "2026-12-28T18:10:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32a2a2c665ec000859e318",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/25f9b13e-235f-400d-b3a3-d21f9bf2740a.jpeg",
+   "key": "guid:6b32a2a2c665ec000859e318",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:00:56+00:00",
+   "status": "pending",
+   "title": "Auxílio Estadual Permanente beneficia cerca de 300 mil pessoas no Amazonas em 2026",
+   "updated_at": "2026-12-28T18:10:18+00:00",
+   "url": "https://marioadolfo.com/auxilio-estadual-permanente-beneficia-cerca-de-300-mil-pessoas-no-amazonas-em-2026/",
+   "url_hash": "86a75d6e25649458fb460129"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T18:00:28+00:00",
+  "last_run_at": "2026-12-28T18:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T18:00:29+00:00"
+  "saved_at": "2026-12-28T18:10:18+00:00"
  },
  "schema": 1
 }
