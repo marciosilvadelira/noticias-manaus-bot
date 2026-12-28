@@ -45163,14 +45163,45 @@
    "updated_at": "2026-12-28T13:20:27+00:00",
    "url": "https://marioadolfo.com/brasil-condena-ataques-dos-eua-a-cuba-flagrante-violacao/",
    "url_hash": "0fe9dbc06b240a69e8f96291"
+  },
+  "guid:6b326b4ac665ec000859e145": {
+   "attempts": [
+    {
+     "at": "2026-12-28T14:10:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588930349924522",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Oitava edição do projeto encerra a programação do ano nesta segunda-feira (28/12), às 19h, no Basquiat, no Centro de Manaus",
+   "discovered_at": "2026-12-28T14:10:18+00:00",
+   "fb_post_id": "107393769293726_1588930349924522",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b326b4ac665ec000859e145",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d92fd315-2374-45f8-833f-47a420fb67ce.jpg",
+   "key": "guid:6b326b4ac665ec000859e145",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588930349924522"
+   },
+   "source_published_at": "2026-12-28T14:01:06+00:00",
+   "status": "published",
+   "title": "Cine Lua Cheia reúne filmes premiados do cinema amazonense em sessão gratuita",
+   "updated_at": "2026-12-28T14:10:25+00:00",
+   "url": "https://marioadolfo.com/cine-lua-cheia-reune-filmes-premiados-do-cinema-amazonense-em-sessao-gratuita/",
+   "url_hash": "23d338c754fe7a5cc2121ff4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T14:00:29+00:00",
+  "last_run_at": "2026-12-28T14:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T14:00:29+00:00"
+  "saved_at": "2026-12-28T14:10:25+00:00"
  },
  "schema": 1
 }
