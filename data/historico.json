@@ -45442,14 +45442,107 @@
    "updated_at": "2026-12-28T15:40:50+00:00",
    "url": "https://marioadolfo.com/labrea-japura-e-careiro-da-varzea-recebem-novos-foruns-de-justica-neste-fim-de-ano/",
    "url_hash": "a07324c1a959240091122ae5"
+  },
+  "guid:6b328f28c665ec000859e221": {
+   "attempts": [
+    {
+     "at": "2026-12-28T16:50:26+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589071996577024",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Estado alcançou, entre janeiro e novembro de 2026, o menor número de ocorrências da série histórica iniciada em 2011, resultado do trabalho integrado das Forças de Segurança",
+   "discovered_at": "2026-12-28T16:50:20+00:00",
+   "fb_post_id": "107393769293726_1589071996577024",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b328f28c665ec000859e221",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6250a429-5771-4c4a-8f14-2a42c166f0f1.jpeg",
+   "key": "guid:6b328f28c665ec000859e221",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589071996577024"
+   },
+   "source_published_at": "2026-12-28T16:34:56+00:00",
+   "status": "published",
+   "title": "Roubo de veículos reduz 93,7% no Amazonas em 2026, aponta SSP",
+   "updated_at": "2026-12-28T16:50:26+00:00",
+   "url": "https://marioadolfo.com/roubo-de-veiculos-reduz-93-7-no-amazonas-em-2026-aponta-ssp/",
+   "url_hash": "b668aef27a87c8a98850c00f"
+  },
+  "guid:6b328fcdc665ec000859e23b": {
+   "attempts": [
+    {
+     "at": "2026-12-28T16:50:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589072473243643",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "A plataforma integra dados de mais de 300 projetos, R$ 700 milhões captados e 80 empresas parceiras em PD&I na UEA",
+   "discovered_at": "2026-12-28T16:50:20+00:00",
+   "fb_post_id": "107393769293726_1589072473243643",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b328fcdc665ec000859e23b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a8cace02-f779-4032-910c-503048060380.jpeg",
+   "key": "guid:6b328fcdc665ec000859e23b",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589072473243643"
+   },
+   "source_published_at": "2026-12-28T16:37:17+00:00",
+   "status": "published",
+   "title": "UEA lança plataforma para ampliar modernização da gestão de projetos de PD&I",
+   "updated_at": "2026-12-28T16:50:55+00:00",
+   "url": "https://marioadolfo.com/uea-lanca-plataforma-para-ampliar-modernizacao-da-gestao-de-projetos-de-pd-i/",
+   "url_hash": "a21dd400618b0db74c23c6b5"
+  },
+  "guid:6b329049c665ec000859e257": {
+   "attempts": [
+    {
+     "at": "2026-12-28T16:51:20+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589072989910258",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Com repertório regional, Amazonas Band celebra patrimônio cultural do Amazonas nesta quarta-feira (30/12), às 20h, com entrada gratuita",
+   "discovered_at": "2026-12-28T16:50:20+00:00",
+   "fb_post_id": "107393769293726_1589072989910258",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b329049c665ec000859e257",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4f725dd4-eae2-4da1-936a-c1322281b9a4.jpeg",
+   "key": "guid:6b329049c665ec000859e257",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589072989910258"
+   },
+   "source_published_at": "2026-12-28T16:38:34+00:00",
+   "status": "published",
+   "title": "Concerto 'Sons do Amazonas' marca celebração de 130 anos do Teatro Amazonas",
+   "updated_at": "2026-12-28T16:51:20+00:00",
+   "url": "https://marioadolfo.com/concerto-sons-do-amazonas-marca-celebracao-de-130-anos-do-teatro-amazonas/",
+   "url_hash": "caaa8445a333d52933db472d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T16:40:20+00:00",
+  "last_run_at": "2026-12-28T16:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T16:40:21+00:00"
+  "saved_at": "2026-12-28T16:51:20+00:00"
  },
  "schema": 1
 }
