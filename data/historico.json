@@ -45070,14 +45070,45 @@
    "updated_at": "2026-12-28T11:50:25+00:00",
    "url": "https://marioadolfo.com/ufam-abre-inscricoes-para-120-vagas-em-curso-de-formacao-de-professores-indigenas/",
    "url_hash": "b208860b1f498a98e38a0d47"
+  },
+  "guid:6b324c36c665ec000859e0bc": {
+   "attempts": [
+    {
+     "at": "2026-12-28T12:00:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588816406602583",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Mundo",
+   "description": "Ação militar ocorre sem apresentação de provas sobre armamento cubano",
+   "discovered_at": "2026-12-28T12:00:32+00:00",
+   "fb_post_id": "107393769293726_1588816406602583",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b324c36c665ec000859e0bc",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0ac38df0-34dc-4707-baac-da09edaccee9.jpg",
+   "key": "guid:6b324c36c665ec000859e0bc",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588816406602583"
+   },
+   "source_published_at": "2026-12-28T11:50:20+00:00",
+   "status": "published",
+   "title": "Trump diz que EUA atacaram alvos militares em Cuba",
+   "updated_at": "2026-12-28T12:00:37+00:00",
+   "url": "https://marioadolfo.com/trump-diz-que-eua-atacaram-alvos-militares-em-cuba/",
+   "url_hash": "e6f2789caf6cde63acfa33f0"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T11:50:20+00:00",
+  "last_run_at": "2026-12-28T12:00:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T11:50:25+00:00"
+  "saved_at": "2026-12-28T12:00:37+00:00"
  },
  "schema": 1
 }
