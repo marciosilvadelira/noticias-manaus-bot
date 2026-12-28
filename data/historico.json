@@ -45670,14 +45670,35 @@
    "updated_at": "2026-12-28T17:10:20+00:00",
    "url": "https://marioadolfo.com/mpf-apura-morte-em-acidente-na-am-254-e-ameacas-a-liderancas-indigenas/",
    "url_hash": "2226ea1890a200db45ead996"
+  },
+  "guid:6b32a1a8c665ec000859e303": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Defesa havia feito pedido com base na recém-validada Lei da Dosimetria",
+   "discovered_at": "2026-12-28T17:56:36+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32a1a8c665ec000859e303",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/475e3ebb-02ac-4474-802a-3f8eb6abafc7.jpg",
+   "key": "guid:6b32a1a8c665ec000859e303",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T17:53:46+00:00",
+   "status": "pending",
+   "title": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
+   "updated_at": "2026-12-28T17:56:36+00:00",
+   "url": "https://marioadolfo.com/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira/",
+   "url_hash": "fad953f0e8814d655b1d72c3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T17:50:19+00:00",
+  "last_run_at": "2026-12-28T17:56:35+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T17:50:20+00:00"
+  "saved_at": "2026-12-28T17:56:36+00:00"
  },
  "schema": 1
 }
