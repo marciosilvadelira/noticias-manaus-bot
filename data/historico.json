@@ -45649,14 +45649,56 @@
    "updated_at": "2026-12-28T17:00:32+00:00",
    "url": "https://marioadolfo.com/defensoria-orienta-consumidores-a-organizar-as-financas-para-comecar-2027-no-azul/",
    "url_hash": "043bf212019b65f1a8a82b1d"
+  },
+  "guid:6b3293f3c665ec000859e2d4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Cuidados na compra, no armazenamento e no manuseio dos artefatos são fundamentais para prevenir queimaduras, incêndios e outros acidentes durante as celebrações",
+   "discovered_at": "2026-12-28T17:10:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3293f3c665ec000859e2d4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f2d63923-1db2-4f8d-b401-f1fbee59809b.jpeg",
+   "key": "guid:6b3293f3c665ec000859e2d4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T16:55:20+00:00",
+   "status": "pending",
+   "title": "Bombeiros orientam sobre uso seguro de fogos de artifício durante as festas de Ano Novo",
+   "updated_at": "2026-12-28T17:10:20+00:00",
+   "url": "https://marioadolfo.com/bombeiros-orientam-sobre-uso-seguro-de-fogos-de-artificio-durante-as-festas-de-ano-novo/",
+   "url_hash": "751fa60b1f2024807e3d259b"
+  },
+  "guid:6b3294fec665ec000859e2ef": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Órgão acionou a Polícia Federal, o Dsei Manaus e a Secretaria de Segurança Pública para adoção de medidas de proteção e esclarecimentos sobre o caso",
+   "discovered_at": "2026-12-28T17:10:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3294fec665ec000859e2ef",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2a5747e3-1eb5-4f48-a5e5-ad2c87a3cc65.jpeg",
+   "key": "guid:6b3294fec665ec000859e2ef",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T17:03:30+00:00",
+   "status": "pending",
+   "title": "MPF apura morte em acidente na AM-254 e ameaças a lideranças indígenas",
+   "updated_at": "2026-12-28T17:10:20+00:00",
+   "url": "https://marioadolfo.com/mpf-apura-morte-em-acidente-na-am-254-e-ameacas-a-liderancas-indigenas/",
+   "url_hash": "2226ea1890a200db45ead996"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T17:00:31+00:00",
+  "last_run_at": "2026-12-28T17:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T17:01:26+00:00"
+  "saved_at": "2026-12-28T17:10:20+00:00"
  },
  "schema": 1
 }
