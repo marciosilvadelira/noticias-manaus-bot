@@ -1,26 +1,5 @@
 {
  "items": {
-  "guid:6ae23a4852c09500099df753": {
-   "attempts": [],
-   "category": "Amazonas",
-   "description": "Vinícius Castro e Ben Minev, de 11 e 10 anos, foram selecionados para participar de treinamento nacional de detecção de talentos em Blumenau, Santa Catarina",
-   "discovered_at": "2026-10-28T18:20:16+00:00",
-   "fb_post_id": null,
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae23a4852c09500099df753",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/469676ef-00dd-4135-a6fc-ebe70ed2c198.jpg",
-   "key": "guid:6ae23a4852c09500099df753",
-   "note": "expirou na fila (mais antiga que o limite)",
-   "posts": {},
-   "source_published_at": "2026-10-28T18:16:33+00:00",
-   "status": "skipped",
-   "title": "Atletas do Amazonas são convocados pela Confederação Brasileira de Tênis de Mesa",
-   "updated_at": "2026-10-29T18:20:14+00:00",
-   "url": "https://marioadolfo.com/atletas-do-amazonas-sao-convocados-pela-confederacao-brasileira-de-tenis-de-mesa/",
-   "url_hash": "e91fb0965133f72c374b1d9b"
-  },
   "guid:6ae240ad52c09500099df788": {
    "attempts": [],
    "category": "Brasil",
@@ -45691,14 +45670,77 @@
    "updated_at": "2026-12-28T18:10:18+00:00",
    "url": "https://marioadolfo.com/auxilio-estadual-permanente-beneficia-cerca-de-300-mil-pessoas-no-amazonas-em-2026/",
    "url_hash": "86a75d6e25649458fb460129"
+  },
+  "guid:6b32a48fc665ec000859e32c": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Operações foram realizadas em toda a capital entre quinta-feira (24/12) e esta segunda-feira (28/12)",
+   "discovered_at": "2026-12-28T18:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32a48fc665ec000859e32c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eada55e6-e977-4ac1-acde-51f080a94cce.jpeg",
+   "key": "guid:6b32a48fc665ec000859e32c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:05:10+00:00",
+   "status": "pending",
+   "title": "Detran-AM registra mais de 1.400 irregularidades durante festividades natalinas",
+   "updated_at": "2026-12-28T18:20:19+00:00",
+   "url": "https://marioadolfo.com/detran-am-registra-mais-de-1-400-irregularidades-durante-festividades-natalinas/",
+   "url_hash": "43c0748c129fbf4966161fdf"
+  },
+  "guid:6b32a50bc665ec000859e343": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento gratuito acontece no dia 2 de janeiro, a partir das 16h",
+   "discovered_at": "2026-12-28T18:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32a50bc665ec000859e343",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3b6c207e-c878-41dd-b8ed-563581ce2e1a.jpeg",
+   "key": "guid:6b32a50bc665ec000859e343",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:07:06+00:00",
+   "status": "pending",
+   "title": "Banda do DJ Evandro Jr. reúne mais de 30 atrações na Arena da Amazônia",
+   "updated_at": "2026-12-28T18:20:19+00:00",
+   "url": "https://marioadolfo.com/banda-do-dj-evandro-jr-reune-mais-de-30-atracoes-na-arena-da-amazonia/",
+   "url_hash": "d9d0a35bef902666cb43ca0c"
+  },
+  "guid:6b32a610c665ec000859e35f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ao todo, foram 86 visitas realizadas de janeiro a dezembro deste ano por grupos de instituições de ensino, entidades de classe, órgãos públicos e agências de turismo",
+   "discovered_at": "2026-12-28T18:20:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b32a610c665ec000859e35f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e4319894-1d1e-4536-a317-79020c9d16d6.jpeg",
+   "key": "guid:6b32a610c665ec000859e35f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-28T18:11:51+00:00",
+   "status": "pending",
+   "title": "Programa de turismo industrial contabiliza mais de 4,6 mil visitantes às empresas do PIM",
+   "updated_at": "2026-12-28T18:20:19+00:00",
+   "url": "https://marioadolfo.com/programa-de-turismo-industrial-contabiliza-mais-de-4-6-mil-visitantes-as-empresas-do-pim/",
+   "url_hash": "32f1feb7b7d2150db0841974"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T18:10:18+00:00",
+  "last_run_at": "2026-12-28T18:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T18:10:18+00:00"
+  "saved_at": "2026-12-28T18:20:20+00:00"
  },
  "schema": 1
 }
