@@ -45164,6 +45164,37 @@
    "url": "https://marioadolfo.com/brasil-condena-ataques-dos-eua-a-cuba-flagrante-violacao/",
    "url_hash": "0fe9dbc06b240a69e8f96291"
   },
+  "guid:6b326732c665ec000859e11f": {
+   "attempts": [
+    {
+     "at": "2026-12-28T14:40:37+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588960016588222",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Mármores italianos, cristais venezianos, ornamentos franceses e obras de arte de valor incalculável tornavam a restauração do Teatro Amazonas uma operação delicada. O grande desafio era recuperar o monumento sem comprometer suas relíquias.",
+   "discovered_at": "2026-12-28T14:40:32+00:00",
+   "fb_post_id": "107393769293726_1588960016588222",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b326732c665ec000859e11f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7567ca1e-0306-4626-afdc-653cc13ade7e.jpg",
+   "key": "guid:6b326732c665ec000859e11f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588960016588222"
+   },
+   "source_published_at": "2026-12-28T14:36:35+00:00",
+   "status": "published",
+   "title": "Uma restauração de risco: o desafio de preservar as relíquias do Teatro Amazonas",
+   "updated_at": "2026-12-28T14:40:37+00:00",
+   "url": "https://marioadolfo.com/uma-restauracao-de-risco-o-desafio-de-preservar-as-reliquias-do-teatro-amazonas/",
+   "url_hash": "3c1973a0449ab02d428c10ea"
+  },
   "guid:6b326b4ac665ec000859e145": {
    "attempts": [
     {
@@ -45230,9 +45261,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T14:30:26+00:00",
+  "last_run_at": "2026-12-28T14:40:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T14:30:26+00:00"
+  "saved_at": "2026-12-28T14:40:37+00:00"
  },
  "schema": 1
 }
