@@ -45132,14 +45132,45 @@
    "updated_at": "2026-12-28T13:10:23+00:00",
    "url": "https://marioadolfo.com/bemol-e-lider-em-duas-categorias-e-esta-entre-as-marcas-mais-lembradas-de-manaus/",
    "url_hash": "d4f78a3e0624bf89d844925f"
+  },
+  "guid:6b325eb2c665ec000859e0fb": {
+   "attempts": [
+    {
+     "at": "2026-12-28T13:20:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1588887236595500",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Governo reafirma compromisso inabalável com direito internacional",
+   "discovered_at": "2026-12-28T13:20:20+00:00",
+   "fb_post_id": "107393769293726_1588887236595500",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b325eb2c665ec000859e0fb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/896f996a-0f01-4370-8931-9c126d9886bc.jpg",
+   "key": "guid:6b325eb2c665ec000859e0fb",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1588887236595500"
+   },
+   "source_published_at": "2026-12-28T13:09:58+00:00",
+   "status": "published",
+   "title": "Brasil condena ataques dos EUA a Cuba: “flagrante violação”",
+   "updated_at": "2026-12-28T13:20:27+00:00",
+   "url": "https://marioadolfo.com/brasil-condena-ataques-dos-eua-a-cuba-flagrante-violacao/",
+   "url_hash": "0fe9dbc06b240a69e8f96291"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-28T13:10:19+00:00",
+  "last_run_at": "2026-12-28T13:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-28T13:10:23+00:00"
+  "saved_at": "2026-12-28T13:20:27+00:00"
  },
  "schema": 1
 }
