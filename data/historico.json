@@ -45670,14 +45670,77 @@
    "updated_at": "2026-12-29T18:20:31+00:00",
    "url": "https://marioadolfo.com/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro/",
    "url_hash": "6bcba62592f3de1859a177cd"
+  },
+  "guid:6b33f992c665ec000859e64a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Tribunal de Contas  identificou R$ 1,92 bilhão em despesas indenizatórias sem cobertura contratual",
+   "discovered_at": "2026-12-29T18:30:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33f992c665ec000859e64a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4d9b257c-51ae-43ae-b2fe-c2fc3028d9e4.png",
+   "key": "guid:6b33f992c665ec000859e64a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T17:00:00+00:00",
+   "status": "pending",
+   "title": "TCE-AM destaca fiscalização dos 100 maiores contratos da educação em retrospectiva de 2026",
+   "updated_at": "2026-12-29T18:30:27+00:00",
+   "url": "https://marioadolfo.com/tce-am-destaca-fiscalizacao-dos-100-maiores-contratos-da-educacao-em-retrospectiva-de-2026/",
+   "url_hash": "004194d3e66367966fd1a7b2"
+  },
+  "guid:6b33fa8dc665ec000859e660": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A obra completa da ponte prevê a instalação de peças pré-moldadas de concreto para dar passagem à água do igarapé",
+   "discovered_at": "2026-12-29T18:30:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33fa8dc665ec000859e660",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4d6d9bf8-d850-4405-a829-2cb29acff277.jpeg",
+   "key": "guid:6b33fa8dc665ec000859e660",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:24:46+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus avança na reconstrução de ponte na avenida Autaz Mirim",
+   "updated_at": "2026-12-29T18:30:27+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-avanca-na-reconstrucao-de-ponte-na-avenida-autaz-mirim/",
+   "url_hash": "2ff2967f511fba43b799b1c7"
+  },
+  "guid:6b33fb05c665ec000859e677": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A programação de férias de janeiro incentiva o uso criativo, crítico e consciente da tecnologia, com capacitações voltadas ao público de 9 a 17 anos",
+   "discovered_at": "2026-12-29T18:30:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33fb05c665ec000859e677",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/273065ca-3fc0-43dc-93a9-d3e046f7fce7.jpeg",
+   "key": "guid:6b33fb05c665ec000859e677",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:27:37+00:00",
+   "status": "pending",
+   "title": "INDT oferece cursos de robótica, jogos digitais e IA para crianças e adolescentes",
+   "updated_at": "2026-12-29T18:30:27+00:00",
+   "url": "https://marioadolfo.com/indt-oferece-cursos-de-robotica-jogos-digitais-e-ia-para-criancas-e-adolescentes/",
+   "url_hash": "7d8c8ed5d95b67e91dca5f19"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T18:20:31+00:00",
+  "last_run_at": "2026-12-29T18:30:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T18:20:31+00:00"
+  "saved_at": "2026-12-29T18:30:27+00:00"
  },
  "schema": 1
 }
