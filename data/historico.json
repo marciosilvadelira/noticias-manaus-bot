@@ -45775,14 +45775,35 @@
    "updated_at": "2026-12-29T19:00:29+00:00",
    "url": "https://marioadolfo.com/coari-tera-shows-de-raca-negra-e-calcinha-preta-na-programacao-de-fim-de-ano/",
    "url_hash": "3fc2b2aef722b9dc82b955bc"
+  },
+  "guid:6b3404b1c665ec000859e6cd": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "“Energia que Cuida” registrou 2.850 atendimentos em 16 comunidades, com cerca de 1.400 atendimentos de saúde e a entrega de cerca de 26 mil medicamentos, em localidades de difícil acesso de Silves, Itapiranga e São Sebastião do Uatumã",
+   "discovered_at": "2026-12-29T19:10:23+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3404b1c665ec000859e6cd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0034ed28-9b0b-4a57-94b9-ba908c3ce511.jpg",
+   "key": "guid:6b3404b1c665ec000859e6cd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T19:08:13+00:00",
+   "status": "pending",
+   "title": "Eneva participa de ação da Marinha que soma quase 2,9 mil atendimentos em comunidades ribeirinhas do AM",
+   "updated_at": "2026-12-29T19:10:23+00:00",
+   "url": "https://marioadolfo.com/eneva-participa-de-acao-da-marinha-que-soma-quase-2-9-mil-atendimentos-em-comunidades-ribeirinhas-do-am/",
+   "url_hash": "7e2bc0c2b82dfeab5fb9ab1c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T19:00:29+00:00",
+  "last_run_at": "2026-12-29T19:10:23+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T19:00:29+00:00"
+  "saved_at": "2026-12-29T19:10:23+00:00"
  },
  "schema": 1
 }
