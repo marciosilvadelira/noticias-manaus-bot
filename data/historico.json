@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ae3371d52c09500099df8a0": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:00:29+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523149946502563",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Senador diz que carta golpista de Flávio Bolsonaro foi um \"desabafo\"",
-   "discovered_at": "2026-10-29T12:10:16+00:00",
-   "fb_post_id": "107393769293726_1523149946502563",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3371d52c09500099df8a0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cde2f1bf-04b4-4a78-b2f8-d394fcc806ae.webp",
-   "key": "guid:6ae3371d52c09500099df8a0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523149946502563"
-   },
-   "source_published_at": "2026-10-29T12:10:01+00:00",
-   "status": "published",
-   "title": "Coordenador de campanha do PL admite não ter prova de fraude eleitoral",
-   "updated_at": "2026-10-30T04:00:29+00:00",
-   "url": "https://marioadolfo.com/coordenador-de-campanha-do-pl-admite-nao-ter-prova-de-fraude-eleitoral/",
-   "url_hash": "7c1c2a26f75fc50df2ffa4f8"
-  },
-  "guid:6ae3392852c09500099df8b7": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:00:55+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523150213169203",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "O encontro representa um primeiro passo para organizar a transferência da administração estadual",
-   "discovered_at": "2026-10-29T12:20:16+00:00",
-   "fb_post_id": "107393769293726_1523150213169203",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3392852c09500099df8b7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2fb228e8-999a-45e7-8744-2d2ab35f9d56.jpg",
-   "key": "guid:6ae3392852c09500099df8b7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523150213169203"
-   },
-   "source_published_at": "2026-10-29T12:18:33+00:00",
-   "status": "published",
-   "title": "Omar Aziz e Roberto Cidade se reúnem nesta quinta-feira para dar início à transição de governo",
-   "updated_at": "2026-10-30T04:00:55+00:00",
-   "url": "https://marioadolfo.com/omar-aziz-e-roberto-cidade-se-reunem-nesta-quinta-feira-para-dar-inicio-a-transicao-de-governo/",
-   "url_hash": "c7eaf61901692d13f2a642d4"
-  },
-  "guid:6ae339c052c09500099df8d0": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:01:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523150503169174",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Segunda fase da Gatekeeper cumpre mandados de prisão e busca e apreensão, além de bloquear até R$ 31 milhões dos investigados.",
-   "discovered_at": "2026-10-29T12:30:19+00:00",
-   "fb_post_id": "107393769293726_1523150503169174",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae339c052c09500099df8d0",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/25f77b66-e03c-46aa-a81c-1db057ca2e71.png",
-   "key": "guid:6ae339c052c09500099df8d0",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523150503169174"
-   },
-   "source_published_at": "2026-10-29T12:20:19+00:00",
-   "status": "published",
-   "title": "PF faz operação contra tráfico de drogas por avião em Manaus e Coari",
-   "updated_at": "2026-10-30T04:01:20+00:00",
-   "url": "https://marioadolfo.com/pf-faz-operacao-contra-trafico-de-drogas-por-aviao-em-manaus-e-coari/",
-   "url_hash": "4663226745367d390c27e139"
-  },
-  "guid:6ae33a9652c09500099df8e7": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:01:45+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523150746502483",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Dito & Feito",
-   "description": "Está na hora da direita abandonar o bolsonarismo criminoso e covarde, trabalhar um nome sério e que respeite a democracia, para disputar a próxima eleição",
-   "discovered_at": "2026-10-29T13:00:21+00:00",
-   "fb_post_id": "107393769293726_1523150746502483",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae33a9652c09500099df8e7",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9b911df5-6cd2-473d-9dca-858ca23c9018.jpeg",
-   "key": "guid:6ae33a9652c09500099df8e7",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523150746502483"
-   },
-   "source_published_at": "2026-10-29T12:53:34+00:00",
-   "status": "published",
-   "title": "Dito & Feito: JÁ DEU, NÃO É?",
-   "updated_at": "2026-10-30T04:01:45+00:00",
-   "url": "https://marioadolfo.com/dito-feito-ja-deu-nao-e/",
-   "url_hash": "050baf37b41bd2bf0b6ebbf6"
-  },
-  "guid:6ae3420452c09500099df928": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:02:11+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523150986502459",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Normas flexibilizam critérios, mas encerra a modalidade de doação de reposição, responsável por metade das bolsas no estado",
-   "discovered_at": "2026-10-29T13:00:21+00:00",
-   "fb_post_id": "107393769293726_1523150986502459",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3420452c09500099df928",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5984fd89-cbdb-4422-be7a-20699dfe519b.jpeg",
-   "key": "guid:6ae3420452c09500099df928",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523150986502459"
-   },
-   "source_published_at": "2026-10-29T12:58:56+00:00",
-   "status": "published",
-   "title": "Hemoam reforça apelo por doação de sangue voluntária",
-   "updated_at": "2026-10-30T04:02:11+00:00",
-   "url": "https://marioadolfo.com/hemoam-reforca-apelo-por-doacao-de-sangue-voluntaria/",
-   "url_hash": "b7363b61ab0c6a082f5a9b5d"
-  },
   "guid:6ae3432952c09500099df93d": {
    "attempts": [
     {
@@ -45336,11 +45181,19 @@
    "url_hash": "874e3440300f2d42216880de"
   },
   "guid:6b32935fc665ec000859e2bf": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:00:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589520419865515",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Nudecon recomenda uso consciente do 13º salário, redução de gastos supérfluos e planejamento do orçamento familiar nesta reta final do ano",
    "discovered_at": "2026-12-28T17:00:32+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589520419865515",
    "formats": [
     "link"
    ],
@@ -45348,20 +45201,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/16e518ce-3dbc-4f17-8f5b-27d4d5af25f2.jpeg",
    "key": "guid:6b32935fc665ec000859e2bf",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589520419865515"
+   },
    "source_published_at": "2026-12-28T16:51:45+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria orienta consumidores a organizar as finanças para começar 2027 no azul",
-   "updated_at": "2026-12-28T17:00:32+00:00",
+   "updated_at": "2026-12-29T04:00:42+00:00",
    "url": "https://marioadolfo.com/defensoria-orienta-consumidores-a-organizar-as-financas-para-comecar-2027-no-azul/",
    "url_hash": "043bf212019b65f1a8a82b1d"
   },
   "guid:6b3293f3c665ec000859e2d4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:01:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589520689865488",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Cuidados na compra, no armazenamento e no manuseio dos artefatos são fundamentais para prevenir queimaduras, incêndios e outros acidentes durante as celebrações",
    "discovered_at": "2026-12-28T17:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589520689865488",
    "formats": [
     "link"
    ],
@@ -45369,20 +45232,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f2d63923-1db2-4f8d-b401-f1fbee59809b.jpeg",
    "key": "guid:6b3293f3c665ec000859e2d4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589520689865488"
+   },
    "source_published_at": "2026-12-28T16:55:20+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Bombeiros orientam sobre uso seguro de fogos de artifício durante as festas de Ano Novo",
-   "updated_at": "2026-12-28T17:10:20+00:00",
+   "updated_at": "2026-12-29T04:01:06+00:00",
    "url": "https://marioadolfo.com/bombeiros-orientam-sobre-uso-seguro-de-fogos-de-artificio-durante-as-festas-de-ano-novo/",
    "url_hash": "751fa60b1f2024807e3d259b"
   },
   "guid:6b3294fec665ec000859e2ef": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:01:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589520943198796",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Órgão acionou a Polícia Federal, o Dsei Manaus e a Secretaria de Segurança Pública para adoção de medidas de proteção e esclarecimentos sobre o caso",
    "discovered_at": "2026-12-28T17:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589520943198796",
    "formats": [
     "link"
    ],
@@ -45390,20 +45263,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2a5747e3-1eb5-4f48-a5e5-ad2c87a3cc65.jpeg",
    "key": "guid:6b3294fec665ec000859e2ef",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589520943198796"
+   },
    "source_published_at": "2026-12-28T17:03:30+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "MPF apura morte em acidente na AM-254 e ameaças a lideranças indígenas",
-   "updated_at": "2026-12-28T17:10:20+00:00",
+   "updated_at": "2026-12-29T04:01:29+00:00",
    "url": "https://marioadolfo.com/mpf-apura-morte-em-acidente-na-am-254-e-ameacas-a-liderancas-indigenas/",
    "url_hash": "2226ea1890a200db45ead996"
   },
   "guid:6b32a1a8c665ec000859e303": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:01:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589521416532082",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Defesa havia feito pedido com base na recém-validada Lei da Dosimetria",
    "discovered_at": "2026-12-28T17:56:36+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589521416532082",
    "formats": [
     "link"
    ],
@@ -45411,20 +45294,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/475e3ebb-02ac-4474-802a-3f8eb6abafc7.jpg",
    "key": "guid:6b32a1a8c665ec000859e303",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589521416532082"
+   },
    "source_published_at": "2026-12-28T17:53:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
-   "updated_at": "2026-12-28T17:56:36+00:00",
+   "updated_at": "2026-12-29T04:01:53+00:00",
    "url": "https://marioadolfo.com/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira/",
    "url_hash": "fad953f0e8814d655b1d72c3"
   },
   "guid:6b32a2a2c665ec000859e318": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:02:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589521733198717",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "O Programa de transferência de renda completou cinco anos contribuindo para o combate à fome e a segurança alimentar das famílias amazonenses.",
    "discovered_at": "2026-12-28T18:10:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589521733198717",
    "formats": [
     "link"
    ],
@@ -45432,11 +45325,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/25f9b13e-235f-400d-b3a3-d21f9bf2740a.jpeg",
    "key": "guid:6b32a2a2c665ec000859e318",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589521733198717"
+   },
    "source_published_at": "2026-12-28T18:00:56+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Auxílio Estadual Permanente beneficia cerca de 300 mil pessoas no Amazonas em 2026",
-   "updated_at": "2026-12-28T18:10:18+00:00",
+   "updated_at": "2026-12-29T04:02:17+00:00",
    "url": "https://marioadolfo.com/auxilio-estadual-permanente-beneficia-cerca-de-300-mil-pessoas-no-amazonas-em-2026/",
    "url_hash": "86a75d6e25649458fb460129"
   },
@@ -45633,9 +45528,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T03:50:19+00:00",
+  "last_run_at": "2026-12-29T04:00:37+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T03:50:20+00:00"
+  "saved_at": "2026-12-29T04:02:17+00:00"
  },
  "schema": 1
 }
