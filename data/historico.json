@@ -45838,14 +45838,56 @@
    "updated_at": "2026-12-29T19:40:20+00:00",
    "url": "https://marioadolfo.com/aeroporto-de-manaus-deve-receber-mais-de-500-mil-passageiros-na-alta-temporada-de-ferias/",
    "url_hash": "eea7c59a4c5c4223588ca46a"
+  },
+  "guid:6b340c6dc665ec000859e71e": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito se aproveitava dos trajetos até a escola para cometer os abusos e usava guloseimas para atrair as crianças",
+   "discovered_at": "2026-12-29T19:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b340c6dc665ec000859e71e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/901825c0-1507-4c73-b944-a76e4991623a.png",
+   "key": "guid:6b340c6dc665ec000859e71e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T19:42:17+00:00",
+   "status": "pending",
+   "title": "Condutor escolar é preso por estupro de duas crianças em Manaus",
+   "updated_at": "2026-12-29T19:50:18+00:00",
+   "url": "https://marioadolfo.com/condutor-escolar-e-preso-por-estupro-de-duas-criancas-em-manaus/",
+   "url_hash": "6295a1449c57f4ba05705785"
+  },
+  "guid:6b340d34c665ec000859e73a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Mais de 5 mil mudas já foram plantadas na pista de corrida e entorno do igarapé do Mindu",
+   "discovered_at": "2026-12-29T19:50:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b340d34c665ec000859e73a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d6d2630-7f8c-40d5-bac0-f9fbe7daaebf.jpeg",
+   "key": "guid:6b340d34c665ec000859e73a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T19:44:30+00:00",
+   "status": "pending",
+   "title": "Manaus recebe o plantio de mais de 50 mil mudas plantadas em 2026",
+   "updated_at": "2026-12-29T19:50:18+00:00",
+   "url": "https://marioadolfo.com/manaus-recebe-o-plantio-de-mais-de-50-mil-mudas-plantadas-em-2026/",
+   "url_hash": "be192baa9513d2e60b5a850c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T19:40:18+00:00",
+  "last_run_at": "2026-12-29T19:50:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T19:40:20+00:00"
+  "saved_at": "2026-12-29T19:50:19+00:00"
  },
  "schema": 1
 }
