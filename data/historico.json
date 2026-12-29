@@ -45524,6 +45524,27 @@
    "url": "https://marioadolfo.com/suspeito-de-matar-desafeto-apos-cobranca-de-divida-e-preso-em-itapiranga/",
    "url_hash": "b0d4c8f4566b93380b2dee3a"
   },
+  "guid:6b33dc79c665ec000859e582": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Certame oferece oportunidades para profissionais de níveis médio e superior, com salários iniciais de R$ 4,7 mil a R$ 8 mil. Provas serão aplicadas em 13 municípios",
+   "discovered_at": "2026-12-29T18:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33dc79c665ec000859e582",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a806a8e0-8e45-4041-a38f-28b8c66077ce.jpeg",
+   "key": "guid:6b33dc79c665ec000859e582",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:00:00+00:00",
+   "status": "pending",
+   "title": "Inscrições para concurso da Defensoria do AM seguem até 4 de janeiro",
+   "updated_at": "2026-12-29T18:10:17+00:00",
+   "url": "https://marioadolfo.com/inscricoes-para-concurso-da-defensoria-do-am-seguem-ate-4-de-janeiro/",
+   "url_hash": "c6442764ddf0b8da99c9d09f"
+  },
   "guid:6b33dd9dc665ec000859e598": {
    "attempts": [],
    "category": "Amazonas",
@@ -45591,9 +45612,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T18:00:27+00:00",
+  "last_run_at": "2026-12-29T18:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T18:00:29+00:00"
+  "saved_at": "2026-12-29T18:10:18+00:00"
  },
  "schema": 1
 }
