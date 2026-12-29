@@ -45241,14 +45241,45 @@
    "updated_at": "2026-12-29T11:30:28+00:00",
    "url": "https://marioadolfo.com/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba/",
    "url_hash": "36ac6899c0aeb10234266e57"
+  },
+  "guid:6b33abbdc665ec000859e460": {
+   "attempts": [
+    {
+     "at": "2026-12-29T13:00:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589913283159562",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Dito & Feito",
+   "description": "Desculpa de Trump para bombardear Cuba não convence. É bater em quem já está no chão",
+   "discovered_at": "2026-12-29T13:00:26+00:00",
+   "fb_post_id": "107393769293726_1589913283159562",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33abbdc665ec000859e460",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af89eefd-386f-4788-ba99-ba5c14f6eead.jpeg",
+   "key": "guid:6b33abbdc665ec000859e460",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589913283159562"
+   },
+   "source_published_at": "2026-12-29T12:56:45+00:00",
+   "status": "published",
+   "title": "Dito & Feito: DESCULPA ESFARRAPADA",
+   "updated_at": "2026-12-29T13:00:31+00:00",
+   "url": "https://marioadolfo.com/dito-feito-desculpa-esfarrapada/",
+   "url_hash": "8ee08ad6632c75e00f668797"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T12:50:21+00:00",
+  "last_run_at": "2026-12-29T13:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T12:50:22+00:00"
+  "saved_at": "2026-12-29T13:00:31+00:00"
  },
  "schema": 1
 }
