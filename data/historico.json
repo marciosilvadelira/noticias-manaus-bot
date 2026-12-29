@@ -45544,14 +45544,35 @@
    "updated_at": "2026-12-29T16:30:25+00:00",
    "url": "https://marioadolfo.com/manaus-recebe-casa-de-vidro-do-bbb-27-pelo-segundo-ano-consecutivo/",
    "url_hash": "47006bff9af916eb542933ba"
+  },
+  "guid:6b33def4c665ec000859e5bd": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Acidentes envolvendo motocicletas representam mais de 90,9% dos registros",
+   "discovered_at": "2026-12-29T16:40:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33def4c665ec000859e5bd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/90e37a7f-f926-473b-8aac-d5b01b0c6391.jpeg",
+   "key": "guid:6b33def4c665ec000859e5bd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T16:26:59+00:00",
+   "status": "pending",
+   "title": "Hospital Platão Araújo registra aumento de 81,4% nos atendimentos por acidentes durante o Natal",
+   "updated_at": "2026-12-29T16:40:21+00:00",
+   "url": "https://marioadolfo.com/hospital-platao-araujo-registra-aumento-de-81-4-nos-atendimentos-por-acidentes-durante-o-natal/",
+   "url_hash": "0cdd40e6694ec0f13a452bfd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T16:30:25+00:00",
+  "last_run_at": "2026-12-29T16:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T16:30:26+00:00"
+  "saved_at": "2026-12-29T16:40:22+00:00"
  },
  "schema": 1
 }
