@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6ae3432952c09500099df93d": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:10:25+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523156563168568",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Ação acontece nesta sexta-feira, no posto do Sine Manaus, no shopping Phelippe Daou",
-   "discovered_at": "2026-10-29T13:10:16+00:00",
-   "fb_post_id": "107393769293726_1523156563168568",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3432952c09500099df93d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f203e71a-8109-4dc5-a633-d1ef4b37642d.jpeg",
-   "key": "guid:6ae3432952c09500099df93d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523156563168568"
-   },
-   "source_published_at": "2026-10-29T13:04:09+00:00",
-   "status": "published",
-   "title": "Megafeirão de Empregabilidade em Manaus conta com participação de 30 empresas",
-   "updated_at": "2026-10-30T04:10:25+00:00",
-   "url": "https://marioadolfo.com/megafeirao-de-empregabilidade-em-manaus-conta-com-participacao-de-30-empresas/",
-   "url_hash": "7a6bfe6e3544baf46d4e49f4"
-  },
-  "guid:6ae3445952c09500099df953": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:10:50+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523157009835190",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Operação Navegação Paralela mira grupo suspeito de fornecer insumos e transporte para a extração mineral clandestina, além de apurar indícios de lavagem de dinheiro",
-   "discovered_at": "2026-10-29T13:10:16+00:00",
-   "fb_post_id": "107393769293726_1523157009835190",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3445952c09500099df953",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/62777090-865b-4673-91ab-05c2ae46ee42.jpg",
-   "key": "guid:6ae3445952c09500099df953",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523157009835190"
-   },
-   "source_published_at": "2026-10-29T13:05:28+00:00",
-   "status": "published",
-   "title": "PF bloqueia mais de R$ 35 milhões em operação contra garimpo ilegal no AM",
-   "updated_at": "2026-10-30T04:10:50+00:00",
-   "url": "https://marioadolfo.com/pf-bloqueia-mais-de-r-35-milhoes-em-operacao-contra-garimpo-ilegal-no-am/",
-   "url_hash": "1f5423aded74625561654b9d"
-  },
-  "guid:6ae3481652c09500099df968": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:11:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523157336501824",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Polícia Federal apreendeu um celular para buscar evidências de armazenamento e compartilhamento de arquivos ilegais.",
-   "discovered_at": "2026-10-29T13:30:18+00:00",
-   "fb_post_id": "107393769293726_1523157336501824",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3481652c09500099df968",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/32250851-0094-46e1-998e-bf462801b0c2.jpeg",
-   "key": "guid:6ae3481652c09500099df968",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523157336501824"
-   },
-   "source_published_at": "2026-10-29T13:22:44+00:00",
-   "status": "published",
-   "title": "Operação Harpia investiga crimes de abuso sexual infantojuvenil em Manaus",
-   "updated_at": "2026-10-30T04:11:15+00:00",
-   "url": "https://marioadolfo.com/operacao-harpia-investiga-crimes-de-abuso-sexual-infantojuvenil-em-manaus/",
-   "url_hash": "b7d5b1e196f6f0f06c81bcd5"
-  },
-  "guid:6ae3572852c09500099df97c": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:11:42+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523157609835130",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Iniciativa do Ministério das Comunicações vai levar internet de alta velocidade e Wi-Fi às unidades de assistência social, facilitando o atendimento às famílias e o acesso a serviços públicos",
-   "discovered_at": "2026-10-29T14:30:19+00:00",
-   "fb_post_id": "107393769293726_1523157609835130",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3572852c09500099df97c",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bbe2df27-918c-46bc-8885-65af34802cb2.jpg",
-   "key": "guid:6ae3572852c09500099df97c",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523157609835130"
-   },
-   "source_published_at": "2026-10-29T14:28:27+00:00",
-   "status": "published",
-   "title": "AM terá mais 29 CRAS conectados à internet com investimento de R$ 928 mil do Governo Federal",
-   "updated_at": "2026-10-30T04:11:42+00:00",
-   "url": "https://marioadolfo.com/am-tera-mais-29-cras-conectados-a-internet-com-investimento-de-r-928-mil-do-governo-federal/",
-   "url_hash": "1c7ed338f27f38888f015042"
-  },
   "guid:6ae35e4452c09500099df992": {
    "attempts": [
     {
@@ -45336,11 +45212,19 @@
    "url_hash": "86a75d6e25649458fb460129"
   },
   "guid:6b32a48fc665ec000859e32c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:10:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589528276531396",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Operações foram realizadas em toda a capital entre quinta-feira (24/12) e esta segunda-feira (28/12)",
    "discovered_at": "2026-12-28T18:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589528276531396",
    "formats": [
     "link"
    ],
@@ -45348,20 +45232,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eada55e6-e977-4ac1-acde-51f080a94cce.jpeg",
    "key": "guid:6b32a48fc665ec000859e32c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589528276531396"
+   },
    "source_published_at": "2026-12-28T18:05:10+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Detran-AM registra mais de 1.400 irregularidades durante festividades natalinas",
-   "updated_at": "2026-12-28T18:20:19+00:00",
+   "updated_at": "2026-12-29T04:10:29+00:00",
    "url": "https://marioadolfo.com/detran-am-registra-mais-de-1-400-irregularidades-durante-festividades-natalinas/",
    "url_hash": "43c0748c129fbf4966161fdf"
   },
   "guid:6b32a50bc665ec000859e343": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:10:54+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589528856531338",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Evento gratuito acontece no dia 2 de janeiro, a partir das 16h",
    "discovered_at": "2026-12-28T18:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589528856531338",
    "formats": [
     "link"
    ],
@@ -45369,20 +45263,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3b6c207e-c878-41dd-b8ed-563581ce2e1a.jpeg",
    "key": "guid:6b32a50bc665ec000859e343",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589528856531338"
+   },
    "source_published_at": "2026-12-28T18:07:06+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Banda do DJ Evandro Jr. reúne mais de 30 atrações na Arena da Amazônia",
-   "updated_at": "2026-12-28T18:20:19+00:00",
+   "updated_at": "2026-12-29T04:10:54+00:00",
    "url": "https://marioadolfo.com/banda-do-dj-evandro-jr-reune-mais-de-30-atracoes-na-arena-da-amazonia/",
    "url_hash": "d9d0a35bef902666cb43ca0c"
   },
   "guid:6b32a610c665ec000859e35f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:11:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589529239864633",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Ao todo, foram 86 visitas realizadas de janeiro a dezembro deste ano por grupos de instituições de ensino, entidades de classe, órgãos públicos e agências de turismo",
    "discovered_at": "2026-12-28T18:20:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589529239864633",
    "formats": [
     "link"
    ],
@@ -45390,20 +45294,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e4319894-1d1e-4536-a317-79020c9d16d6.jpeg",
    "key": "guid:6b32a610c665ec000859e35f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589529239864633"
+   },
    "source_published_at": "2026-12-28T18:11:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Programa de turismo industrial contabiliza mais de 4,6 mil visitantes às empresas do PIM",
-   "updated_at": "2026-12-28T18:20:19+00:00",
+   "updated_at": "2026-12-29T04:11:18+00:00",
    "url": "https://marioadolfo.com/programa-de-turismo-industrial-contabiliza-mais-de-4-6-mil-visitantes-as-empresas-do-pim/",
    "url_hash": "32f1feb7b7d2150db0841974"
   },
   "guid:6b32aac9c665ec000859e375": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:11:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589529516531272",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A interrupção do serviço começou às 13h29 de sábado (26/12) e atingiu todo o município",
    "discovered_at": "2026-12-28T18:40:35+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589529516531272",
    "formats": [
     "link"
    ],
@@ -45411,20 +45325,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f29a0ded-488b-4d65-9867-420e80330d32.jpeg",
    "key": "guid:6b32aac9c665ec000859e375",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589529516531272"
+   },
    "source_published_at": "2026-12-28T18:33:08+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Justiça determina que Âmbar restabeleça energia elétrica em Carauari",
-   "updated_at": "2026-12-28T18:40:35+00:00",
+   "updated_at": "2026-12-29T04:11:42+00:00",
    "url": "https://marioadolfo.com/justica-determina-que-ambar-restabeleca-energia-eletrica-em-carauari/",
    "url_hash": "abe01ac3754fd9ed8707e7b3"
   },
   "guid:6b32aec8c665ec000859e389": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:12:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589529756531248",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Os serviços contemplam a implantação de sinalização vertical de regulamentação, com placas do tipo R-10, que determinam a proibição do trânsito de veículos automotores no espaço",
    "discovered_at": "2026-12-28T19:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589529756531248",
    "formats": [
     "link"
    ],
@@ -45432,11 +45356,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d2d5501f-8df3-4798-90c9-788df1aa6594.jpeg",
    "key": "guid:6b32aec8c665ec000859e389",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589529756531248"
+   },
    "source_published_at": "2026-12-28T18:49:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Rua gastronômica de Manaus recebe sinalização para segurança dos pedestres",
-   "updated_at": "2026-12-28T19:00:27+00:00",
+   "updated_at": "2026-12-29T04:12:06+00:00",
    "url": "https://marioadolfo.com/rua-gastronomica-de-manaus-recebe-sinalizacao-para-seguranca-dos-pedestres/",
    "url_hash": "42df013b67ddd607105eab6a"
   },
@@ -45528,9 +45454,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T04:00:37+00:00",
+  "last_run_at": "2026-12-29T04:10:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T04:02:17+00:00"
+  "saved_at": "2026-12-29T04:12:06+00:00"
  },
  "schema": 1
 }
