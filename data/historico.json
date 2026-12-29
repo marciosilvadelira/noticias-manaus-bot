@@ -45607,14 +45607,77 @@
    "updated_at": "2026-12-29T17:10:21+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-em-manaus-por-perseguir-e-armazenar-videos-intimos-de-adolescente/",
    "url_hash": "756d76a7b3c4e4ab98b9e12d"
+  },
+  "guid:6b33f70fc665ec000859e5f8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com mais de 258 mil absorventes distribuídos, programa amplia o acesso à higiene menstrual e alcança os 62 municípios amazonenses",
+   "discovered_at": "2026-12-29T18:20:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33f70fc665ec000859e5f8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4fc40d2b-4a98-440a-aae1-0d2176a8720d.jpeg",
+   "key": "guid:6b33f70fc665ec000859e5f8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:10:24+00:00",
+   "status": "pending",
+   "title": "Programa ‘Dignidade Menstrual’ atendeu 86 mil mulheres e meninas no Amazonas",
+   "updated_at": "2026-12-29T18:20:31+00:00",
+   "url": "https://marioadolfo.com/programa-dignidade-menstrual-atendeu-86-mil-mulheres-e-meninas-no-amazonas/",
+   "url_hash": "a86848a4dee3c015f3fcfb6a"
+  },
+  "guid:6b33f7dfc665ec000859e613": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Trabalhadores da rede estadual de ensino protocolaram representação no MPAM para cobrar esclarecimentos sobre o abono anunciado em outubro",
+   "discovered_at": "2026-12-29T18:20:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33f7dfc665ec000859e613",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22630d94-7e7b-4ba5-a457-a2287fff9265.jpeg",
+   "key": "guid:6b33f7dfc665ec000859e613",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:14:03+00:00",
+   "status": "pending",
+   "title": "Professores do AM podem investigação sobre não pagamento de rateio do Fundeb",
+   "updated_at": "2026-12-29T18:20:31+00:00",
+   "url": "https://marioadolfo.com/professores-do-am-podem-investigacao-sobre-nao-pagamento-de-rateio-do-fundeb/",
+   "url_hash": "dbaf5f6907c4394410cd5b0c"
+  },
+  "guid:6b33f8b1c665ec000859e632": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Objetivo é reforçar segurança no Réveillon e para posse presidencial",
+   "discovered_at": "2026-12-29T18:20:31+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33f8b1c665ec000859e632",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7e3ea26b-fbf9-48ad-8029-f2e9b7e16ad2.webp",
+   "key": "guid:6b33f8b1c665ec000859e632",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:16:23+00:00",
+   "status": "pending",
+   "title": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
+   "updated_at": "2026-12-29T18:20:31+00:00",
+   "url": "https://marioadolfo.com/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro/",
+   "url_hash": "6bcba62592f3de1859a177cd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T18:10:17+00:00",
+  "last_run_at": "2026-12-29T18:20:31+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T18:10:18+00:00"
+  "saved_at": "2026-12-29T18:20:31+00:00"
  },
  "schema": 1
 }
