@@ -45565,14 +45565,35 @@
    "updated_at": "2026-12-29T16:40:21+00:00",
    "url": "https://marioadolfo.com/hospital-platao-araujo-registra-aumento-de-81-4-nos-atendimentos-por-acidentes-durante-o-natal/",
    "url_hash": "0cdd40e6694ec0f13a452bfd"
+  },
+  "guid:6b33e5edc665ec000859e5df": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito teria ameaçado divulgar as gravações da adolescente por ciúmes",
+   "discovered_at": "2026-12-29T17:10:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33e5edc665ec000859e5df",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb20622a-334b-4323-92b7-e0ac67e5a594.png",
+   "key": "guid:6b33e5edc665ec000859e5df",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T16:58:25+00:00",
+   "status": "pending",
+   "title": "Jovem é preso em Manaus por perseguir e armazenar vídeos íntimos de adolescente",
+   "updated_at": "2026-12-29T17:10:21+00:00",
+   "url": "https://marioadolfo.com/jovem-e-preso-em-manaus-por-perseguir-e-armazenar-videos-intimos-de-adolescente/",
+   "url_hash": "756d76a7b3c4e4ab98b9e12d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T17:00:28+00:00",
+  "last_run_at": "2026-12-29T17:10:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T17:00:29+00:00"
+  "saved_at": "2026-12-29T17:10:22+00:00"
  },
  "schema": 1
 }
