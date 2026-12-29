@@ -45922,14 +45922,35 @@
    "updated_at": "2026-12-29T21:20:37+00:00",
    "url": "https://marioadolfo.com/confira-os-itens-permitidos-e-proibidos-no-reveillon-de-manaus-2027/",
    "url_hash": "b4d90ec7643aee1ec0c8dfd7"
+  },
+  "guid:6b342277c665ec000859e782": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A vítima foi amarrada com uma corda de nylon e agredida diversas vezes com um pedaço de madeira",
+   "discovered_at": "2026-12-29T21:30:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b342277c665ec000859e782",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/433a1d02-e3bf-45f0-9e8f-faae77eb2b07.jpeg",
+   "key": "guid:6b342277c665ec000859e782",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T21:14:59+00:00",
+   "status": "pending",
+   "title": "Mãe e vizinho são presos por tortura de adolescente em Silves",
+   "updated_at": "2026-12-29T21:30:25+00:00",
+   "url": "https://marioadolfo.com/mae-e-vizinho-sao-presos-por-tortura-de-adolescente-em-silves/",
+   "url_hash": "6d4ecb0d0e7c6385a1ceee58"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T21:20:37+00:00",
+  "last_run_at": "2026-12-29T21:30:24+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T21:20:38+00:00"
+  "saved_at": "2026-12-29T21:30:25+00:00"
  },
  "schema": 1
 }
