@@ -45272,14 +45272,45 @@
    "updated_at": "2026-12-29T13:00:31+00:00",
    "url": "https://marioadolfo.com/dito-feito-desculpa-esfarrapada/",
    "url_hash": "8ee08ad6632c75e00f668797"
+  },
+  "guid:6b33b7d3c665ec000859e495": {
+   "attempts": [
+    {
+     "at": "2026-12-29T13:50:25+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589958796488344",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Rendimento médio de R$ 3.843 também é o maior da série",
+   "discovered_at": "2026-12-29T13:50:20+00:00",
+   "fb_post_id": "107393769293726_1589958796488344",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33b7d3c665ec000859e495",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/86a56c90-b93d-4fda-a158-329cbf4a45c9.jpg",
+   "key": "guid:6b33b7d3c665ec000859e495",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589958796488344"
+   },
+   "source_published_at": "2026-12-29T13:40:45+00:00",
+   "status": "published",
+   "title": "Desemprego cai para 5%, menor taxa desde 2012",
+   "updated_at": "2026-12-29T13:50:25+00:00",
+   "url": "https://marioadolfo.com/desemprego-cai-para-5-menor-taxa-desde-2012/",
+   "url_hash": "d6fa85cf71b06462112fbe26"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T13:40:18+00:00",
+  "last_run_at": "2026-12-29T13:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T13:40:18+00:00"
+  "saved_at": "2026-12-29T13:50:25+00:00"
  },
  "schema": 1
 }
