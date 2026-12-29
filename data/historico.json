@@ -45303,14 +45303,87 @@
    "updated_at": "2026-12-29T13:50:25+00:00",
    "url": "https://marioadolfo.com/desemprego-cai-para-5-menor-taxa-desde-2012/",
    "url_hash": "d6fa85cf71b06462112fbe26"
+  },
+  "guid:6b33b894c665ec000859e4aa": {
+   "attempts": [
+    {
+     "at": "2026-12-29T14:00:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589967873154103",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Liberação está prevista para sexta-feira (1º), às 8h, após a programação do Réveillon da Gente",
+   "discovered_at": "2026-12-29T14:00:41+00:00",
+   "fb_post_id": "107393769293726_1589967873154103",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33b894c665ec000859e4aa",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a98ea73-ab82-40b8-b69c-4c03f169969d.jpg",
+   "key": "guid:6b33b894c665ec000859e4aa",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589967873154103"
+   },
+   "source_published_at": "2026-12-29T13:44:52+00:00",
+   "status": "published",
+   "title": "Praia da Ponta Negra será interditada para banho a partir desta terça-feira",
+   "updated_at": "2026-12-29T14:00:47+00:00",
+   "url": "https://marioadolfo.com/praia-da-ponta-negra-sera-interditada-para-banho-a-partir-desta-terca-feira/",
+   "url_hash": "ec2319526b4b1cd9c460907b"
+  },
+  "guid:6b33b9c4c665ec000859e4be": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Monitoramento por satélite permitiu identificar a retirada de vegetação nativa sem autorização ambiental",
+   "discovered_at": "2026-12-29T14:00:41+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33b9c4c665ec000859e4be",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/028009c3-f332-4a74-be4c-a83b0942af0a.jpeg",
+   "key": "guid:6b33b9c4c665ec000859e4be",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T13:49:39+00:00",
+   "status": "pending",
+   "title": "Ipaam multa homem em mais de R$ 165 mil por desmatamento em Manicoré",
+   "updated_at": "2026-12-29T14:00:41+00:00",
+   "url": "https://marioadolfo.com/ipaam-multa-homem-em-mais-de-r-165-mil-por-desmatamento-em-manicore/",
+   "url_hash": "6fe7e80ca1262e52e9771785"
+  },
+  "guid:6b33ba8ec665ec000859e4d2": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Etapa final, realizada no Curral Zeca Xibelão, avaliou composições das categorias Toada de Galera e Toada Livre para o álbum da temporada 2027",
+   "discovered_at": "2026-12-29T14:00:41+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33ba8ec665ec000859e4d2",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c43a5175-2003-4207-a7f2-77715957804f.jpeg",
+   "key": "guid:6b33ba8ec665ec000859e4d2",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T13:51:51+00:00",
+   "status": "pending",
+   "title": "Caprichoso conclui etapa de seleção de toadas para o Festival 2027",
+   "updated_at": "2026-12-29T14:00:41+00:00",
+   "url": "https://marioadolfo.com/caprichoso-conclui-etapa-de-selecao-de-toadas-para-o-festival-2027/",
+   "url_hash": "4fdd7888a011a535a669d70a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T13:50:19+00:00",
+  "last_run_at": "2026-12-29T14:00:41+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T13:50:25+00:00"
+  "saved_at": "2026-12-29T14:00:47+00:00"
  },
  "schema": 1
 }
