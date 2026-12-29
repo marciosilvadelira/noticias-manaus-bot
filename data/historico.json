@@ -45502,14 +45502,35 @@
    "updated_at": "2026-12-29T15:40:19+00:00",
    "url": "https://marioadolfo.com/ministerio-reforca-combate-em-areas-que-levam-fumaca-a-santarem/",
    "url_hash": "8397352ef7e079bc0de3c839"
+  },
+  "guid:6b33d868c665ec000859e56d": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Crime que repercutiu no município teria ocorrido após a vítima cobrar dívida de drogas do autor",
+   "discovered_at": "2026-12-29T16:00:41+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33d868c665ec000859e56d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a7e2abea-68b0-4c7e-a72e-1f6d5fda447e.jpeg",
+   "key": "guid:6b33d868c665ec000859e56d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T15:59:02+00:00",
+   "status": "pending",
+   "title": "Suspeito de matar desafeto após cobrança de dívida é preso em Itapiranga",
+   "updated_at": "2026-12-29T16:00:41+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-matar-desafeto-apos-cobranca-de-divida-e-preso-em-itapiranga/",
+   "url_hash": "b0d4c8f4566b93380b2dee3a"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T15:50:18+00:00",
+  "last_run_at": "2026-12-29T16:00:41+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T15:50:19+00:00"
+  "saved_at": "2026-12-29T16:00:42+00:00"
  },
  "schema": 1
 }
