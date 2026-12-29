@@ -45880,14 +45880,56 @@
    "updated_at": "2026-12-29T19:50:18+00:00",
    "url": "https://marioadolfo.com/manaus-recebe-o-plantio-de-mais-de-50-mil-mudas-plantadas-em-2026/",
    "url_hash": "be192baa9513d2e60b5a850c"
+  },
+  "guid:6b3420f3c665ec000859e751": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Segundo a defesa do ex-banqueiro, não há previsão de alta",
+   "discovered_at": "2026-12-29T21:20:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3420f3c665ec000859e751",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2aaa0a8f-ffad-4baf-8a24-9226983699f7.webp",
+   "key": "guid:6b3420f3c665ec000859e751",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T21:07:55+00:00",
+   "status": "pending",
+   "title": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
+   "updated_at": "2026-12-29T21:20:37+00:00",
+   "url": "https://marioadolfo.com/vorcaro-passa-mal-no-presidio-e-e-levado-a-hospital-em-brasilia/",
+   "url_hash": "b3f008bd6148274f90d28469"
+  },
+  "guid:6b342147c665ec000859e766": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Festa será realizada em três pontos da capital: praia da Ponta Negra, alameda Gigantes da Floresta e bairro Educandos.",
+   "discovered_at": "2026-12-29T21:20:37+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b342147c665ec000859e766",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/43a39688-2411-4540-9644-9772af37a184.jpeg",
+   "key": "guid:6b342147c665ec000859e766",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T21:13:08+00:00",
+   "status": "pending",
+   "title": "Confira os itens permitidos e proibidos no Réveillon de Manaus 2027",
+   "updated_at": "2026-12-29T21:20:37+00:00",
+   "url": "https://marioadolfo.com/confira-os-itens-permitidos-e-proibidos-no-reveillon-de-manaus-2027/",
+   "url_hash": "b4d90ec7643aee1ec0c8dfd7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T21:10:19+00:00",
+  "last_run_at": "2026-12-29T21:20:37+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T21:10:21+00:00"
+  "saved_at": "2026-12-29T21:20:38+00:00"
  },
  "schema": 1
 }
