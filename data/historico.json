@@ -45439,14 +45439,56 @@
    "updated_at": "2026-12-29T14:20:18+00:00",
    "url": "https://marioadolfo.com/anvisa-determina-recolhimento-de-lote-de-agua-indaia/",
    "url_hash": "4142ee014288ef94341a05ab"
+  },
+  "guid:6b33c228c665ec000859e52c": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Mensagem racista também ameaça estuprar e matar sua filha de 6 anos",
+   "discovered_at": "2026-12-29T14:30:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33c228c665ec000859e52c",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41c0b37c-f938-4053-bf3f-c6c25413c609.jpg",
+   "key": "guid:6b33c228c665ec000859e52c",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T14:25:18+00:00",
+   "status": "pending",
+   "title": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+   "updated_at": "2026-12-29T14:30:26+00:00",
+   "url": "https://marioadolfo.com/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-a-pf/",
+   "url_hash": "0c032f446dbacaa527876737"
+  },
+  "guid:6b33c37ac665ec000859e540": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "De janeiro a novembro, o órgão contabilizou 41.010 atendimentos gerais realizados nos postos da rede municipal",
+   "discovered_at": "2026-12-29T14:30:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33c37ac665ec000859e540",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d63db82-7053-4e1d-85df-8fc9da892c97.jpeg",
+   "key": "guid:6b33c37ac665ec000859e540",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T14:29:27+00:00",
+   "status": "pending",
+   "title": "Sine Manaus insere mais de 6,4 mil trabalhadores no mercado",
+   "updated_at": "2026-12-29T14:30:26+00:00",
+   "url": "https://marioadolfo.com/sine-manaus-insere-mais-de-6-4-mil-trabalhadores-no-mercado/",
+   "url_hash": "32256cfc7e21ba3a0e7e6616"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T14:20:18+00:00",
+  "last_run_at": "2026-12-29T14:30:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T14:20:19+00:00"
+  "saved_at": "2026-12-29T14:30:27+00:00"
  },
  "schema": 1
 }
