@@ -45148,14 +45148,76 @@
    "updated_at": "2026-12-29T04:21:38+00:00",
    "url": "https://marioadolfo.com/rede-estadual-de-saude-registra-23-3-mil-atendimentos-durante-o-feriadao-de-natal/",
    "url_hash": "2ff2989d8fe5480b94ac7ce9"
+  },
+  "guid:6b331455c665ec000859e408": {
+   "attempts": [
+    {
+     "at": "2026-12-29T11:30:51+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589830666501157",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Inscrições começam nesta terça-feira (29) e seguem até 25 de janeiro, pelo site da Fundação Cesgranrio",
+   "discovered_at": "2026-12-29T11:30:23+00:00",
+   "fb_post_id": "107393769293726_1589830666501157",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b331455c665ec000859e408",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14d1326e-3730-4185-850f-6c1d5ef0ca72.jpg",
+   "key": "guid:6b331455c665ec000859e408",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589830666501157"
+   },
+   "source_published_at": "2026-12-29T11:20:00+00:00",
+   "status": "published",
+   "title": "Governo do AM abre inscrições para concurso da Educação com 7,8 mil vagas",
+   "updated_at": "2026-12-29T11:30:51+00:00",
+   "url": "https://marioadolfo.com/governo-do-am-abre-inscricoes-para-concurso-da-educacao-com-7-8-mil-vagas/",
+   "url_hash": "840935b28603a3adeb3473d3"
+  },
+  "guid:6b332631c665ec000859e449": {
+   "attempts": [
+    {
+     "at": "2026-12-29T11:30:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589830429834514",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Em carta, presidente cita o embargo à ilha e critica poder de veto",
+   "discovered_at": "2026-12-29T11:30:23+00:00",
+   "fb_post_id": "107393769293726_1589830429834514",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b332631c665ec000859e449",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bd2e355f-7012-43a5-b8b3-b3fbeb35fb40.webp",
+   "key": "guid:6b332631c665ec000859e449",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589830429834514"
+   },
+   "source_published_at": "2026-12-29T11:20:00+00:00",
+   "status": "published",
+   "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+   "updated_at": "2026-12-29T11:30:28+00:00",
+   "url": "https://marioadolfo.com/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba/",
+   "url_hash": "36ac6899c0aeb10234266e57"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T11:20:38+00:00",
+  "last_run_at": "2026-12-29T11:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T11:20:39+00:00"
+  "saved_at": "2026-12-29T11:30:51+00:00"
  },
  "schema": 1
 }
