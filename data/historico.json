@@ -45523,14 +45523,35 @@
    "updated_at": "2026-12-29T16:00:41+00:00",
    "url": "https://marioadolfo.com/suspeito-de-matar-desafeto-apos-cobranca-de-divida-e-preso-em-itapiranga/",
    "url_hash": "b0d4c8f4566b93380b2dee3a"
+  },
+  "guid:6b33dd9dc665ec000859e598": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A estrutura será montada no Sumaúma Park Shopping, localizado na avenida Noel Nutels, na zona Norte",
+   "discovered_at": "2026-12-29T16:30:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33dd9dc665ec000859e598",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2f9fb6f0-eab8-4f53-9038-da0621ecb25f.webp",
+   "key": "guid:6b33dd9dc665ec000859e598",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T16:24:57+00:00",
+   "status": "pending",
+   "title": "Manaus recebe Casa de Vidro do BBB 27 pelo segundo ano consecutivo",
+   "updated_at": "2026-12-29T16:30:25+00:00",
+   "url": "https://marioadolfo.com/manaus-recebe-casa-de-vidro-do-bbb-27-pelo-segundo-ano-consecutivo/",
+   "url_hash": "47006bff9af916eb542933ba"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T16:20:22+00:00",
+  "last_run_at": "2026-12-29T16:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T16:20:23+00:00"
+  "saved_at": "2026-12-29T16:30:26+00:00"
  },
  "schema": 1
 }
