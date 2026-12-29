@@ -45481,14 +45481,35 @@
    "updated_at": "2026-12-29T14:30:26+00:00",
    "url": "https://marioadolfo.com/sine-manaus-insere-mais-de-6-4-mil-trabalhadores-no-mercado/",
    "url_hash": "32256cfc7e21ba3a0e7e6616"
+  },
+  "guid:6b33d3a4c665ec000859e557": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Seis aviões atuarão em incêndios em Porto de Moz, no Pará",
+   "discovered_at": "2026-12-29T15:40:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33d3a4c665ec000859e557",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c30c898f-020d-4647-980e-2f005d88fa3d.jpg",
+   "key": "guid:6b33d3a4c665ec000859e557",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T15:39:18+00:00",
+   "status": "pending",
+   "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
+   "updated_at": "2026-12-29T15:40:19+00:00",
+   "url": "https://marioadolfo.com/ministerio-reforca-combate-em-areas-que-levam-fumaca-a-santarem/",
+   "url_hash": "8397352ef7e079bc0de3c839"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T15:30:22+00:00",
+  "last_run_at": "2026-12-29T15:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T15:30:22+00:00"
+  "saved_at": "2026-12-29T15:40:20+00:00"
  },
  "schema": 1
 }
