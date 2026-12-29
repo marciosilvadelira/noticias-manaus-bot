@@ -45180,6 +45180,37 @@
    "url": "https://marioadolfo.com/governo-do-am-abre-inscricoes-para-concurso-da-educacao-com-7-8-mil-vagas/",
    "url_hash": "840935b28603a3adeb3473d3"
   },
+  "guid:6b33248fc665ec000859e422": {
+   "attempts": [
+    {
+     "at": "2026-12-29T11:40:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589838149833742",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Além dos bares e restaurantes, a rua Ferreira Pena terá seis quiosques",
+   "discovered_at": "2026-12-29T11:40:19+00:00",
+   "fb_post_id": "107393769293726_1589838149833742",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33248fc665ec000859e422",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ff136310-84f0-48da-b0a7-9e5b91f5c666.jpeg",
+   "key": "guid:6b33248fc665ec000859e422",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1589838149833742"
+   },
+   "source_published_at": "2026-12-29T11:30:00+00:00",
+   "status": "published",
+   "title": "Primeira etapa da rua gastronômica em Manaus será inaugurada nesta terça (29)",
+   "updated_at": "2026-12-29T11:40:23+00:00",
+   "url": "https://marioadolfo.com/primeira-etapa-da-rua-gastronomica-em-manaus-sera-inaugurada-nesta-terca-29/",
+   "url_hash": "1b9687580d0daf307ac3ca17"
+  },
   "guid:6b332631c665ec000859e449": {
    "attempts": [
     {
@@ -45215,9 +45246,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T11:30:22+00:00",
+  "last_run_at": "2026-12-29T11:40:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T11:30:51+00:00"
+  "saved_at": "2026-12-29T11:40:23+00:00"
  },
  "schema": 1
 }
