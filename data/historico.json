@@ -45733,14 +45733,35 @@
    "updated_at": "2026-12-29T18:30:27+00:00",
    "url": "https://marioadolfo.com/indt-oferece-cursos-de-robotica-jogos-digitais-e-ia-para-criancas-e-adolescentes/",
    "url_hash": "7d8c8ed5d95b67e91dca5f19"
+  },
+  "guid:6b33fbe0c665ec000859e695": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Eleito com 37 votos, o vereador do MDB ficará à frente do Legislativo municipal até dezembro de 2028",
+   "discovered_at": "2026-12-29T18:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b33fbe0c665ec000859e695",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fdac2932-32cb-4000-9e5c-b880760f147b.webp",
+   "key": "guid:6b33fbe0c665ec000859e695",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-29T18:33:41+00:00",
+   "status": "pending",
+   "title": "Raulzinho assume a presidência da Câmara de Manaus nesta sexta-feira (1º)",
+   "updated_at": "2026-12-29T18:40:20+00:00",
+   "url": "https://marioadolfo.com/raulzinho-assume-a-presidencia-da-camara-de-manaus-nesta-sexta-feira-1o/",
+   "url_hash": "663aa55fa8ef520a53bbf685"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T18:30:26+00:00",
+  "last_run_at": "2026-12-29T18:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T18:30:27+00:00"
+  "saved_at": "2026-12-29T18:40:20+00:00"
  },
  "schema": 1
 }
