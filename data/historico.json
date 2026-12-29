@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ae35e4452c09500099df992": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:12:10+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523157856501772",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Competição começa nesta sexta-feira (30), com inscrições até 29 de outubro, vagas limitadas e disputa pelos títulos Absoluto e Feminino. Mestre Nacional Pedro Morales está confirmado, e a premiação total é de R$ 1.600",
-   "discovered_at": "2026-10-29T15:00:22+00:00",
-   "fb_post_id": "107393769293726_1523157856501772",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae35e4452c09500099df992",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b7a97aca-15b3-4686-9648-73edadab9ad0.jpeg",
-   "key": "guid:6ae35e4452c09500099df992",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523157856501772"
-   },
-   "source_published_at": "2026-10-29T14:56:52+00:00",
-   "status": "published",
-   "title": "Campeonato Amazonense de Xadrez 2026 reúne talentos e grandes nomes da modalidade em Manaus",
-   "updated_at": "2026-10-30T04:12:10+00:00",
-   "url": "https://marioadolfo.com/campeonato-amazonense-de-xadrez-2026-reune-talentos-e-grandes-nomes-da-modalidade-em-manaus/",
-   "url_hash": "5092cd6b1a19885d18e03439"
-  },
-  "guid:6ae3610352c09500099df9aa": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:20:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523162706501287",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Programa oferece 24 vagas para ingresso no primeiro semestre de 2027, nos municípios de Manaus e Tefé",
-   "discovered_at": "2026-10-29T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1523162706501287",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3610352c09500099df9aa",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9e1b1e7e-bdf9-4bbf-b91b-cc3ce4dec637.jpeg",
-   "key": "guid:6ae3610352c09500099df9aa",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523162706501287"
-   },
-   "source_published_at": "2026-10-29T15:07:32+00:00",
-   "status": "published",
-   "title": "UEA prorroga inscrições do Mestrado em Ciências Humanas até 3 de novembro",
-   "updated_at": "2026-10-30T04:20:21+00:00",
-   "url": "https://marioadolfo.com/uea-prorroga-inscricoes-do-mestrado-em-ciencias-humanas-ate-3-de-novembro/",
-   "url_hash": "7f175b5ae566b03ac0944d68"
-  },
-  "guid:6ae3615152c09500099df9be": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:20:46+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523163036501254",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Apresentações gratuitas nos dias 31 de outubro e 1º de novembro reúnem dança, música, teatro e artes visuais em celebração à formação artística",
-   "discovered_at": "2026-10-29T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1523163036501254",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3615152c09500099df9be",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b4253ce4-0370-4cd1-98ef-df83b2fbda0b.jpeg",
-   "key": "guid:6ae3615152c09500099df9be",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523163036501254"
-   },
-   "source_published_at": "2026-10-29T15:09:01+00:00",
-   "status": "published",
-   "title": "Teatro Amazonas abre as portas para espetáculos do Liceu de Artes e Ofícios Cláudio Santoro",
-   "updated_at": "2026-10-30T04:20:46+00:00",
-   "url": "https://marioadolfo.com/teatro-amazonas-abre-as-portas-para-espetaculos-do-liceu-de-artes-e-oficios-claudio-santoro/",
-   "url_hash": "ffcf1b6cfb5c2b2bb2857c2b"
-  },
-  "guid:6ae3625252c09500099df9d2": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:21:11+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523163373167887",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "",
-   "description": "De acordo com o delegado Charles Araújo, coordenador do Nurrc, os quatro suspeitos, que estavam armados, entraram no coletivo e anunciaram o assalto",
-   "discovered_at": "2026-10-29T15:20:15+00:00",
-   "fb_post_id": "107393769293726_1523163373167887",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3625252c09500099df9d2",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c9fa1d62-e57e-4c4f-94a7-6403870bf2bf.jpg",
-   "key": "guid:6ae3625252c09500099df9d2",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523163373167887"
-   },
-   "source_published_at": "2026-10-29T15:17:40+00:00",
-   "status": "published",
-   "title": "Vídeo: grupo é procurado por assalto a ônibus da linha 650 em Manaus",
-   "updated_at": "2026-10-30T04:21:11+00:00",
-   "url": "https://marioadolfo.com/video-grupo-e-procurado-por-assalto-a-onibus-da-linha-650-em-manaus/",
-   "url_hash": "93dfe094998591a131b57eb0"
-  },
-  "guid:6ae3642152c09500099df9e4": {
-   "attempts": [
-    {
-     "at": "2026-10-30T04:21:37+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1523163696501188",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Eduardo Braga defendeu a medida em plenário e destacou a importância do benefício para manter profissionais em regiões estratégicas",
-   "discovered_at": "2026-10-29T15:30:22+00:00",
-   "fb_post_id": "107393769293726_1523163696501188",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae3642152c09500099df9e4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fe0910ed-3665-4b89-9ec3-6eb28a2bc2b4.jpeg",
-   "key": "guid:6ae3642152c09500099df9e4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1523163696501188"
-   },
-   "source_published_at": "2026-10-29T15:22:17+00:00",
-   "status": "published",
-   "title": "Senado aprova ampliação do adicional para servidores federais em áreas de fronteira",
-   "updated_at": "2026-10-30T04:21:37+00:00",
-   "url": "https://marioadolfo.com/senado-aprova-ampliacao-do-adicional-para-servidores-federais-em-areas-de-fronteira/",
-   "url_hash": "1886b503274b40fae8ce7c50"
-  },
   "guid:6ae3655052c09500099df9fd": {
    "attempts": [
     {
@@ -45367,11 +45212,19 @@
    "url_hash": "42df013b67ddd607105eab6a"
   },
   "guid:6b32af70c665ec000859e39d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:20:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589535779863979",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "As aulas nas escolas municipais começam antecipadamente, em 7 de janeiro, na zona ribeirinha, em razão do período de cheia dos rios",
    "discovered_at": "2026-12-28T19:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589535779863979",
    "formats": [
     "link"
    ],
@@ -45379,20 +45232,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2fbfaab8-be79-42d1-b836-365326739dba.jpeg",
    "key": "guid:6b32af70c665ec000859e39d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589535779863979"
+   },
    "source_published_at": "2026-12-28T18:53:49+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Escolas ribeirinhas do rio Negro recebem alimentos e materiais para o ano letivo de 2027",
-   "updated_at": "2026-12-28T19:00:27+00:00",
+   "updated_at": "2026-12-29T04:20:27+00:00",
    "url": "https://marioadolfo.com/escolas-ribeirinhas-do-rio-negro-recebem-alimentos-e-materiais-para-o-ano-letivo-de-2027/",
    "url_hash": "3a3f1b0ea3708e64c43773f8"
   },
   "guid:6b32b067c665ec000859e3b3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:20:51+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589536029863954",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Medicamento tem ação prolongada e eliminação mais lenta",
    "discovered_at": "2026-12-28T19:00:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589536029863954",
    "formats": [
     "link"
    ],
@@ -45400,20 +45263,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/321bb0d4-9c8c-4e09-ba3f-5c8322109489.jpeg",
    "key": "guid:6b32b067c665ec000859e3b3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589536029863954"
+   },
    "source_published_at": "2026-12-28T18:56:16+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Anvisa aprova registro de insulina de aplicação semanal",
-   "updated_at": "2026-12-28T19:00:27+00:00",
+   "updated_at": "2026-12-29T04:20:51+00:00",
    "url": "https://marioadolfo.com/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal/",
    "url_hash": "94ba1391d55c911abe8194b1"
   },
   "guid:6b32c775c665ec000859e3d6": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:21:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589536259863931",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Orientações podem ser buscadas nos Centros Integrados de Proteção e Defesa da Pessoa Idosa (Cipdis)",
    "discovered_at": "2026-12-28T20:50:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589536259863931",
    "formats": [
     "link"
    ],
@@ -45421,20 +45294,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/434149c0-372a-4b75-8467-f64269406770.jpeg",
    "key": "guid:6b32c775c665ec000859e3d6",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589536259863931"
+   },
    "source_published_at": "2026-12-28T20:34:02+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Golpes digitais: Sejusc orienta pessoas idosas e faz alerta de prevenção",
-   "updated_at": "2026-12-28T20:50:19+00:00",
+   "updated_at": "2026-12-29T04:21:14+00:00",
    "url": "https://marioadolfo.com/golpes-digitais-sejusc-orienta-pessoas-idosas-e-faz-alerta-de-prevencao/",
    "url_hash": "06fafdd6de244f13dfcdcd81"
   },
   "guid:6b32cc95c665ec000859e3ed": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-29T04:21:38+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1589536553197235",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Balanço da SES-AM aponta mais de 1,7 mil cirurgias, 223 nascimentos e 325 atendimentos por acidentes de trânsito entre 24 e 27 de dezembro",
    "discovered_at": "2026-12-28T21:10:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1589536553197235",
    "formats": [
     "link"
    ],
@@ -45442,11 +45325,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed53f3eb-eebe-41e7-9b37-c938f2d7ce8c.jpeg",
    "key": "guid:6b32cc95c665ec000859e3ed",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1589536553197235"
+   },
    "source_published_at": "2026-12-28T20:55:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Rede Estadual de Saúde registra 23,3 mil atendimentos durante o feriadão de Natal",
-   "updated_at": "2026-12-28T21:10:20+00:00",
+   "updated_at": "2026-12-29T04:21:38+00:00",
    "url": "https://marioadolfo.com/rede-estadual-de-saude-registra-23-3-mil-atendimentos-durante-o-feriadao-de-natal/",
    "url_hash": "2ff2989d8fe5480b94ac7ce9"
   }
@@ -45454,9 +45339,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-29T04:10:22+00:00",
+  "last_run_at": "2026-12-29T04:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-29T04:12:06+00:00"
+  "saved_at": "2026-12-29T04:21:38+00:00"
  },
  "schema": 1
 }
