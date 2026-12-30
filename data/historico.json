@@ -93,37 +93,6 @@
    "url": "https://marioadolfo.com/aneel-mantem-bandeira-tarifaria-verde-em-novembro/",
    "url_hash": "be9c958da275c9b41a64a489"
   },
-  "guid:6ae50e5652c09500099dff8e": {
-   "attempts": [
-    {
-     "at": "2026-10-31T11:30:26+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1524524429698448",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A ação aponta irregularidades e violência na reintegração de posse que atingiu mais de 80 famílias, em área onde será construído empreendimento habitacional",
-   "discovered_at": "2026-10-31T11:30:20+00:00",
-   "fb_post_id": "107393769293726_1524524429698448",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae50e5652c09500099dff8e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c798489a-d4a4-43a0-94a0-1254c66afbc7.jpeg",
-   "key": "guid:6ae50e5652c09500099dff8e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1524524429698448"
-   },
-   "source_published_at": "2026-10-31T11:30:08+00:00",
-   "status": "published",
-   "title": "Defensoria pede auxílio-moradia para famílias retiradas de terreno no Santa Etelvina",
-   "updated_at": "2026-10-31T11:30:26+00:00",
-   "url": "https://marioadolfo.com/defensoria-pede-auxilio-moradia-para-familias-retiradas-de-terreno-no-santa-etelvina/",
-   "url_hash": "d0f20d318daacab1dc46a034"
-  },
   "guid:6ae50f3152c09500099dffa9": {
    "attempts": [
     {
@@ -45342,14 +45311,56 @@
    "updated_at": "2026-12-29T21:30:25+00:00",
    "url": "https://marioadolfo.com/mae-e-vizinho-sao-presos-por-tortura-de-adolescente-em-silves/",
    "url_hash": "6d4ecb0d0e7c6385a1ceee58"
+  },
+  "guid:6b343c75c665ec000859e7a4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A festa será realizada nos dias 30 e 31 de dezembro, com apresentações de artistas nacionais e talentos amazonenses, distribuídas em três locais",
+   "discovered_at": "2026-12-30T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b343c75c665ec000859e7a4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/12e0be41-cd3a-41bb-a8b5-bad0dce6377e.jpeg",
+   "key": "guid:6b343c75c665ec000859e7a4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T11:30:00+00:00",
+   "status": "pending",
+   "title": "Prefeitura divulga horários dos shows do ‘Réveillon 2027’ em Manaus",
+   "updated_at": "2026-12-30T11:40:20+00:00",
+   "url": "https://marioadolfo.com/prefeitura-divulga-horarios-dos-shows-do-reveillon-2027-em-manaus/",
+   "url_hash": "0ff3e38f088c4eb21ba33a39"
+  },
+  "guid:6b346cd9c665ec000859e7bb": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Até terça-feira (29) Manaus registrou três casos confirmados de Mpox, todos com histórico de provável exposição ao vírus fora do Amazonas",
+   "discovered_at": "2026-12-30T11:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b346cd9c665ec000859e7bb",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/17130067-f9bf-4442-91d3-5955239b7791.webp",
+   "key": "guid:6b346cd9c665ec000859e7bb",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T11:30:00+00:00",
+   "status": "pending",
+   "title": "Semsa desmente notícia sobre supostos casos de Mpox em UBS de Manaus",
+   "updated_at": "2026-12-30T11:40:20+00:00",
+   "url": "https://marioadolfo.com/semsa-desmente-noticia-sobre-supostos-casos-de-mpox-em-ubs-de-manaus/",
+   "url_hash": "dda645766597d6aca1a12022"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T11:30:22+00:00",
+  "last_run_at": "2026-12-30T11:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T11:30:23+00:00"
+  "saved_at": "2026-12-30T11:40:20+00:00"
  },
  "schema": 1
 }
