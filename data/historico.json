@@ -31,99 +31,6 @@
    "url": "https://marioadolfo.com/manaus-participa-do-dia-nacional-da-coleta-de-alimentos-em-7-de-novembro/",
    "url_hash": "e2cb03b20549eb09e2fee41d"
   },
-  "guid:6ae50d6652c09500099dff66": {
-   "attempts": [
-    {
-     "at": "2026-10-31T11:40:21+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1524533183030906",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A capacitação está com as inscrições abertas, disponibilizando 50 vagas. As aulas acontecerão das 9h às 11h30, na galeria dos Remédios",
-   "discovered_at": "2026-10-31T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1524533183030906",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae50d6652c09500099dff66",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d9051566-308e-4714-bd53-3b5c67ec262b.jpeg",
-   "key": "guid:6ae50d6652c09500099dff66",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1524533183030906"
-   },
-   "source_published_at": "2026-10-31T11:30:36+00:00",
-   "status": "published",
-   "title": "Treinamento gratuito prepara empreendedores na gestão de pessoas",
-   "updated_at": "2026-10-31T11:40:21+00:00",
-   "url": "https://marioadolfo.com/treinamento-gratuito-prepara-empreendedores-na-gestao-de-pessoas/",
-   "url_hash": "d6f48dc519ad96502c2a499a"
-  },
-  "guid:6ae50dbc52c09500099dff78": {
-   "attempts": [
-    {
-     "at": "2026-10-31T11:50:17+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1524540499696841",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Contas de energia não sofrem cobrança extra pelo segundo mês",
-   "discovered_at": "2026-10-31T11:50:13+00:00",
-   "fb_post_id": "107393769293726_1524540499696841",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae50dbc52c09500099dff78",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/88286156-6bd0-4c14-8b25-805448d128d2.jpg",
-   "key": "guid:6ae50dbc52c09500099dff78",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1524540499696841"
-   },
-   "source_published_at": "2026-10-31T11:45:53+00:00",
-   "status": "published",
-   "title": "Aneel mantém bandeira tarifária verde em novembro",
-   "updated_at": "2026-10-31T11:50:17+00:00",
-   "url": "https://marioadolfo.com/aneel-mantem-bandeira-tarifaria-verde-em-novembro/",
-   "url_hash": "be9c958da275c9b41a64a489"
-  },
-  "guid:6ae50f3152c09500099dffa9": {
-   "attempts": [
-    {
-     "at": "2026-10-31T11:41:12+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1524533806364177",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A celebração é após o reconhecimento oficial concedido em julho à candidatura conjunta “Teatros da Amazônia”, que inclui também o Theatro da Paz, em Belém",
-   "discovered_at": "2026-10-31T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1524533806364177",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae50f3152c09500099dffa9",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e487bb2f-99a7-444a-b9b1-f28f35f91982.jpeg",
-   "key": "guid:6ae50f3152c09500099dffa9",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1524533806364177"
-   },
-   "source_published_at": "2026-10-31T11:30:51+00:00",
-   "status": "published",
-   "title": "Teatro Amazonas recebe título de Patrimônio Mundial da Unesco na terça-feira (3)",
-   "updated_at": "2026-10-31T11:41:12+00:00",
-   "url": "https://marioadolfo.com/teatro-amazonas-recebe-titulo-de-patrimonio-mundial-da-unesco-na-terca-feira-3/",
-   "url_hash": "6ce90d1b4c218d43ee6ec0d0"
-  },
   "guid:6ae54ed252c09500099dffce": {
    "attempts": [
     {
@@ -154,37 +61,6 @@
    "updated_at": "2026-11-01T04:01:47+00:00",
    "url": "https://marioadolfo.com/terceira-edicao-do-concurso-publico-unificado-pode-ter-ate-3-mil-vagas/",
    "url_hash": "24c50c6ba587be9bf61aec6c"
-  },
-  "guid:6ae54ffe52c09500099dffe3": {
-   "attempts": [
-    {
-     "at": "2026-10-31T11:40:45+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1524533483030876",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Crime ocorreu no bairro Senador José Esteves e causou comoção entre moradores da região",
-   "discovered_at": "2026-10-31T11:40:15+00:00",
-   "fb_post_id": "107393769293726_1524533483030876",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae54ffe52c09500099dffe3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dfd9712f-f102-4604-a3e3-c3517241aad2.png",
-   "key": "guid:6ae54ffe52c09500099dffe3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1524533483030876"
-   },
-   "source_published_at": "2026-10-31T11:30:42+00:00",
-   "status": "published",
-   "title": "Jovem de 18 anos é suspeito matar o pai com machado em Maués",
-   "updated_at": "2026-10-31T11:40:45+00:00",
-   "url": "https://marioadolfo.com/jovem-de-18-anos-e-suspeito-matar-o-pai-com-machado-em-maues/",
-   "url_hash": "eb12165f6a452514f5d26cab"
   },
   "guid:6ae5512452c09500099dfffd": {
    "attempts": [
@@ -45358,9 +45234,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T11:40:19+00:00",
+  "last_run_at": "2026-12-30T11:50:34+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T11:40:20+00:00"
+  "saved_at": "2026-12-30T11:50:35+00:00"
  },
  "schema": 1
 }
