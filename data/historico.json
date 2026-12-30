@@ -45229,14 +45229,35 @@
    "updated_at": "2026-12-30T11:40:20+00:00",
    "url": "https://marioadolfo.com/semsa-desmente-noticia-sobre-supostos-casos-de-mpox-em-ubs-de-manaus/",
    "url_hash": "dda645766597d6aca1a12022"
+  },
+  "guid:6b350bc6c665ec000859e7d5": {
+   "attempts": [],
+   "category": "Dito & Feito",
+   "description": "“Arsenal de drones” cubanos, que representam uma “grande ameaça” aos Estados Unidos, podem ser encontrados na Amazon por cerca de 50 libras",
+   "discovered_at": "2026-12-30T14:00:30+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b350bc6c665ec000859e7d5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9c45e6c3-ee31-4e14-b06a-7b3dde1db215.jpeg",
+   "key": "guid:6b350bc6c665ec000859e7d5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T13:53:57+00:00",
+   "status": "pending",
+   "title": "Dito & Feito: SE PUEDE MENTIR, PERO ENGAÑAR SIEMPRE, JAMÁS",
+   "updated_at": "2026-12-30T14:00:30+00:00",
+   "url": "https://marioadolfo.com/dito-feito-se-puede-mentir-pero-enganar-siempre-jamas/",
+   "url_hash": "06de93da09f60da25fb56202"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T13:50:19+00:00",
+  "last_run_at": "2026-12-30T14:00:28+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T13:50:21+00:00"
+  "saved_at": "2026-12-30T14:00:30+00:00"
  },
  "schema": 1
 }
