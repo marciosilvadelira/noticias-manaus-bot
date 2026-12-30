@@ -45053,12 +45053,12 @@
    "guid": "6b340aaac665ec000859e6e3",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fef963fd-cb60-4f04-ba9a-d4fd5fbdadcd.jpeg",
    "key": "guid:6b340aaac665ec000859e6e3",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T19:34:10+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Águas de Manaus é notificada por falhas na recomposição asfáltica no bairro Cidade Nova",
-   "updated_at": "2026-12-29T19:40:20+00:00",
+   "updated_at": "2026-12-30T19:40:23+00:00",
    "url": "https://marioadolfo.com/aguas-de-manaus-e-notificada-por-falhas-na-recomposicao-asfaltica-no-bairro-cidade-nova/",
    "url_hash": "4fc780764a464200c6e4cda3"
   },
@@ -45074,12 +45074,12 @@
    "guid": "6b340b4bc665ec000859e6fb",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/921062f7-14e5-431f-9300-dcc976b1c4bd.jpeg",
    "key": "guid:6b340b4bc665ec000859e6fb",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T19:38:51+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Aeroporto de Manaus deve receber mais de 500 mil passageiros na alta temporada de férias",
-   "updated_at": "2026-12-29T19:40:20+00:00",
+   "updated_at": "2026-12-30T19:40:23+00:00",
    "url": "https://marioadolfo.com/aeroporto-de-manaus-deve-receber-mais-de-500-mil-passageiros-na-alta-temporada-de-ferias/",
    "url_hash": "eea7c59a4c5c4223588ca46a"
   },
@@ -45717,9 +45717,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T19:30:22+00:00",
+  "last_run_at": "2026-12-30T19:40:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T19:30:23+00:00"
+  "saved_at": "2026-12-30T19:40:24+00:00"
  },
  "schema": 1
 }
