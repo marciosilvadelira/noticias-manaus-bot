@@ -45502,14 +45502,56 @@
    "updated_at": "2026-12-30T17:50:21+00:00",
    "url": "https://marioadolfo.com/brasil-tem-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro/",
    "url_hash": "0fe236e817bc39da108dccfa"
+  },
+  "guid:6b354385c665ec000859e921": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Inscrições começam em 4 de janeiro e seguem até o dia 6",
+   "discovered_at": "2026-12-30T18:00:33+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b354385c665ec000859e921",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cb8408f6-0ce4-4c96-96c5-a52ab716f3d2.jpg",
+   "key": "guid:6b354385c665ec000859e921",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T17:50:28+00:00",
+   "status": "pending",
+   "title": "Senai oferece 2,7 mil vagas gratuitas em cursos de qualificação em Manaus",
+   "updated_at": "2026-12-30T18:00:33+00:00",
+   "url": "https://marioadolfo.com/senai-oferece-2-7-mil-vagas-gratuitas-em-cursos-de-qualificacao-em-manaus/",
+   "url_hash": "47e67395500a32d2b623d027"
+  },
+  "guid:6b3545a0c665ec000859e939": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Um dos principais apontamentos foi a identificação de um déficit financeiro de R$ 3,1 bilhões na saúde estadual",
+   "discovered_at": "2026-12-30T18:00:33+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3545a0c665ec000859e939",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/730a9a1a-d019-4088-baf9-9db1d53a3d7d.jpg",
+   "key": "guid:6b3545a0c665ec000859e939",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T17:56:44+00:00",
+   "status": "pending",
+   "title": "TCE-AM destaca fiscalização de recursos da saúde em balanço de 2026",
+   "updated_at": "2026-12-30T18:00:33+00:00",
+   "url": "https://marioadolfo.com/tce-am-destaca-fiscalizacao-de-recursos-da-saude-em-balanco-de-2026/",
+   "url_hash": "f03a9aa9908dccd91dc22e6c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T17:50:20+00:00",
+  "last_run_at": "2026-12-30T18:00:33+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T17:50:22+00:00"
+  "saved_at": "2026-12-30T18:00:34+00:00"
  },
  "schema": 1
 }
