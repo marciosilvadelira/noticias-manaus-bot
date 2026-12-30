@@ -45481,14 +45481,35 @@
    "updated_at": "2026-12-30T17:43:51+00:00",
    "url": "https://marioadolfo.com/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo/",
    "url_hash": "73658fabacb8d44fb9efdac9"
+  },
+  "guid:6b3542c9c665ec000859e90a": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "País acumula crescimento de 2,65% no emprego formal nos primeiros 11 meses do ano, com saldo positivo nos cinco grandes setores da economia",
+   "discovered_at": "2026-12-30T17:50:21+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3542c9c665ec000859e90a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a58b3c4-57d7-488d-9b83-895739c983c1.jpg",
+   "key": "guid:6b3542c9c665ec000859e90a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T17:44:57+00:00",
+   "status": "pending",
+   "title": "Brasil tem saldo positivo de 1,2 milhão de empregos formais de janeiro a novembro",
+   "updated_at": "2026-12-30T17:50:21+00:00",
+   "url": "https://marioadolfo.com/brasil-tem-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro/",
+   "url_hash": "0fe236e817bc39da108dccfa"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T17:43:51+00:00",
+  "last_run_at": "2026-12-30T17:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T17:43:52+00:00"
+  "saved_at": "2026-12-30T17:50:22+00:00"
  },
  "schema": 1
 }
