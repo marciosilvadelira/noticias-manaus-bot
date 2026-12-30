@@ -45355,14 +45355,35 @@
    "updated_at": "2026-12-30T15:10:19+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-tentativa-de-homicidio-apos-agredir-colega-de-trabalho-em-manaus/",
    "url_hash": "6f67226aa599e75158006bff"
+  },
+  "guid:6b3522aac665ec000859e870": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Espaço de 190 metros na rua Ferreira Pena reúne bares, restaurantes e seis quiosques, além de receber melhorias na infraestrutura e na mobilidade",
+   "discovered_at": "2026-12-30T15:30:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3522aac665ec000859e870",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5d1778d3-24e4-4c37-8177-c5a9dd19ab07.jpg",
+   "key": "guid:6b3522aac665ec000859e870",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T15:27:54+00:00",
+   "status": "pending",
+   "title": "Manaus inaugura primeira rua gastronômica no Centro",
+   "updated_at": "2026-12-30T15:30:25+00:00",
+   "url": "https://marioadolfo.com/manaus-inaugura-primeira-rua-gastronomica-no-centro/",
+   "url_hash": "9821971805d2adf7adf8e783"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T15:20:19+00:00",
+  "last_run_at": "2026-12-30T15:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T15:20:21+00:00"
+  "saved_at": "2026-12-30T15:30:26+00:00"
  },
  "schema": 1
 }
