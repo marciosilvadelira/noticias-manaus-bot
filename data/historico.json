@@ -45439,14 +45439,35 @@
    "updated_at": "2026-12-30T16:10:17+00:00",
    "url": "https://marioadolfo.com/parintins-tera-shows-de-caprichoso-e-garantido-no-reveillon-2027/",
    "url_hash": "b29b0bb47b24dad85961d61e"
+  },
+  "guid:6b354146c665ec000859e8d5": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e 50 para técnico, cargo com ensino médio completo",
+   "discovered_at": "2026-12-30T17:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b354146c665ec000859e8d5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/75320ee4-0512-4c87-a508-934b1ae0883a.jpg",
+   "key": "guid:6b354146c665ec000859e8d5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T17:38:40+00:00",
+   "status": "pending",
+   "title": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
+   "updated_at": "2026-12-30T17:40:20+00:00",
+   "url": "https://marioadolfo.com/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
+   "url_hash": "7fe05c296570f621308e79d4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T17:30:26+00:00",
+  "last_run_at": "2026-12-30T17:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T17:30:27+00:00"
+  "saved_at": "2026-12-30T17:40:21+00:00"
  },
  "schema": 1
 }
