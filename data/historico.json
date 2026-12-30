@@ -45095,12 +45095,12 @@
    "guid": "6b340c6dc665ec000859e71e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/901825c0-1507-4c73-b944-a76e4991623a.png",
    "key": "guid:6b340c6dc665ec000859e71e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T19:42:17+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Condutor escolar é preso por estupro de duas crianças em Manaus",
-   "updated_at": "2026-12-29T19:50:18+00:00",
+   "updated_at": "2026-12-30T19:50:20+00:00",
    "url": "https://marioadolfo.com/condutor-escolar-e-preso-por-estupro-de-duas-criancas-em-manaus/",
    "url_hash": "6295a1449c57f4ba05705785"
   },
@@ -45116,12 +45116,12 @@
    "guid": "6b340d34c665ec000859e73a",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2d6d2630-7f8c-40d5-bac0-f9fbe7daaebf.jpeg",
    "key": "guid:6b340d34c665ec000859e73a",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T19:44:30+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Manaus recebe o plantio de mais de 50 mil mudas plantadas em 2026",
-   "updated_at": "2026-12-29T19:50:18+00:00",
+   "updated_at": "2026-12-30T19:50:20+00:00",
    "url": "https://marioadolfo.com/manaus-recebe-o-plantio-de-mais-de-50-mil-mudas-plantadas-em-2026/",
    "url_hash": "be192baa9513d2e60b5a850c"
   },
@@ -45712,14 +45712,35 @@
    "updated_at": "2026-12-30T19:00:28+00:00",
    "url": "https://marioadolfo.com/ses-am-divulga-funcionamento-da-rede-de-urgencia-e-emergencia-no-feriado-de-ano-novo/",
    "url_hash": "b7beaae064c555f0eea76769"
+  },
+  "guid:6b355bbbc665ec000859ea53": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Ministro negou o pedido da defesa do ex-presidente para reduzir a pena para 22 anos de prisão",
+   "discovered_at": "2026-12-30T19:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b355bbbc665ec000859ea53",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fe4c2150-e734-4f3b-9a01-e7b3bf7b838d.webp",
+   "key": "guid:6b355bbbc665ec000859ea53",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T19:34:14+00:00",
+   "status": "pending",
+   "title": "Moraes mantém pena de Bolsonaro em 27 anos de prisão por trama golpista",
+   "updated_at": "2026-12-30T19:50:20+00:00",
+   "url": "https://marioadolfo.com/moraes-mantem-pena-de-bolsonaro-em-27-anos-de-prisao-por-trama-golpista/",
+   "url_hash": "0bfcde138ad0545ee29cd4ba"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T19:40:21+00:00",
+  "last_run_at": "2026-12-30T19:50:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T19:40:24+00:00"
+  "saved_at": "2026-12-30T19:50:21+00:00"
  },
  "schema": 1
 }
