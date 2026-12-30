@@ -45754,14 +45754,35 @@
    "updated_at": "2026-12-30T20:10:18+00:00",
    "url": "https://marioadolfo.com/enteado-e-preso-por-matar-padrasto-com-tiro-de-espingarda-no-peito-no-am/",
    "url_hash": "ba50defdbcb14d8fe037b124"
+  },
+  "guid:6b356f5fc665ec000859eaa5": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Evento terá área reservada para pessoas com deficiência, com abafadores de som, e queima de fogos de baixo ruído",
+   "discovered_at": "2026-12-30T21:00:26+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b356f5fc665ec000859eaa5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2adb97b1-c009-4d07-adcf-42086ac7bc98.jpeg",
+   "key": "guid:6b356f5fc665ec000859eaa5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T20:56:55+00:00",
+   "status": "pending",
+   "title": "Gabriela Rocha e Davi Sacer são as atrações do Réveillon gospel em Manaus",
+   "updated_at": "2026-12-30T21:00:26+00:00",
+   "url": "https://marioadolfo.com/gabriela-rocha-e-davi-sacer-sao-as-atracoes-do-reveillon-gospel-em-manaus/",
+   "url_hash": "bf39ff45441d4aabeb60b9ee"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T20:50:31+00:00",
+  "last_run_at": "2026-12-30T21:00:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T20:50:32+00:00"
+  "saved_at": "2026-12-30T21:00:27+00:00"
  },
  "schema": 1
 }
