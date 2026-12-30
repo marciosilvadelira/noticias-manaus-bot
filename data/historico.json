@@ -45770,11 +45770,19 @@
    "url_hash": "a86848a4dee3c015f3fcfb6a"
   },
   "guid:6b33f7dfc665ec000859e613": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:30:31+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590595206424703",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Trabalhadores da rede estadual de ensino protocolaram representação no MPAM para cobrar esclarecimentos sobre o abono anunciado em outubro",
    "discovered_at": "2026-12-29T18:20:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590595206424703",
    "formats": [
     "link"
    ],
@@ -45782,20 +45790,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22630d94-7e7b-4ba5-a457-a2287fff9265.jpeg",
    "key": "guid:6b33f7dfc665ec000859e613",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590595206424703"
+   },
    "source_published_at": "2026-12-29T18:14:03+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Professores do AM podem investigação sobre não pagamento de rateio do Fundeb",
-   "updated_at": "2026-12-29T18:20:31+00:00",
+   "updated_at": "2026-12-30T04:30:31+00:00",
    "url": "https://marioadolfo.com/professores-do-am-podem-investigacao-sobre-nao-pagamento-de-rateio-do-fundeb/",
    "url_hash": "dbaf5f6907c4394410cd5b0c"
   },
   "guid:6b33f8b1c665ec000859e632": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:30:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590595546424669",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Objetivo é reforçar segurança no Réveillon e para posse presidencial",
    "discovered_at": "2026-12-29T18:20:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590595546424669",
    "formats": [
     "link"
    ],
@@ -45803,11 +45821,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7e3ea26b-fbf9-48ad-8029-f2e9b7e16ad2.webp",
    "key": "guid:6b33f8b1c665ec000859e632",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590595546424669"
+   },
    "source_published_at": "2026-12-29T18:16:23+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
-   "updated_at": "2026-12-29T18:20:31+00:00",
+   "updated_at": "2026-12-30T04:30:55+00:00",
    "url": "https://marioadolfo.com/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro/",
    "url_hash": "6bcba62592f3de1859a177cd"
   },
@@ -45843,11 +45863,19 @@
    "url_hash": "004194d3e66367966fd1a7b2"
   },
   "guid:6b33fa8dc665ec000859e660": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:31:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590595946424629",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A obra completa da ponte prevê a instalação de peças pré-moldadas de concreto para dar passagem à água do igarapé",
    "discovered_at": "2026-12-29T18:30:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590595946424629",
    "formats": [
     "link"
    ],
@@ -45855,20 +45883,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4d6d9bf8-d850-4405-a829-2cb29acff277.jpeg",
    "key": "guid:6b33fa8dc665ec000859e660",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590595946424629"
+   },
    "source_published_at": "2026-12-29T18:24:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prefeitura de Manaus avança na reconstrução de ponte na avenida Autaz Mirim",
-   "updated_at": "2026-12-29T18:30:27+00:00",
+   "updated_at": "2026-12-30T04:31:18+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-avanca-na-reconstrucao-de-ponte-na-avenida-autaz-mirim/",
    "url_hash": "2ff2967f511fba43b799b1c7"
   },
   "guid:6b33fb05c665ec000859e677": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:31:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590596639757893",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A programação de férias de janeiro incentiva o uso criativo, crítico e consciente da tecnologia, com capacitações voltadas ao público de 9 a 17 anos",
    "discovered_at": "2026-12-29T18:30:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590596639757893",
    "formats": [
     "link"
    ],
@@ -45876,20 +45914,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/273065ca-3fc0-43dc-93a9-d3e046f7fce7.jpeg",
    "key": "guid:6b33fb05c665ec000859e677",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590596639757893"
+   },
    "source_published_at": "2026-12-29T18:27:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "INDT oferece cursos de robótica, jogos digitais e IA para crianças e adolescentes",
-   "updated_at": "2026-12-29T18:30:27+00:00",
+   "updated_at": "2026-12-30T04:31:42+00:00",
    "url": "https://marioadolfo.com/indt-oferece-cursos-de-robotica-jogos-digitais-e-ia-para-criancas-e-adolescentes/",
    "url_hash": "7d8c8ed5d95b67e91dca5f19"
   },
   "guid:6b33fbe0c665ec000859e695": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:32:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590596983091192",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Eleito com 37 votos, o vereador do MDB ficará à frente do Legislativo municipal até dezembro de 2028",
    "discovered_at": "2026-12-29T18:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590596983091192",
    "formats": [
     "link"
    ],
@@ -45897,11 +45945,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fdac2932-32cb-4000-9e5c-b880760f147b.webp",
    "key": "guid:6b33fbe0c665ec000859e695",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590596983091192"
+   },
    "source_published_at": "2026-12-29T18:33:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Raulzinho assume a presidência da Câmara de Manaus nesta sexta-feira (1º)",
-   "updated_at": "2026-12-29T18:40:20+00:00",
+   "updated_at": "2026-12-30T04:32:06+00:00",
    "url": "https://marioadolfo.com/raulzinho-assume-a-presidencia-da-camara-de-manaus-nesta-sexta-feira-1o/",
    "url_hash": "663aa55fa8ef520a53bbf685"
   },
@@ -46098,9 +46148,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T04:20:18+00:00",
+  "last_run_at": "2026-12-30T04:30:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T04:21:57+00:00"
+  "saved_at": "2026-12-30T04:32:06+00:00"
  },
  "schema": 1
 }
