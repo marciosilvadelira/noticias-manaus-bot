@@ -45615,11 +45615,19 @@
    "url_hash": "b0d4c8f4566b93380b2dee3a"
   },
   "guid:6b33dc79c665ec000859e582": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:21:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590589396425284",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Certame oferece oportunidades para profissionais de níveis médio e superior, com salários iniciais de R$ 4,7 mil a R$ 8 mil. Provas serão aplicadas em 13 municípios",
    "discovered_at": "2026-12-29T18:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590589396425284",
    "formats": [
     "link"
    ],
@@ -45627,11 +45635,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a806a8e0-8e45-4041-a38f-28b8c66077ce.jpeg",
    "key": "guid:6b33dc79c665ec000859e582",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590589396425284"
+   },
    "source_published_at": "2026-12-29T18:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Inscrições para concurso da Defensoria do AM seguem até 4 de janeiro",
-   "updated_at": "2026-12-29T18:10:17+00:00",
+   "updated_at": "2026-12-30T04:21:34+00:00",
    "url": "https://marioadolfo.com/inscricoes-para-concurso-da-defensoria-do-am-seguem-ate-4-de-janeiro/",
    "url_hash": "c6442764ddf0b8da99c9d09f"
   },
@@ -45667,11 +45677,19 @@
    "url_hash": "47006bff9af916eb542933ba"
   },
   "guid:6b33def4c665ec000859e5bd": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:20:24+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590588553092035",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Acidentes envolvendo motocicletas representam mais de 90,9% dos registros",
    "discovered_at": "2026-12-29T16:40:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590588553092035",
    "formats": [
     "link"
    ],
@@ -45679,20 +45697,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/90e37a7f-f926-473b-8aac-d5b01b0c6391.jpeg",
    "key": "guid:6b33def4c665ec000859e5bd",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590588553092035"
+   },
    "source_published_at": "2026-12-29T16:26:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Hospital Platão Araújo registra aumento de 81,4% nos atendimentos por acidentes durante o Natal",
-   "updated_at": "2026-12-29T16:40:21+00:00",
+   "updated_at": "2026-12-30T04:20:24+00:00",
    "url": "https://marioadolfo.com/hospital-platao-araujo-registra-aumento-de-81-4-nos-atendimentos-por-acidentes-durante-o-natal/",
    "url_hash": "0cdd40e6694ec0f13a452bfd"
   },
   "guid:6b33e5edc665ec000859e5df": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:20:47+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590588809758676",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeito teria ameaçado divulgar as gravações da adolescente por ciúmes",
    "discovered_at": "2026-12-29T17:10:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590588809758676",
    "formats": [
     "link"
    ],
@@ -45700,20 +45728,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bb20622a-334b-4323-92b7-e0ac67e5a594.png",
    "key": "guid:6b33e5edc665ec000859e5df",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590588809758676"
+   },
    "source_published_at": "2026-12-29T16:58:25+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Jovem é preso em Manaus por perseguir e armazenar vídeos íntimos de adolescente",
-   "updated_at": "2026-12-29T17:10:21+00:00",
+   "updated_at": "2026-12-30T04:20:47+00:00",
    "url": "https://marioadolfo.com/jovem-e-preso-em-manaus-por-perseguir-e-armazenar-videos-intimos-de-adolescente/",
    "url_hash": "756d76a7b3c4e4ab98b9e12d"
   },
   "guid:6b33f70fc665ec000859e5f8": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:21:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590589613091929",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Com mais de 258 mil absorventes distribuídos, programa amplia o acesso à higiene menstrual e alcança os 62 municípios amazonenses",
    "discovered_at": "2026-12-29T18:20:31+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590589613091929",
    "formats": [
     "link"
    ],
@@ -45721,11 +45759,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4fc40d2b-4a98-440a-aae1-0d2176a8720d.jpeg",
    "key": "guid:6b33f70fc665ec000859e5f8",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590589613091929"
+   },
    "source_published_at": "2026-12-29T18:10:24+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Programa ‘Dignidade Menstrual’ atendeu 86 mil mulheres e meninas no Amazonas",
-   "updated_at": "2026-12-29T18:20:31+00:00",
+   "updated_at": "2026-12-30T04:21:57+00:00",
    "url": "https://marioadolfo.com/programa-dignidade-menstrual-atendeu-86-mil-mulheres-e-meninas-no-amazonas/",
    "url_hash": "a86848a4dee3c015f3fcfb6a"
   },
@@ -45772,11 +45812,19 @@
    "url_hash": "6bcba62592f3de1859a177cd"
   },
   "guid:6b33f992c665ec000859e64a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:21:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590589163091974",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Tribunal de Contas  identificou R$ 1,92 bilhão em despesas indenizatórias sem cobertura contratual",
    "discovered_at": "2026-12-29T18:30:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590589163091974",
    "formats": [
     "link"
    ],
@@ -45784,11 +45832,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4d9b257c-51ae-43ae-b2fe-c2fc3028d9e4.png",
    "key": "guid:6b33f992c665ec000859e64a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590589163091974"
+   },
    "source_published_at": "2026-12-29T17:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TCE-AM destaca fiscalização dos 100 maiores contratos da educação em retrospectiva de 2026",
-   "updated_at": "2026-12-29T18:30:27+00:00",
+   "updated_at": "2026-12-30T04:21:11+00:00",
    "url": "https://marioadolfo.com/tce-am-destaca-fiscalizacao-dos-100-maiores-contratos-da-educacao-em-retrospectiva-de-2026/",
    "url_hash": "004194d3e66367966fd1a7b2"
   },
@@ -46048,9 +46098,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T04:10:18+00:00",
+  "last_run_at": "2026-12-30T04:20:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T04:11:58+00:00"
+  "saved_at": "2026-12-30T04:21:57+00:00"
  },
  "schema": 1
 }
