@@ -45250,14 +45250,56 @@
    "updated_at": "2026-12-30T14:00:30+00:00",
    "url": "https://marioadolfo.com/dito-feito-se-puede-mentir-pero-enganar-siempre-jamas/",
    "url_hash": "06de93da09f60da25fb56202"
+  },
+  "guid:6b350d8ec665ec000859e801": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Mãe, filho de 11 meses e babá também morreram no acidente",
+   "discovered_at": "2026-12-30T14:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b350d8ec665ec000859e801",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e5e599f6-03f7-4a91-8e3c-b42352c8351b.png",
+   "key": "guid:6b350d8ec665ec000859e801",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T13:58:02+00:00",
+   "status": "pending",
+   "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
+   "updated_at": "2026-12-30T14:10:17+00:00",
+   "url": "https://marioadolfo.com/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios/",
+   "url_hash": "58add99583a62208a50a9385"
+  },
+  "guid:6b350e4fc665ec000859e81a": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "A vítima foi amarrada com uma corda de nylon e agredida diversas vezes com um pedaço de madeira",
+   "discovered_at": "2026-12-30T14:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b350e4fc665ec000859e81a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ca764db2-cd9c-4780-b166-0c504dcbe1d8.jpeg",
+   "key": "guid:6b350e4fc665ec000859e81a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T14:00:30+00:00",
+   "status": "pending",
+   "title": "Mãe e vizinho são presos por tortura cometido contra adolescente de 12 anos no AM",
+   "updated_at": "2026-12-30T14:10:17+00:00",
+   "url": "https://marioadolfo.com/mae-e-vizinho-sao-presos-por-tortura-cometido-contra-adolescente-de-12-anos-no-am/",
+   "url_hash": "ad64633cf2bda2277a44f0bd"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T14:00:28+00:00",
+  "last_run_at": "2026-12-30T14:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T14:00:30+00:00"
+  "saved_at": "2026-12-30T14:10:17+00:00"
  },
  "schema": 1
 }
