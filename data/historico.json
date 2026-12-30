@@ -45336,11 +45336,19 @@
    "url_hash": "ec2319526b4b1cd9c460907b"
   },
   "guid:6b33b9c4c665ec000859e4be": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:00:29+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590573666426857",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Monitoramento por satélite permitiu identificar a retirada de vegetação nativa sem autorização ambiental",
    "discovered_at": "2026-12-29T14:00:41+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590573666426857",
    "formats": [
     "link"
    ],
@@ -45348,20 +45356,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/028009c3-f332-4a74-be4c-a83b0942af0a.jpeg",
    "key": "guid:6b33b9c4c665ec000859e4be",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590573666426857"
+   },
    "source_published_at": "2026-12-29T13:49:39+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ipaam multa homem em mais de R$ 165 mil por desmatamento em Manicoré",
-   "updated_at": "2026-12-29T14:00:41+00:00",
+   "updated_at": "2026-12-30T04:00:29+00:00",
    "url": "https://marioadolfo.com/ipaam-multa-homem-em-mais-de-r-165-mil-por-desmatamento-em-manicore/",
    "url_hash": "6fe7e80ca1262e52e9771785"
   },
   "guid:6b33ba8ec665ec000859e4d2": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:00:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590573999760157",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Etapa final, realizada no Curral Zeca Xibelão, avaliou composições das categorias Toada de Galera e Toada Livre para o álbum da temporada 2027",
    "discovered_at": "2026-12-29T14:00:41+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590573999760157",
    "formats": [
     "link"
    ],
@@ -45369,20 +45387,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c43a5175-2003-4207-a7f2-77715957804f.jpeg",
    "key": "guid:6b33ba8ec665ec000859e4d2",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590573999760157"
+   },
    "source_published_at": "2026-12-29T13:51:51+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Caprichoso conclui etapa de seleção de toadas para o Festival 2027",
-   "updated_at": "2026-12-29T14:00:41+00:00",
+   "updated_at": "2026-12-30T04:00:52+00:00",
    "url": "https://marioadolfo.com/caprichoso-conclui-etapa-de-selecao-de-toadas-para-o-festival-2027/",
    "url_hash": "4fdd7888a011a535a669d70a"
   },
   "guid:6b33bc8ac665ec000859e4e9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:01:16+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590574393093451",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Projeto idealizado pelo artista em 2017 foi concluído pelo filho, Arlindo Neto, e reúne seis toadas do Caprichoso.",
    "discovered_at": "2026-12-29T14:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590574393093451",
    "formats": [
     "link"
    ],
@@ -45390,20 +45418,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cbc3e446-4881-4814-a9a7-b343d2949013.jpeg",
    "key": "guid:6b33bc8ac665ec000859e4e9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590574393093451"
+   },
    "source_published_at": "2026-12-29T14:07:24+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Arlindo Júnior ganha álbum acústico inédito com gravações originais de 2017",
-   "updated_at": "2026-12-29T14:20:18+00:00",
+   "updated_at": "2026-12-30T04:01:16+00:00",
    "url": "https://marioadolfo.com/arlindo-junior-ganha-album-acustico-inedito-com-gravacoes-originais-de-2017/",
    "url_hash": "7b80d7f51d7ae5d45eb8b10a"
   },
   "guid:6b33beacc665ec000859e503": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:01:41+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590574763093414",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Relatório aponta problemas no fornecimento de alimentação, calor excessivo nas celas, falhas na assistência à saúde e restrições ao acesso à remição de pena",
    "discovered_at": "2026-12-29T14:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590574763093414",
    "formats": [
     "link"
    ],
@@ -45411,20 +45449,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/49fab50f-c5fd-43e2-b7fe-212e8f4e155c.jpeg",
    "key": "guid:6b33beacc665ec000859e503",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590574763093414"
+   },
    "source_published_at": "2026-12-29T14:09:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defensoria identifica irregularidades durante inspeção na unidade prisional de Tabatinga",
-   "updated_at": "2026-12-29T14:20:18+00:00",
+   "updated_at": "2026-12-30T04:01:41+00:00",
    "url": "https://marioadolfo.com/defensoria-identifica-irregularidades-durante-inspecao-na-unidade-prisional-de-tabatinga/",
    "url_hash": "3f7e588a76e8cd7a0295a7ac"
   },
   "guid:6b33bf5ec665ec000859e517": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:02:06+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590575016426722",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "A medida está publicada no Diário Oficial da União desta terça-feira",
    "discovered_at": "2026-12-29T14:20:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590575016426722",
    "formats": [
     "link"
    ],
@@ -45432,11 +45480,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2522d3b6-1f3b-4c80-aee4-8e574cc133a1.jpg",
    "key": "guid:6b33bf5ec665ec000859e517",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590575016426722"
+   },
    "source_published_at": "2026-12-29T14:12:37+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Anvisa determina recolhimento de lote de água Indaiá",
-   "updated_at": "2026-12-29T14:20:18+00:00",
+   "updated_at": "2026-12-30T04:02:06+00:00",
    "url": "https://marioadolfo.com/anvisa-determina-recolhimento-de-lote-de-agua-indaia/",
    "url_hash": "4142ee014288ef94341a05ab"
   },
@@ -45948,9 +45998,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T03:50:18+00:00",
+  "last_run_at": "2026-12-30T04:00:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T03:50:20+00:00"
+  "saved_at": "2026-12-30T04:02:06+00:00"
  },
  "schema": 1
 }
