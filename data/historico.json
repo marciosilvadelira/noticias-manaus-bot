@@ -45586,14 +45586,56 @@
    "updated_at": "2026-12-30T18:10:19+00:00",
    "url": "https://marioadolfo.com/prato-cheio-serviu-3-4-milhoes-de-refeicoes-no-amazonas-em-2026/",
    "url_hash": "3332f4d03403cb67c42a540d"
+  },
+  "guid:6b3547fac665ec000859e99d": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Crianças, idosos, gestantes e pessoas com doenças respiratórias ou cardiovasculares merecem atenção especial",
+   "discovered_at": "2026-12-30T18:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3547fac665ec000859e99d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7db73612-f30b-45ab-8843-ce6f83a30b0e.jpeg",
+   "key": "guid:6b3547fac665ec000859e99d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T18:08:18+00:00",
+   "status": "pending",
+   "title": "Defesa Civil orienta população sobre exposição à fumaça durante o Réveillon",
+   "updated_at": "2026-12-30T18:20:20+00:00",
+   "url": "https://marioadolfo.com/defesa-civil-orienta-populacao-sobre-exposicao-a-fumaca-durante-o-reveillon/",
+   "url_hash": "daa98d49432cab36f8892823"
+  },
+  "guid:6b3548c1c665ec000859e9b7": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Com investimento de R$ 54,8 milhões e geração de mais de 500 empregos, estruturas reforçam a segurança no transporte e impulsionam a economia em 29 municípios",
+   "discovered_at": "2026-12-30T18:20:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3548c1c665ec000859e9b7",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a072de99-3979-4cfc-9bb1-ee927601867d.jpeg",
+   "key": "guid:6b3548c1c665ec000859e9b7",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T18:11:09+00:00",
+   "status": "pending",
+   "title": "Interior do Amazonas recebe 34 novos terminais para transporte fluvial",
+   "updated_at": "2026-12-30T18:20:20+00:00",
+   "url": "https://marioadolfo.com/interior-do-amazonas-recebe-34-novos-terminais-para-transporte-fluvial/",
+   "url_hash": "6022ed4da8f39d647aaa7d80"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T18:10:19+00:00",
+  "last_run_at": "2026-12-30T18:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T18:10:20+00:00"
+  "saved_at": "2026-12-30T18:20:20+00:00"
  },
  "schema": 1
 }
