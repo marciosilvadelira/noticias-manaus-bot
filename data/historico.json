@@ -45628,14 +45628,56 @@
    "updated_at": "2026-12-30T18:20:20+00:00",
    "url": "https://marioadolfo.com/interior-do-amazonas-recebe-34-novos-terminais-para-transporte-fluvial/",
    "url_hash": "6022ed4da8f39d647aaa7d80"
+  },
+  "guid:6b354a1ec665ec000859e9cf": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Ela ficou conhecida por ter abandonado um amigo na mesma montanha, em 2025. Ela está gravida e apresentou dores abdominais",
+   "discovered_at": "2026-12-30T18:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b354a1ec665ec000859e9cf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4a9ca80c-9176-4af3-941a-ffe9cebc6018.jpg",
+   "key": "guid:6b354a1ec665ec000859e9cf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T18:20:22+00:00",
+   "status": "pending",
+   "title": "Amazonense Thayane Smith passa mal durante trilha e é resgatada no Pico Paraná",
+   "updated_at": "2026-12-30T18:30:22+00:00",
+   "url": "https://marioadolfo.com/amazonense-thayane-smith-passa-mal-durante-trilha-e-e-resgatada-no-pico-parana/",
+   "url_hash": "cd2a94d553be3a0bdbd192bc"
+  },
+  "guid:6b354c61c665ec000859e9f0": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Silvinei passou cerca de um ano preso preventivamente, a partir de agosto de 2023, e foi solto com tornozeleira eletrônica.",
+   "discovered_at": "2026-12-30T18:30:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b354c61c665ec000859e9f0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/22c8cdde-822b-4713-9095-a1ccae98cca3.JPG",
+   "key": "guid:6b354c61c665ec000859e9f0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T18:25:52+00:00",
+   "status": "pending",
+   "title": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria de R$ 23 mil cassada",
+   "updated_at": "2026-12-30T18:30:22+00:00",
+   "url": "https://marioadolfo.com/ex-diretor-da-prf-silvinei-vasques-tem-aposentadoria-de-r-23-mil-cassada/",
+   "url_hash": "1f95a67e5998739d173f5217"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T18:20:19+00:00",
+  "last_run_at": "2026-12-30T18:30:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T18:20:20+00:00"
+  "saved_at": "2026-12-30T18:30:23+00:00"
  },
  "schema": 1
 }
