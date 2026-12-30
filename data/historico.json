@@ -45734,6 +45734,27 @@
    "url": "https://marioadolfo.com/moraes-mantem-pena-de-bolsonaro-em-27-anos-de-prisao-por-trama-golpista/",
    "url_hash": "0bfcde138ad0545ee29cd4ba"
   },
+  "guid:6b356168c665ec000859ea6f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Contribuintes poderão pagar o imposto em cota única, com desconto de até 10%, ou parcelar o valor em até três vezes",
+   "discovered_at": "2026-12-30T21:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b356168c665ec000859ea6f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/eae99367-816d-4208-8f25-b992dd7c3eb2.jpeg",
+   "key": "guid:6b356168c665ec000859ea6f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T21:30:00+00:00",
+   "status": "pending",
+   "title": "Confira o calendário de pagamento do IPVA 2027 no Amazonas",
+   "updated_at": "2026-12-30T21:40:20+00:00",
+   "url": "https://marioadolfo.com/confira-o-calendario-de-pagamento-do-ipva-2027-no-amazonas/",
+   "url_hash": "c03757f332f9b5f9593686e1"
+  },
   "guid:6b3561ecc665ec000859ea8b": {
    "attempts": [],
    "category": "Polícia",
@@ -45780,9 +45801,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T21:30:22+00:00",
+  "last_run_at": "2026-12-30T21:40:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T21:30:23+00:00"
+  "saved_at": "2026-12-30T21:40:20+00:00"
  },
  "schema": 1
 }
