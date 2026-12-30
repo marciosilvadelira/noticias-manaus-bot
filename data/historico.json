@@ -45544,14 +45544,56 @@
    "updated_at": "2026-12-30T18:00:33+00:00",
    "url": "https://marioadolfo.com/tce-am-destaca-fiscalizacao-de-recursos-da-saude-em-balanco-de-2026/",
    "url_hash": "f03a9aa9908dccd91dc22e6c"
+  },
+  "guid:6b35460cc665ec000859e94f": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Servidores da Semsa vão ofertar atendimentos clínicos e promover ações de fiscalização sanitária",
+   "discovered_at": "2026-12-30T18:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b35460cc665ec000859e94f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e6300be0-91f4-47c5-96eb-e227cd6bed77.jpg",
+   "key": "guid:6b35460cc665ec000859e94f",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T17:59:03+00:00",
+   "status": "pending",
+   "title": "Manaus terá operação especial de saúde durante o Réveillon 2027",
+   "updated_at": "2026-12-30T18:10:19+00:00",
+   "url": "https://marioadolfo.com/manaus-tera-operacao-especial-de-saude-durante-o-reveillon-2027/",
+   "url_hash": "9689d0f2e7864d93344707b9"
+  },
+  "guid:6b35477bc665ec000859e985": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Programa oferece almoço a R$ 1 nos restaurantes populares e sopa gratuita nas cozinhas populares, atendendo pessoas em situação de vulnerabilidade social",
+   "discovered_at": "2026-12-30T18:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b35477bc665ec000859e985",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b3cef4d9-9773-4a14-815c-7aef530d3f0e.jpeg",
+   "key": "guid:6b35477bc665ec000859e985",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T18:04:59+00:00",
+   "status": "pending",
+   "title": "Prato Cheio serviu 3,4 milhões de refeições no Amazonas em 2026",
+   "updated_at": "2026-12-30T18:10:19+00:00",
+   "url": "https://marioadolfo.com/prato-cheio-serviu-3-4-milhoes-de-refeicoes-no-amazonas-em-2026/",
+   "url_hash": "3332f4d03403cb67c42a540d"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T18:00:33+00:00",
+  "last_run_at": "2026-12-30T18:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T18:00:34+00:00"
+  "saved_at": "2026-12-30T18:10:20+00:00"
  },
  "schema": 1
 }
