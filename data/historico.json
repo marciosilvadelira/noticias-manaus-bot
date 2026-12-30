@@ -45313,14 +45313,56 @@
    "updated_at": "2026-12-30T14:30:27+00:00",
    "url": "https://marioadolfo.com/garantido-reune-hoje-israel-david-joao-paulo-e-sebastiao-em-pre-reveillon-na-cidade-garantido/",
    "url_hash": "d689a242f4617c7997b0c6f3"
+  },
+  "guid:6b351d72c665ec000859e842": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Vítima foi torturada por suspeita de cometer roubos na zona norte, mas conseguiu fugir e pedir ajuda.",
+   "discovered_at": "2026-12-30T15:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b351d72c665ec000859e842",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9476d523-8150-4ecf-ba5b-3b7820c64f17.webp",
+   "key": "guid:6b351d72c665ec000859e842",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T15:06:14+00:00",
+   "status": "pending",
+   "title": "Suspeito de roubos tem dedos decepados em ‘tribunal do crime’ em Manaus",
+   "updated_at": "2026-12-30T15:10:19+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-roubos-tem-dedos-decepados-em-tribunal-do-crime-em-manaus/",
+   "url_hash": "2a618aea09cc366a7f97ac80"
+  },
+  "guid:6b351e1ec665ec000859e859": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito usou uma barra de ferro e uma espátula durante discussão motivada por questões profissionais.",
+   "discovered_at": "2026-12-30T15:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b351e1ec665ec000859e859",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/42dffb33-9e8a-4951-ab27-fa5e63def3a7.jpeg",
+   "key": "guid:6b351e1ec665ec000859e859",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T15:08:03+00:00",
+   "status": "pending",
+   "title": "Homem é preso por tentativa de homicídio após agredir colega de trabalho em Manaus",
+   "updated_at": "2026-12-30T15:10:19+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-por-tentativa-de-homicidio-apos-agredir-colega-de-trabalho-em-manaus/",
+   "url_hash": "6f67226aa599e75158006bff"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T15:00:27+00:00",
+  "last_run_at": "2026-12-30T15:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T15:00:28+00:00"
+  "saved_at": "2026-12-30T15:10:20+00:00"
  },
  "schema": 1
 }
