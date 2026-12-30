@@ -45397,14 +45397,56 @@
    "updated_at": "2026-12-30T15:50:20+00:00",
    "url": "https://marioadolfo.com/manaus-entrega-576-apartamentos-do-minha-casa-minha-vida-em-2026/",
    "url_hash": "e743550d9d635d7cc7ec74a8"
+  },
+  "guid:6b3528c6c665ec000859e8a5": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Jovem de 19 anos também foi espancado e encaminhado ao Hospital João Lúcio após perseguição na zona norte.",
+   "discovered_at": "2026-12-30T16:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3528c6c665ec000859e8a5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7c46b543-3c8e-4cfc-b219-eb609b313c4a.webp",
+   "key": "guid:6b3528c6c665ec000859e8a5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T15:54:54+00:00",
+   "status": "pending",
+   "title": "Suspeito de roubo de moto morre após ser agredido em Manaus",
+   "updated_at": "2026-12-30T16:10:17+00:00",
+   "url": "https://marioadolfo.com/suspeito-de-roubo-de-moto-morre-apos-ser-agredido-em-manaus/",
+   "url_hash": "b570ec25a9a66c48e6f3ea98"
+  },
+  "guid:6b352990c665ec000859e8bf": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Festa na Praça Digital Cristo Redentor começa às 19h desta quarta-feira (31) e terá queima de fogos, shows musicais e sorteio de prêmios.",
+   "discovered_at": "2026-12-30T16:10:17+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b352990c665ec000859e8bf",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9a8adc6c-1aff-409a-a80d-352ec863842d.jpg",
+   "key": "guid:6b352990c665ec000859e8bf",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T15:57:02+00:00",
+   "status": "pending",
+   "title": "Parintins terá shows de Caprichoso e Garantido no Réveillon 2027",
+   "updated_at": "2026-12-30T16:10:17+00:00",
+   "url": "https://marioadolfo.com/parintins-tera-shows-de-caprichoso-e-garantido-no-reveillon-2027/",
+   "url_hash": "b29b0bb47b24dad85961d61e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T16:00:31+00:00",
+  "last_run_at": "2026-12-30T16:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T16:00:32+00:00"
+  "saved_at": "2026-12-30T16:10:18+00:00"
  },
  "schema": 1
 }
