@@ -45158,12 +45158,12 @@
    "guid": "6b342147c665ec000859e766",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/43a39688-2411-4540-9644-9772af37a184.jpeg",
    "key": "guid:6b342147c665ec000859e766",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T21:13:08+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Confira os itens permitidos e proibidos no Réveillon de Manaus 2027",
-   "updated_at": "2026-12-29T21:20:37+00:00",
+   "updated_at": "2026-12-30T21:20:20+00:00",
    "url": "https://marioadolfo.com/confira-os-itens-permitidos-e-proibidos-no-reveillon-de-manaus-2027/",
    "url_hash": "b4d90ec7643aee1ec0c8dfd7"
   },
@@ -45179,12 +45179,12 @@
    "guid": "6b342277c665ec000859e782",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/433a1d02-e3bf-45f0-9e8f-faae77eb2b07.jpeg",
    "key": "guid:6b342277c665ec000859e782",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T21:14:59+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Mãe e vizinho são presos por tortura de adolescente em Silves",
-   "updated_at": "2026-12-29T21:30:25+00:00",
+   "updated_at": "2026-12-30T21:20:20+00:00",
    "url": "https://marioadolfo.com/mae-e-vizinho-sao-presos-por-tortura-de-adolescente-em-silves/",
    "url_hash": "6d4ecb0d0e7c6385a1ceee58"
   },
@@ -45780,9 +45780,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T21:10:19+00:00",
+  "last_run_at": "2026-12-30T21:20:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T21:10:19+00:00"
+  "saved_at": "2026-12-30T21:20:21+00:00"
  },
  "schema": 1
 }
