@@ -45137,12 +45137,12 @@
    "guid": "6b3420f3c665ec000859e751",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2aaa0a8f-ffad-4baf-8a24-9226983699f7.webp",
    "key": "guid:6b3420f3c665ec000859e751",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-29T21:07:55+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
-   "updated_at": "2026-12-29T21:20:37+00:00",
+   "updated_at": "2026-12-30T21:10:19+00:00",
    "url": "https://marioadolfo.com/vorcaro-passa-mal-no-presidio-e-e-levado-a-hospital-em-brasilia/",
    "url_hash": "b3f008bd6148274f90d28469"
   },
@@ -45780,9 +45780,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T21:00:26+00:00",
+  "last_run_at": "2026-12-30T21:10:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T21:00:27+00:00"
+  "saved_at": "2026-12-30T21:10:19+00:00"
  },
  "schema": 1
 }
