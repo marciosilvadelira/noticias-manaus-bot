@@ -45292,14 +45292,35 @@
    "updated_at": "2026-12-30T14:10:17+00:00",
    "url": "https://marioadolfo.com/mae-e-vizinho-sao-presos-por-tortura-cometido-contra-adolescente-de-12-anos-no-am/",
    "url_hash": "ad64633cf2bda2277a44f0bd"
+  },
+  "guid:6b351367c665ec000859e82d": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Espetáculo “Garantido, o Eterno Campeão” ainda terá Batucada, grupos e artistas convidados para lembrar a história vencedora de 33 titulos de campeão do festival",
+   "discovered_at": "2026-12-30T14:30:27+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b351367c665ec000859e82d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8e75de85-1e58-4546-b43f-12155eff34a5.jpeg",
+   "key": "guid:6b351367c665ec000859e82d",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T14:22:52+00:00",
+   "status": "pending",
+   "title": "Garantido reúne hoje Israel, David, Joâo Paulo e  Sebastião em pré-reveillon, na Cidade Garantido",
+   "updated_at": "2026-12-30T14:30:27+00:00",
+   "url": "https://marioadolfo.com/garantido-reune-hoje-israel-david-joao-paulo-e-sebastiao-em-pre-reveillon-na-cidade-garantido/",
+   "url_hash": "d689a242f4617c7997b0c6f3"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T14:20:19+00:00",
+  "last_run_at": "2026-12-30T14:30:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T14:20:20+00:00"
+  "saved_at": "2026-12-30T14:30:27+00:00"
  },
  "schema": 1
 }
