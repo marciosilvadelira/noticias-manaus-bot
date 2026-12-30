@@ -45376,14 +45376,35 @@
    "updated_at": "2026-12-30T15:30:25+00:00",
    "url": "https://marioadolfo.com/manaus-inaugura-primeira-rua-gastronomica-no-centro/",
    "url_hash": "9821971805d2adf7adf8e783"
+  },
+  "guid:6b35253ec665ec000859e885": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Moradias no Parque das Tribos receberam investimento de R$ 92,1 milhões e foram entregues semimobiliadas a famílias de baixa renda.",
+   "discovered_at": "2026-12-30T15:50:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b35253ec665ec000859e885",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d7768123-a6e5-4b38-8633-ae00f76114a4.jpg",
+   "key": "guid:6b35253ec665ec000859e885",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T15:39:46+00:00",
+   "status": "pending",
+   "title": "Manaus entrega 576 apartamentos do Minha Casa, Minha Vida em 2026",
+   "updated_at": "2026-12-30T15:50:20+00:00",
+   "url": "https://marioadolfo.com/manaus-entrega-576-apartamentos-do-minha-casa-minha-vida-em-2026/",
+   "url_hash": "e743550d9d635d7cc7ec74a8"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T15:40:18+00:00",
+  "last_run_at": "2026-12-30T15:50:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T15:40:19+00:00"
+  "saved_at": "2026-12-30T15:50:20+00:00"
  },
  "schema": 1
 }
