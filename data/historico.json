@@ -45460,14 +45460,35 @@
    "updated_at": "2026-12-30T17:40:20+00:00",
    "url": "https://marioadolfo.com/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
    "url_hash": "7fe05c296570f621308e79d4"
+  },
+  "guid:6b3541e0c665ec000859e8ee": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Apesar da queda, país criou 1,25 milhão de empregos formais em 2026",
+   "discovered_at": "2026-12-30T17:43:51+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3541e0c665ec000859e8ee",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed724c70-5f18-4a55-a3ff-66a632c47a63.jpg",
+   "key": "guid:6b3541e0c665ec000859e8ee",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-30T17:40:42+00:00",
+   "status": "pending",
+   "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+   "updated_at": "2026-12-30T17:43:51+00:00",
+   "url": "https://marioadolfo.com/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo/",
+   "url_hash": "73658fabacb8d44fb9efdac9"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T17:40:20+00:00",
+  "last_run_at": "2026-12-30T17:43:51+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T17:40:21+00:00"
+  "saved_at": "2026-12-30T17:43:52+00:00"
  },
  "schema": 1
 }
