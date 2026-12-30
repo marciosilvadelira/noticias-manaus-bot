@@ -45491,11 +45491,19 @@
    "url_hash": "4142ee014288ef94341a05ab"
   },
   "guid:6b33c228c665ec000859e52c": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:10:23+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590581579759399",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Mensagem racista também ameaça estuprar e matar sua filha de 6 anos",
    "discovered_at": "2026-12-29T14:30:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590581579759399",
    "formats": [
     "link"
    ],
@@ -45503,20 +45511,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/41c0b37c-f938-4053-bf3f-c6c25413c609.jpg",
    "key": "guid:6b33c228c665ec000859e52c",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590581579759399"
+   },
    "source_published_at": "2026-12-29T14:25:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
-   "updated_at": "2026-12-29T14:30:26+00:00",
+   "updated_at": "2026-12-30T04:10:23+00:00",
    "url": "https://marioadolfo.com/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-a-pf/",
    "url_hash": "0c032f446dbacaa527876737"
   },
   "guid:6b33c37ac665ec000859e540": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:10:48+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590581823092708",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "De janeiro a novembro, o órgão contabilizou 41.010 atendimentos gerais realizados nos postos da rede municipal",
    "discovered_at": "2026-12-29T14:30:26+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590581823092708",
    "formats": [
     "link"
    ],
@@ -45524,20 +45542,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7d63db82-7053-4e1d-85df-8fc9da892c97.jpeg",
    "key": "guid:6b33c37ac665ec000859e540",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590581823092708"
+   },
    "source_published_at": "2026-12-29T14:29:27+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Sine Manaus insere mais de 6,4 mil trabalhadores no mercado",
-   "updated_at": "2026-12-29T14:30:26+00:00",
+   "updated_at": "2026-12-30T04:10:48+00:00",
    "url": "https://marioadolfo.com/sine-manaus-insere-mais-de-6-4-mil-trabalhadores-no-mercado/",
    "url_hash": "32256cfc7e21ba3a0e7e6616"
   },
   "guid:6b33d3a4c665ec000859e557": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:11:11+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590582063092684",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Seis aviões atuarão em incêndios em Porto de Moz, no Pará",
    "discovered_at": "2026-12-29T15:40:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590582063092684",
    "formats": [
     "link"
    ],
@@ -45545,20 +45573,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c30c898f-020d-4647-980e-2f005d88fa3d.jpg",
    "key": "guid:6b33d3a4c665ec000859e557",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590582063092684"
+   },
    "source_published_at": "2026-12-29T15:39:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
-   "updated_at": "2026-12-29T15:40:19+00:00",
+   "updated_at": "2026-12-30T04:11:11+00:00",
    "url": "https://marioadolfo.com/ministerio-reforca-combate-em-areas-que-levam-fumaca-a-santarem/",
    "url_hash": "8397352ef7e079bc0de3c839"
   },
   "guid:6b33d868c665ec000859e56d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:11:34+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590582353092655",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Crime que repercutiu no município teria ocorrido após a vítima cobrar dívida de drogas do autor",
    "discovered_at": "2026-12-29T16:00:41+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590582353092655",
    "formats": [
     "link"
    ],
@@ -45566,11 +45604,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a7e2abea-68b0-4c7e-a72e-1f6d5fda447e.jpeg",
    "key": "guid:6b33d868c665ec000859e56d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590582353092655"
+   },
    "source_published_at": "2026-12-29T15:59:02+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito de matar desafeto após cobrança de dívida é preso em Itapiranga",
-   "updated_at": "2026-12-29T16:00:41+00:00",
+   "updated_at": "2026-12-30T04:11:34+00:00",
    "url": "https://marioadolfo.com/suspeito-de-matar-desafeto-apos-cobranca-de-divida-e-preso-em-itapiranga/",
    "url_hash": "b0d4c8f4566b93380b2dee3a"
   },
@@ -45596,11 +45636,19 @@
    "url_hash": "c6442764ddf0b8da99c9d09f"
   },
   "guid:6b33dd9dc665ec000859e598": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-30T04:11:58+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1590582579759299",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A estrutura será montada no Sumaúma Park Shopping, localizado na avenida Noel Nutels, na zona Norte",
    "discovered_at": "2026-12-29T16:30:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1590582579759299",
    "formats": [
     "link"
    ],
@@ -45608,11 +45656,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2f9fb6f0-eab8-4f53-9038-da0621ecb25f.webp",
    "key": "guid:6b33dd9dc665ec000859e598",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1590582579759299"
+   },
    "source_published_at": "2026-12-29T16:24:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus recebe Casa de Vidro do BBB 27 pelo segundo ano consecutivo",
-   "updated_at": "2026-12-29T16:30:25+00:00",
+   "updated_at": "2026-12-30T04:11:58+00:00",
    "url": "https://marioadolfo.com/manaus-recebe-casa-de-vidro-do-bbb-27-pelo-segundo-ano-consecutivo/",
    "url_hash": "47006bff9af916eb542933ba"
   },
@@ -45998,9 +46048,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-30T04:00:25+00:00",
+  "last_run_at": "2026-12-30T04:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-30T04:02:06+00:00"
+  "saved_at": "2026-12-30T04:11:58+00:00"
  },
  "schema": 1
 }
