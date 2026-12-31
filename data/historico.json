@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ae5e73152c09500099e0039": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:02:13+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525270059623885",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Antes da ocorrência, o condutor teria se envolvido anteriormente em um acidente no bairro Santa Etelvina",
-   "discovered_at": "2026-10-31T13:10:14+00:00",
-   "fb_post_id": "107393769293726_1525270059623885",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae5e73152c09500099e0039",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/af06d002-f3e3-42db-aded-c2cc4c43bc8f.jpeg",
-   "key": "guid:6ae5e73152c09500099e0039",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525270059623885"
-   },
-   "source_published_at": "2026-10-31T13:09:48+00:00",
-   "status": "published",
-   "title": "Motorista embriagado invade e destrói muro de delegacia no bairro Cidade Nova",
-   "updated_at": "2026-11-01T04:02:13+00:00",
-   "url": "https://marioadolfo.com/motorista-embriagado-destroi-muro-de-delegacia-no-bairro-cidade-nova/",
-   "url_hash": "c866676ceb5d1172e61d4dad"
-  },
-  "guid:6ae5f87d52c09500099e0054": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:10:24+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525275429623348",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Podem se inscrever pessoas a partir de 15 anos interessadas em concluir o Ensino Fundamental II e maiores de 18 anos que desejam finalizar o Ensino Médio",
-   "discovered_at": "2026-10-31T14:20:15+00:00",
-   "fb_post_id": "107393769293726_1525275429623348",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae5f87d52c09500099e0054",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b44306bb-5332-4fad-a995-f05bb5f0409c.jpg",
-   "key": "guid:6ae5f87d52c09500099e0054",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525275429623348"
-   },
-   "source_published_at": "2026-10-31T14:19:32+00:00",
-   "status": "published",
-   "title": "Fundação Bradesco abre 60 vagas da EJA para turmas de 2027 em Manaus",
-   "updated_at": "2026-11-01T04:10:24+00:00",
-   "url": "https://marioadolfo.com/fundacao-bradesco-abre-60-vagas-da-eja-para-turmas-de-2027-em-manaus/",
-   "url_hash": "7a5bbd18598ca28b88a2cad2"
-  },
-  "guid:6ae5f90852c09500099e0068": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:10:50+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525275679623323",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Proposta cria regras mais duras de prisão para chefes de facções",
-   "discovered_at": "2026-10-31T14:30:18+00:00",
-   "fb_post_id": "107393769293726_1525275679623323",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae5f90852c09500099e0068",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7f37845d-bf25-4081-a874-c04d2759c043.jpg",
-   "key": "guid:6ae5f90852c09500099e0068",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525275679623323"
-   },
-   "source_published_at": "2026-10-31T14:21:37+00:00",
-   "status": "published",
-   "title": "Alcolumbre marca votação da PEC da segurança pública para terça-feira",
-   "updated_at": "2026-11-01T04:10:50+00:00",
-   "url": "https://marioadolfo.com/alcolumbre-marca-votacao-da-pec-da-seguranca-publica-para-terca-feira/",
-   "url_hash": "63c70d248729eb67c10faa62"
-  },
-  "guid:6ae5fa0e52c09500099e0082": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:11:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525275936289964",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "",
-   "description": "A ação da Polícia Federal resultou também na apreensão de equipamentos e uma embarcação no Alto Rio Solimões",
-   "discovered_at": "2026-10-31T14:30:18+00:00",
-   "fb_post_id": "107393769293726_1525275936289964",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae5fa0e52c09500099e0082",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cbbdb764-f7c5-422e-a5b0-a4a5691540bd.jpg",
-   "key": "guid:6ae5fa0e52c09500099e0082",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525275936289964"
-   },
-   "source_published_at": "2026-10-31T14:26:51+00:00",
-   "status": "published",
-   "title": "Operação inutiliza dragas usadas no garimpo ilegal em Tabatinga",
-   "updated_at": "2026-11-01T04:11:15+00:00",
-   "url": "https://marioadolfo.com/operacao-inutiliza-dragas-usadas-no-garimpo-ilegal-em-tabatinga/",
-   "url_hash": "977d01266d78ab84520b4e02"
-  },
-  "guid:6ae5fad952c09500099e0096": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:11:41+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525276286289929",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Parintins está com a qualidade do ar “péssima”, enquanto na capital, Manaus,  é considerada “ruim”",
-   "discovered_at": "2026-10-31T14:40:14+00:00",
-   "fb_post_id": "107393769293726_1525276286289929",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae5fad952c09500099e0096",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c8aca7fe-0302-4eb6-8025-db2113befadb.jpg",
-   "key": "guid:6ae5fad952c09500099e0096",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525276286289929"
-   },
-   "source_published_at": "2026-10-31T14:31:52+00:00",
-   "status": "published",
-   "title": "Mesmo com chuva, fumaça deixa qualidade do ar péssima em cidades do AM",
-   "updated_at": "2026-11-01T04:11:41+00:00",
-   "url": "https://marioadolfo.com/mesmo-com-chuva-fumaca-deixa-qualidade-do-ar-pessima-em-cidades-do-am/",
-   "url_hash": "b1a034e6c535821df9d18dbe"
-  },
   "guid:6ae5fd9e52c09500099e00ac": {
    "attempts": [
     {
@@ -45220,11 +45065,19 @@
    "url_hash": "ad64633cf2bda2277a44f0bd"
   },
   "guid:6b351367c665ec000859e82d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:10:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591665936317630",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Espetáculo “Garantido, o Eterno Campeão” ainda terá Batucada, grupos e artistas convidados para lembrar a história vencedora de 33 titulos de campeão do festival",
    "discovered_at": "2026-12-30T14:30:27+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591665936317630",
    "formats": [
     "link"
    ],
@@ -45232,20 +45085,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/8e75de85-1e58-4546-b43f-12155eff34a5.jpeg",
    "key": "guid:6b351367c665ec000859e82d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591665936317630"
+   },
    "source_published_at": "2026-12-30T14:22:52+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Garantido reúne hoje Israel, David, Joâo Paulo e  Sebastião em pré-reveillon, na Cidade Garantido",
-   "updated_at": "2026-12-30T14:30:27+00:00",
+   "updated_at": "2026-12-31T04:10:22+00:00",
    "url": "https://marioadolfo.com/garantido-reune-hoje-israel-david-joao-paulo-e-sebastiao-em-pre-reveillon-na-cidade-garantido/",
    "url_hash": "d689a242f4617c7997b0c6f3"
   },
   "guid:6b351d72c665ec000859e842": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:10:46+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591666189650938",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Vítima foi torturada por suspeita de cometer roubos na zona norte, mas conseguiu fugir e pedir ajuda.",
    "discovered_at": "2026-12-30T15:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591666189650938",
    "formats": [
     "link"
    ],
@@ -45253,20 +45116,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9476d523-8150-4ecf-ba5b-3b7820c64f17.webp",
    "key": "guid:6b351d72c665ec000859e842",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591666189650938"
+   },
    "source_published_at": "2026-12-30T15:06:14+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito de roubos tem dedos decepados em ‘tribunal do crime’ em Manaus",
-   "updated_at": "2026-12-30T15:10:19+00:00",
+   "updated_at": "2026-12-31T04:10:46+00:00",
    "url": "https://marioadolfo.com/suspeito-de-roubos-tem-dedos-decepados-em-tribunal-do-crime-em-manaus/",
    "url_hash": "2a618aea09cc366a7f97ac80"
   },
   "guid:6b351e1ec665ec000859e859": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:11:09+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591666546317569",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Suspeito usou uma barra de ferro e uma espátula durante discussão motivada por questões profissionais.",
    "discovered_at": "2026-12-30T15:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591666546317569",
    "formats": [
     "link"
    ],
@@ -45274,20 +45147,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/42dffb33-9e8a-4951-ab27-fa5e63def3a7.jpeg",
    "key": "guid:6b351e1ec665ec000859e859",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591666546317569"
+   },
    "source_published_at": "2026-12-30T15:08:03+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Homem é preso por tentativa de homicídio após agredir colega de trabalho em Manaus",
-   "updated_at": "2026-12-30T15:10:19+00:00",
+   "updated_at": "2026-12-31T04:11:09+00:00",
    "url": "https://marioadolfo.com/homem-e-preso-por-tentativa-de-homicidio-apos-agredir-colega-de-trabalho-em-manaus/",
    "url_hash": "6f67226aa599e75158006bff"
   },
   "guid:6b3522aac665ec000859e870": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:11:33+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591666859650871",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Espaço de 190 metros na rua Ferreira Pena reúne bares, restaurantes e seis quiosques, além de receber melhorias na infraestrutura e na mobilidade",
    "discovered_at": "2026-12-30T15:30:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591666859650871",
    "formats": [
     "link"
    ],
@@ -45295,20 +45178,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/5d1778d3-24e4-4c37-8177-c5a9dd19ab07.jpg",
    "key": "guid:6b3522aac665ec000859e870",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591666859650871"
+   },
    "source_published_at": "2026-12-30T15:27:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus inaugura primeira rua gastronômica no Centro",
-   "updated_at": "2026-12-30T15:30:25+00:00",
+   "updated_at": "2026-12-31T04:11:33+00:00",
    "url": "https://marioadolfo.com/manaus-inaugura-primeira-rua-gastronomica-no-centro/",
    "url_hash": "9821971805d2adf7adf8e783"
   },
   "guid:6b35253ec665ec000859e885": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:11:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591667432984147",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Moradias no Parque das Tribos receberam investimento de R$ 92,1 milhões e foram entregues semimobiliadas a famílias de baixa renda.",
    "discovered_at": "2026-12-30T15:50:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591667432984147",
    "formats": [
     "link"
    ],
@@ -45316,11 +45209,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d7768123-a6e5-4b38-8633-ae00f76114a4.jpg",
    "key": "guid:6b35253ec665ec000859e885",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591667432984147"
+   },
    "source_published_at": "2026-12-30T15:39:46+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus entrega 576 apartamentos do Minha Casa, Minha Vida em 2026",
-   "updated_at": "2026-12-30T15:50:20+00:00",
+   "updated_at": "2026-12-31T04:11:57+00:00",
    "url": "https://marioadolfo.com/manaus-entrega-576-apartamentos-do-minha-casa-minha-vida-em-2026/",
    "url_hash": "e743550d9d635d7cc7ec74a8"
   },
@@ -45727,9 +45622,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T04:00:21+00:00",
+  "last_run_at": "2026-12-31T04:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T04:02:04+00:00"
+  "saved_at": "2026-12-31T04:11:57+00:00"
  },
  "schema": 1
 }
