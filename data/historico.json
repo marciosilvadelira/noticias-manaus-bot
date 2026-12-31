@@ -45523,14 +45523,56 @@
    "updated_at": "2026-12-31T13:00:28+00:00",
    "url": "https://marioadolfo.com/mega-da-virada-recebe-apostas-ate-as-22h-de-hoje-premio-e-r-1-bilhao/",
    "url_hash": "8c558fdc939842321669935c"
+  },
+  "guid:6b3664c4c665ec000859eb48": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "ACA e FIEAM reconhecem atuação do senador, que apresentou requerimento de urgência para a votação da proposta que beneficia o setor produtivo amazonense",
+   "discovered_at": "2026-12-31T14:30:32+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3664c4c665ec000859eb48",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/be3b5416-b3b5-4acf-b125-36874b29492b.jpeg",
+   "key": "guid:6b3664c4c665ec000859eb48",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T14:22:41+00:00",
+   "status": "pending",
+   "title": "Com articulação de Braga, isenção de taxa sobre frete aquaviário é prorrogada até 2032",
+   "updated_at": "2026-12-31T14:30:32+00:00",
+   "url": "https://marioadolfo.com/com-articulacao-de-braga-isencao-de-taxa-sobre-frete-aquaviario-e-prorrogada-ate-2032/",
+   "url_hash": "b00c9224170ade3365fe1d35"
+  },
+  "guid:6b366571c665ec000859eb66": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Entre os suspeitos está um homem que cobrava até R$ 500 pelo serviço e uma mulher flagrada em via pública com um filhote de pitbull com as orelhas enfaixadas",
+   "discovered_at": "2026-12-31T14:30:32+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b366571c665ec000859eb66",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a6f4f5ee-844a-43e3-bc00-53861125ab08.jpeg",
+   "key": "guid:6b366571c665ec000859eb66",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T14:24:31+00:00",
+   "status": "pending",
+   "title": "Dupla é presa por corte ilegal de orelhas de cães em Manaus",
+   "updated_at": "2026-12-31T14:30:32+00:00",
+   "url": "https://marioadolfo.com/dupla-e-presa-por-corte-ilegal-de-orelhas-de-caes-em-manaus/",
+   "url_hash": "4c2fa030ee3c4359942551fa"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T14:20:15+00:00",
+  "last_run_at": "2026-12-31T14:30:32+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T14:20:15+00:00"
+  "saved_at": "2026-12-31T14:30:33+00:00"
  },
  "schema": 1
 }
