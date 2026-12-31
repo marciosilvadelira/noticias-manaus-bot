@@ -45188,6 +45188,27 @@
    "url": "https://marioadolfo.com/manaus-tera-operacao-especial-de-saude-durante-o-reveillon-2027/",
    "url_hash": "9689d0f2e7864d93344707b9"
   },
+  "guid:6b35469cc665ec000859e96b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "A Maternidade Dr. Moura Tapajóz, no bairro Compensa, segue também com o funcionamento em regime 24 horas",
+   "discovered_at": "2026-12-31T12:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b35469cc665ec000859e96b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b5ba1a7e-43e5-4b9f-b748-2cb6c9e8d53b.jpg",
+   "key": "guid:6b35469cc665ec000859e96b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T12:00:00+00:00",
+   "status": "pending",
+   "title": "Veja o que funciona em Manaus durante o Réveillon e o feriado de Ano Novo",
+   "updated_at": "2026-12-31T12:10:19+00:00",
+   "url": "https://marioadolfo.com/veja-o-que-funciona-em-manaus-durante-o-reveillon-e-o-feriado-de-ano-novo/",
+   "url_hash": "a8c9c9cead859229612b978d"
+  },
   "guid:6b35477bc665ec000859e985": {
    "attempts": [
     {
@@ -45439,6 +45460,27 @@
    "url": "https://marioadolfo.com/gabriela-rocha-e-davi-sacer-sao-as-atracoes-do-reveillon-gospel-em-manaus/",
    "url_hash": "bf39ff45441d4aabeb60b9ee"
   },
+  "guid:6b358d2ec665ec000859eac9": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Paralização no Complexo de Produção de Água da Ponta do Ismael comprometeu o abastecimento de água em mais de 30 localidades",
+   "discovered_at": "2026-12-31T12:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b358d2ec665ec000859eac9",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65120774-eebf-40f2-a29f-a337326f1994.jpeg",
+   "key": "guid:6b358d2ec665ec000859eac9",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T12:00:00+00:00",
+   "status": "pending",
+   "title": "Águas de Manaus deve esclarecer interrupção no abastecimento na véspera de Natal",
+   "updated_at": "2026-12-31T12:10:19+00:00",
+   "url": "https://marioadolfo.com/aguas-de-manaus-deve-esclarecer-interrupcao-no-abastecimento-na-vespera-de-natal/",
+   "url_hash": "aefca3cda07d95a6ee8fb908"
+  },
   "guid:6b358e4dc665ec000859eae1": {
    "attempts": [],
    "category": "Brasil",
@@ -45459,14 +45501,35 @@
    "updated_at": "2026-12-31T11:30:25+00:00",
    "url": "https://marioadolfo.com/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
    "url_hash": "991070b941e022be4890c494"
+  },
+  "guid:6b358f50c665ec000859eaf5": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Estão confirmadas as indicações para os 41 ministérios",
+   "discovered_at": "2026-12-31T12:10:19+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b358f50c665ec000859eaf5",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67d335f1-5a94-4dda-8a34-05fb0334b054.webp",
+   "key": "guid:6b358f50c665ec000859eaf5",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T12:00:00+00:00",
+   "status": "pending",
+   "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+   "updated_at": "2026-12-31T12:10:19+00:00",
+   "url": "https://marioadolfo.com/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/",
+   "url_hash": "dd4e3de1c366a24c345cc2f4"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T12:00:25+00:00",
+  "last_run_at": "2026-12-31T12:10:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T12:00:26+00:00"
+  "saved_at": "2026-12-31T12:10:19+00:00"
  },
  "schema": 1
 }
