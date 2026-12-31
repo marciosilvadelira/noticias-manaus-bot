@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6ae7361052c09500099e01d4": {
-   "attempts": [
-    {
-     "at": "2026-11-01T13:00:25+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525653706252187",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Parintins",
-   "description": "Proposta celebra a identidade do povo parintinense, os saberes ancestrais e a genialidade artística que fazem do Boi Negro uma expressão viva da cultura amazônica",
-   "discovered_at": "2026-11-01T13:00:19+00:00",
-   "fb_post_id": "107393769293726_1525653706252187",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae7361052c09500099e01d4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7e847986-c6ac-4d7b-83c7-58eaf63dd99e.jpeg",
-   "key": "guid:6ae7361052c09500099e01d4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525653706252187"
-   },
-   "source_published_at": "2026-11-01T12:57:00+00:00",
-   "status": "published",
-   "title": "Caprichoso anuncia “Criação Que Vem da Alma” como tema do Bicampeonato",
-   "updated_at": "2026-11-01T13:00:25+00:00",
-   "url": "https://marioadolfo.com/caprichoso-anuncia-criacao-que-vem-da-alma-como-tema-do-bicampeonato/",
-   "url_hash": "338f6574464d5d0241dff660"
-  },
   "guid:6ae737cc52c09500099e0206": {
    "attempts": [
     {
@@ -45533,14 +45502,35 @@
    "updated_at": "2026-12-31T12:50:16+00:00",
    "url": "https://marioadolfo.com/comercio-lidera-geracao-de-empregos-no-amazonas-em-novembro/",
    "url_hash": "e3ef2b5a789c78747e78b3df"
+  },
+  "guid:6b364e66c665ec000859eb31": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Bolões digitais vão até 9h do dia 1º e sorteio será às 11h",
+   "discovered_at": "2026-12-31T13:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b364e66c665ec000859eb31",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/56c212af-9b3c-4938-a510-96b95f11c3a7.png",
+   "key": "guid:6b364e66c665ec000859eb31",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T12:50:00+00:00",
+   "status": "pending",
+   "title": "Mega da Virada recebe apostas até às 22h de hoje; prêmio é R$ 1 bilhão",
+   "updated_at": "2026-12-31T13:00:28+00:00",
+   "url": "https://marioadolfo.com/mega-da-virada-recebe-apostas-ate-as-22h-de-hoje-premio-e-r-1-bilhao/",
+   "url_hash": "8c558fdc939842321669935c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T12:50:15+00:00",
+  "last_run_at": "2026-12-31T13:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T12:50:16+00:00"
+  "saved_at": "2026-12-31T13:00:29+00:00"
  },
  "schema": 1
 }
