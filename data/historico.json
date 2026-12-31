@@ -45305,12 +45305,12 @@
    "guid": "6b354eb8c665ec000859ea1b",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/0b0d0af4-95a7-4bba-9848-a474927f4a5d.jpg",
    "key": "guid:6b354eb8c665ec000859ea1b",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-30T18:37:29+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Agente de trânsito é atacado com golpes de terçado no Centro de Manaus",
-   "updated_at": "2026-12-30T18:40:18+00:00",
+   "updated_at": "2026-12-31T18:40:18+00:00",
    "url": "https://marioadolfo.com/agente-de-transito-e-atacado-com-golpes-de-tercado-no-centro-de-manaus/",
    "url_hash": "72b4cfb2e3e2ea0481d20c3b"
   },
@@ -45607,14 +45607,56 @@
    "updated_at": "2026-12-31T18:30:21+00:00",
    "url": "https://marioadolfo.com/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/",
    "url_hash": "5a29b5c3e5f10443f9965d47"
+  },
+  "guid:6b369ee3c665ec000859eba3": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Raça Negra e Simaria estão entre as atrações nacionais da festa, que começa no fim da tarde e segue até a madrugada",
+   "discovered_at": "2026-12-31T18:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b369ee3c665ec000859eba3",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dd9303f9-7e21-4da8-b9eb-e87721953470.jpg",
+   "key": "guid:6b369ee3c665ec000859eba3",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T18:30:59+00:00",
+   "status": "pending",
+   "title": "Réveillon em Manaus terá shows gratuitos em três zonas da cidade nesta quinta",
+   "updated_at": "2026-12-31T18:40:18+00:00",
+   "url": "https://marioadolfo.com/reveillon-em-manaus-tera-shows-gratuitos-em-tres-zonas-da-cidade-nesta-quinta/",
+   "url_hash": "ac8cfcb9075cc832ff6600e0"
+  },
+  "guid:6b369fb8c665ec000859ebbd": {
+   "attempts": [],
+   "category": "Parintins",
+   "description": "Apresentação reuniu Sebastião Júnior, David Assayag, Israel Paulain e João Paulo Faria em uma noite de toadas e confraternização",
+   "discovered_at": "2026-12-31T18:40:18+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b369fb8c665ec000859ebbd",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3602ec77-e0ba-453a-b3a3-c2f6c868df58.jpeg",
+   "key": "guid:6b369fb8c665ec000859ebbd",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T18:36:12+00:00",
+   "status": "pending",
+   "title": "Garantido reúne vozes históricas em show de pré-Réveillon em Parintins",
+   "updated_at": "2026-12-31T18:40:18+00:00",
+   "url": "https://marioadolfo.com/garantido-reune-vozes-historicas-em-show-de-pre-reveillon-em-parintins/",
+   "url_hash": "b04d6277c4aab07546941bf7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T18:30:20+00:00",
+  "last_run_at": "2026-12-31T18:40:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T18:30:21+00:00"
+  "saved_at": "2026-12-31T18:40:18+00:00"
  },
  "schema": 1
 }
