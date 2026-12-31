@@ -45389,12 +45389,12 @@
    "guid": "6b3561ecc665ec000859ea8b",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d34218e1-a054-4d23-b49a-003c10b4950b.png",
    "key": "guid:6b3561ecc665ec000859ea8b",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-30T20:01:44+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Enteado é preso por matar padrasto com tiro de espingarda no peito no AM",
-   "updated_at": "2026-12-30T20:10:18+00:00",
+   "updated_at": "2026-12-31T20:10:18+00:00",
    "url": "https://marioadolfo.com/enteado-e-preso-por-matar-padrasto-com-tiro-de-espingarda-no-peito-no-am/",
    "url_hash": "ba50defdbcb14d8fe037b124"
   },
@@ -45717,9 +45717,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T20:00:23+00:00",
+  "last_run_at": "2026-12-31T20:10:17+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T20:00:24+00:00"
+  "saved_at": "2026-12-31T20:10:18+00:00"
  },
  "schema": 1
 }
