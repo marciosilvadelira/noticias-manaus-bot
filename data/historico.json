@@ -1,191 +1,5 @@
 {
  "items": {
-  "guid:6ae5fd9e52c09500099e00ac": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:12:07+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525276542956570",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Seleção oferece cinco vagas imediatas, além de cadastro de reserva, para cargos de níveis médio/técnico e superior",
-   "discovered_at": "2026-10-31T14:50:15+00:00",
-   "fb_post_id": "107393769293726_1525276542956570",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae5fd9e52c09500099e00ac",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fab7b20e-3636-4a5e-bd5d-30a6f41db2c0.jpg",
-   "key": "guid:6ae5fd9e52c09500099e00ac",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525276542956570"
-   },
-   "source_published_at": "2026-10-31T14:42:20+00:00",
-   "status": "published",
-   "title": "Defensoria Pública do Amazonas lança concurso público com salários de até R$ 8 mil",
-   "updated_at": "2026-11-01T04:12:07+00:00",
-   "url": "https://marioadolfo.com/defensoria-publica-do-amazonas-lanca-concurso-publico-com-salarios-de-ate-r-8-mil/",
-   "url_hash": "b5060869b275e0dd7d3538c2"
-  },
-  "guid:6ae6021b52c09500099e00ca": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:20:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525281802956044",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A participação é gratuita, com certificado, e não exige experiência prévia na área. Inscrição é online",
-   "discovered_at": "2026-10-31T14:59:53+00:00",
-   "fb_post_id": "107393769293726_1525281802956044",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae6021b52c09500099e00ca",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/477cbd42-8594-4115-bce9-270a08906fbd.jpeg",
-   "key": "guid:6ae6021b52c09500099e00ca",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525281802956044"
-   },
-   "source_published_at": "2026-10-31T14:59:36+00:00",
-   "status": "published",
-   "title": "Oficina gratuita de audiovisual abre inscrições em Manaus; iniciativa busca valorizar histórias de idosos",
-   "updated_at": "2026-11-01T04:20:20+00:00",
-   "url": "https://marioadolfo.com/oficina-gratuita-de-audiovisual-abre-inscricoes-em-manaus-iniciativa-busca-valorizar-historias-de-idosos/",
-   "url_hash": "bee05f272743a57b008df81c"
-  },
-  "guid:6ae6061152c09500099e00de": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:20:45+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525282189622672",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Vendas de alguns produtos cresceram 421%",
-   "discovered_at": "2026-10-31T15:20:15+00:00",
-   "fb_post_id": "107393769293726_1525282189622672",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae6061152c09500099e00de",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c3161efe-b875-4d4a-99cd-ee2c09c5bf27.jpg",
-   "key": "guid:6ae6061152c09500099e00de",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525282189622672"
-   },
-   "source_published_at": "2026-10-31T15:16:29+00:00",
-   "status": "published",
-   "title": "Acordo Mercosul-UE eleva exportações brasileiras em 21%",
-   "updated_at": "2026-11-01T04:20:45+00:00",
-   "url": "https://marioadolfo.com/acordo-mercosul-ue-eleva-exportacoes-brasileiras-em-21/",
-   "url_hash": "c1b179fb56124c3ce5f5188f"
-  },
-  "guid:6ae6065452c09500099e00f2": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:21:11+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525282429622648",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Chanceleres conversaram em encontro de ministros do G20",
-   "discovered_at": "2026-10-31T15:20:15+00:00",
-   "fb_post_id": "107393769293726_1525282429622648",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae6065452c09500099e00f2",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dfcccf62-15f5-4425-9f2e-1773a4c63a02.jpg",
-   "key": "guid:6ae6065452c09500099e00f2",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525282429622648"
-   },
-   "source_published_at": "2026-10-31T15:17:23+00:00",
-   "status": "published",
-   "title": "Vieira encontra Rubio nos EUA após vitória de Lula e fuga de Flávio",
-   "updated_at": "2026-11-01T04:21:11+00:00",
-   "url": "https://marioadolfo.com/vieira-encontra-rubio-nos-eua-apos-vitoria-de-lula-e-fuga-de-flavio/",
-   "url_hash": "a81ba7abc71c6173a6ee39df"
-  },
-  "guid:6ae6127552c09500099e010b": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:21:38+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525282752955949",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A intervenção contempla a recuperação do passeio público, melhorias no canteiro central, pintura e paisagismo, contribuindo para deixar o espaço mais organizado, conservado e adequado à circulação de pedestres",
-   "discovered_at": "2026-10-31T16:10:24+00:00",
-   "fb_post_id": "107393769293726_1525282752955949",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae6127552c09500099e010b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6c93b31d-15b2-442c-af06-06849e5e5ebe.jpeg",
-   "key": "guid:6ae6127552c09500099e010b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525282752955949"
-   },
-   "source_published_at": "2026-10-31T16:10:10+00:00",
-   "status": "published",
-   "title": "Viaduto Miguel Arraes recebe serviços de modernização",
-   "updated_at": "2026-11-01T04:21:38+00:00",
-   "url": "https://marioadolfo.com/viaduto-miguel-arraes-recebe-servicos-de-modernizacao/",
-   "url_hash": "fd87d3a701bf46b122243c77"
-  },
-  "guid:6ae651d252c09500099e014d": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:22:02+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525283066289251",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Candidato derrotado à Presidência fugiu para os EUA",
-   "discovered_at": "2026-10-31T20:40:15+00:00",
-   "fb_post_id": "107393769293726_1525283066289251",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae651d252c09500099e014d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d000a178-b92d-4432-b621-3d7600c62e87.jpeg",
-   "key": "guid:6ae651d252c09500099e014d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525283066289251"
-   },
-   "source_published_at": "2026-10-31T20:39:40+00:00",
-   "status": "published",
-   "title": "Ação Popular pede suspensão de salário do senador Flávio Bolsonaro",
-   "updated_at": "2026-11-01T04:22:02+00:00",
-   "url": "https://marioadolfo.com/acao-popular-pede-suspensao-de-salario-do-senador-flavio-bolsonaro/",
-   "url_hash": "c7ac64b5ca8c1cbf75fff633"
-  },
   "guid:6ae6525752c09500099e0162": {
    "attempts": [
     {
@@ -45220,11 +45034,19 @@
    "url_hash": "e743550d9d635d7cc7ec74a8"
   },
   "guid:6b3528c6c665ec000859e8a5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:20:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591672769650280",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Jovem de 19 anos também foi espancado e encaminhado ao Hospital João Lúcio após perseguição na zona norte.",
    "discovered_at": "2026-12-30T16:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591672769650280",
    "formats": [
     "link"
    ],
@@ -45232,20 +45054,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7c46b543-3c8e-4cfc-b219-eb609b313c4a.webp",
    "key": "guid:6b3528c6c665ec000859e8a5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591672769650280"
+   },
    "source_published_at": "2026-12-30T15:54:54+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Suspeito de roubo de moto morre após ser agredido em Manaus",
-   "updated_at": "2026-12-30T16:10:17+00:00",
+   "updated_at": "2026-12-31T04:20:28+00:00",
    "url": "https://marioadolfo.com/suspeito-de-roubo-de-moto-morre-apos-ser-agredido-em-manaus/",
    "url_hash": "b570ec25a9a66c48e6f3ea98"
   },
   "guid:6b352990c665ec000859e8bf": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:20:52+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591673029650254",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Festa na Praça Digital Cristo Redentor começa às 19h desta quarta-feira (31) e terá queima de fogos, shows musicais e sorteio de prêmios.",
    "discovered_at": "2026-12-30T16:10:17+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591673029650254",
    "formats": [
     "link"
    ],
@@ -45253,20 +45085,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/9a8adc6c-1aff-409a-a80d-352ec863842d.jpg",
    "key": "guid:6b352990c665ec000859e8bf",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591673029650254"
+   },
    "source_published_at": "2026-12-30T15:57:02+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Parintins terá shows de Caprichoso e Garantido no Réveillon 2027",
-   "updated_at": "2026-12-30T16:10:17+00:00",
+   "updated_at": "2026-12-31T04:20:52+00:00",
    "url": "https://marioadolfo.com/parintins-tera-shows-de-caprichoso-e-garantido-no-reveillon-2027/",
    "url_hash": "b29b0bb47b24dad85961d61e"
   },
   "guid:6b354146c665ec000859e8d5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:21:17+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591673299650227",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e 50 para técnico, cargo com ensino médio completo",
    "discovered_at": "2026-12-30T17:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591673299650227",
    "formats": [
     "link"
    ],
@@ -45274,20 +45116,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/75320ee4-0512-4c87-a508-934b1ae0883a.jpg",
    "key": "guid:6b354146c665ec000859e8d5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591673299650227"
+   },
    "source_published_at": "2026-12-30T17:38:40+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
-   "updated_at": "2026-12-30T17:40:20+00:00",
+   "updated_at": "2026-12-31T04:21:17+00:00",
    "url": "https://marioadolfo.com/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
    "url_hash": "7fe05c296570f621308e79d4"
   },
   "guid:6b3541e0c665ec000859e8ee": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:21:40+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591673549650202",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Apesar da queda, país criou 1,25 milhão de empregos formais em 2026",
    "discovered_at": "2026-12-30T17:43:51+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591673549650202",
    "formats": [
     "link"
    ],
@@ -45295,20 +45147,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/ed724c70-5f18-4a55-a3ff-66a632c47a63.jpg",
    "key": "guid:6b3541e0c665ec000859e8ee",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591673549650202"
+   },
    "source_published_at": "2026-12-30T17:40:42+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-   "updated_at": "2026-12-30T17:43:51+00:00",
+   "updated_at": "2026-12-31T04:21:40+00:00",
    "url": "https://marioadolfo.com/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo/",
    "url_hash": "73658fabacb8d44fb9efdac9"
   },
   "guid:6b3542c9c665ec000859e90a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:22:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591673866316837",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "País acumula crescimento de 2,65% no emprego formal nos primeiros 11 meses do ano, com saldo positivo nos cinco grandes setores da economia",
    "discovered_at": "2026-12-30T17:50:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591673866316837",
    "formats": [
     "link"
    ],
@@ -45316,11 +45178,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7a58b3c4-57d7-488d-9b83-895739c983c1.jpg",
    "key": "guid:6b3542c9c665ec000859e90a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591673866316837"
+   },
    "source_published_at": "2026-12-30T17:44:57+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Brasil tem saldo positivo de 1,2 milhão de empregos formais de janeiro a novembro",
-   "updated_at": "2026-12-30T17:50:21+00:00",
+   "updated_at": "2026-12-31T04:22:08+00:00",
    "url": "https://marioadolfo.com/brasil-tem-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro/",
    "url_hash": "0fe236e817bc39da108dccfa"
   },
@@ -45622,9 +45486,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T04:10:17+00:00",
+  "last_run_at": "2026-12-31T04:20:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T04:11:57+00:00"
+  "saved_at": "2026-12-31T04:22:08+00:00"
  },
  "schema": 1
 }
