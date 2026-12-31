@@ -45512,14 +45512,35 @@
    "updated_at": "2026-12-31T12:10:19+00:00",
    "url": "https://marioadolfo.com/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/",
    "url_hash": "dd4e3de1c366a24c345cc2f4"
+  },
+  "guid:6b364cb9c665ec000859eb0e": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Em todo o país foram abertos 1,24 milhão de empregos com carteira assinada nos 11 primeiros meses do ano, segundo dados do Novo Caged, divulgados nesta quarta-feira (30/12) pelo Ministério do Trabalho e Emprego",
+   "discovered_at": "2026-12-31T12:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b364cb9c665ec000859eb0e",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4e2a899a-c26c-4c6a-bc0e-77bcd21757cd.jpg",
+   "key": "guid:6b364cb9c665ec000859eb0e",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T12:43:11+00:00",
+   "status": "pending",
+   "title": "Comércio lidera geração de empregos no Amazonas em novembro",
+   "updated_at": "2026-12-31T12:50:16+00:00",
+   "url": "https://marioadolfo.com/comercio-lidera-geracao-de-empregos-no-amazonas-em-novembro/",
+   "url_hash": "e3ef2b5a789c78747e78b3df"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T12:40:14+00:00",
+  "last_run_at": "2026-12-31T12:50:15+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T12:40:15+00:00"
+  "saved_at": "2026-12-31T12:50:16+00:00"
  },
  "schema": 1
 }
