@@ -45565,14 +45565,35 @@
    "updated_at": "2026-12-31T14:30:32+00:00",
    "url": "https://marioadolfo.com/dupla-e-presa-por-corte-ilegal-de-orelhas-de-caes-em-manaus/",
    "url_hash": "4c2fa030ee3c4359942551fa"
+  },
+  "guid:6b3666edc665ec000859eb7a": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Símbolo cultural do estado, espaço recebeu título de Patrimônio Mundial em 2026 e comemorou a data com apresentação musical.",
+   "discovered_at": "2026-12-31T14:40:20+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b3666edc665ec000859eb7a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a446f40f-c9f3-44ba-9a3c-288aa0c6a3dc.jpeg",
+   "key": "guid:6b3666edc665ec000859eb7a",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T14:33:05+00:00",
+   "status": "pending",
+   "title": "Teatro Amazonas completa 130 anos como símbolo da história e da cultura amazonense",
+   "updated_at": "2026-12-31T14:40:20+00:00",
+   "url": "https://marioadolfo.com/teatro-amazonas-completa-130-anos-como-simbolo-da-historia-e-da-cultura-amazonense/",
+   "url_hash": "c0df18fc13afa0e21938e123"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T14:30:32+00:00",
+  "last_run_at": "2026-12-31T14:40:20+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T14:30:33+00:00"
+  "saved_at": "2026-12-31T14:40:20+00:00"
  },
  "schema": 1
 }
