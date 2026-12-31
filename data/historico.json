@@ -45671,6 +45671,27 @@
    "url": "https://marioadolfo.com/reveillon-gospel-reune-fieis-com-shows-de-gabriela-rocha-e-davi-sacer-em-manaus/",
    "url_hash": "b79bd4fdf4752056ae7d8a20"
   },
+  "guid:6b36aa76c665ec000859ebec": {
+   "attempts": [],
+   "category": "Artigos",
+   "description": "Com a segurança jurídica conquistada pela Zona Franca de Manaus, o Amazonas inicia 2027 com o desafio de recuperar sua capacidade de investimento, diversificar a economia e transformar o interior em protagonista do desenvolvimento regional.",
+   "discovered_at": "2026-12-31T19:50:16+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b36aa76c665ec000859ebec",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/19b9ed55-95f3-4d9f-9a08-c21474a2196a.jpg",
+   "key": "guid:6b36aa76c665ec000859ebec",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T19:39:51+00:00",
+   "status": "pending",
+   "title": "Zona Franca de Manaus: 2026, o ano da consolidação e 2027, o desafio de reconstruir o Amazonas",
+   "updated_at": "2026-12-31T19:50:16+00:00",
+   "url": "https://marioadolfo.com/zona-franca-de-manaus-2026-o-ano-da-consolidacao-e-2027-o-desafio-de-reconstruir-o-amazonas/",
+   "url_hash": "c961204275b9082c08162d2f"
+  },
   "guid:6b36ace2c665ec000859ec0b": {
    "attempts": [],
    "category": "Amazonas",
@@ -45696,9 +45717,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T19:40:14+00:00",
+  "last_run_at": "2026-12-31T19:50:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T19:40:14+00:00"
+  "saved_at": "2026-12-31T19:50:16+00:00"
  },
  "schema": 1
 }
