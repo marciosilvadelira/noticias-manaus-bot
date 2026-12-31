@@ -45649,14 +45649,35 @@
    "updated_at": "2026-12-31T18:40:18+00:00",
    "url": "https://marioadolfo.com/garantido-reune-vozes-historicas-em-show-de-pre-reveillon-em-parintins/",
    "url_hash": "b04d6277c4aab07546941bf7"
+  },
+  "guid:6b36a416c665ec000859ebd4": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Celebração na Ponta Negra teve apresentações de artistas locais, louvor e queima de fogos para marcar a chegada de 2027.",
+   "discovered_at": "2026-12-31T19:00:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b36a416c665ec000859ebd4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/93f2fdfa-b750-473d-aa89-e4702e470b27.jpeg",
+   "key": "guid:6b36a416c665ec000859ebd4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T18:53:18+00:00",
+   "status": "pending",
+   "title": "Réveillon Gospel reúne fiéis com shows de Gabriela Rocha e Davi Sacer em Manaus",
+   "updated_at": "2026-12-31T19:00:28+00:00",
+   "url": "https://marioadolfo.com/reveillon-gospel-reune-fieis-com-shows-de-gabriela-rocha-e-davi-sacer-em-manaus/",
+   "url_hash": "b79bd4fdf4752056ae7d8a20"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T18:55:25+00:00",
+  "last_run_at": "2026-12-31T19:00:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T18:55:25+00:00"
+  "saved_at": "2026-12-31T19:00:29+00:00"
  },
  "schema": 1
 }
