@@ -45221,12 +45221,12 @@
    "guid": "6b3548c1c665ec000859e9b7",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a072de99-3979-4cfc-9bb1-ee927601867d.jpeg",
    "key": "guid:6b3548c1c665ec000859e9b7",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-30T18:11:09+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Interior do Amazonas recebe 34 novos terminais para transporte fluvial",
-   "updated_at": "2026-12-30T18:20:20+00:00",
+   "updated_at": "2026-12-31T18:20:19+00:00",
    "url": "https://marioadolfo.com/interior-do-amazonas-recebe-34-novos-terminais-para-transporte-fluvial/",
    "url_hash": "6022ed4da8f39d647aaa7d80"
   },
@@ -45591,9 +45591,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T18:10:30+00:00",
+  "last_run_at": "2026-12-31T18:20:19+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T18:10:31+00:00"
+  "saved_at": "2026-12-31T18:20:20+00:00"
  },
  "schema": 1
 }
