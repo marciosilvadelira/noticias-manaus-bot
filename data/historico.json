@@ -45500,14 +45500,35 @@
    "updated_at": "2026-12-30T21:00:26+00:00",
    "url": "https://marioadolfo.com/gabriela-rocha-e-davi-sacer-sao-as-atracoes-do-reveillon-gospel-em-manaus/",
    "url_hash": "bf39ff45441d4aabeb60b9ee"
+  },
+  "guid:6b358e4dc665ec000859eae1": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "AGU e Caixa informaram que prêmio é calculado conforme regra anterior",
+   "discovered_at": "2026-12-31T11:30:25+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b358e4dc665ec000859eae1",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bf66880e-e7cf-4489-8c17-24e4e159ccbf.jpeg",
+   "key": "guid:6b358e4dc665ec000859eae1",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T11:30:00+00:00",
+   "status": "pending",
+   "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+   "updated_at": "2026-12-31T11:30:25+00:00",
+   "url": "https://marioadolfo.com/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
+   "url_hash": "991070b941e022be4890c494"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T11:24:35+00:00",
+  "last_run_at": "2026-12-31T11:30:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T11:24:36+00:00"
+  "saved_at": "2026-12-31T11:30:26+00:00"
  },
  "schema": 1
 }
