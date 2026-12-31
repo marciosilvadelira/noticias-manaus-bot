@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6ae6525752c09500099e0162": {
-   "attempts": [
-    {
-     "at": "2026-11-01T04:30:26+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1525288196288738",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Texto começará a ser debatido no dia 11 de novembro e precisa ser aprovado ainda este ano, a tempo de valer já para 2027",
-   "discovered_at": "2026-10-31T20:50:15+00:00",
-   "fb_post_id": "107393769293726_1525288196288738",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae6525752c09500099e0162",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3b240328-0318-4a2a-ac86-9c8e8c3cbe6e.jpeg",
-   "key": "guid:6ae6525752c09500099e0162",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1525288196288738"
-   },
-   "source_published_at": "2026-10-31T20:42:16+00:00",
-   "status": "published",
-   "title": "Comissão do Senado confirma Eduardo Braga como relator da alíquota da CBS",
-   "updated_at": "2026-11-01T04:30:26+00:00",
-   "url": "https://marioadolfo.com/comissao-do-senado-confirma-eduardo-braga-como-relator-da-aliquota-da-cbs/",
-   "url_hash": "d1fe39754189febf31eeba3a"
-  },
   "guid:6ae69fca52c09500099e0181": {
    "attempts": [
     {
@@ -45189,11 +45158,19 @@
    "url_hash": "0fe236e817bc39da108dccfa"
   },
   "guid:6b354385c665ec000859e921": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:30:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591680519649505",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Inscrições começam em 4 de janeiro e seguem até o dia 6",
    "discovered_at": "2026-12-30T18:00:33+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591680519649505",
    "formats": [
     "link"
    ],
@@ -45201,20 +45178,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/cb8408f6-0ce4-4c96-96c5-a52ab716f3d2.jpg",
    "key": "guid:6b354385c665ec000859e921",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591680519649505"
+   },
    "source_published_at": "2026-12-30T17:50:28+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Senai oferece 2,7 mil vagas gratuitas em cursos de qualificação em Manaus",
-   "updated_at": "2026-12-30T18:00:33+00:00",
+   "updated_at": "2026-12-31T04:30:32+00:00",
    "url": "https://marioadolfo.com/senai-oferece-2-7-mil-vagas-gratuitas-em-cursos-de-qualificacao-em-manaus/",
    "url_hash": "47e67395500a32d2b623d027"
   },
   "guid:6b3545a0c665ec000859e939": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:30:55+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591680816316142",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Um dos principais apontamentos foi a identificação de um déficit financeiro de R$ 3,1 bilhões na saúde estadual",
    "discovered_at": "2026-12-30T18:00:33+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591680816316142",
    "formats": [
     "link"
    ],
@@ -45222,20 +45209,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/730a9a1a-d019-4088-baf9-9db1d53a3d7d.jpg",
    "key": "guid:6b3545a0c665ec000859e939",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591680816316142"
+   },
    "source_published_at": "2026-12-30T17:56:44+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "TCE-AM destaca fiscalização de recursos da saúde em balanço de 2026",
-   "updated_at": "2026-12-30T18:00:33+00:00",
+   "updated_at": "2026-12-31T04:30:55+00:00",
    "url": "https://marioadolfo.com/tce-am-destaca-fiscalizacao-de-recursos-da-saude-em-balanco-de-2026/",
    "url_hash": "f03a9aa9908dccd91dc22e6c"
   },
   "guid:6b35460cc665ec000859e94f": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:31:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591681119649445",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Servidores da Semsa vão ofertar atendimentos clínicos e promover ações de fiscalização sanitária",
    "discovered_at": "2026-12-30T18:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591681119649445",
    "formats": [
     "link"
    ],
@@ -45243,20 +45240,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e6300be0-91f4-47c5-96eb-e227cd6bed77.jpg",
    "key": "guid:6b35460cc665ec000859e94f",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591681119649445"
+   },
    "source_published_at": "2026-12-30T17:59:03+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Manaus terá operação especial de saúde durante o Réveillon 2027",
-   "updated_at": "2026-12-30T18:10:19+00:00",
+   "updated_at": "2026-12-31T04:31:19+00:00",
    "url": "https://marioadolfo.com/manaus-tera-operacao-especial-de-saude-durante-o-reveillon-2027/",
    "url_hash": "9689d0f2e7864d93344707b9"
   },
   "guid:6b35477bc665ec000859e985": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:31:45+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591681399649417",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Programa oferece almoço a R$ 1 nos restaurantes populares e sopa gratuita nas cozinhas populares, atendendo pessoas em situação de vulnerabilidade social",
    "discovered_at": "2026-12-30T18:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591681399649417",
    "formats": [
     "link"
    ],
@@ -45264,20 +45271,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b3cef4d9-9773-4a14-815c-7aef530d3f0e.jpeg",
    "key": "guid:6b35477bc665ec000859e985",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591681399649417"
+   },
    "source_published_at": "2026-12-30T18:04:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Prato Cheio serviu 3,4 milhões de refeições no Amazonas em 2026",
-   "updated_at": "2026-12-30T18:10:19+00:00",
+   "updated_at": "2026-12-31T04:31:45+00:00",
    "url": "https://marioadolfo.com/prato-cheio-serviu-3-4-milhoes-de-refeicoes-no-amazonas-em-2026/",
    "url_hash": "3332f4d03403cb67c42a540d"
   },
   "guid:6b3547fac665ec000859e99d": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2026-12-31T04:32:08+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1591681656316058",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Crianças, idosos, gestantes e pessoas com doenças respiratórias ou cardiovasculares merecem atenção especial",
    "discovered_at": "2026-12-30T18:20:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1591681656316058",
    "formats": [
     "link"
    ],
@@ -45285,11 +45302,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7db73612-f30b-45ab-8843-ce6f83a30b0e.jpeg",
    "key": "guid:6b3547fac665ec000859e99d",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1591681656316058"
+   },
    "source_published_at": "2026-12-30T18:08:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Defesa Civil orienta população sobre exposição à fumaça durante o Réveillon",
-   "updated_at": "2026-12-30T18:20:20+00:00",
+   "updated_at": "2026-12-31T04:32:08+00:00",
    "url": "https://marioadolfo.com/defesa-civil-orienta-populacao-sobre-exposicao-a-fumaca-durante-o-reveillon/",
    "url_hash": "daa98d49432cab36f8892823"
   },
@@ -45486,9 +45505,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T04:20:22+00:00",
+  "last_run_at": "2026-12-31T04:30:26+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T04:22:08+00:00"
+  "saved_at": "2026-12-31T04:32:08+00:00"
  },
  "schema": 1
 }
