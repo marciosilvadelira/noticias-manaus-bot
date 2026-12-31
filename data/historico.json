@@ -45347,12 +45347,12 @@
    "guid": "6b355bbbc665ec000859ea53",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fe4c2150-e734-4f3b-9a01-e7b3bf7b838d.webp",
    "key": "guid:6b355bbbc665ec000859ea53",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-30T19:34:14+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "Moraes mantém pena de Bolsonaro em 27 anos de prisão por trama golpista",
-   "updated_at": "2026-12-30T19:50:20+00:00",
+   "updated_at": "2026-12-31T19:40:14+00:00",
    "url": "https://marioadolfo.com/moraes-mantem-pena-de-bolsonaro-em-27-anos-de-prisao-por-trama-golpista/",
    "url_hash": "0bfcde138ad0545ee29cd4ba"
   },
@@ -45670,14 +45670,35 @@
    "updated_at": "2026-12-31T19:00:28+00:00",
    "url": "https://marioadolfo.com/reveillon-gospel-reune-fieis-com-shows-de-gabriela-rocha-e-davi-sacer-em-manaus/",
    "url_hash": "b79bd4fdf4752056ae7d8a20"
+  },
+  "guid:6b36ace2c665ec000859ec0b": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Receita Federal autorizou a continuidade das operações de exportação pelo corredor hidroviário amazônico até junho de 2027",
+   "discovered_at": "2026-12-31T19:40:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b36ace2c665ec000859ec0b",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/acb00614-71bf-4ca8-9d8d-a3d26169586a.jpg",
+   "key": "guid:6b36ace2c665ec000859ec0b",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2026-12-31T19:33:42+00:00",
+   "status": "pending",
+   "title": "Tabatinga é rota de exportação do açúcar brasileiro para o Peru",
+   "updated_at": "2026-12-31T19:40:14+00:00",
+   "url": "https://marioadolfo.com/tabatinga-e-rota-de-exportacao-do-acucar-brasileiro-para-o-peru/",
+   "url_hash": "04c8e3999f5e4fa09575b2b1"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T19:30:22+00:00",
+  "last_run_at": "2026-12-31T19:40:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T19:30:24+00:00"
+  "saved_at": "2026-12-31T19:40:14+00:00"
  },
  "schema": 1
 }
