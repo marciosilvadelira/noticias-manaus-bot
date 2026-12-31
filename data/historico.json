@@ -45326,12 +45326,12 @@
    "guid": "6b3551e0c665ec000859ea3e",
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/e185c5dc-5e46-4c6d-b7cc-badeb51e807f.jpeg",
    "key": "guid:6b3551e0c665ec000859ea3e",
-   "note": "",
+   "note": "expirou na fila (mais antiga que o limite)",
    "posts": {},
    "source_published_at": "2026-12-30T18:50:43+00:00",
-   "status": "pending",
+   "status": "skipped",
    "title": "SES-AM divulga funcionamento da rede de urgência e emergência no feriado de Ano Novo",
-   "updated_at": "2026-12-30T19:00:28+00:00",
+   "updated_at": "2026-12-31T18:55:25+00:00",
    "url": "https://marioadolfo.com/ses-am-divulga-funcionamento-da-rede-de-urgencia-e-emergencia-no-feriado-de-ano-novo/",
    "url_hash": "b7beaae064c555f0eea76769"
   },
@@ -45654,9 +45654,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2026-12-31T18:50:16+00:00",
+  "last_run_at": "2026-12-31T18:55:25+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2026-12-31T18:50:18+00:00"
+  "saved_at": "2026-12-31T18:55:25+00:00"
  },
  "schema": 1
 }
