@@ -45346,6 +45346,27 @@
    "url": "https://marioadolfo.com/primeiro-bebe-de-2027-nasce-na-maternidade-azilda-marreiro/",
    "url_hash": "3fa228ed8d2e2ce553ec43c7"
   },
+  "guid:6b37a6e8c665ec000859ec93": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Inscrições serão realizadas de 5 a 14 de janeiro, pela internet; editais incluem formação em Inteligência Artificial, programação de jogos digitais e enfermagem",
+   "discovered_at": "2027-01-01T16:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37a6e8c665ec000859ec93",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/23035ef8-712f-493c-b5aa-485d6f08c1af.jpeg",
+   "key": "guid:6b37a6e8c665ec000859ec93",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2027-01-01T16:00:00+00:00",
+   "status": "pending",
+   "title": "Cetam abre mais de 5 mil vagas em cursos técnicos e especializações em 2027",
+   "updated_at": "2027-01-01T16:00:22+00:00",
+   "url": "https://marioadolfo.com/cetam-abre-mais-de-5-mil-vagas-em-cursos-tecnicos-e-especializacoes-em-2027/",
+   "url_hash": "b4d8829fa37becf309be476c"
+  },
   "guid:6b37a791c665ec000859ecab": {
    "attempts": [
     {
@@ -45423,9 +45444,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T15:50:27+00:00",
+  "last_run_at": "2027-01-01T16:00:22+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T15:50:28+00:00"
+  "saved_at": "2027-01-01T16:00:23+00:00"
  },
  "schema": 1
 }
