@@ -45376,14 +45376,56 @@
    "updated_at": "2027-01-01T13:48:21+00:00",
    "url": "https://marioadolfo.com/salario-paternidade-pode-ser-pedido-a-partir-desta-sexta-entenda/",
    "url_hash": "39ee39d6d7f8e709af65893c"
+  },
+  "guid:6b37c8f0c665ec000859ecc4": {
+   "attempts": [],
+   "category": "Polícia",
+   "description": "Suspeito do crime é tio da companheira da vítima e fugiu após o ataque, segundo informações preliminares",
+   "discovered_at": "2027-01-01T15:50:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37c8f0c665ec000859ecc4",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2b54afe7-1352-430b-8c30-74bc77c35718.jpg",
+   "key": "guid:6b37c8f0c665ec000859ecc4",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2027-01-01T15:42:39+00:00",
+   "status": "pending",
+   "title": "Homem é morto a facadas após suposta agressão contra esposa no Santa Etelvina",
+   "updated_at": "2027-01-01T15:50:28+00:00",
+   "url": "https://marioadolfo.com/homem-e-morto-a-facadas-apos-suposta-agressao-contra-esposa-no-santa-etelvina/",
+   "url_hash": "fd03d1dfe21fc060fabf93d7"
+  },
+  "guid:6b37c9fbc665ec000859ecd8": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Operação da Semulsp incluiu varrição, coleta de resíduos e recolhimento de materiais recicláveis.",
+   "discovered_at": "2027-01-01T15:50:28+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37c9fbc665ec000859ecd8",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/2ea65d7c-b377-4864-9a1f-8d5de59fb1db.jpg",
+   "key": "guid:6b37c9fbc665ec000859ecd8",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2027-01-01T15:46:37+00:00",
+   "status": "pending",
+   "title": "Após Réveillon, 1,5 mil trabalhadores fazem limpeza em pontos de festa em Manaus",
+   "updated_at": "2027-01-01T15:50:28+00:00",
+   "url": "https://marioadolfo.com/apos-reveillon-1-5-mil-trabalhadores-fazem-limpeza-em-pontos-de-festa-em-manaus/",
+   "url_hash": "e2af1cc22de4571b7569edae"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T15:40:16+00:00",
+  "last_run_at": "2027-01-01T15:50:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T15:40:16+00:00"
+  "saved_at": "2027-01-01T15:50:28+00:00"
  },
  "schema": 1
 }
