@@ -45460,14 +45460,35 @@
    "updated_at": "2027-01-01T19:00:22+00:00",
    "url": "https://marioadolfo.com/prefeitura-de-manaus-avanca-em-obras-de-infraestrutura-em-2026/",
    "url_hash": "c5d2ffc871edb16497cb2e0e"
+  },
+  "guid:6b37f5f9c665ec000859ed15": {
+   "attempts": [],
+   "category": "Brasil",
+   "description": "Motoristas vão acessar notificações pelo app CNH do Brasil",
+   "discovered_at": "2027-01-01T19:10:14+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37f5f9c665ec000859ed15",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/88f36d7d-97e4-4d64-8f03-a08352f4cd80.webp",
+   "key": "guid:6b37f5f9c665ec000859ed15",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2027-01-01T18:55:03+00:00",
+   "status": "pending",
+   "title": "Notificações de multas passam a ser digitais a partir desta sexta",
+   "updated_at": "2027-01-01T19:10:14+00:00",
+   "url": "https://marioadolfo.com/notificacoes-de-multas-passam-a-ser-digitais-a-partir-desta-sexta/",
+   "url_hash": "97eb6799e0262e0598a85e3f"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T19:00:21+00:00",
+  "last_run_at": "2027-01-01T19:10:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T19:00:23+00:00"
+  "saved_at": "2027-01-01T19:10:15+00:00"
  },
  "schema": 1
 }
