@@ -1,129 +1,5 @@
 {
  "items": {
-  "guid:6ae737cc52c09500099e0206": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:00:25+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526285906188967",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Dito & Feito",
-   "description": "“Quando Trump se for, os Bolsonaro devem ser deportados\". Começa a pressão do partido Democrata para expulsar os fugitivos do Brasil",
-   "discovered_at": "2026-11-01T13:20:18+00:00",
-   "fb_post_id": "107393769293726_1526285906188967",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae737cc52c09500099e0206",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b5cda372-0d6c-4cb4-b981-ee72e7a14664.jpeg",
-   "key": "guid:6ae737cc52c09500099e0206",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526285906188967"
-   },
-   "source_published_at": "2026-11-01T13:10:40+00:00",
-   "status": "published",
-   "title": "Dito & Feito: BYE, BYE TIO SAM!",
-   "updated_at": "2026-11-02T04:00:25+00:00",
-   "url": "https://marioadolfo.com/dito-feito-bye-bye-tio-sam/",
-   "url_hash": "330c5fead190874cdb724b44"
-  },
-  "guid:6ae7401b52c09500099e024e": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:01:15+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526287049522186",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Testemunhas apontam que dois homens chegaram ao estabelecimento em uma motocicleta e efetuaram os disparos",
-   "discovered_at": "2026-11-01T13:50:15+00:00",
-   "fb_post_id": "107393769293726_1526287049522186",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae7401b52c09500099e024e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7abab1e0-6be8-40c1-ae08-ac16ad097911.webp",
-   "key": "guid:6ae7401b52c09500099e024e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526287049522186"
-   },
-   "source_published_at": "2026-11-01T13:44:12+00:00",
-   "status": "published",
-   "title": "PM é morto com nove tiros dentro de supermercado no bairro Compensa",
-   "updated_at": "2026-11-02T04:01:15+00:00",
-   "url": "https://marioadolfo.com/pm-e-morto-com-nove-tiros-dentro-de-supermercado-no-bairro-compensa/",
-   "url_hash": "7a708b4955c3e9a2582564bf"
-  },
-  "guid:6ae7416d52c09500099e0263": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:00:49+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526286516188906",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "A vítima apresentava marcas de agressão e sinais de tortura",
-   "discovered_at": "2026-11-01T13:50:15+00:00",
-   "fb_post_id": "107393769293726_1526286516188906",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae7416d52c09500099e0263",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/14e9c1e7-e400-47f9-a6a9-22e918dd0982.jpeg",
-   "key": "guid:6ae7416d52c09500099e0263",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526286516188906"
-   },
-   "source_published_at": "2026-11-01T13:44:02+00:00",
-   "status": "published",
-   "title": "Homem desaparecido há mais de 24 horas é encontro morto no Tarumã",
-   "updated_at": "2026-11-02T04:00:49+00:00",
-   "url": "https://marioadolfo.com/homem-desaparecido-ha-mais-de-24-horas-e-encontro-morto-no-taruma/",
-   "url_hash": "9cb3e7ec681060136334993c"
-  },
-  "guid:6ae7538e52c09500099e027e": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:01:40+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526287509522140",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Os entorpecentes foram apreendidos durante fiscalização no município de Boa Vista do Ramos",
-   "discovered_at": "2026-11-01T15:10:15+00:00",
-   "fb_post_id": "107393769293726_1526287509522140",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae7538e52c09500099e027e",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dc6b9bff-9221-43d5-8386-1b3cff24df0d.png",
-   "key": "guid:6ae7538e52c09500099e027e",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526287509522140"
-   },
-   "source_published_at": "2026-11-01T15:01:56+00:00",
-   "status": "published",
-   "title": "Polícia apreende mais de 5,8 quilos de drogas em embarcação no interior do Amazonas",
-   "updated_at": "2026-11-02T04:01:40+00:00",
-   "url": "https://marioadolfo.com/policia-apreende-mais-de-5-8-quilos-de-drogas-em-embarcacao-no-interior-do-amazonas/",
-   "url_hash": "48d56b3b1278b90e8720773a"
-  },
   "guid:6ae7554652c09500099e02a3": {
    "attempts": [
     {
@@ -45127,11 +45003,19 @@
    "url_hash": "9689d0f2e7864d93344707b9"
   },
   "guid:6b35469cc665ec000859e96b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:00:51+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592899639527593",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "A Maternidade Dr. Moura Tapajóz, no bairro Compensa, segue também com o funcionamento em regime 24 horas",
    "discovered_at": "2026-12-31T12:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592899639527593",
    "formats": [
     "link"
    ],
@@ -45139,11 +45023,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/b5ba1a7e-43e5-4b9f-b748-2cb6c9e8d53b.jpg",
    "key": "guid:6b35469cc665ec000859e96b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592899639527593"
+   },
    "source_published_at": "2026-12-31T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Veja o que funciona em Manaus durante o Réveillon e o feriado de Ano Novo",
-   "updated_at": "2026-12-31T12:10:19+00:00",
+   "updated_at": "2027-01-01T04:00:51+00:00",
    "url": "https://marioadolfo.com/veja-o-que-funciona-em-manaus-durante-o-reveillon-e-o-feriado-de-ano-novo/",
    "url_hash": "a8c9c9cead859229612b978d"
   },
@@ -45273,11 +45159,19 @@
    "url_hash": "1f95a67e5998739d173f5217"
   },
   "guid:6b354d3ec665ec000859ea05": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:02:03+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592900819527475",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Neste ano, foram registrados 148 casos, o menor quantitativo para o período desde 2013.",
    "discovered_at": "2026-12-31T12:30:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592900819527475",
    "formats": [
     "link"
    ],
@@ -45285,11 +45179,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/77a2bac0-beed-4e93-9e77-44a07f707ea0.jpeg",
    "key": "guid:6b354d3ec665ec000859ea05",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592900819527475"
+   },
    "source_published_at": "2026-12-31T12:15:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Roubos a transporte coletivo caem 54% no Amazonas em 2026",
-   "updated_at": "2026-12-31T12:30:18+00:00",
+   "updated_at": "2027-01-01T04:02:03+00:00",
    "url": "https://marioadolfo.com/roubos-a-transporte-coletivo-caem-54-no-amazonas-em-2026/",
    "url_hash": "18e38f683666edc5515908a7"
   },
@@ -45420,11 +45316,19 @@
    "url_hash": "bf39ff45441d4aabeb60b9ee"
   },
   "guid:6b358d2ec665ec000859eac9": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:01:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592900026194221",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Paralização no Complexo de Produção de Água da Ponta do Ismael comprometeu o abastecimento de água em mais de 30 localidades",
    "discovered_at": "2026-12-31T12:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592900026194221",
    "formats": [
     "link"
    ],
@@ -45432,20 +45336,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65120774-eebf-40f2-a29f-a337326f1994.jpeg",
    "key": "guid:6b358d2ec665ec000859eac9",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592900026194221"
+   },
    "source_published_at": "2026-12-31T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Águas de Manaus deve esclarecer interrupção no abastecimento na véspera de Natal",
-   "updated_at": "2026-12-31T12:10:19+00:00",
+   "updated_at": "2027-01-01T04:01:14+00:00",
    "url": "https://marioadolfo.com/aguas-de-manaus-deve-esclarecer-interrupcao-no-abastecimento-na-vespera-de-natal/",
    "url_hash": "aefca3cda07d95a6ee8fb908"
   },
   "guid:6b358e4dc665ec000859eae1": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:00:27+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592899096194314",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "AGU e Caixa informaram que prêmio é calculado conforme regra anterior",
    "discovered_at": "2026-12-31T11:30:25+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592899096194314",
    "formats": [
     "link"
    ],
@@ -45453,20 +45367,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/bf66880e-e7cf-4489-8c17-24e4e159ccbf.jpeg",
    "key": "guid:6b358e4dc665ec000859eae1",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592899096194314"
+   },
    "source_published_at": "2026-12-31T11:30:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
-   "updated_at": "2026-12-31T11:30:25+00:00",
+   "updated_at": "2027-01-01T04:00:27+00:00",
    "url": "https://marioadolfo.com/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
    "url_hash": "991070b941e022be4890c494"
   },
   "guid:6b358f50c665ec000859eaf5": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:01:39+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592900279527529",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Estão confirmadas as indicações para os 41 ministérios",
    "discovered_at": "2026-12-31T12:10:19+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592900279527529",
    "formats": [
     "link"
    ],
@@ -45474,11 +45398,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/67d335f1-5a94-4dda-8a34-05fb0334b054.webp",
    "key": "guid:6b358f50c665ec000859eaf5",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592900279527529"
+   },
    "source_published_at": "2026-12-31T12:00:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-   "updated_at": "2026-12-31T12:10:19+00:00",
+   "updated_at": "2027-01-01T04:01:39+00:00",
    "url": "https://marioadolfo.com/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/",
    "url_hash": "dd4e3de1c366a24c345cc2f4"
   },
@@ -45717,9 +45643,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T03:50:14+00:00",
+  "last_run_at": "2027-01-01T04:00:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T03:50:15+00:00"
+  "saved_at": "2027-01-01T04:02:03+00:00"
  },
  "schema": 1
 }
