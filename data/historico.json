@@ -1,36 +1,5 @@
 {
  "items": {
-  "guid:6ae88f9d52c09500099e03fa": {
-   "attempts": [
-    {
-     "at": "2026-11-02T13:40:19+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526708852813339",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "O local estava lotada quando o homem entrou, completamente nu e fazendo gestos obscenos, e gerou as agressões físicas",
-   "discovered_at": "2026-11-02T13:40:14+00:00",
-   "fb_post_id": "107393769293726_1526708852813339",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae88f9d52c09500099e03fa",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/03a6dae4-5393-40a7-802d-28e698ab0f5d.jpeg",
-   "key": "guid:6ae88f9d52c09500099e03fa",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526708852813339"
-   },
-   "source_published_at": "2026-11-02T13:33:22+00:00",
-   "status": "published",
-   "title": "Homem é encontrado morto após ser espancado em pizzaria na Compensa",
-   "updated_at": "2026-11-02T13:40:19+00:00",
-   "url": "https://marioadolfo.com/homem-e-encontrado-morto-apos-ser-espancado-em-pizzaria-na-compensa/",
-   "url_hash": "33ddf6e0db191038890473d3"
-  },
   "guid:6ae89e6d52c09500099e041e": {
    "attempts": [
     {
@@ -45469,14 +45438,45 @@
    "updated_at": "2027-01-01T13:21:04+00:00",
    "url": "https://marioadolfo.com/primeiro-bebe-de-2027-nasce-na-maternidade-azilda-marreiro/",
    "url_hash": "3fa228ed8d2e2ce553ec43c7"
+  },
+  "guid:6b37a791c665ec000859ecab": {
+   "attempts": [
+    {
+     "at": "2027-01-01T13:48:21+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1593400169477540",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Brasil",
+   "description": "Benefício vale para nascimento, adoção e guarda judicial",
+   "discovered_at": "2027-01-01T13:48:16+00:00",
+   "fb_post_id": "107393769293726_1593400169477540",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37a791c665ec000859ecab",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a5c50856-b993-43ea-9e7e-9397fe2cb8c8.jpg",
+   "key": "guid:6b37a791c665ec000859ecab",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1593400169477540"
+   },
+   "source_published_at": "2027-01-01T13:33:43+00:00",
+   "status": "published",
+   "title": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+   "updated_at": "2027-01-01T13:48:21+00:00",
+   "url": "https://marioadolfo.com/salario-paternidade-pode-ser-pedido-a-partir-desta-sexta-entenda/",
+   "url_hash": "39ee39d6d7f8e709af65893c"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T13:40:13+00:00",
+  "last_run_at": "2027-01-01T13:48:16+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T13:40:13+00:00"
+  "saved_at": "2027-01-01T13:48:21+00:00"
  },
  "schema": 1
 }
