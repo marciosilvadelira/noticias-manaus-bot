@@ -1,160 +1,5 @@
 {
  "items": {
-  "guid:6ae7554652c09500099e02a3": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:02:05+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526288189522072",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Novembro Azul chama a atenção para os cuidados com saúde masculina",
-   "discovered_at": "2026-11-01T15:20:14+00:00",
-   "fb_post_id": "107393769293726_1526288189522072",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae7554652c09500099e02a3",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/6e1e456d-01c0-4d00-9ce9-1299db70f680.webp",
-   "key": "guid:6ae7554652c09500099e02a3",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526288189522072"
-   },
-   "source_published_at": "2026-11-01T15:18:59+00:00",
-   "status": "published",
-   "title": "Câncer de próstata matou 50 homens por dia no país em 2025",
-   "updated_at": "2026-11-02T04:02:05+00:00",
-   "url": "https://marioadolfo.com/cancer-de-prostata-matou-50-homens-por-dia-no-pais-em-2025/",
-   "url_hash": "4f5875822e833183e4935563"
-  },
-  "guid:6ae777a052c09500099e02ba": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:10:20+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526294852854739",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Parintins",
-   "description": "A programação reuniu torcedores em uma noite de apresentações para celebrar o boi da Baixa do São José",
-   "discovered_at": "2026-11-01T17:40:14+00:00",
-   "fb_post_id": "107393769293726_1526294852854739",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae777a052c09500099e02ba",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/65aa7b60-2a5d-4d00-ac33-8253182899ba.jpeg",
-   "key": "guid:6ae777a052c09500099e02ba",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526294852854739"
-   },
-   "source_published_at": "2026-11-01T17:34:23+00:00",
-   "status": "published",
-   "title": "Garantido encerra temporada 2026 em Manaus e reúne itens oficiais no Sambódromo",
-   "updated_at": "2026-11-02T04:10:20+00:00",
-   "url": "https://marioadolfo.com/garantido-encerra-temporada-2026-em-manaus-e-reune-itens-oficiais-no-sambodromo/",
-   "url_hash": "e85561485751da6ad16eb65b"
-  },
-  "guid:6ae779be52c09500099e02d4": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:10:45+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526295586187999",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Após a queda, os três foram socorridos por motoristas que passagem pelo local e encaminhados ao Hospital de Humaitá",
-   "discovered_at": "2026-11-01T18:00:19+00:00",
-   "fb_post_id": "107393769293726_1526295586187999",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae779be52c09500099e02d4",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/f7352435-9a5c-48e6-98b9-c60c9aa245b5.jpeg",
-   "key": "guid:6ae779be52c09500099e02d4",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526295586187999"
-   },
-   "source_published_at": "2026-11-01T17:58:07+00:00",
-   "status": "published",
-   "title": "Vídeo: queda de avião em Humaitá deixa casal e filha feridos",
-   "updated_at": "2026-11-02T04:10:45+00:00",
-   "url": "https://marioadolfo.com/video-queda-de-aviao-em-humaita-deixa-casal-e-filha-gravemente-feridas/",
-   "url_hash": "dd9430b66d9b1e9092aeb613"
-  },
-  "guid:6ae77e3b52c09500099e030d": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:11:09+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526295862854638",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Polícia",
-   "description": "Governo repudia qualquer tipo de ameaça ou ofensa em ambiente escolar",
-   "discovered_at": "2026-11-01T18:10:15+00:00",
-   "fb_post_id": "107393769293726_1526295862854638",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae77e3b52c09500099e030d",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c57a5738-8ee4-49e7-9e7a-44297acf9706.webp",
-   "key": "guid:6ae77e3b52c09500099e030d",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526295862854638"
-   },
-   "source_published_at": "2026-11-01T18:01:53+00:00",
-   "status": "published",
-   "title": "MEC encaminha à PF denúncias de violência política",
-   "updated_at": "2026-11-02T04:11:09+00:00",
-   "url": "https://marioadolfo.com/mec-encaminha-a-pf-denuncias-de-violencia-politica/",
-   "url_hash": "930d6f30ef501782014342d3"
-  },
-  "guid:6ae77eb052c09500099e0323": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:11:33+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526296409521250",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Novas regras pretendem ampliar as opções de uso dos benefícios",
-   "discovered_at": "2026-11-01T18:10:15+00:00",
-   "fb_post_id": "107393769293726_1526296409521250",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae77eb052c09500099e0323",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/13cf62e5-371b-4b41-9026-f96357d8ec33.webp",
-   "key": "guid:6ae77eb052c09500099e0323",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526296409521250"
-   },
-   "source_published_at": "2026-11-01T18:04:04+00:00",
-   "status": "published",
-   "title": "Recebimento de vales-alimentação e refeição mudam a partir do dia 7",
-   "updated_at": "2026-11-02T04:11:33+00:00",
-   "url": "https://marioadolfo.com/recebimento-de-vales-alimentacao-e-refeicao-mudam-a-partir-do-dia-7/",
-   "url_hash": "0736ee948788aaf4a091029b"
-  },
   "guid:6ae77f4252c09500099e0339": {
    "attempts": [
     {
@@ -45409,11 +45254,19 @@
    "url_hash": "dd4e3de1c366a24c345cc2f4"
   },
   "guid:6b364cb9c665ec000859eb0e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:10:18+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592908876193336",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Em todo o país foram abertos 1,24 milhão de empregos com carteira assinada nos 11 primeiros meses do ano, segundo dados do Novo Caged, divulgados nesta quarta-feira (30/12) pelo Ministério do Trabalho e Emprego",
    "discovered_at": "2026-12-31T12:50:16+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592908876193336",
    "formats": [
     "link"
    ],
@@ -45421,20 +45274,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/4e2a899a-c26c-4c6a-bc0e-77bcd21757cd.jpg",
    "key": "guid:6b364cb9c665ec000859eb0e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592908876193336"
+   },
    "source_published_at": "2026-12-31T12:43:11+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Comércio lidera geração de empregos no Amazonas em novembro",
-   "updated_at": "2026-12-31T12:50:16+00:00",
+   "updated_at": "2027-01-01T04:10:18+00:00",
    "url": "https://marioadolfo.com/comercio-lidera-geracao-de-empregos-no-amazonas-em-novembro/",
    "url_hash": "e3ef2b5a789c78747e78b3df"
   },
   "guid:6b364e66c665ec000859eb31": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:10:42+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592909189526638",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Bolões digitais vão até 9h do dia 1º e sorteio será às 11h",
    "discovered_at": "2026-12-31T13:00:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592909189526638",
    "formats": [
     "link"
    ],
@@ -45442,20 +45305,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/56c212af-9b3c-4938-a510-96b95f11c3a7.png",
    "key": "guid:6b364e66c665ec000859eb31",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592909189526638"
+   },
    "source_published_at": "2026-12-31T12:50:00+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Mega da Virada recebe apostas até às 22h de hoje; prêmio é R$ 1 bilhão",
-   "updated_at": "2026-12-31T13:00:28+00:00",
+   "updated_at": "2027-01-01T04:10:42+00:00",
    "url": "https://marioadolfo.com/mega-da-virada-recebe-apostas-ate-as-22h-de-hoje-premio-e-r-1-bilhao/",
    "url_hash": "8c558fdc939842321669935c"
   },
   "guid:6b3664c4c665ec000859eb48": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:11:05+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592909569526600",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "ACA e FIEAM reconhecem atuação do senador, que apresentou requerimento de urgência para a votação da proposta que beneficia o setor produtivo amazonense",
    "discovered_at": "2026-12-31T14:30:32+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592909569526600",
    "formats": [
     "link"
    ],
@@ -45463,20 +45336,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/be3b5416-b3b5-4acf-b125-36874b29492b.jpeg",
    "key": "guid:6b3664c4c665ec000859eb48",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592909569526600"
+   },
    "source_published_at": "2026-12-31T14:22:41+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Com articulação de Braga, isenção de taxa sobre frete aquaviário é prorrogada até 2032",
-   "updated_at": "2026-12-31T14:30:32+00:00",
+   "updated_at": "2027-01-01T04:11:05+00:00",
    "url": "https://marioadolfo.com/com-articulacao-de-braga-isencao-de-taxa-sobre-frete-aquaviario-e-prorrogada-ate-2032/",
    "url_hash": "b00c9224170ade3365fe1d35"
   },
   "guid:6b366571c665ec000859eb66": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:11:28+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592909992859891",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Polícia",
    "description": "Entre os suspeitos está um homem que cobrava até R$ 500 pelo serviço e uma mulher flagrada em via pública com um filhote de pitbull com as orelhas enfaixadas",
    "discovered_at": "2026-12-31T14:30:32+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592909992859891",
    "formats": [
     "link"
    ],
@@ -45484,20 +45367,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a6f4f5ee-844a-43e3-bc00-53861125ab08.jpeg",
    "key": "guid:6b366571c665ec000859eb66",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592909992859891"
+   },
    "source_published_at": "2026-12-31T14:24:31+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Dupla é presa por corte ilegal de orelhas de cães em Manaus",
-   "updated_at": "2026-12-31T14:30:32+00:00",
+   "updated_at": "2027-01-01T04:11:28+00:00",
    "url": "https://marioadolfo.com/dupla-e-presa-por-corte-ilegal-de-orelhas-de-caes-em-manaus/",
    "url_hash": "4c2fa030ee3c4359942551fa"
   },
   "guid:6b3666edc665ec000859eb7a": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:11:53+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592910476193176",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Símbolo cultural do estado, espaço recebeu título de Patrimônio Mundial em 2026 e comemorou a data com apresentação musical.",
    "discovered_at": "2026-12-31T14:40:20+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592910476193176",
    "formats": [
     "link"
    ],
@@ -45505,11 +45398,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/a446f40f-c9f3-44ba-9a3c-288aa0c6a3dc.jpeg",
    "key": "guid:6b3666edc665ec000859eb7a",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592910476193176"
+   },
    "source_published_at": "2026-12-31T14:33:05+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Teatro Amazonas completa 130 anos como símbolo da história e da cultura amazonense",
-   "updated_at": "2026-12-31T14:40:20+00:00",
+   "updated_at": "2027-01-01T04:11:53+00:00",
    "url": "https://marioadolfo.com/teatro-amazonas-completa-130-anos-como-simbolo-da-historia-e-da-cultura-amazonense/",
    "url_hash": "c0df18fc13afa0e21938e123"
   },
@@ -45643,9 +45538,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T04:00:21+00:00",
+  "last_run_at": "2027-01-01T04:10:13+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T04:02:03+00:00"
+  "saved_at": "2027-01-01T04:11:53+00:00"
  },
  "schema": 1
 }
