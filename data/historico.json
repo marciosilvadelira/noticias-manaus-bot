@@ -1,98 +1,5 @@
 {
  "items": {
-  "guid:6ae77f4252c09500099e0339": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:12:01+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526296726187885",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "A atuação da Defensoria ocorreu durante o plantão judicial, após o cumprimento do mandado de prisão no município de Barcelos",
-   "discovered_at": "2026-11-01T18:10:15+00:00",
-   "fb_post_id": "107393769293726_1526296726187885",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae77f4252c09500099e0339",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/1b9641a8-51c9-41fe-9cea-6debae548523.webp",
-   "key": "guid:6ae77f4252c09500099e0339",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526296726187885"
-   },
-   "source_published_at": "2026-11-01T18:07:42+00:00",
-   "status": "published",
-   "title": "Justiça solta homem preso por dívida de pensão que já havia sido paga no AM",
-   "updated_at": "2026-11-02T04:12:01+00:00",
-   "url": "https://marioadolfo.com/justica-solta-homem-preso-por-divida-de-pensao-que-ja-havia-sido-paga-no-am/",
-   "url_hash": "6b4caded445eb122bc3ab362"
-  },
-  "guid:6ae7808152c09500099e0353": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:20:23+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526302406187317",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "De acordo com a Defesa Civil, 146.425 famílias foram atingidas pela seca",
-   "discovered_at": "2026-11-01T18:20:17+00:00",
-   "fb_post_id": "107393769293726_1526302406187317",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae7808152c09500099e0353",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/97f84629-a48b-4265-a228-62b31a7cd344.jpeg",
-   "key": "guid:6ae7808152c09500099e0353",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526302406187317"
-   },
-   "source_published_at": "2026-11-01T18:15:37+00:00",
-   "status": "published",
-   "title": "Estiagem: 47 municípios estão em situação de emergência no Amazonas",
-   "updated_at": "2026-11-02T04:20:23+00:00",
-   "url": "https://marioadolfo.com/estiagem-47-municipios-estao-em-situacao-de-emergencia-no-amazonas/",
-   "url_hash": "5c9e76a19c0c51d764c76e0c"
-  },
-  "guid:6ae78dd552c09500099e036b": {
-   "attempts": [
-    {
-     "at": "2026-11-02T04:20:49+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526302716187286",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Muitos escolheram não esperar até segunda-feira (2), Dia de Finados, para prestar homenagens a parentes e amigos que já partiram",
-   "discovered_at": "2026-11-01T19:10:14+00:00",
-   "fb_post_id": "107393769293726_1526302716187286",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae78dd552c09500099e036b",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/10d22eb1-5f59-461c-8e95-93b3067b675f.jpeg",
-   "key": "guid:6ae78dd552c09500099e036b",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526302716187286"
-   },
-   "source_published_at": "2026-11-01T19:08:42+00:00",
-   "status": "published",
-   "title": "Milhares de pessoas antecipam visitas aos cemitérios de Manaus",
-   "updated_at": "2026-11-02T04:20:49+00:00",
-   "url": "https://marioadolfo.com/milhares-de-pessoas-antecipam-visitas-aos-cemiterios-de-manaus/",
-   "url_hash": "e706aca1f103fa3b28457d79"
-  },
   "guid:6ae88a0a52c09500099e0381": {
    "attempts": [
     {
@@ -45409,11 +45316,19 @@
    "url_hash": "c0df18fc13afa0e21938e123"
   },
   "guid:6b369dd4c665ec000859eb8e": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:20:32+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592917892859101",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Brasil",
    "description": "Recursos serão usados para ampliar número de brigadistas",
    "discovered_at": "2026-12-31T18:30:21+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592917892859101",
    "formats": [
     "link"
    ],
@@ -45421,20 +45336,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d2e5caa8-cfb0-4e51-abdb-4da7f1dc5f7c.webp",
    "key": "guid:6b369dd4c665ec000859eb8e",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592917892859101"
+   },
    "source_published_at": "2026-12-31T18:25:20+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
-   "updated_at": "2026-12-31T18:30:21+00:00",
+   "updated_at": "2027-01-01T04:20:32+00:00",
    "url": "https://marioadolfo.com/governo-anuncia-r-100-milhoes-para-combate-a-queimadas-no-para/",
    "url_hash": "5a29b5c3e5f10443f9965d47"
   },
   "guid:6b369ee3c665ec000859eba3": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:20:57+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592918246192399",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Raça Negra e Simaria estão entre as atrações nacionais da festa, que começa no fim da tarde e segue até a madrugada",
    "discovered_at": "2026-12-31T18:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592918246192399",
    "formats": [
     "link"
    ],
@@ -45442,20 +45367,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/dd9303f9-7e21-4da8-b9eb-e87721953470.jpg",
    "key": "guid:6b369ee3c665ec000859eba3",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592918246192399"
+   },
    "source_published_at": "2026-12-31T18:30:59+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Réveillon em Manaus terá shows gratuitos em três zonas da cidade nesta quinta",
-   "updated_at": "2026-12-31T18:40:18+00:00",
+   "updated_at": "2027-01-01T04:20:57+00:00",
    "url": "https://marioadolfo.com/reveillon-em-manaus-tera-shows-gratuitos-em-tres-zonas-da-cidade-nesta-quinta/",
    "url_hash": "ac8cfcb9075cc832ff6600e0"
   },
   "guid:6b369fb8c665ec000859ebbd": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:21:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592918592859031",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Parintins",
    "description": "Apresentação reuniu Sebastião Júnior, David Assayag, Israel Paulain e João Paulo Faria em uma noite de toadas e confraternização",
    "discovered_at": "2026-12-31T18:40:18+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592918592859031",
    "formats": [
     "link"
    ],
@@ -45463,20 +45398,30 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/3602ec77-e0ba-453a-b3a3-c2f6c868df58.jpeg",
    "key": "guid:6b369fb8c665ec000859ebbd",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592918592859031"
+   },
    "source_published_at": "2026-12-31T18:36:12+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Garantido reúne vozes históricas em show de pré-Réveillon em Parintins",
-   "updated_at": "2026-12-31T18:40:18+00:00",
+   "updated_at": "2027-01-01T04:21:22+00:00",
    "url": "https://marioadolfo.com/garantido-reune-vozes-historicas-em-show-de-pre-reveillon-em-parintins/",
    "url_hash": "b04d6277c4aab07546941bf7"
   },
   "guid:6b36a416c665ec000859ebd4": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:21:49+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592918996192324",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Celebração na Ponta Negra teve apresentações de artistas locais, louvor e queima de fogos para marcar a chegada de 2027.",
    "discovered_at": "2026-12-31T19:00:28+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592918996192324",
    "formats": [
     "link"
    ],
@@ -45484,11 +45429,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/93f2fdfa-b750-473d-aa89-e4702e470b27.jpeg",
    "key": "guid:6b36a416c665ec000859ebd4",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592918996192324"
+   },
    "source_published_at": "2026-12-31T18:53:18+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Réveillon Gospel reúne fiéis com shows de Gabriela Rocha e Davi Sacer em Manaus",
-   "updated_at": "2026-12-31T19:00:28+00:00",
+   "updated_at": "2027-01-01T04:21:49+00:00",
    "url": "https://marioadolfo.com/reveillon-gospel-reune-fieis-com-shows-de-gabriela-rocha-e-davi-sacer-em-manaus/",
    "url_hash": "b79bd4fdf4752056ae7d8a20"
   },
@@ -45514,11 +45461,19 @@
    "url_hash": "c961204275b9082c08162d2f"
   },
   "guid:6b36ace2c665ec000859ec0b": {
-   "attempts": [],
+   "attempts": [
+    {
+     "at": "2027-01-01T04:22:14+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1592919402858950",
+     "format": "link",
+     "result": "published"
+    }
+   ],
    "category": "Amazonas",
    "description": "Receita Federal autorizou a continuidade das operações de exportação pelo corredor hidroviário amazônico até junho de 2027",
    "discovered_at": "2026-12-31T19:40:14+00:00",
-   "fb_post_id": null,
+   "fb_post_id": "107393769293726_1592919402858950",
    "formats": [
     "link"
    ],
@@ -45526,11 +45481,13 @@
    "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/acb00614-71bf-4ca8-9d8d-a3d26169586a.jpg",
    "key": "guid:6b36ace2c665ec000859ec0b",
    "note": "",
-   "posts": {},
+   "posts": {
+    "link": "107393769293726_1592919402858950"
+   },
    "source_published_at": "2026-12-31T19:33:42+00:00",
-   "status": "pending",
+   "status": "published",
    "title": "Tabatinga é rota de exportação do açúcar brasileiro para o Peru",
-   "updated_at": "2026-12-31T19:40:14+00:00",
+   "updated_at": "2027-01-01T04:22:14+00:00",
    "url": "https://marioadolfo.com/tabatinga-e-rota-de-exportacao-do-acucar-brasileiro-para-o-peru/",
    "url_hash": "04c8e3999f5e4fa09575b2b1"
   }
@@ -45538,9 +45495,9 @@
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T04:10:13+00:00",
+  "last_run_at": "2027-01-01T04:20:27+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T04:11:53+00:00"
+  "saved_at": "2027-01-01T04:22:14+00:00"
  },
  "schema": 1
 }
