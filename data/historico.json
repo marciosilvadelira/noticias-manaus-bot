@@ -45439,14 +45439,35 @@
    "updated_at": "2027-01-01T15:50:28+00:00",
    "url": "https://marioadolfo.com/apos-reveillon-1-5-mil-trabalhadores-fazem-limpeza-em-pontos-de-festa-em-manaus/",
    "url_hash": "e2af1cc22de4571b7569edae"
+  },
+  "guid:6b37f4c2c665ec000859ecf0": {
+   "attempts": [],
+   "category": "Amazonas",
+   "description": "Entre os projetos estão a Fundação Municipal TEA, com 33% de execução, e o complexo viário Passarão, que chegou a 72% de conclusão em dezembro",
+   "discovered_at": "2027-01-01T19:00:22+00:00",
+   "fb_post_id": null,
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37f4c2c665ec000859ecf0",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/c2846009-b1d4-485f-97e0-d1305dc9be1a.jpg",
+   "key": "guid:6b37f4c2c665ec000859ecf0",
+   "note": "",
+   "posts": {},
+   "source_published_at": "2027-01-01T18:51:36+00:00",
+   "status": "pending",
+   "title": "Prefeitura de Manaus avança em obras de infraestrutura em 2026",
+   "updated_at": "2027-01-01T19:00:22+00:00",
+   "url": "https://marioadolfo.com/prefeitura-de-manaus-avanca-em-obras-de-infraestrutura-em-2026/",
+   "url_hash": "c5d2ffc871edb16497cb2e0e"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T18:50:15+00:00",
+  "last_run_at": "2027-01-01T19:00:21+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T18:50:17+00:00"
+  "saved_at": "2027-01-01T19:00:23+00:00"
  },
  "schema": 1
 }
