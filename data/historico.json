@@ -1,67 +1,5 @@
 {
  "items": {
-  "guid:6ae88b5952c09500099e039f": {
-   "attempts": [
-    {
-     "at": "2026-11-02T13:20:25+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526692952814929",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Brasil",
-   "description": "Ministério dos Direitos Humanos recebeu 189 denúncias ao longo dos dois últimos meses até o final das eleições",
-   "discovered_at": "2026-11-02T13:20:19+00:00",
-   "fb_post_id": "107393769293726_1526692952814929",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae88b5952c09500099e039f",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/18e1f54d-520e-4367-840b-bed14e445201.webp",
-   "key": "guid:6ae88b5952c09500099e039f",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526692952814929"
-   },
-   "source_published_at": "2026-11-02T13:11:17+00:00",
-   "status": "published",
-   "title": "Denúncias de violência política sobem 350% no Disque 100",
-   "updated_at": "2026-11-02T13:20:25+00:00",
-   "url": "https://marioadolfo.com/denuncias-de-violencia-politica-sobem-350-no-disque-100/",
-   "url_hash": "66a92ad9f545e2c881646561"
-  },
-  "guid:6ae88c5052c09500099e03c8": {
-   "attempts": [
-    {
-     "at": "2026-11-02T13:20:48+00:00",
-     "error": null,
-     "fb_post_id": "107393769293726_1526693219481569",
-     "format": "link",
-     "result": "published"
-    }
-   ],
-   "category": "Amazonas",
-   "description": "Em razão da data, o funcionamento dos estabelecimentos comerciais poderá sofrer alterações",
-   "discovered_at": "2026-11-02T13:20:19+00:00",
-   "fb_post_id": "107393769293726_1526693219481569",
-   "formats": [
-    "link"
-   ],
-   "guid": "6ae88c5052c09500099e03c8",
-   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/d8def5fd-2b7b-4610-bc79-eb26bba60a3f.jpeg",
-   "key": "guid:6ae88c5052c09500099e03c8",
-   "note": "",
-   "posts": {
-    "link": "107393769293726_1526693219481569"
-   },
-   "source_published_at": "2026-11-02T13:16:26+00:00",
-   "status": "published",
-   "title": "Veja o que abre e fecha em Manaus durante o feriado de Finados",
-   "updated_at": "2026-11-02T13:20:48+00:00",
-   "url": "https://marioadolfo.com/veja-o-que-abre-e-fecha-em-manaus-durante-o-feriado-de-finados/",
-   "url_hash": "0fb5328369c59ae2e4d898b5"
-  },
   "guid:6ae88d5152c09500099e03e2": {
    "attempts": [
     {
@@ -45500,14 +45438,76 @@
    "updated_at": "2027-01-01T13:10:20+00:00",
    "url": "https://marioadolfo.com/pacote-fiscal-veja-mudancas-que-comecam-a-valer-nesta-sexta-feira/",
    "url_hash": "c7491659f311ac92796defde"
+  },
+  "guid:6b37a452c665ec000859ec5f": {
+   "attempts": [
+    {
+     "at": "2027-01-01T13:20:39+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1593376976146526",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Vítima foi encontrada ferida na comunidade Val Paraíso e recebeu atendimento do Samu; autoria do ataque é desconhecida",
+   "discovered_at": "2027-01-01T13:20:33+00:00",
+   "fb_post_id": "107393769293726_1593376976146526",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37a452c665ec000859ec5f",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/fc6faaae-4c76-4e71-bc0d-bbd7d0eb3ef8.jpg",
+   "key": "guid:6b37a452c665ec000859ec5f",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1593376976146526"
+   },
+   "source_published_at": "2027-01-01T13:08:46+00:00",
+   "status": "published",
+   "title": "Vídeo: homem é esfaqueado durante a madrugada no bairro Jorge Teixeira",
+   "updated_at": "2027-01-01T13:20:39+00:00",
+   "url": "https://marioadolfo.com/video-homem-e-esfaqueado-durante-a-madrugada-no-bairro-jorge-teixeira/",
+   "url_hash": "c8547f5022881f86e94ec7b8"
+  },
+  "guid:6b37a56fc665ec000859ec7a": {
+   "attempts": [
+    {
+     "at": "2027-01-01T13:21:04+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1593377306146493",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Leon Diniz veio ao mundo à 0h07, de parto cesariano, pesando 3,6 quilos",
+   "discovered_at": "2027-01-01T13:20:33+00:00",
+   "fb_post_id": "107393769293726_1593377306146493",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b37a56fc665ec000859ec7a",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/7ad2ad15-7a44-4e60-b167-39ee43071d71.jpeg",
+   "key": "guid:6b37a56fc665ec000859ec7a",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1593377306146493"
+   },
+   "source_published_at": "2027-01-01T13:15:02+00:00",
+   "status": "published",
+   "title": "Primeiro bebê de 2027 nasce na Maternidade Azilda Marreiro",
+   "updated_at": "2027-01-01T13:21:04+00:00",
+   "url": "https://marioadolfo.com/primeiro-bebe-de-2027-nasce-na-maternidade-azilda-marreiro/",
+   "url_hash": "3fa228ed8d2e2ce553ec43c7"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-01T13:10:15+00:00",
+  "last_run_at": "2027-01-01T13:20:32+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-01T13:10:20+00:00"
+  "saved_at": "2027-01-01T13:21:04+00:00"
  },
  "schema": 1
 }
