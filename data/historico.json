@@ -45252,14 +45252,45 @@
    "updated_at": "2027-01-02T04:02:23+00:00",
    "url": "https://marioadolfo.com/notificacoes-de-multas-passam-a-ser-digitais-a-partir-desta-sexta/",
    "url_hash": "97eb6799e0262e0598a85e3f"
+  },
+  "guid:6b38ea30c665ec000859ed2d": {
+   "attempts": [
+    {
+     "at": "2027-01-02T12:30:22+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1594378396046384",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Amazonas",
+   "description": "Senador amazonense é apontado pelo Centrão como alternativa a Arthur Lira nas articulações para comandar uma das principais comissões da Casa.",
+   "discovered_at": "2027-01-02T12:30:18+00:00",
+   "fb_post_id": "107393769293726_1594378396046384",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b38ea30c665ec000859ed2d",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/17c818c8-b09d-4571-9aa9-1f7fa61d0e04.jpeg",
+   "key": "guid:6b38ea30c665ec000859ed2d",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1594378396046384"
+   },
+   "source_published_at": "2027-01-02T12:17:22+00:00",
+   "status": "published",
+   "title": "Eduardo Braga é cotado para presidência da CCJ do Senado em 2027",
+   "updated_at": "2027-01-02T12:30:22+00:00",
+   "url": "https://marioadolfo.com/eduardo-braga-e-cotado-para-presidencia-da-ccj-do-senado-em-2027/",
+   "url_hash": "0f6f3aa1b68ba644e28caefa"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-02T12:20:13+00:00",
+  "last_run_at": "2027-01-02T12:30:18+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-02T12:20:13+00:00"
+  "saved_at": "2027-01-02T12:30:22+00:00"
  },
  "schema": 1
 }
