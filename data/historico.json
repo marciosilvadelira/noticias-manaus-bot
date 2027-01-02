@@ -45283,14 +45283,45 @@
    "updated_at": "2027-01-02T12:30:22+00:00",
    "url": "https://marioadolfo.com/eduardo-braga-e-cotado-para-presidencia-da-ccj-do-senado-em-2027/",
    "url_hash": "0f6f3aa1b68ba644e28caefa"
+  },
+  "guid:6b38ed13c665ec000859ed46": {
+   "attempts": [
+    {
+     "at": "2027-01-02T12:40:19+00:00",
+     "error": null,
+     "fb_post_id": "107393769293726_1594387736045450",
+     "format": "link",
+     "result": "published"
+    }
+   ],
+   "category": "Polícia",
+   "description": "Suspeito foi localizado cerca de 30 minutos após o disparo, no bairro Cristo Rei; arma de fabricação artesanal foi apreendida.",
+   "discovered_at": "2027-01-02T12:40:15+00:00",
+   "fb_post_id": "107393769293726_1594387736045450",
+   "formats": [
+    "link"
+   ],
+   "guid": "6b38ed13c665ec000859ed46",
+   "image_url": "https://s3.us-east-2.amazonaws.com/marioadolfo.com/image/368f4dc3-43df-4003-9fef-43e829a1bb18.jpg",
+   "key": "guid:6b38ed13c665ec000859ed46",
+   "note": "",
+   "posts": {
+    "link": "107393769293726_1594387736045450"
+   },
+   "source_published_at": "2027-01-02T12:29:49+00:00",
+   "status": "published",
+   "title": "Homem é preso após disparar arma de fogo em via pública em Borba",
+   "updated_at": "2027-01-02T12:40:19+00:00",
+   "url": "https://marioadolfo.com/homem-e-preso-apos-disparar-arma-de-fogo-em-via-publica-em-borba/",
+   "url_hash": "93705788b48ced79961c3ffc"
   }
  },
  "meta": {
   "bootstrapped_at": "2026-10-13T18:29:45+00:00",
   "consecutive_source_failures": 0,
-  "last_run_at": "2027-01-02T12:30:18+00:00",
+  "last_run_at": "2027-01-02T12:40:14+00:00",
   "last_source_error": "Fonte indisponível (https://marioadolfo.com/latest/rss/): erro de rede: [Errno 111] Connection refused",
-  "saved_at": "2027-01-02T12:30:22+00:00"
+  "saved_at": "2027-01-02T12:40:19+00:00"
  },
  "schema": 1
 }
